@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 The daily post for "Lohnt sich das? | Home Finds & Wohnideen": take today's entry from plan.json,
-fetch its photos from Pexels, render the reel and covers, publish to Instagram (Reel) and Pinterest
+fetch its photos from Pixabay (or Pexels), render the reel and covers, publish to Instagram (Reel) and Pinterest
 (video Pin), and record what happened in plan.json.
 
 Run from the toolkit root:
@@ -55,8 +55,15 @@ def used_photo_ids(plan: dict, except_date: str) -> set[int]:
 
 
 def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
-    """Download the cover and one photo per slide; reuse the ids already chosen for this entry."""
-    import pexels_photos as px
+    """Download the cover and one photo per slide; reuse the ids already chosen for this entry.
+    Pixabay when PIXABAY_API_KEY is set, else Pexels."""
+    import os
+    if os.getenv("PIXABAY_API_KEY"):
+        import pixabay_photos as px
+        source = "Pixabay"
+    else:
+        import pexels_photos as px
+        source = "Pexels"
     chosen = entry.setdefault("photos", {})
     skip = used_photo_ids(plan, entry["date"]) | set(chosen.values())
     wanted = {"cover": entry["cover_query"], **{f"slide{i + 1}": s["query"] for i, s in enumerate(entry["slides"])}}
@@ -69,7 +76,7 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
         photo = px.pick(query, out, skip)
         chosen[name] = photo["id"]
         skip.add(photo["id"])
-        entry.setdefault("credits", {})[name] = f"{photo['photographer']} on Pexels ({photo['page']})"
+        entry.setdefault("credits", {})[name] = f"{photo['photographer']} on {source} ({photo['page']})"
     return chosen
 
 

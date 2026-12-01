@@ -1149,6 +1149,17 @@
       "created": "2026-12-01",
       "updated": "2026-12-01"
     },
+    "pixabay_photos": {
+      "path": "tools/pixabay_photos.py",
+      "description": "Search and download free stock photos from Pixabay (Content License: commercial use, no attribution); same interface as pexels_photos.py, images up to 1280 px",
+      "usage": "uv run tools/pixabay_photos.py pick \"cozy living room\" --out photos/1.jpg",
+      "status": "beta",
+      "category": "utility",
+      "envVars": ["PIXABAY_API_KEY"],
+      "note": "The key travels in the URL, so it must be an environment variable, not a network secret.",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
     "photo_reel": {
       "path": "tools/photo_reel.py",
       "description": "A vertical list video from a few stills: title card, one slide per point with a slow zoom and a text panel, end card, crossfades and a music bed; also writes a 1080x1920 cover and a 1000x1500 Pinterest cover",
