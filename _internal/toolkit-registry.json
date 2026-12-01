@@ -1139,6 +1139,27 @@
       "created": "2026-06-09",
       "updated": "2026-11-14"
     },
+    "photo_reel": {
+      "path": "tools/photo_reel.py",
+      "description": "A vertical list video from a few stills: title card, one slide per point with a slow zoom and a text panel, end card, crossfades and a music bed; also writes a 1080x1920 cover and a 1000x1500 Pinterest cover",
+      "usage": "uv run tools/photo_reel.py spec.json --out out/reel.mp4",
+      "status": "beta",
+      "category": "utility",
+      "backend": "Pillow frames piped to FFmpeg (no GPU, no paid API)",
+      "options": {"spec": "title, subtitle, cover_image, slides[{image, heading, text}], end, handle, music, palette", "noCovers": "--no-covers"},
+      "note": "Loudness normalised to -16 LUFS; a silent audio track is added when there is no music, as Instagram wants one.",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "ambient_bed": {
+      "path": "tools/ambient_bed.py",
+      "description": "A calm music bed synthesised from scratch (pad chords, a piano-like arpeggio, echo); the seed picks key, progression and tempo, so there is no licence to check and nothing to pay",
+      "usage": "uv run tools/ambient_bed.py --seconds 20 --seed 3 --out music/bed.mp3",
+      "status": "beta",
+      "category": "project",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
     "instagram_publish": {
       "path": "tools/instagram_publish.py",
       "description": "Publish a rendered video to Instagram as a Reel or Story, or an image as a post, through the Graph API content publishing flow: container, resumable upload from disk, processing wait, publish; caption from project.json and the post written back",
