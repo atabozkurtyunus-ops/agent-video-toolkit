@@ -7,6 +7,7 @@
 #   uv sync --extra modal        # + Modal CLI for self-hosted cloud GPU fallback
 #   uv sync --extra youtube      # + Google API client for tools/youtube_upload.py / /publish
 #   uv sync --extra mcp          # + FastMCP for tools/video_mcp.py (agents without a shell)
+#   uv sync --extra download     # + yt-dlp to fetch source footage you have rights to
 #   uv sync --all-extras         # everything
 #
 # Then run any tool through the project environment:
@@ -63,6 +64,11 @@ modal = [
 # wrapping tools/video_job.py. See docs/agent-video-jobs.md.
 mcp = [
     "mcp>=1.2",
+]
+# Source footage download (yt-dlp): your own uploads, a client's footage, Creative
+# Commons clips. See docs/repurposing.md.
+download = [
+    "yt-dlp>=2025.1.1",
 ]
 # YouTube upload (tools/youtube_upload.py, /publish) — OAuth 2.0 + Data API v3.
 # Only needed if you publish to YouTube. See docs/youtube-upload.md.

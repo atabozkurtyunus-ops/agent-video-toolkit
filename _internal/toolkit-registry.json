@@ -134,6 +134,42 @@
       "description": "3D scenes, character acting and product shots from a shot spec, as a film, as clips for any build, or as elements of a Remotion video: spec format, the cast schema (build, face, hair, clothes, accessories, seed, a character file per kit), sets (desk_room, desk, lecture_hall with an optional dressed hall of rows, windows and lights, kitchen with a mug carried by its handle, picked up and drunk from, a lid opened by hand and Claude the CRT, living_room with a sofa, pub with a pint held, let go of and drunk from, a phone held up for a video call with a camera that looks back from it, a finger wag, studio with phone, card and model props), shot types and camera moves (a move from one framing to another, keyed to a walk), acting verbs, narration cues, the check/contact-sheet loop, BlenderClip compositing, brief-to-beats shot grammar, Blender Python vs MCP, Blender 5 gotchas",
       "status": "beta",
       "created": "2026-11-11"
+    },
+    "lower-thirds": {
+      "path": ".claude/skills/lower-thirds/",
+      "description": "Transparent lower thirds and overlays (name straps, corner bugs) drawn on a canvas, rendered to WebM with alpha or ProRes 4444 (vendored from iart-ai, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/iart-ai/lower-thirds-skills",
+      "upstreamVersion": "58d3623",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "talking-head-b-roll": {
+      "path": ".claude/skills/talking-head-b-roll/",
+      "description": "B-roll motion graphics over a talking-head recording, drawn from what is said, with word-timed transcription (whisper.cpp or ElevenLabs) (vendored from iart-ai, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/iart-ai/b-roll-skills",
+      "upstreamVersion": "bcd5674",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "kinetic-typography": {
+      "path": ".claude/skills/kinetic-typography/",
+      "description": "Text reveals by line, word or character: mask, blur, clip-path and stagger timing, in CSS, GSAP and Remotion (vendored from iart-ai, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/iart-ai/kinetic-typography-skills",
+      "upstreamVersion": "2b79c81",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "map-animation": {
+      "path": ".claude/skills/map-animation/",
+      "description": "Editorial map motion: zooms, routes, pins, highlighted regions from GeoJSON or SVG, rendered with Remotion (vendored from iart-ai, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/iart-ai/map-animation-skills",
+      "upstreamVersion": "c8ef846",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
     }
   },
   "designSources": {

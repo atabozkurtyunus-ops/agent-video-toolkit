@@ -2,6 +2,18 @@
 
 Social cut-downs, transcript highlights, redubbing and NotebookLM branding. Run every tool from the toolkit root with `uv run`. Each tool also has `--help`, and the registry lists its options.
 
+## Fetching source footage (yt-dlp)
+
+`uv sync --extra download` installs yt-dlp. Use it for footage you have the rights to: your own uploads, a
+client's footage they sent as a link, Creative Commons clips (credit them). Then cut, redub or caption it with the
+tools above.
+
+```bash
+uv run yt-dlp -f 'bv*[height<=1080]+ba/b' --merge-output-format mp4 -o 'projects/my-video/public/source.%(ext)s' URL
+uv run yt-dlp -x --audio-format wav -o 'source.%(ext)s' URL      # audio only, for transcripts or redub
+uv run yt-dlp --write-auto-subs --sub-langs en --skip-download URL  # captions only
+```
+
 ## Social Cut-downs (16:9 → 9:16 / 1:1 / 4:5)
 
 ```bash
