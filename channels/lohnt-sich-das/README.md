@@ -13,6 +13,14 @@ A daily German Wohnideen video for Instagram (Reel) and Pinterest (video Pin), p
 - A weekly scheduled session writes the next seven entries and commits them. A daily scheduled session runs
   `run_day.py` and commits `plan.json`. Rendering costs nothing; only writing the plan uses the model.
 
+## Checking the photos
+
+`run_day.py --render-only` writes `photos_sheet.jpg` next to the reel: every chosen photo with its slot and
+heading. A photo fits when it shows what the heading says, with no people, animals or text in it. For one that
+does not fit, rerun with `--reject slide2` (several: `--reject cover,slide3`): the id is remembered in the
+entry's `rejected` list and another photo is picked. If the search keeps missing, change that slide's `query`
+to the plain object ("floor lamp", "wool blanket").
+
 ## Writing entries
 
 - German, short: a title under 40 characters, a subtitle like "3 einfache Ideen", three ideas with a heading of

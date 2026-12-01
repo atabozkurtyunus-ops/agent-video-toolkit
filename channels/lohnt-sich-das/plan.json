@@ -9,15 +9,49 @@
       "subtitle": "3 einfache Ideen",
       "cover_query": "cozy living room winter evening warm light",
       "slides": [
-        {"heading": "1. Warmes Licht", "text": "Stehlampe und Kerzen statt Deckenlicht", "query": "floor lamp candles cozy living room"},
-        {"heading": "2. Weiche Stoffe", "text": "Strickdecke und Kissen in Creme und Salbei", "query": "knitted blanket sofa pillows"},
-        {"heading": "3. Grüne Pflanzen", "text": "Eine große Pflanze macht den Raum lebendig", "query": "living room large plant monstera"}
+        {
+          "heading": "1. Warmes Licht",
+          "text": "Stehlampe und Kerzen statt Deckenlicht",
+          "query": "floor lamp living room evening"
+        },
+        {
+          "heading": "2. Weiche Stoffe",
+          "text": "Strickdecke und Kissen in Creme und Salbei",
+          "query": "knitted blanket sofa pillows"
+        },
+        {
+          "heading": "3. Grüne Pflanzen",
+          "text": "Eine große Pflanze macht den Raum lebendig",
+          "query": "monstera living room"
+        }
       ],
       "caption": "Drei kleine Änderungen, die dein Wohnzimmer im Winter sofort gemütlicher machen. Welche probierst du zuerst?",
-      "hashtags": ["wohnideen", "gemütlich", "wohnzimmer", "winterdeko", "interior"],
+      "hashtags": [
+        "wohnideen",
+        "gemütlich",
+        "wohnzimmer",
+        "winterdeko",
+        "interior"
+      ],
       "pin_title": "Gemütliches Wohnzimmer im Winter: 3 einfache Ideen",
       "pin_description": "Warmes Licht, weiche Stoffe und grüne Pflanzen: drei einfache Ideen für ein gemütliches Wohnzimmer im Winter. Speichern und nachmachen.",
-      "alt_text": "Gemütliches Wohnzimmer mit Sofa, Wolldecke und warmem Licht"
+      "alt_text": "Gemütliches Wohnzimmer mit Sofa, Wolldecke und warmem Licht",
+      "photos": {
+        "cover": 10505991,
+        "slide2": 3804251,
+        "slide1": 2882718,
+        "slide3": 6893084
+      },
+      "credits": {
+        "cover": "ahmetyuksek on Pixabay (https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/)",
+        "slide2": "tpavati on Pixabay (https://pixabay.com/photos/bed-bedroom-dream-vacation-3804251/)",
+        "slide1": "gregoriorosa on Pixabay (https://pixabay.com/photos/living-room-sofa-living-room-2882718/)",
+        "slide3": "23555986 on Pixabay (https://pixabay.com/photos/real-estate-sofa-living-room-table-6893084/)"
+      },
+      "rejected": [
+        9265386,
+        2754775
+      ]
     },
     {
       "date": "2026-12-03",
@@ -25,12 +59,30 @@
       "subtitle": "3 Ideen für den Eingang",
       "cover_query": "small entryway hallway interior",
       "slides": [
-        {"heading": "1. Ein großer Spiegel", "text": "Macht den Flur heller und optisch breiter", "query": "hallway large mirror"},
-        {"heading": "2. Haken statt Schrank", "text": "Spart Platz und hält Jacken griffbereit", "query": "entryway wall hooks coats"},
-        {"heading": "3. Ein Läufer", "text": "Bringt Farbe und Wärme auf den Boden", "query": "hallway runner rug"}
+        {
+          "heading": "1. Ein großer Spiegel",
+          "text": "Macht den Flur heller und optisch breiter",
+          "query": "hallway large mirror"
+        },
+        {
+          "heading": "2. Haken statt Schrank",
+          "text": "Spart Platz und hält Jacken griffbereit",
+          "query": "entryway wall hooks coats"
+        },
+        {
+          "heading": "3. Ein Läufer",
+          "text": "Bringt Farbe und Wärme auf den Boden",
+          "query": "hallway runner rug"
+        }
       ],
       "caption": "Der Flur ist das Erste, was Gäste sehen. Mit diesen drei Ideen wirkt auch ein kleiner Eingang groß und einladend.",
-      "hashtags": ["wohnideen", "flur", "eingangsbereich", "kleinewohnung", "einrichten"],
+      "hashtags": [
+        "wohnideen",
+        "flur",
+        "eingangsbereich",
+        "kleinewohnung",
+        "einrichten"
+      ],
       "pin_title": "Kleiner Flur, großer Eindruck: 3 Ideen für den Eingang",
       "pin_description": "Spiegel, Wandhaken und ein Läufer: so wird ein kleiner Flur hell, ordentlich und einladend. Drei einfache Ideen zum Nachmachen.",
       "alt_text": "Heller Flur mit Spiegel, Wandhaken und Läufer"
@@ -41,12 +93,30 @@
       "subtitle": "3 schlichte Ideen",
       "cover_query": "minimal christmas decor living room",
       "slides": [
-        {"heading": "1. Tannenzweige in der Vase", "text": "Duftet, kostet wenig und wirkt natürlich", "query": "fir branches vase minimal"},
-        {"heading": "2. Ein schlichter Kranz", "text": "Vier Kerzen auf einem Holzbrett reichen", "query": "advent candles wooden tray"},
-        {"heading": "3. Lichterkette im Glas", "text": "Warmes Licht für Regal und Fensterbank", "query": "fairy lights jar window"}
+        {
+          "heading": "1. Tannenzweige in der Vase",
+          "text": "Duftet, kostet wenig und wirkt natürlich",
+          "query": "fir branches vase minimal"
+        },
+        {
+          "heading": "2. Ein schlichter Kranz",
+          "text": "Vier Kerzen auf einem Holzbrett reichen",
+          "query": "advent candles wooden tray"
+        },
+        {
+          "heading": "3. Lichterkette im Glas",
+          "text": "Warmes Licht für Regal und Fensterbank",
+          "query": "fairy lights jar window"
+        }
       ],
       "caption": "Advent darf schlicht sein. Drei Ideen für Deko, die festlich wirkt und trotzdem ruhig bleibt.",
-      "hashtags": ["adventsdeko", "weihnachtsdeko", "wohnideen", "skandinavisch", "advent"],
+      "hashtags": [
+        "adventsdeko",
+        "weihnachtsdeko",
+        "wohnideen",
+        "skandinavisch",
+        "advent"
+      ],
       "pin_title": "Adventsdeko ohne Kitsch: 3 schlichte Ideen",
       "pin_description": "Tannenzweige in der Vase, ein schlichter Adventskranz und eine Lichterkette im Glas: festliche Deko, die ruhig und natürlich wirkt.",
       "alt_text": "Schlichte Adventsdeko mit Tannenzweigen und Kerzen"
@@ -57,12 +127,30 @@
       "subtitle": "3 Ideen für bessere Ruhe",
       "cover_query": "calm bedroom neutral bedding",
       "slides": [
-        {"heading": "1. Ruhige Farben", "text": "Beige, Weiß und Grau entspannen das Auge", "query": "neutral bedroom beige bedding"},
-        {"heading": "2. Leinenbettwäsche", "text": "Atmet gut und sieht auch zerknittert schön aus", "query": "linen bedding bed"},
-        {"heading": "3. Weniger auf dem Nachttisch", "text": "Lampe, Buch, Glas Wasser. Mehr braucht es nicht", "query": "bedside table lamp book minimal"}
+        {
+          "heading": "1. Ruhige Farben",
+          "text": "Beige, Weiß und Grau entspannen das Auge",
+          "query": "neutral bedroom beige bedding"
+        },
+        {
+          "heading": "2. Leinenbettwäsche",
+          "text": "Atmet gut und sieht auch zerknittert schön aus",
+          "query": "linen bedding bed"
+        },
+        {
+          "heading": "3. Weniger auf dem Nachttisch",
+          "text": "Lampe, Buch, Glas Wasser. Mehr braucht es nicht",
+          "query": "bedside table lamp book minimal"
+        }
       ],
       "caption": "Dein Schlafzimmer soll beruhigen, nicht beschäftigen. Drei einfache Ideen für mehr Ruhe am Abend.",
-      "hashtags": ["schlafzimmer", "wohnideen", "schlafzimmerideen", "ruhe", "interior"],
+      "hashtags": [
+        "schlafzimmer",
+        "wohnideen",
+        "schlafzimmerideen",
+        "ruhe",
+        "interior"
+      ],
       "pin_title": "Schlafzimmer zum Runterkommen: 3 Ideen für bessere Ruhe",
       "pin_description": "Ruhige Farben, Leinenbettwäsche und ein aufgeräumter Nachttisch: drei einfache Ideen für ein Schlafzimmer, in dem du wirklich abschaltest.",
       "alt_text": "Ruhiges Schlafzimmer mit heller Leinenbettwäsche"
@@ -73,12 +161,30 @@
       "subtitle": "3 Ideen für mehr Platz",
       "cover_query": "small kitchen organized bright",
       "slides": [
-        {"heading": "1. Offene Regale", "text": "Lieblingsgeschirr zeigen statt verstecken", "query": "kitchen open shelves dishes"},
-        {"heading": "2. Gläser mit Vorrat", "text": "Ordnung, die man sehen kann", "query": "pantry glass jars kitchen"},
-        {"heading": "3. Freie Arbeitsfläche", "text": "Nur das, was du jeden Tag brauchst", "query": "clean kitchen countertop minimal"}
+        {
+          "heading": "1. Offene Regale",
+          "text": "Lieblingsgeschirr zeigen statt verstecken",
+          "query": "kitchen open shelves dishes"
+        },
+        {
+          "heading": "2. Gläser mit Vorrat",
+          "text": "Ordnung, die man sehen kann",
+          "query": "pantry glass jars kitchen"
+        },
+        {
+          "heading": "3. Freie Arbeitsfläche",
+          "text": "Nur das, was du jeden Tag brauchst",
+          "query": "clean kitchen countertop minimal"
+        }
       ],
       "caption": "Wenig Platz in der Küche? Mit diesen drei Ideen wirkt sie größer und ist schneller aufgeräumt.",
-      "hashtags": ["küche", "kücheideen", "wohnideen", "ordnung", "kleinewohnung"],
+      "hashtags": [
+        "küche",
+        "kücheideen",
+        "wohnideen",
+        "ordnung",
+        "kleinewohnung"
+      ],
       "pin_title": "Kleine Küche clever nutzen: 3 Ideen für mehr Platz",
       "pin_description": "Offene Regale, Vorratsgläser und eine freie Arbeitsfläche: drei einfache Ideen, mit denen eine kleine Küche größer wirkt.",
       "alt_text": "Helle kleine Küche mit offenen Regalen und Vorratsgläsern"
@@ -89,12 +195,30 @@
       "subtitle": "3 Dinge, die du brauchst",
       "cover_query": "reading nook armchair cozy",
       "slides": [
-        {"heading": "1. Ein bequemer Sessel", "text": "Am besten am Fenster mit Tageslicht", "query": "armchair by window"},
-        {"heading": "2. Eine Leselampe", "text": "Warmes Licht von der Seite schont die Augen", "query": "reading lamp armchair"},
-        {"heading": "3. Ein kleiner Beistelltisch", "text": "Für Tee, Buch und Brille", "query": "side table tea book"}
+        {
+          "heading": "1. Ein bequemer Sessel",
+          "text": "Am besten am Fenster mit Tageslicht",
+          "query": "armchair by window"
+        },
+        {
+          "heading": "2. Eine Leselampe",
+          "text": "Warmes Licht von der Seite schont die Augen",
+          "query": "reading lamp armchair"
+        },
+        {
+          "heading": "3. Ein kleiner Beistelltisch",
+          "text": "Für Tee, Buch und Brille",
+          "query": "side table tea book"
+        }
       ],
       "caption": "Eine Leseecke braucht keinen eigenen Raum. Drei Dinge reichen, und schon hast du deinen Lieblingsplatz.",
-      "hashtags": ["leseecke", "wohnideen", "gemütlich", "wohnzimmer", "lesen"],
+      "hashtags": [
+        "leseecke",
+        "wohnideen",
+        "gemütlich",
+        "wohnzimmer",
+        "lesen"
+      ],
       "pin_title": "Leseecke in jeder Wohnung: 3 Dinge, die du brauchst",
       "pin_description": "Ein bequemer Sessel, eine Leselampe und ein kleiner Beistelltisch: so entsteht in jeder Wohnung eine gemütliche Leseecke.",
       "alt_text": "Gemütliche Leseecke mit Sessel, Lampe und Beistelltisch"
@@ -105,12 +229,30 @@
       "subtitle": "3 einfache Tricks",
       "cover_query": "spa bathroom towels plants",
       "slides": [
-        {"heading": "1. Einheitliche Handtücher", "text": "Eine Farbe, ordentlich gerollt oder gefaltet", "query": "rolled towels bathroom"},
-        {"heading": "2. Spender statt Flaschen", "text": "Seife und Lotion in schlichten Glasspendern", "query": "soap dispenser bathroom sink"},
-        {"heading": "3. Eine Pflanze", "text": "Farn oder Efeu lieben die feuchte Luft", "query": "bathroom plant fern"}
+        {
+          "heading": "1. Einheitliche Handtücher",
+          "text": "Eine Farbe, ordentlich gerollt oder gefaltet",
+          "query": "rolled towels bathroom"
+        },
+        {
+          "heading": "2. Spender statt Flaschen",
+          "text": "Seife und Lotion in schlichten Glasspendern",
+          "query": "soap dispenser bathroom sink"
+        },
+        {
+          "heading": "3. Eine Pflanze",
+          "text": "Farn oder Efeu lieben die feuchte Luft",
+          "query": "bathroom plant fern"
+        }
       ],
       "caption": "Ein Bad wie im Hotel ohne Umbau: drei einfache Tricks, die sofort einen Unterschied machen.",
-      "hashtags": ["badezimmer", "badideen", "wohnideen", "spa", "interior"],
+      "hashtags": [
+        "badezimmer",
+        "badideen",
+        "wohnideen",
+        "spa",
+        "interior"
+      ],
       "pin_title": "Badezimmer wie im Hotel: 3 einfache Tricks",
       "pin_description": "Einheitliche Handtücher, Glasspender und eine Pflanze: drei einfache Tricks für ein Badezimmer, das wie im Hotel wirkt.",
       "alt_text": "Helles Badezimmer mit gerollten Handtüchern und Pflanze"

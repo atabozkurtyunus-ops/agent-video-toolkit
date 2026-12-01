@@ -65,7 +65,7 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
         import pexels_photos as px
         source = "Pexels"
     chosen = entry.setdefault("photos", {})
-    skip = used_photo_ids(plan, entry["date"]) | set(chosen.values())
+    skip = used_photo_ids(plan, entry["date"]) | set(chosen.values()) | set(entry.get("rejected", []))
     wanted = {"cover": entry["cover_query"], **{f"slide{i + 1}": s["query"] for i, s in enumerate(entry["slides"])}}
     for name, query in wanted.items():
         out = folder / f"{name}.jpg"
@@ -93,6 +93,26 @@ def render(entry: dict, folder: Path) -> dict:
     }
     (folder / "spec.json").write_text(json.dumps(spec, indent=2, ensure_ascii=False))
     return photo_reel.render(folder / "spec.json", folder / "reel.mp4")
+
+
+def contact_sheet(folder: Path, entry: dict) -> Path:
+    """The chosen photos side by side with their slot and heading, to check they fit the idea."""
+    from PIL import Image, ImageDraw
+    from photo_reel import SANS, font
+    label_font = font(SANS, 18)
+    slots = ["cover"] + [f"slide{i + 1}" for i in range(len(entry["slides"]))]
+    labels = [entry["title"]] + [s["heading"] for s in entry["slides"]]
+    w, h = 300, 533
+    sheet = Image.new("RGB", (len(slots) * (w + 10), h + 60), "white")
+    d = ImageDraw.Draw(sheet)
+    for i, (slot, label) in enumerate(zip(slots, labels)):
+        img = Image.open(folder / f"{slot}.jpg").convert("RGB")
+        img.thumbnail((w, h))
+        sheet.paste(img, (i * (w + 10), 0))
+        d.text((i * (w + 10) + 4, h + 8), f"{slot}: {label}"[:28], fill="black", font=label_font)
+    out = folder / "photos_sheet.jpg"
+    sheet.save(out, quality=85)
+    return out
 
 
 def caption(entry: dict) -> str:
@@ -132,6 +152,8 @@ def main():
     p.add_argument("--render-only", action="store_true", help="Fetch photos and render, publish nothing")
     p.add_argument("--dry-run", action="store_true", help="Render and run the publish tools with --dry-run")
     p.add_argument("--only", choices=("instagram", "pinterest"), help="Publish to one platform only")
+    p.add_argument("--reject", metavar="SLOTS", help="Comma-separated slots (cover, slide1...) whose photo does not "
+                                                      "fit: remembered in 'rejected' and picked again")
     a = p.parse_args()
 
     plan = load_plan()
@@ -141,11 +163,18 @@ def main():
         sys.exit(2)
     folder = WORK / entry["date"]
     folder.mkdir(parents=True, exist_ok=True)
+    for slot in (a.reject or "").split(","):
+        slot = slot.strip()
+        if slot and slot in entry.get("photos", {}):
+            entry.setdefault("rejected", []).append(entry["photos"].pop(slot))
+            entry.get("credits", {}).pop(slot, None)
+            (folder / f"{slot}.jpg").unlink(missing_ok=True)
 
     fetch_photos(entry, plan, folder)
     save_plan(plan)
     media = render(entry, folder)
-    print(f"Rendered {media['video']} ({media['seconds']} s)", file=sys.stderr)
+    media["sheet"] = str(contact_sheet(folder, entry))
+    print(f"Rendered {media['video']} ({media['seconds']} s); photos to check: {media['sheet']}", file=sys.stderr)
     if a.render_only:
         print(json.dumps({"success": True, "date": entry["date"], **media}))
         return

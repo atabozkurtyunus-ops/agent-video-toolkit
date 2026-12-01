@@ -78,16 +78,40 @@ def download(photo: dict, out: Path, s=None) -> Path:
     return out
 
 
-def pick(query: str, out: Path, skip: Optional[set] = None, orientation: str = "portrait") -> dict:
-    """The first photo for the query that is not in skip, downloaded to out."""
-    for photo in search(query, orientation, 40):
+PEOPLE = {"girl", "woman", "women", "man", "men", "people", "person", "child", "children", "kid", "boy",
+           "model", "portrait", "lady", "baby", "family", "couple", "face", "hand", "hands", "selfie",
+          "dog", "puppy", "cat", "kitten", "pet", "animal", "bird", "corgi", "horse"}
+
+
+def tags_of(photo: dict) -> set[str]:
+    return {t.strip().lower() for t in (photo.get("alt") or "").split(",") if t.strip()}
+
+
+def score(photo: dict, query: str) -> int:
+    """How many words of the query the photo's tags contain."""
+    words = {w.lower() for w in query.split() if len(w) > 2}
+    tag_words = {w for t in tags_of(photo) for w in t.split()}
+    return len(words & tag_words)
+
+
+def pick(query: str, out: Path, skip: Optional[set] = None, orientation: str = "portrait",
+         allow_people: bool = False) -> dict:
+    """The unused photo whose tags match the query best (popular first on a tie), downloaded to out.
+    Photos tagged with people are left out unless allow_people."""
+    candidates = []
+    for rank, photo in enumerate(search(query, orientation, 60)):
         if skip and photo["id"] in skip:
             continue
         if orientation == "portrait" and (photo["height"] or 0) < (photo["width"] or 0):
             continue
-        download(photo, out)
-        return photo
-    raise PixabayError(f"No unused {orientation} photo on Pixabay for '{query}'.")
+        if not allow_people and {w for t in tags_of(photo) for w in t.split()} & PEOPLE:
+            continue
+        candidates.append((-score(photo, query), rank, photo))
+    if not candidates:
+        raise PixabayError(f"No unused {orientation} photo on Pixabay for '{query}'.")
+    photo = min(candidates, key=lambda c: (c[0], c[1]))[2]
+    download(photo, out)
+    return photo
 
 
 def main():
