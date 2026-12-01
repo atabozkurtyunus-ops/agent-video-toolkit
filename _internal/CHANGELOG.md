@@ -8,6 +8,12 @@ All notable changes to Agent Video Toolkit (claude-code-video-toolkit before v0.
 
 ## Unreleased
 
+### Added
+
+- **Four motion skills from iart-ai** (MIT, kept word for word with their licence): `lower-thirds` makes name straps and other overlays as transparent video (WebM with alpha, ProRes 4444), `talking-head-b-roll` lays motion graphics drawn from what is said over a recording of someone talking to camera, `kinetic-typography` covers text reveals and their timing, and `map-animation` covers map zooms, routes, pins and highlighted regions. The copy lint skips their folders, as it does `remotion-official`.
+
+- **yt-dlp as an optional extra** (`uv sync --extra download`) for fetching source footage you have the rights to; commands in `docs/repurposing.md`.
+
 ---
 
 ## 2026-11-29 (v0.31.0)
