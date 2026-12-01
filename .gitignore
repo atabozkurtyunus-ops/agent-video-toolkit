@@ -11,6 +11,9 @@ _internal/.youtube/
 # Pinterest token cache (access and refresh tokens)
 _internal/.pinterest/
 
+# Instagram token cache
+_internal/.instagram/
+
 # Python
 .venv/
 venv/

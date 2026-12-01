@@ -1139,6 +1139,34 @@
       "created": "2026-06-09",
       "updated": "2026-11-14"
     },
+    "instagram_publish": {
+      "path": "tools/instagram_publish.py",
+      "description": "Publish a rendered video to Instagram as a Reel or Story, or an image as a post, through the Graph API content publishing flow: container, resumable upload from disk, processing wait, publish; caption from project.json and the post written back",
+      "usage": "uv run tools/instagram_publish.py --project projects/my-video --json-out",
+      "status": "beta",
+      "category": "publishing",
+      "backend": "Instagram API with Instagram Login (graph.instagram.com) or with Facebook Login (graph.facebook.com)",
+      "requires": "an Instagram Business or Creator account and a Meta app with the Instagram product; INSTAGRAM_ACCESS_TOKEN or --save-token",
+      "options": {
+        "media": ["--video", "--image", "--image-url", "--project", "--story"],
+        "post": ["--caption", "--thumb-offset", "--cover-url", "--no-feed", "--collaborators", "--alt-text", "--ai-generated"],
+        "account": ["--check", "--save-token", "--account", "--api"],
+        "dryRun": true,
+        "jsonOut": true,
+        "notes": "advice before publishing, never a refusal: no caption, no hashtags, a landscape or square video"
+      },
+      "envVars": [
+        "INSTAGRAM_ACCESS_TOKEN",
+        "INSTAGRAM_API",
+        "INSTAGRAM_USER_ID",
+        "INSTAGRAM_GRAPH_VERSION",
+        "INSTAGRAM_TOKEN_DIR"
+      ],
+      "note": "Videos upload from disk (rupload.facebook.com); image posts need a public URL or R2. Instagram Login tokens last 60 days and are renewed from the cache in _internal/.instagram/ (gitignored). The copy lint gates the caption (--allow-copy).",
+      "documentation": "docs/instagram-publish.md",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
     "pinterest_publish": {
       "path": "tools/pinterest_publish.py",
       "description": "Publish a rendered video or an image to Pinterest as a Pin through the API v5: registers and uploads the video, waits for processing, creates the Pin on a board by name; fills title and description from project.json and writes the Pin back",
