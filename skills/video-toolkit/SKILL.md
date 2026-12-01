@@ -59,6 +59,7 @@ written, QC can judge the result, and there's a cost cap. Offer a `job` when one
 | A name strap, corner bug or other transparent overlay for someone's own footage or stream | canvas page rendered to WebM with alpha or ProRes 4444 (Node, ffmpeg, Chromium) | session | `.claude/skills/lower-thirds/SKILL.md` | |
 | Motion graphics laid over a recording of someone talking to camera, drawn from what they say | word-timed transcript, then a canvas layer over the untouched recording | session | `.claude/skills/talking-head-b-roll/SKILL.md` | |
 | A map that zooms, draws a route or lights up a region | GeoJSON or SVG in Remotion | session | `.claude/skills/map-animation/SKILL.md` | |
+| A YouTube script with a scored hook, a title and thumbnail pair, an edit list from a transcript, Shorts found in a long video, or why viewers left | the `yt-*` skills, each with a standard-library Python tool | session | `.claude/skills/yt-script/SKILL.md` (and the other `yt-*` folders) | |
 | A presenter talking to camera | `soulx.py` (below), placed in a template with `NarratorPiP` | tool, or session | Talking heads, below | |
 | Change an existing video: new voice, music, vertical cut, highlight reel, subtitles, watermark | `redub.py`, `addmusic.py`, `cutdown.py`, `highlights.py`, `captions.py --srt`, `dewatermark.py` | tool | QC, captions, cut-downs, below | |
 

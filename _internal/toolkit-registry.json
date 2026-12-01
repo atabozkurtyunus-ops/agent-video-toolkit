@@ -170,6 +170,116 @@
       "upstreamVersion": "c8ef846",
       "created": "2026-12-01",
       "updated": "2026-12-01"
+    },
+    "yt-script": {
+      "path": ".claude/skills/yt-script/",
+      "description": "A YouTube script from an idea: five hooks off 21 formulas scored by hookscore.py, then the spoken script with retention beats (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-script",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-package": {
+      "path": ".claude/skills/yt-package/",
+      "description": "Title and thumbnail text linted as one pairing (truncation, duplication, vagueness) with title.py (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-package",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-edit": {
+      "path": ".claude/skills/yt-edit/",
+      "description": "An edit decision list from a transcript: dead air, filler cues, retakes, with timecodes (deadair.py) (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-edit",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-comment": {
+      "path": ".claude/skills/yt-comment/",
+      "description": "Comment triage and replies in the creator's voice (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-comment",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-plan": {
+      "path": ".claude/skills/yt-plan/",
+      "description": "A week or month of uploads sized to the hours the creator has (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-plan",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-viral": {
+      "path": ".claude/skills/yt-viral/",
+      "description": "Outliers in a niche ranked by how far each video beat its own channel's median (swipe.py) (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-viral",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-retention": {
+      "path": ".claude/skills/yt-retention/",
+      "description": "Where viewers leave in a YouTube Studio retention export, and what was said there (retention.py) (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-retention",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-shorts": {
+      "path": ".claude/skills/yt-shorts/",
+      "description": "Self-contained Shorts found in a long video's transcript, each with a new first line (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-shorts",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-seo": {
+      "path": ".claude/skills/yt-seo/",
+      "description": "Description, tags and the search queries a video should win (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-seo",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-chapters": {
+      "path": ".claude/skills/yt-chapters/",
+      "description": "Chapters from a transcript, checked against YouTube's rules (chapters.py) (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-chapters",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "yt-audit": {
+      "path": ".claude/skills/yt-audit/",
+      "description": "A channel audit that ends in one fix (vendored from Jakeschincariol/youtube-agent-skill, MIT)",
+      "status": "beta",
+      "upstream": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "upstreamPath": "skills/yt-audit",
+      "upstreamVersion": "a2feb21",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
     }
   },
   "designSources": {
