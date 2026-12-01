@@ -355,6 +355,7 @@ to use.
 | Social cut-downs of a 16:9 render | `cutdown.py --input out.mp4 --platform shorts` (`--mode track` keeps a talking head in frame; `--segment 4-11@0.6,0.4` moves a crop across the frame by hand) | |
 | A highlight reel from a long recording | `highlights.py` (picks final takes from a word-timed transcript), then `cutdown.py --segment` | cutting by eye |
 | Upload to YouTube | `youtube_upload.py` (OAuth, private by default; `--check` first) | |
+| Publish to Pinterest | `pinterest_publish.py --project DIR --board NAME` (video or image Pin; `--check` first, `--dry-run` before spend) | |
 | Subtitles and chapters for the upload | `publish_kit.py --project DIR` (one transcription of the render, ~$0.01 a 90 s video) | adding scene caption offsets by hand |
 
 ### Voiceover
@@ -462,7 +463,8 @@ Fixing existing videos: `redub.py --input v.mp4 --voice-id ID --sync` (new voice
 `notebooklm_brand.py` (a NotebookLM video with your logo and outro). Publishing: `youtube_upload.py --video
 out.mp4 --title "..." --json-out` (one-time `--auth`, private unless told otherwise; `--check` says what's
 missing and how to fix it; `docs/youtube-upload.md`). `publish_kit.py` writes the whole-video SRT for
-`--captions` and the chapter lines for the description.
+`--captions` and the chapter lines for the description. Pinterest: `pinterest_publish.py --video out.mp4 --board
+NAME --title "..." --json-out` (a token from a Pinterest developer app; `docs/pinterest-publish.md`).
 
 ### Remotion templates (when a job's compositor isn't enough)
 

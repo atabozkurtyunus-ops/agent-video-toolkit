@@ -8,6 +8,9 @@
 # YouTube OAuth token cache (cached refresh tokens — long-lived channel-upload secrets)
 _internal/.youtube/
 
+# Pinterest token cache (access and refresh tokens)
+_internal/.pinterest/
+
 # Python
 .venv/
 venv/
