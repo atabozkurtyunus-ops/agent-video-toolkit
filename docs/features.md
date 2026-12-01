@@ -23,6 +23,11 @@ Claude Code has deep knowledge in:
 | **blender** *(optional)* | 3D from a JSON shot spec: a rigged cartoon cast acting on cue, a scene that turns out to be on a laptop, an app on a phone or a 3D model on a studio stage; every camera checked before the render; as a film or as clips in any video. Needs [Blender](blender.md) and renders in minutes with a GPU. Characters fitted from a generated 3D model are experimental |
 | **moviepy** | Python video composition: overlay text on LTX-2/SadTalker output, build.py-style projects |
 | **runpod** | Cloud GPU: setup, Docker images, endpoint management, costs |
+| **lower-thirds** | Name straps, corner bugs and other overlays as transparent video (WebM with alpha, ProRes 4444). From [iart-ai](https://github.com/iart-ai/lower-thirds-skills), MIT |
+| **talking-head-b-roll** | Motion graphics laid over a recording of someone talking to camera, drawn from what they say. From [iart-ai](https://github.com/iart-ai/b-roll-skills), MIT |
+| **kinetic-typography** | Text reveals by line, word or character, and their timing. From [iart-ai](https://github.com/iart-ai/kinetic-typography-skills), MIT |
+| **map-animation** | Map zooms, routes, pins and highlighted regions. From [iart-ai](https://github.com/iart-ai/map-animation-skills), MIT |
+| **yt-script**, **yt-package**, **yt-edit**, **yt-shorts**, **yt-retention**, **yt-viral**, **yt-comment**, **yt-plan**, **yt-seo**, **yt-chapters**, **yt-audit** | Running a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as a pair, an edit list from a transcript, Shorts inside a long video, where viewers leave, outliers in a niche, comment replies, a weekly plan. Each reads `~/.claude/youtube/voice.md` (template in `yt-script/voice-template.md`). From [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill), MIT |
 
 > The always-current catalog of skills, commands, tools, and templates lives in [`_internal/toolkit-registry.json`](../_internal/toolkit-registry.json).
 

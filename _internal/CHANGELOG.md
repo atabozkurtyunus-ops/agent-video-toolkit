@@ -8,6 +8,14 @@ All notable changes to Agent Video Toolkit (claude-code-video-toolkit before v0.
 
 ## Unreleased
 
+### Added
+
+- **Four motion skills from iart-ai** (MIT, kept word for word with their licence): `lower-thirds` makes name straps and other overlays as transparent video (WebM with alpha, ProRes 4444), `talking-head-b-roll` lays motion graphics drawn from what is said over a recording of someone talking to camera, `kinetic-typography` covers text reveals and their timing, and `map-animation` covers map zooms, routes, pins and highlighted regions. The copy lint skips their folders, as it does `remotion-official`.
+
+- **Eleven YouTube channel skills from youtube-agent-skill** (MIT, kept word for word with their licence): `yt-script` writes a script off 21 hook formulas and scores the hook, `yt-package` lints the title and thumbnail text as one pair, `yt-edit` turns a transcript into an edit list, `yt-shorts` finds Shorts inside a long video, `yt-retention` reads a Studio retention export, `yt-viral` ranks a niche's outliers against each channel's own median, and `yt-comment`, `yt-plan`, `yt-seo`, `yt-chapters` and `yt-audit` cover the rest of a channel's week. Their Python tools need nothing beyond the standard library.
+
+- **yt-dlp as an optional extra** (`uv sync --extra download`) for fetching source footage you have the rights to; commands in `docs/repurposing.md`.
+
 ---
 
 ## 2026-11-29 (v0.31.0)
