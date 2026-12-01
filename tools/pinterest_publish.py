@@ -230,7 +230,7 @@ def explain_error(status: int, text: str, base: str) -> str:
         message = json.loads(text).get("message") or text
     except ValueError:
         message = text
-    message = str(message)[:400]
+    message = str(message)[:400].rstrip(". ")
     hint = ""
     if status == 401:
         hint = " The token is missing, wrong or expired: generate a new one, or log in again."
