@@ -88,8 +88,8 @@ def text_block(draw, xy, lines, f, fill, spacing):
 def panel(heading: str, text: str, pal: dict, width: int = W - 2 * MARGIN) -> Image.Image:
     """A flat panel with a heading and a line of text, sized to its content."""
     probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-    fh, ft = font(SERIF, 76), font(SANS, 44)
-    pad = 56
+    fh, ft = font(SERIF, 58), font(SANS, 36)
+    pad = 40
     hl = wrap(probe, heading, fh, width - 2 * pad)
     tl = wrap(probe, text, ft, width - 2 * pad) if text else []
     height = pad + len(hl) * (fh.size + 10) + (24 + len(tl) * (ft.size + 12) if tl else 0) + pad
@@ -108,8 +108,8 @@ def title_frame(bg: Image.Image, title: str, subtitle: str, handle: str, pal: di
     img = cover_crop(bg, w, h).convert("RGBA")
     scale = w / W
     probe = ImageDraw.Draw(img)
-    ft, fs, fhd = font(SERIF, round(104 * scale)), font(SANS, round(50 * scale)), font(SANS, round(36 * scale))
-    pad, inner = round(64 * scale), w - 2 * round(MARGIN * scale)
+    ft, fs, fhd = font(SERIF, round(78 * scale)), font(SANS, round(40 * scale)), font(SANS, round(32 * scale))
+    pad, inner = round(48 * scale), w - 2 * round(MARGIN * scale)
     tl = wrap(probe, title, ft, inner - 2 * pad)
     height = pad + len(tl) * (ft.size + 12) + (fs.size + 36 if subtitle else 0) + pad
     box = Image.new("RGBA", (inner, height), pal["panel"] + "F2")
