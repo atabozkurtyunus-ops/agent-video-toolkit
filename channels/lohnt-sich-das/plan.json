@@ -294,27 +294,29 @@
       "photos": {
         "slide1": 2945547,
         "cover": 1028479,
-        "slide2": 3030058,
-        "slide3": 7651588
+        "slide2": 1028479,
+        "slide3": 2945547
       },
       "credits": {
         "slide1": "monicore on Pixabay (https://pixabay.com/photos/christmas-decoration-ornament-2945547/)",
         "cover": "gadost0 on Pixabay (https://pixabay.com/photos/new-year-decorations-christmas-tree-1028479/)",
-        "slide2": "lovepixs on Pixabay (https://pixabay.com/photos/bow-ribbon-christmas-border-check-3030058/)",
-        "slide3": "neelam279 on Pixabay (https://pixabay.com/photos/fir-branch-christmas-decorations-7651588/)"
+        "slide2": "gadost0 on Pixabay (https://pixabay.com/photos/new-year-decorations-christmas-tree-1028479/)",
+        "slide3": "monicore on Pixabay (https://pixabay.com/photos/christmas-decoration-ornament-2945547/)"
       },
       "sources": {
         "slide1": "https://pixabay.com/get/g5362094614fb02bdae1d5ea5f4d8708a06b884c892a36438e2eb1af61be00b05d102f2b57f33b8b1fcc5eb945265f96bb9fa0980ea93ca81bfac9ab956416d56_1280.jpg",
         "cover": "https://pixabay.com/get/g259274fa8a92c46a441f0a417b8e6685445a68354c00a0674240ff0a46215c36e780bc2479d8ef7085ccbfbc20f437b217dbe939f1d85a94ec87f8b1f5408ddb_1280.jpg",
-        "slide2": "https://pixabay.com/get/geba881b3f8bac345a3878ad517d84dca0227873f275a6f8c745f4a57f897f080cab9c946f6360fd5c4e80cb2068e131c2dd13384f756b98ab44f5830a06d6d1b_1280.png",
-        "slide3": "https://pixabay.com/get/g68347f3893d96f0b0dc639f1a92d2c5507b05efcc164b9d73db7d68199bef17066b10b7dc8dbd332153afd6e3cb8c297e567ee07c2b105c5ce9e46c1f5435f5a_1280.jpg"
+        "slide2": "https://pixabay.com/get/g259274fa8a92c46a441f0a417b8e6685445a68354c00a0674240ff0a46215c36e780bc2479d8ef7085ccbfbc20f437b217dbe939f1d85a94ec87f8b1f5408ddb_1280.jpg",
+        "slide3": "https://pixabay.com/get/g5362094614fb02bdae1d5ea5f4d8708a06b884c892a36438e2eb1af61be00b05d102f2b57f33b8b1fcc5eb945265f96bb9fa0980ea93ca81bfac9ab956416d56_1280.jpg"
       },
       "rejected": [
         64180,
         1875870,
         3023415,
+        3030058,
         6838719,
         6902574,
+        7651588,
         7657415
       ]
     }
