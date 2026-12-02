@@ -291,9 +291,24 @@
       "pin_description": "Anzeige | Bordeauxrote Samtschleifen machen den Weihnachtsbaum in wenigen Minuten festlich: groß, gleichmäßig verteilt und einfach an die Zweige gebunden. Ähnliche Schleifen findest du über den Link (Affiliate-Link). #weihnachtsbaum #weihnachtsdeko #samtschleifen",
       "alt_text": "Weihnachtsbaum mit großen bordeauxroten Samtschleifen",
       "link": "https://www.amazon.de/dp/B0HMKJYS61",
-      "photos": {},
-      "credits": {},
-      "sources": {},
+      "photos": {
+        "cover": 1136987,
+        "slide1": 10544196,
+        "slide2": 9680870,
+        "slide3": 4709128
+      },
+      "credits": {
+        "cover": "LaPorte on Pixabay (https://pixabay.com/photos/violin-velvet-case-string-bow-1136987/)",
+        "slide1": "NinaWind on Pixabay (https://pixabay.com/photos/gothic-fashion-vampire-red-hair-10544196/)",
+        "slide2": "Van3ssa_ on Pixabay (https://pixabay.com/photos/lavender-dried-lavender-9680870/)",
+        "slide3": "Ri_Ya on Pixabay (https://pixabay.com/photos/cello-classical-music-musician-jazz-4709128/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g9eca85562a608075c2a53e1df580359dc89b63d093b9cfb33669d3183b191d2981d301df5a670b7371c9a67a0bd80e0ddcb597389d6dc53ac9e34d8c7a6e2ba5_1280.jpg",
+        "slide1": "https://pixabay.com/get/g7af303864d8a45e2bb7e074be9fdf3a3d67346ab3a7efc88c11252ede8c3f73bda27de8c00b93db31a6cd7693bffab8ca82c460d75a645bc3f65c74ced1856dc_1280.jpg",
+        "slide2": "https://pixabay.com/get/g171b5b00de9b5035bbdef4f16db66306250551d1b566cb8ae879b3834ebfc1325a1f24fd441c6a30c58e29b6085ff067ca00382f565bd58f341df36041beb884_1280.jpg",
+        "slide3": "https://pixabay.com/get/gae437ac539fccd1711ce753422d5c80216196adaf7aded9ea1eeb380c2a1fbf93b66c2851fe047b5120f5719c65905f3d1a545c68ffb6f68f10824c3468c59af_1280.jpg"
+      },
       "rejected": [
         64180,
         1028479,
