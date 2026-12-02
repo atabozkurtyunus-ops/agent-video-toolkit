@@ -21,6 +21,13 @@ does not fit, rerun with `--reject slide2` (several: `--reject cover,slide3`): t
 entry's `rejected` list and another photo is picked. If the search keeps missing, change that slide's `query`
 to the plain object ("floor lamp", "wool blanket").
 
+## Own or AI images
+
+An entry can name its own pictures under `images` (slot to a path in the repo, for example
+`"slide1": "channels/lohnt-sich-das/images/<entry>/slide1.jpg"`); those slots are not searched. When the
+pictures are made with `tools/fal_image.py`, set `"ai_generated": true`: the Reel and the Pin are then labelled
+as AI content.
+
 ## Writing entries
 
 - German, short: a title under 40 characters, a subtitle like "3 einfache Ideen", three ideas with a heading of

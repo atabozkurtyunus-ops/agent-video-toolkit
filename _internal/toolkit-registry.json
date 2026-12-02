@@ -1160,6 +1160,16 @@
       "created": "2026-12-01",
       "updated": "2026-12-01"
     },
+    "fal_image": {
+      "path": "tools/fal_image.py",
+      "description": "An image from FLUX on fal.ai over plain HTTPS (works in cloud sessions, where Modal's gRPC is blocked); about 2.5 cents for 768x1344 with FLUX.1 [dev]",
+      "usage": "uv run tools/fal_image.py --prompt \"red velvet bow on a christmas tree\" --out bow.jpg",
+      "status": "beta",
+      "category": "utility",
+      "envVars": ["FAL_KEY"],
+      "created": "2026-12-02",
+      "updated": "2026-12-02"
+    },
     "photo_reel": {
       "path": "tools/photo_reel.py",
       "description": "A vertical list video from a few stills: title card, one slide per point with a slow zoom and a text panel, end card, crossfades and a music bed; also writes a 1080x1920 cover and a 1000x1500 Pinterest cover",

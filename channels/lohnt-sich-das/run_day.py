@@ -69,6 +69,11 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
     wanted = {"cover": entry["cover_query"], **{f"slide{i + 1}": s["query"] for i, s in enumerate(entry["slides"])}}
     for name, query in wanted.items():
         out = folder / f"{name}.jpg"
+        own = entry.get("images", {}).get(name)
+        if own:  # an image made for this entry (AI or own photo), kept in the repo
+            import shutil
+            shutil.copyfile(ROOT / own, out)
+            continue
         if name in chosen:
             if not out.exists():
                 src = entry.get("sources", {}).get(name)
@@ -136,6 +141,8 @@ def run_tool(args: list[str]) -> dict:
 
 def publish_instagram(entry: dict, media: dict, dry: bool) -> dict:
     args = ["tools/instagram_publish.py", "--video", media["video"], "--caption", caption(entry), "--thumb-offset", "0"]
+    if entry.get("ai_generated"):
+        args.append("--ai-generated")
     return run_tool(args + (["--dry-run"] if dry else []))
 
 
@@ -150,6 +157,8 @@ def publish_pinterest(entry: dict, media: dict, dry: bool) -> dict:
             "--cover", media["pin_cover"], "--alt-text", entry.get("alt_text", entry["title"])]
     if entry.get("link"):
         args += ["--link", entry["link"]]
+    if entry.get("ai_generated"):
+        args += ["--ai-disclosure", "AI_MODIFIED"]
     return run_tool(args + (["--dry-run"] if dry else []))
 
 
