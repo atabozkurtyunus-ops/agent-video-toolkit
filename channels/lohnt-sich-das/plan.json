@@ -324,7 +324,14 @@
         7657415,
         9680870,
         10544196
-      ]
+      ],
+      "images": {
+        "cover": "channels/lohnt-sich-das/images/extra-samtschleifen/cover.jpg",
+        "slide1": "channels/lohnt-sich-das/images/extra-samtschleifen/slide1.jpg",
+        "slide2": "channels/lohnt-sich-das/images/extra-samtschleifen/slide2.jpg",
+        "slide3": "channels/lohnt-sich-das/images/extra-samtschleifen/slide3.jpg"
+      },
+      "ai_generated": true
     }
   ]
 }
