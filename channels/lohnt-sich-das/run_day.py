@@ -71,12 +71,17 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
         out = folder / f"{name}.jpg"
         if name in chosen:
             if not out.exists():
-                px.download(px.get(chosen[name]), out)
+                src = entry.get("sources", {}).get(name)
+                try:
+                    px.download({"src": src}, out) if src else px.download(px.get(chosen[name]), out)
+                except Exception:
+                    px.download(px.get(chosen[name]), out)
             continue
         photo = px.pick(query, out, skip)
         chosen[name] = photo["id"]
         skip.add(photo["id"])
         entry.setdefault("credits", {})[name] = f"{photo['photographer']} on {source} ({photo['page']})"
+        entry.setdefault("sources", {})[name] = photo["src"]
     return chosen
 
 
@@ -143,6 +148,8 @@ def publish_pinterest(entry: dict, media: dict, dry: bool) -> dict:
     args = ["tools/pinterest_publish.py", "--video", media["video"], "--board", BOARD,
             "--title", entry["pin_title"], "--description", entry["pin_description"],
             "--cover", media["pin_cover"], "--alt-text", entry.get("alt_text", entry["title"])]
+    if entry.get("link"):
+        args += ["--link", entry["link"]]
     return run_tool(args + (["--dry-run"] if dry else []))
 
 
@@ -168,6 +175,7 @@ def main():
         if slot and slot in entry.get("photos", {}):
             entry.setdefault("rejected", []).append(entry["photos"].pop(slot))
             entry.get("credits", {}).pop(slot, None)
+            entry.get("sources", {}).pop(slot, None)
             (folder / f"{slot}.jpg").unlink(missing_ok=True)
 
     fetch_photos(entry, plan, folder)
