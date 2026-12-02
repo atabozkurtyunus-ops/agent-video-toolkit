@@ -290,7 +290,25 @@
       "pin_title": "Samtschleifen am Weihnachtsbaum: 3 Ideen für Rot und Gold",
       "pin_description": "Anzeige | Bordeauxrote Samtschleifen, goldene Kugeln und warmes Licht: so wirkt dein Weihnachtsbaum festlich und ruhig zugleich. Ähnliche Schleifen findest du über den Link (Affiliate-Link). #weihnachtsbaum #weihnachtsdeko #samtschleifen",
       "alt_text": "Weihnachtsbaum mit roten Samtschleifen, goldenen Kugeln und warmem Licht",
-      "link": "https://www.amazon.de/dp/B0HMKJYS61"
+      "link": "https://www.amazon.de/dp/B0HMKJYS61",
+      "photos": {
+        "cover": 7657415,
+        "slide1": 2945547,
+        "slide2": 6838719,
+        "slide3": 1875870
+      },
+      "credits": {
+        "cover": "Van3ssa_ on Pixabay (https://pixabay.com/photos/christmas-music-sheet-music-7657415/)",
+        "slide1": "monicore on Pixabay (https://pixabay.com/photos/christmas-decoration-ornament-2945547/)",
+        "slide2": "Vladvictoria on Pixabay (https://pixabay.com/photos/branch-ornaments-lights-tree-6838719/)",
+        "slide3": "JillWellington on Pixabay (https://pixabay.com/photos/hot-chocolate-christmas-1875870/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/gfd21e9f69def53ce71082bf4283c803265cbf100f8105686866353ced17c729367a9cc777ad609104545571550e3394be4b4eb91ecb526a0c4a229d1070deafd_1280.jpg",
+        "slide1": "https://pixabay.com/get/g5362094614fb02bdae1d5ea5f4d8708a06b884c892a36438e2eb1af61be00b05d102f2b57f33b8b1fcc5eb945265f96bb9fa0980ea93ca81bfac9ab956416d56_1280.jpg",
+        "slide2": "https://pixabay.com/get/geadef8f2c68006706ff3439efef31ea9ae98918af03a234383e160945161d075db7207736819680e46e311db88ba34c91046f765cb8f7da61822d8060b11a62e_1280.jpg",
+        "slide3": "https://pixabay.com/get/gf59950adb09a4f8ff8f78e0c280842df7d33ad39f5b880bec7512bcb6a2b05f5724a84e6e443e98603267f1b3ad353ac434036fe73cfe0731729b979a80932df_1280.jpg"
+      }
     }
   ]
 }
