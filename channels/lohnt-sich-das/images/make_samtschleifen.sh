@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # FLUX images for the Samtschleifen post (fal.ai, needs FAL_KEY). Run from the toolkit root.
 set -euo pipefail
+export IMAGE_VIA=${IMAGE_VIA:-hf}
 D=channels/lohnt-sich-das/images/extra-samtschleifen
 STYLE="photorealistic interior photo, soft natural light, shallow depth of field, no people, no text, no logos"
 uv run tools/fal_image.py --seed 11 --out $D/cover.jpg --prompt "Tall green christmas tree in a bright Scandinavian living room, decorated with large bordeaux red velvet ribbon bows evenly spaced, warm white fairy lights, a few gold baubles, $STYLE"

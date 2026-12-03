@@ -5,6 +5,9 @@ Generate an image with FLUX on fal.ai (an HTTPS API, so it works where Modal's g
 Needs a fal.ai API key in FAL_KEY (fal.ai, Dashboard, Keys). It is sent as "Authorization: Key ...".
 FLUX.1 [dev] costs about $0.025 a megapixel; a 768x1344 image is about 2.5 cents.
 
+Without fal.ai credit, HF_TOKEN (a free Hugging Face token with the Inference preset) makes FLUX.1 [schnell]
+images from the account's monthly free credit: set IMAGE_VIA=hf, or leave FAL_KEY unset.
+
   uv run tools/fal_image.py --prompt "red velvet bow on a christmas tree" --out bow.jpg
   uv run tools/fal_image.py --prompt "..." --width 768 --height 1344 --seed 7 --model fal-ai/flux/schnell --out a.jpg
 """
@@ -27,11 +30,49 @@ class FalError(Exception):
     pass
 
 
+HF_SCHNELL = "black-forest-labs/FLUX.1-schnell"
+
+
+def generate_hf(prompt: str, out: Path, width: int, height: int, seed: int | None) -> dict:
+    """FLUX.1 [schnell] through Hugging Face Inference Providers, paid from the account's monthly free
+    credit. Tries Hugging Face's own inference first, then fal-ai routed through Hugging Face."""
+    token = os.getenv("HF_TOKEN")
+    headers = {"Authorization": f"Bearer {token}"}
+    errors = []
+    params = {"width": width, "height": height, "num_inference_steps": 4}
+    if seed is not None:
+        params["seed"] = seed
+    r = requests.post(f"https://router.huggingface.co/hf-inference/models/{HF_SCHNELL}", headers=headers,
+                      json={"inputs": prompt, "parameters": params}, timeout=300)
+    if r.status_code == 200 and r.headers.get("content-type", "").startswith("image/"):
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(r.content)
+        return {"out": str(out), "seed": seed, "model": HF_SCHNELL, "via": "hf-inference"}
+    errors.append(f"hf-inference {r.status_code}: {r.text[:200]}")
+    body = {"prompt": prompt, "image_size": {"width": width, "height": height}, "num_images": 1,
+            "num_inference_steps": 4, "enable_safety_checker": True, "output_format": "jpeg"}
+    if seed is not None:
+        body["seed"] = seed
+    r = requests.post("https://router.huggingface.co/fal-ai/fal-ai/flux/schnell", headers=headers, json=body,
+                      timeout=300)
+    if r.status_code == 200:
+        url = r.json()["images"][0]["url"]
+        img = requests.get(url, timeout=120)
+        img.raise_for_status()
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(img.content)
+        return {"out": str(out), "seed": seed, "model": "fal-ai/flux/schnell", "via": "hf router"}
+    errors.append(f"fal-ai via hf {r.status_code}: {r.text[:200]}")
+    raise FalError("Hugging Face could not make the image: " + " | ".join(errors))
+
+
 def generate(prompt: str, out: Path, width: int = 768, height: int = 1344, seed: int | None = None,
              model: str = DEFAULT_MODEL, steps: int | None = None) -> dict:
     key = os.getenv("FAL_KEY")
+    if os.getenv("HF_TOKEN") and (not key or os.getenv("IMAGE_VIA") == "hf"):
+        return generate_hf(prompt, out, width, height, seed)
     if not key:
-        raise FalError("FAL_KEY is not set (fal.ai, Dashboard, Keys).")
+        raise FalError("Neither FAL_KEY (fal.ai) nor HF_TOKEN (Hugging Face) is set.")
     body: dict = {"prompt": prompt, "image_size": {"width": width, "height": height}, "num_images": 1,
                   "enable_safety_checker": True, "output_format": "jpeg"}
     if seed is not None:
