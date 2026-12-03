@@ -225,6 +225,23 @@ the pieces.
 > **Tip:** skip the copying: `uv run tools/modal_setup.py --sync-env` reads every deployed
 > app's URL from Modal and writes it to `.env`.
 
+## Deploy without a computer (GitHub Actions)
+
+When you only have a phone, GitHub can run `modal deploy` for you. The workflow
+`.github/workflows/modal-deploy.yml` deploys one endpoint with proxy auth on, so the URL alone is not
+enough to call it, and it hides Modal URLs in the log in case the repository is public.
+
+1. Modal dashboard, **Settings**, **API Tokens**: create a token. Add its two halves to the repository
+   as Actions secrets `MODAL_TOKEN_ID` and `MODAL_TOKEN_SECRET`.
+2. Modal dashboard, **Settings**, **Proxy Auth Tokens**: create a token. Keep its key and secret for
+   the machine or cloud environment that calls the endpoint.
+3. **Actions**, **Deploy to Modal**, **Run workflow**. The workflow has to be on the default branch.
+4. Copy the endpoint URL from the app's page in the Modal dashboard into `MODAL_QWEN3_TTS_ENDPOINT_URL`,
+   and the proxy token into `MODAL_PROXY_KEY` and `MODAL_PROXY_SECRET`. `tools/cloud_gpu.py` sends them
+   as the `Modal-Key` and `Modal-Secret` headers.
+
+A desktop deploy is unchanged: without `TOOLKIT_PROXY_AUTH=1` the endpoint stays open as before.
+
 ## Cloudflare R2 (Recommended)
 
 R2 is free file storage that bridges your local machine and cloud GPUs. Without it, tools fall back to free upload services (slower, less reliable).

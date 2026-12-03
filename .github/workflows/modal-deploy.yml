@@ -1,0 +1,44 @@
+name: Deploy to Modal
+
+# Deploys a toolkit endpoint to your own Modal account from GitHub, for when you
+# have no computer to run `modal deploy` on. Run it by hand from the Actions tab.
+#
+# Needs two repository secrets (Settings, Secrets and variables, Actions):
+#   MODAL_TOKEN_ID, MODAL_TOKEN_SECRET  (Modal dashboard: Settings, API Tokens)
+#
+# The endpoint is deployed with proxy auth on, so a caller also needs a Modal
+# proxy auth token (Modal-Key and Modal-Secret headers). Modal URLs in the log
+# are masked, because this repository's logs may be public.
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: Which endpoint to deploy
+        type: choice
+        options:
+          - qwen3-tts
+        default: qwen3-tts
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Install the Modal client
+        run: uv sync --extra modal
+
+      - name: Deploy
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          TOOLKIT_PROXY_AUTH: "1"
+        run: |
+          set -o pipefail
+          uv run modal deploy "docker/modal-${{ inputs.app }}/app.py" 2>&1 \
+            | sed -E 's#https://[A-Za-z0-9._-]+\.modal\.run#https://<hidden>.modal.run#g'
