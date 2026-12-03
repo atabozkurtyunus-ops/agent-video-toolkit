@@ -1,0 +1,60 @@
+{
+  "name": "Alltag Klar",
+  "description": "Geld, Behörden und Papierkram in Deutschland, einfach erklärt (YouTube @AlltagKlarDE). Same visual family as Lohnt sich das? (brands/_family).",
+  "version": "1.0.0",
+  "colors": {
+    "primary": "#f2c94c",
+    "primaryLight": "#f7dc85",
+    "accent": "#66d2bf",
+    "warning": "#e5484d",
+    "success": "#66d2bf",
+    "textDark": "#0e2750",
+    "textMedium": "#334a73",
+    "textLight": "#8a9bbd",
+    "bgLight": "#f4efe6",
+    "bgDark": "#0e2750",
+    "bgOverlay": "rgba(14, 39, 80, 0.92)",
+    "divider": "#1f3b6b",
+    "shadow": "rgba(0, 0, 0, 0.25)"
+  },
+  "fonts": {
+    "primary": "\"Fira Sans\", system-ui, sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
+  },
+  "spacing": {
+    "xs": 8,
+    "sm": 16,
+    "md": 24,
+    "lg": 48,
+    "xl": 80,
+    "xxl": 120
+  },
+  "borderRadius": {
+    "sm": 12,
+    "md": 24,
+    "lg": 40
+  },
+  "typography": {
+    "h1": {
+      "size": 96,
+      "weight": 900
+    },
+    "h2": {
+      "size": 64,
+      "weight": 800
+    },
+    "h3": {
+      "size": 48,
+      "weight": 800
+    },
+    "body": {
+      "size": 40,
+      "weight": 600
+    },
+    "label": {
+      "size": 30,
+      "weight": 800,
+      "letterSpacing": 2
+    }
+  }
+}

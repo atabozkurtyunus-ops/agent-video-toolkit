@@ -1,0 +1,59 @@
+{
+  "name": "Lohnt sich das?",
+  "description": "Honest Amazon finds for the home (Instagram lohnt.sich.das.de, Pinterest). Same visual family as Alltag klar (brands/_family).",
+  "version": "1.0.0",
+  "colors": {
+    "primary": "#f2c94c",
+    "primaryLight": "#f7dc85",
+    "accent": "#66d2bf",
+    "warning": "#e8833a",
+    "textDark": "#2b1d14",
+    "textMedium": "#5a4636",
+    "textLight": "#8c7a6b",
+    "bgLight": "#f4efe6",
+    "bgDark": "#0e2750",
+    "bgOverlay": "rgba(244, 239, 230, 0.92)",
+    "divider": "#e3d9c9",
+    "shadow": "rgba(0, 0, 0, 0.12)"
+  },
+  "fonts": {
+    "primary": "\"Fira Sans\", system-ui, sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
+  },
+  "spacing": {
+    "xs": 8,
+    "sm": 16,
+    "md": 24,
+    "lg": 48,
+    "xl": 80,
+    "xxl": 120
+  },
+  "borderRadius": {
+    "sm": 12,
+    "md": 24,
+    "lg": 40
+  },
+  "typography": {
+    "h1": {
+      "size": 96,
+      "weight": 900
+    },
+    "h2": {
+      "size": 64,
+      "weight": 800
+    },
+    "h3": {
+      "size": 48,
+      "weight": 800
+    },
+    "body": {
+      "size": 40,
+      "weight": 600
+    },
+    "label": {
+      "size": 30,
+      "weight": 800,
+      "letterSpacing": 2
+    }
+  }
+}
