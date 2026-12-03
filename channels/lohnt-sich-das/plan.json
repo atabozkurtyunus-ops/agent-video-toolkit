@@ -264,10 +264,9 @@
       "cover_query": "christmas tree red bows",
       "slides": [
         {
-          "heading": "In zehn Minuten fertig",
-          "text": "Die Schleifen einfach an die Zweige binden",
-          "query": "family decorating christmas tree",
-          "people": true
+          "heading": "Große Schleifen",
+          "text": "Wenige große Schleifen wirken mehr als viele kleine",
+          "query": "family decorating christmas tree"
         },
         {
           "heading": "Rot zu Grün und Gold",
@@ -278,7 +277,7 @@
         {
           "heading": "Darum lohnt es sich",
           "points": [
-            "Große Wirkung, wenig Aufwand",
+            "In zehn Minuten fertig",
             "Ohne Haken, einfach binden",
             "Jedes Jahr wieder nutzbar"
           ],
@@ -304,7 +303,9 @@
       "rejected": [
         64180,
         1136987,
+        1511054,
         1875870,
+        2656866,
         2979621,
         3023415,
         3030058,
@@ -322,19 +323,15 @@
       ],
       "photos": {
         "cover": 1028479,
-        "slide3": 2945547,
-        "slide1": 1511054,
-        "slide2": 2656866,
-        "slide2b": 4707204
+        "slide1": 2945547,
+        "slide2": 1028479,
+        "slide2b": 4707204,
+        "slide3": 2945547
       },
       "credits": {
-        "slide1": "White77 on Pixabay (https://pixabay.com/photos/boys-christmas-holiday-happy-tree-1511054/)",
-        "slide2": "wnk1029 on Pixabay (https://pixabay.com/photos/christmas-gift-holiday-wrapped-2656866/)",
         "slide2b": "Couleur on Pixabay (https://pixabay.com/photos/christmas-ornament-ball-red-4707204/)"
       },
       "sources": {
-        "slide1": "https://pixabay.com/get/gf7d9ec36e08caa80cde94cd5646a5f18342f5a23caec1d71037ff6bad443b95d3a424d144754410ce6d6370f090aa20a57535530e487a46e87fb6d98e734804d_1280.jpg",
-        "slide2": "https://pixabay.com/get/g528d7c73190d835d1092366c994a1b2e5d65b4d0d3acb09716705def81a65312e388e9648eaadc9a57139b0e0d01782593433615fb86d519ae28b731e58130e6_1280.jpg",
         "slide2b": "https://pixabay.com/get/g9eaad86bedaed33872b18c9eec1d08e96678d903a5adb8d9dd2c1b87ca32baaae7c7329f63a67c88dbd46ccdf2c705500b5add7b154b14baf1205782fd1deefc_1280.jpg"
       }
     }
