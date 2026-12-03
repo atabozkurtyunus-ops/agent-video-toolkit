@@ -57,17 +57,17 @@
       "date": "2026-12-03",
       "title": "Kleiner Flur, großer Eindruck",
       "subtitle": "3 Ideen für den Eingang",
-      "cover_query": "small entryway hallway interior",
+      "cover_query": "bright hallway interior",
       "slides": [
         {
           "heading": "1. Ein großer Spiegel",
           "text": "Macht den Flur heller und optisch breiter",
-          "query": "hallway large mirror"
+          "query": "wall mirror interior"
         },
         {
           "heading": "2. Haken statt Schrank",
           "text": "Spart Platz und hält Jacken griffbereit",
-          "query": "entryway wall hooks coats"
+          "query": "coat hooks wall"
         },
         {
           "heading": "3. Ein Läufer",
@@ -87,23 +87,29 @@
       "pin_description": "Spiegel, Wandhaken und ein Läufer: so wird ein kleiner Flur hell, ordentlich und einladend. Drei einfache Ideen zum Nachmachen.",
       "alt_text": "Heller Flur mit Spiegel, Wandhaken und Läufer",
       "photos": {
-        "cover": 398845,
-        "slide1": 2435391,
-        "slide2": 2864725,
-        "slide3": 8385162
+        "slide3": 8385162,
+        "cover": 8539140,
+        "slide2": 4348528,
+        "slide1": 201924
       },
       "credits": {
-        "cover": "12019 on Pixabay (https://pixabay.com/photos/lobby-hotel-interior-hallway-398845/)",
-        "slide1": "GregMontani on Pixabay (https://pixabay.com/photos/morocco-mosque-architecture-gallery-2435391/)",
-        "slide2": "ArtTower on Pixabay (https://pixabay.com/photos/architecture-building-concrete-2864725/)",
-        "slide3": "23555986 on Pixabay (https://pixabay.com/photos/hallway-carpet-real-estate-interior-8385162/)"
+        "slide3": "23555986 on Pixabay (https://pixabay.com/photos/hallway-carpet-real-estate-interior-8385162/)",
+        "cover": "23555986 on Pixabay (https://pixabay.com/photos/hallway-real-estate-interior-house-8539140/)",
+        "slide2": "networkerz on Pixabay (https://pixabay.com/photos/coat-rack-clothing-household-hang-4348528/)",
+        "slide1": "Bluesnap on Pixabay (https://pixabay.com/photos/wall-brick-red-mirror-shiny-201924/)"
       },
       "sources": {
-        "cover": "https://pixabay.com/get/gaac22ac490c58cbbc96991a5767e0d7dd9ec85eada6cee0c41bca082b9b66dcfa26ab5927051eb2e263c396f2c25e109746da80d7ae4e4dfbe872f15607f9350_1280.jpg",
-        "slide1": "https://pixabay.com/get/g79d23ffac0246828c8da1902ab696db454429a4f8189213002582f75e9007301ee764ec6266d5722a824e84d2c46fc3e405a0e635e9acfa15a97c23dd903f15c_1280.jpg",
-        "slide2": "https://pixabay.com/get/g58238c7b939478bdbeac8640ca0be608ee56c2f903af69ec4a8ba611cdd94c45160799ddc882b8bfa5d2aaeefc5a22d45b9fe63169429570f9bc489e2989ca6a_1280.jpg",
-        "slide3": "https://pixabay.com/get/gff5442008ae4717414bf4eee88a45bdb75a0a7f179f68b8ee09cebcd4303b22454179c0bf6ed5158495a11ec1995cb1c68750c69faa0b710143c244d6df46651_1280.jpg"
-      }
+        "slide3": "https://pixabay.com/get/gff5442008ae4717414bf4eee88a45bdb75a0a7f179f68b8ee09cebcd4303b22454179c0bf6ed5158495a11ec1995cb1c68750c69faa0b710143c244d6df46651_1280.jpg",
+        "cover": "https://pixabay.com/get/gfb039e709d9021da2bac14faf8bf76baf5ebe0f38854c0a34f82fd9ec20cec9f07d4248a42d81de2d72cef1cdb1a6bcb55a831388e5b79d1b424f3f9a21e8e14_1280.jpg",
+        "slide2": "https://pixabay.com/get/gdf8c44b9cef6a3a676f37c178ad6087736636e01a55e420aabe586d3b12298a9cfc6695158341b4711571db29929d288b735527bba894b1f411e80d4bc49c2a4_1280.jpg",
+        "slide1": "https://pixabay.com/get/g49d3c37efe1fb2779dcc19f137de2262fde82d301598943292569c1a7e86281e00c9c87b1ccba57ff6ccbc96262062aea3b6e1a62352588eaf2433d412ef3c10_1280.jpg"
+      },
+      "rejected": [
+        398845,
+        2435391,
+        2864725,
+        5696508
+      ]
     },
     {
       "date": "2026-12-04",
