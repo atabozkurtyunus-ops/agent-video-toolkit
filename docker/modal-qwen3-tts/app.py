@@ -23,6 +23,23 @@ app = modal.App("video-toolkit-qwen3-tts")
 # the only secret, so anyone who sees it can spend your Modal credits.
 REQUIRES_PROXY_AUTH = os.environ.get("TOOLKIT_PROXY_AUTH") == "1"
 
+# Set TOOLKIT_ENDPOINT_LABEL (e.g. "qwen3-tts") for a short URL,
+# https://<workspace>--qwen3-tts.modal.run, instead of the long default built
+# from the app, class and method names.
+ENDPOINT_LABEL = os.environ.get("TOOLKIT_ENDPOINT_LABEL") or None
+
+# Set TOOLKIT_KEY_SHA256 to the SHA-256 hex of a long random key to make the
+# endpoint require that key in an X-Toolkit-Key header. Only the hash is stored
+# in the deployment, so it is safe in a public log. Simpler than proxy auth for
+# a client that can send just one header.
+KEY_SHA256 = (os.environ.get("TOOLKIT_KEY_SHA256") or "").strip().lower()
+
+try:  # FastAPI is in the image; the deploying machine needs it for Header().
+    from fastapi import Header
+except ImportError:  # pragma: no cover
+    def Header(default=None):  # noqa: N802
+        return default
+
 # Container image — mirrors docker/runpod-qwen3-tts/Dockerfile.
 # Three models baked: CustomVoice + Base + VoiceDesign (~10GB total weights)
 image = (
@@ -57,11 +74,31 @@ def _as_list(value, length: int):
     return [value] * length
 
 
+def _check_key(given: str | None) -> None:
+    """Refuse the call unless X-Toolkit-Key matches TOOLKIT_KEY_SHA256."""
+    import hashlib
+    import hmac
+
+    from fastapi import HTTPException
+
+    expected = os.environ.get("TOOLKIT_KEY_SHA256", "")
+    if not expected:
+        return
+    if not given:
+        raise HTTPException(401, "missing X-Toolkit-Key header")
+    key = given.strip()
+    if key.lower().startswith("bearer "):
+        key = key[7:].strip()
+    if not hmac.compare_digest(hashlib.sha256(key.encode()).hexdigest(), expected):
+        raise HTTPException(401, f"wrong X-Toolkit-Key ({len(key)} characters)")
+
+
 @app.cls(
     image=image,
     gpu="A10G",
     timeout=600,
     scaledown_window=60,
+    secrets=[modal.Secret.from_dict({"TOOLKIT_KEY_SHA256": KEY_SHA256})] if KEY_SHA256 else [],
 )
 @modal.concurrent(max_inputs=1)
 class Qwen3TTS:
@@ -117,12 +154,17 @@ class Qwen3TTS:
             print("VoiceDesign model loaded")
         return self._voice_design_model
 
-    @modal.fastapi_endpoint(method="POST", requires_proxy_auth=REQUIRES_PROXY_AUTH)
-    def generate(self, request: dict) -> dict:
+    @modal.fastapi_endpoint(
+        method="POST", requires_proxy_auth=REQUIRES_PROXY_AUTH, label=ENDPOINT_LABEL
+    )
+    def generate(
+        self, request: dict, x_toolkit_key: str | None = Header(default=None)
+    ) -> dict:
         """Web endpoint — accepts same payload format as RunPod handler.
 
         See docker/runpod-qwen3-tts/handler.py for full protocol docs.
         """
+        _check_key(x_toolkit_key)
         import base64
         import shutil
         import subprocess

@@ -6,9 +6,11 @@ name: Deploy to Modal
 # Needs two repository secrets (Settings, Secrets and variables, Actions):
 #   MODAL_TOKEN_ID, MODAL_TOKEN_SECRET  (Modal dashboard: Settings, API Tokens)
 #
-# The endpoint is deployed with proxy auth on, so a caller also needs a Modal
-# proxy auth token (Modal-Key and Modal-Secret headers). Modal URLs in the log
-# are masked, because this repository's logs may be public.
+# The endpoint is deployed with a key check: give the SHA-256 of a long random
+# key as `key_sha256`, and callers send the key in an X-Toolkit-Key header
+# (MODAL_ENDPOINT_KEY in tools/cloud_gpu.py). Without it, Modal proxy auth is on
+# and a caller needs a proxy auth token (Modal-Key and Modal-Secret headers).
+# Modal URLs in the log are masked, because this repository's logs may be public.
 on:
   workflow_dispatch:
     inputs:
@@ -18,6 +20,13 @@ on:
         options:
           - qwen3-tts
         default: qwen3-tts
+      key_sha256:
+        description: >-
+          SHA-256 hex of the key callers send in X-Toolkit-Key (only the hash, never
+          the key). Empty: Modal proxy auth instead.
+        type: string
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -30,15 +39,20 @@ jobs:
 
       - uses: astral-sh/setup-uv@v5
 
-      - name: Install the Modal client
-        run: uv sync --extra modal
-
       - name: Deploy
         env:
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
-          TOOLKIT_PROXY_AUTH: "1"
+          TOOLKIT_KEY_SHA256: ${{ inputs.key_sha256 }}
+          TOOLKIT_PROXY_AUTH: ${{ inputs.key_sha256 == '' && '1' || '0' }}
+          # A short URL: https://<workspace>--<app>.modal.run
+          TOOLKIT_ENDPOINT_LABEL: ${{ inputs.app }}
+          # Wide enough that the CLI never wraps a URL across lines, which the mask
+          # below would miss.
+          COLUMNS: "1000"
         run: |
           set -o pipefail
-          uv run modal deploy "docker/modal-${{ inputs.app }}/app.py" 2>&1 \
+          # The latest client: a new Modal workspace defaults to an image builder
+          # version that the client pinned in uv.lock does not know yet.
+          uvx --from modal --with fastapi modal deploy "docker/modal-${{ inputs.app }}/app.py" 2>&1 \
             | sed -E 's#https://[A-Za-z0-9._-]+\.modal\.run#https://<hidden>.modal.run#g'

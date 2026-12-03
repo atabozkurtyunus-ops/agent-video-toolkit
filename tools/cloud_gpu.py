@@ -517,6 +517,10 @@ def _call_modal(
     if proxy_key and proxy_secret:
         headers["Modal-Key"] = proxy_key
         headers["Modal-Secret"] = proxy_secret
+    # An endpoint deployed with TOOLKIT_KEY_SHA256 needs its key in X-Toolkit-Key.
+    toolkit_key = os.getenv("MODAL_ENDPOINT_KEY")
+    if toolkit_key:
+        headers["X-Toolkit-Key"] = toolkit_key
 
     # Modal expects the payload directly (not wrapped in {"input": ...}).
     # Unwrap if the caller used RunPod's format for compatibility.

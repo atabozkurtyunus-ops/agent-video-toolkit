@@ -228,19 +228,26 @@ the pieces.
 ## Deploy without a computer (GitHub Actions)
 
 When you only have a phone, GitHub can run `modal deploy` for you. The workflow
-`.github/workflows/modal-deploy.yml` deploys one endpoint with proxy auth on, so the URL alone is not
-enough to call it, and it hides Modal URLs in the log in case the repository is public.
+`.github/workflows/modal-deploy.yml` deploys one endpoint behind a key, so the URL alone is not enough to
+call it, and it hides Modal URLs in the log in case the repository is public. The endpoint gets a short
+URL, `https://<workspace>--qwen3-tts.<region>.modal.run`.
 
 1. Modal dashboard, **Settings**, **API Tokens**: create a token. Add its two halves to the repository
    as Actions secrets `MODAL_TOKEN_ID` and `MODAL_TOKEN_SECRET`.
-2. Modal dashboard, **Settings**, **Proxy Auth Tokens**: create a token. Keep its key and secret for
-   the machine or cloud environment that calls the endpoint.
-3. **Actions**, **Deploy to Modal**, **Run workflow**. The workflow has to be on the default branch.
-4. Copy the endpoint URL from the app's page in the Modal dashboard into `MODAL_QWEN3_TTS_ENDPOINT_URL`,
-   and the proxy token into `MODAL_PROXY_KEY` and `MODAL_PROXY_SECRET`. `tools/cloud_gpu.py` sends them
-   as the `Modal-Key` and `Modal-Secret` headers.
+2. Make a long random key, and its SHA-256:
+   `python3 -c "import secrets,hashlib;k='tk-'+secrets.token_urlsafe(24);print(k);print(hashlib.sha256(k.encode()).hexdigest())"`.
+   Keep the key private; the hash is safe to share.
+3. **Actions**, **Deploy to Modal**, **Run workflow**, with the hash as `key_sha256`. The workflow has
+   to be on the default branch.
+4. Put the endpoint URL (the app's page in the Modal dashboard) in `MODAL_QWEN3_TTS_ENDPOINT_URL` and the
+   key in `MODAL_ENDPOINT_KEY`. `tools/cloud_gpu.py` sends it as the `X-Toolkit-Key` header. In a cloud
+   session, save the key as a network secret for the endpoint's host with that header name, and set
+   `MODAL_ENDPOINT_KEY` to the placeholder `proxy-injected`.
 
-A desktop deploy is unchanged: without `TOOLKIT_PROXY_AUTH=1` the endpoint stays open as before.
+Without `key_sha256` the workflow turns on Modal proxy auth instead (`Modal-Key` and `Modal-Secret`
+headers, from `MODAL_PROXY_KEY` and `MODAL_PROXY_SECRET`). On a new workspace in December 2026 a fresh
+proxy token was refused, so the key is the tested path. A desktop deploy is unchanged: with neither
+`TOOLKIT_KEY_SHA256` nor `TOOLKIT_PROXY_AUTH=1` set, the endpoint stays open as before.
 
 ## Cloudflare R2 (Recommended)
 
