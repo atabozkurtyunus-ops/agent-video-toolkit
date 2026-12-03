@@ -42,4 +42,5 @@ This folder has no `brand.json`, so the toolkit doesn't list it as a brand.
   so `tools/mark_sheet.py` and the Blender ident can read them.
 - `brands/*/assets/avatar.png`: 1080 px renders of the marks to upload as a profile picture.
 - `brands/lohnt-sich-das/assets/cover.png`: the Pinterest profile cover in the banner layout.
+- `brands/alltag-klar/assets/banner.png` (2560×1440, text inside the 1546×423 safe area) and `watermark.png` (150 px): YouTube channel art.
 - `brands/*/brand.json`: navy, yellow, teal and the type are the same values in both.
