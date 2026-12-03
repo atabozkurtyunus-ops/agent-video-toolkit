@@ -68,9 +68,12 @@ German law (UWG, MStV) and Amazon's programme both require it. On every post, in
 | Pinterest pin | 1000×1500 (2:3) | Headline legible at thumbnail size, the product the hero, Werbung on the image, the link goes to the product |
 
 Look: home photos in warm light, a cream card (`bgOverlay`) carrying a dark-brown headline, navy and yellow
-only for the brand itself (avatar, welcome tile, the "LOHNT SICH DAS?" pill). Headlines in a serif
-(`display`) for mood posts, the sans in capitals for the Reel card. A yellow pill or a teal tick for "lohnt
-sich", orange for "Der Haken".
+only for the brand itself (avatar, welcome tile, the "LOHNT SICH DAS?" pill). A yellow pill or a teal tick
+for "lohnt sich", orange for "Der Haken".
+
+The mark, the type, the label pill and the last frame are shared with Alltag klar, so the two read as one
+family: the rules are in `brands/_family/README.md`. The first carousel set its headline in a serif; from
+now on headlines are Nunito like everything else.
 
 Images with legible text in them go to Ideogram 4 (`docs/image-tools.md`); a photo that Remotion or a
 template puts text over goes to FLUX.2.
