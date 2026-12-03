@@ -30,9 +30,6 @@ jobs:
 
       - uses: astral-sh/setup-uv@v5
 
-      - name: Install the Modal client
-        run: uv sync --extra modal
-
       - name: Deploy
         env:
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
@@ -40,5 +37,7 @@ jobs:
           TOOLKIT_PROXY_AUTH: "1"
         run: |
           set -o pipefail
-          uv run modal deploy "docker/modal-${{ inputs.app }}/app.py" 2>&1 \
+          # The latest client: a new Modal workspace defaults to an image builder
+          # version that the client pinned in uv.lock does not know yet.
+          uvx --from modal modal deploy "docker/modal-${{ inputs.app }}/app.py" 2>&1 \
             | sed -E 's#https://[A-Za-z0-9._-]+\.modal\.run#https://<hidden>.modal.run#g'
