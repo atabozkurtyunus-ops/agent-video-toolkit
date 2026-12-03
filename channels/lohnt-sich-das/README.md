@@ -10,8 +10,9 @@ A daily German Wohnideen video for Instagram (Reel) and Pinterest (video Pin), p
   (`tools/ambient_bed.py`), renders the reel and covers (`tools/photo_reel.py`), publishes with
   `tools/instagram_publish.py` and `tools/pinterest_publish.py`, and writes the results back. A platform that
   fails does not stop the other, and a rerun retries only what failed.
-- A weekly scheduled session writes the next seven entries and commits them. A daily scheduled session runs
-  `run_day.py` and commits `plan.json`. Rendering costs nothing; only writing the plan uses the model.
+- A weekly scheduled session writes the next seven entries and commits them. A daily scheduled session renders
+  the day's post with `--render-only`, sends the preview to the owner and waits: it publishes only after the
+  owner approves in that session. Nothing is posted without that approval. Rendering costs nothing; only writing the plan uses the model.
 
 ## Checking the photos
 
