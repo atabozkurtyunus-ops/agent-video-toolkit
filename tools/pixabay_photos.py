@@ -104,6 +104,8 @@ def pick(query: str, out: Path, skip: Optional[set] = None, orientation: str = "
             continue
         if orientation == "portrait" and (photo["height"] or 0) < (photo["width"] or 0):
             continue
+        if (photo.get("src") or "").lower().endswith(".png"):  # cut-outs with transparency, not photos
+            continue
         if not allow_people and {w for t in tags_of(photo) for w in t.split()} & PEOPLE:
             continue
         candidates.append((-score(photo, query), rank, photo))
