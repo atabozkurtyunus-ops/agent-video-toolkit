@@ -259,56 +259,48 @@
     },
     {
       "date": "extra-samtschleifen",
-      "title": "Samtschleifen am Weihnachtsbaum",
-      "subtitle": "Kleine Deko, große Wirkung",
-      "cover_query": "red bow christmas tree",
+      "title": "Rote Schleifen am Weihnachtsbaum",
+      "subtitle": "Große Wirkung, wenig Aufwand",
+      "cover_query": "christmas tree red bows",
       "slides": [
         {
-          "heading": "Bordeauxrot statt Knallrot",
-          "text": "Samt in Bordeaux wirkt edel und ruhig",
-          "query": "christmas tree red ribbon bow"
+          "heading": "In zehn Minuten fertig",
+          "text": "Die Schleifen einfach an die Zweige binden",
+          "query": "woman decorating christmas tree",
+          "people": true
         },
         {
-          "heading": "Groß und gleichmäßig",
-          "text": "Etwa zehn Schleifen reichen für einen Baum",
-          "query": "red ribbon bow christmas"
+          "heading": "Rot zu Grün und Gold",
+          "text": "Wirkt festlich und bleibt trotzdem ruhig",
+          "query": "red bow christmas",
+          "query_b": "christmas tree red gold ornaments"
         },
         {
-          "heading": "Schnell angebracht",
-          "text": "Einfach an die Zweige binden, ohne Haken",
-          "query": "red bow decoration fir branch"
+          "heading": "Darum lohnt es sich",
+          "points": [
+            "Große Wirkung, wenig Aufwand",
+            "Ohne Haken, einfach binden",
+            "Jedes Jahr wieder nutzbar"
+          ],
+          "query": "red ribbon bow christmas tree"
         }
       ],
-      "caption": "Anzeige | Bordeauxrote Samtschleifen machen den Weihnachtsbaum in wenigen Minuten festlich. Groß, gleichmäßig verteilt und einfach an die Zweige gebunden. Ähnliche Schleifen findest du über den Link in meiner Bio (Affiliate-Link). Würdest du sie ausprobieren?",
+      "end": {
+        "heading": "Link in Bio",
+        "text": "Ähnliche Schleifen findest du dort (Anzeige)"
+      },
+      "caption": "Anzeige | Rote Schleifen machen den Weihnachtsbaum in zehn Minuten festlich: einfach an die Zweige binden, fertig. Ähnliche Schleifen findest du über den Link in meiner Bio (Affiliate-Link). Rot oder lieber Gold?",
       "hashtags": [
         "weihnachtsbaum",
         "weihnachtsdeko",
-        "samtschleifen",
+        "schleifen",
         "wohnideen",
         "christmastree"
       ],
-      "pin_title": "Samtschleifen am Weihnachtsbaum: edel in Bordeauxrot",
-      "pin_description": "Anzeige | Bordeauxrote Samtschleifen machen den Weihnachtsbaum in wenigen Minuten festlich: groß, gleichmäßig verteilt und einfach an die Zweige gebunden. Ähnliche Schleifen findest du über den Link (Affiliate-Link). #weihnachtsbaum #weihnachtsdeko #samtschleifen",
-      "alt_text": "Weihnachtsbaum mit großen bordeauxroten Samtschleifen",
+      "pin_title": "Rote Schleifen am Weihnachtsbaum: in zehn Minuten festlich",
+      "pin_description": "Anzeige | Rote Schleifen machen den Weihnachtsbaum in zehn Minuten festlich: einfach an die Zweige binden, ohne Haken, jedes Jahr wieder nutzbar. Ähnliche Schleifen findest du über den Link (Affiliate-Link). #weihnachtsbaum #weihnachtsdeko #schleifen",
+      "alt_text": "Weihnachtsbaum mit großen roten Schleifen",
       "link": "https://www.amazon.de/dp/B0HMKJYS61",
-      "photos": {
-        "slide1": 2945547,
-        "cover": 1028479,
-        "slide2": 1028479,
-        "slide3": 2945547
-      },
-      "credits": {
-        "slide1": "monicore on Pixabay (https://pixabay.com/photos/christmas-decoration-ornament-2945547/)",
-        "cover": "gadost0 on Pixabay (https://pixabay.com/photos/new-year-decorations-christmas-tree-1028479/)",
-        "slide2": "gadost0 on Pixabay (https://pixabay.com/photos/new-year-decorations-christmas-tree-1028479/)",
-        "slide3": "monicore on Pixabay (https://pixabay.com/photos/christmas-decoration-ornament-2945547/)"
-      },
-      "sources": {
-        "slide1": "https://pixabay.com/get/g5362094614fb02bdae1d5ea5f4d8708a06b884c892a36438e2eb1af61be00b05d102f2b57f33b8b1fcc5eb945265f96bb9fa0980ea93ca81bfac9ab956416d56_1280.jpg",
-        "cover": "https://pixabay.com/get/g259274fa8a92c46a441f0a417b8e6685445a68354c00a0674240ff0a46215c36e780bc2479d8ef7085ccbfbc20f437b217dbe939f1d85a94ec87f8b1f5408ddb_1280.jpg",
-        "slide2": "https://pixabay.com/get/g259274fa8a92c46a441f0a417b8e6685445a68354c00a0674240ff0a46215c36e780bc2479d8ef7085ccbfbc20f437b217dbe939f1d85a94ec87f8b1f5408ddb_1280.jpg",
-        "slide3": "https://pixabay.com/get/g5362094614fb02bdae1d5ea5f4d8708a06b884c892a36438e2eb1af61be00b05d102f2b57f33b8b1fcc5eb945265f96bb9fa0980ea93ca81bfac9ab956416d56_1280.jpg"
-      },
       "rejected": [
         64180,
         1028479,

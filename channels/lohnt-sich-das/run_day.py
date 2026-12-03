@@ -66,7 +66,14 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
         source = "Pexels"
     chosen = entry.setdefault("photos", {})
     skip = used_photo_ids(plan, entry["date"]) | set(chosen.values()) | set(entry.get("rejected", []))
-    wanted = {"cover": entry["cover_query"], **{f"slide{i + 1}": s["query"] for i, s in enumerate(entry["slides"])}}
+    wanted = {"cover": entry["cover_query"]}
+    people = set()
+    for i, s in enumerate(entry["slides"]):
+        wanted[f"slide{i + 1}"] = s["query"]
+        if s.get("query_b"):
+            wanted[f"slide{i + 1}b"] = s["query_b"]
+        if s.get("people"):
+            people |= {f"slide{i + 1}", f"slide{i + 1}b"}
     for name, query in wanted.items():
         out = folder / f"{name}.jpg"
         own = entry.get("images", {}).get(name)
@@ -82,12 +89,23 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
                 except Exception:
                     px.download(px.get(chosen[name]), out)
             continue
-        photo = px.pick(query, out, skip)
+        photo = px.pick(query, out, skip, allow_people=name in people) if source == "Pixabay" else \
+            px.pick(query, out, skip)
         chosen[name] = photo["id"]
         skip.add(photo["id"])
         entry.setdefault("credits", {})[name] = f"{photo['photographer']} on {source} ({photo['page']})"
         entry.setdefault("sources", {})[name] = photo["src"]
     return chosen
+
+
+def slide_spec(i: int, s: dict) -> dict:
+    """One slide of the reel spec: a photo or a collage, with text or check-marked points."""
+    spec = {"image": f"slide{i + 1}.jpg", "heading": s["heading"], "text": s.get("text", "")}
+    if s.get("query_b"):
+        spec["images"] = [f"slide{i + 1}.jpg", f"slide{i + 1}b.jpg"]
+    if s.get("points"):
+        spec["points"] = s["points"]
+    return spec
 
 
 def render(entry: dict, folder: Path) -> dict:
@@ -97,9 +115,8 @@ def render(entry: dict, folder: Path) -> dict:
     ambient_bed.write(ambient_bed.compose(20, seed), folder / "bed.mp3")
     spec = {
         "title": entry["title"], "subtitle": entry.get("subtitle", ""), "cover_image": "cover.jpg",
-        "handle": HANDLE, "music": "bed.mp3", "end": END,
-        "slides": [{"image": f"slide{i + 1}.jpg", "heading": s["heading"], "text": s["text"]}
-                   for i, s in enumerate(entry["slides"])],
+        "handle": HANDLE, "music": "bed.mp3", "end": entry.get("end", END),
+        "slides": [slide_spec(i, s) for i, s in enumerate(entry["slides"])],
     }
     (folder / "spec.json").write_text(json.dumps(spec, indent=2, ensure_ascii=False))
     return photo_reel.render(folder / "spec.json", folder / "reel.mp4")
@@ -110,8 +127,11 @@ def contact_sheet(folder: Path, entry: dict) -> Path:
     from PIL import Image, ImageDraw
     from photo_reel import SANS, font
     label_font = font(SANS, 18)
-    slots = ["cover"] + [f"slide{i + 1}" for i in range(len(entry["slides"]))]
-    labels = [entry["title"]] + [s["heading"] for s in entry["slides"]]
+    slots, labels = ["cover"], [entry["title"]]
+    for i, s in enumerate(entry["slides"]):
+        slots.append(f"slide{i + 1}"); labels.append(s["heading"])
+        if s.get("query_b"):
+            slots.append(f"slide{i + 1}b"); labels.append(s["heading"] + " (2)")
     w, h = 300, 533
     sheet = Image.new("RGB", (len(slots) * (w + 10), h + 60), "white")
     d = ImageDraw.Draw(sheet)

@@ -102,6 +102,38 @@ def panel(heading: str, text: str, pal: dict, width: int = W - 2 * MARGIN) -> Im
     return img
 
 
+GAP = 12
+
+
+def collage(images: list[Image.Image], w: int = W, h: int = H) -> Image.Image:
+    """Two or three photos stacked with a thin gap, sized for the slow zoom."""
+    n = len(images)
+    bw, bh = round(w * (1 + ZOOM)), round(h * (1 + ZOOM))
+    cell = (bh - GAP * (n - 1)) // n
+    out = Image.new("RGB", (bw, bh), "#F4EFE6")
+    for k, img in enumerate(images):
+        out.paste(cover_crop(img, bw, cell), (0, k * (cell + GAP)))
+    return out
+
+
+def points_panel(heading: str, points: list[str], pal: dict, width: int = W - 2 * MARGIN) -> Image.Image:
+    """A panel with a heading and short points, each after a check mark."""
+    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    fh, ft = font(SERIF, 58), font(SANS, 38)
+    pad, mark = 40, 52
+    hl = wrap(probe, heading, fh, width - 2 * pad)
+    lines = [wrap(probe, pt, ft, width - 2 * pad - mark) for pt in points]
+    height = pad + len(hl) * (fh.size + 10) + 20 + sum(len(l) * (ft.size + 10) + 14 for l in lines) + pad
+    img = Image.new("RGBA", (width, height), pal["panel"] + "EE")
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, 0, 10, height), fill=pal["accent"])
+    y = text_block(d, (pad, pad), hl, fh, pal["ink"], 10) + 20
+    for l in lines:
+        d.text((pad, y), "\u2713", font=font(SANS, 40), fill=pal["accent"])
+        y = text_block(d, (pad + mark, y), l, ft, pal["ink"], 10) + 14
+    return img
+
+
 def title_frame(bg: Image.Image, title: str, subtitle: str, handle: str, pal: dict, w: int = W,
                 h: int = H) -> Image.Image:
     """The title card, also the cover: the photo, a panel with the title, the handle."""
@@ -118,10 +150,13 @@ def title_frame(bg: Image.Image, title: str, subtitle: str, handle: str, pal: di
     if subtitle:
         d.text((pad, y + 24), subtitle, font=fs, fill=pal["accent"])
     img.alpha_composite(box, (round(MARGIN * scale), round(h * 0.16)))
-    if handle:
+    if handle:  # the account name on a small solid tag, so it reads on any photo
         d2 = ImageDraw.Draw(img)
         tw = d2.textlength(handle, font=fhd)
-        d2.text(((w - tw) / 2, h - round(150 * scale)), handle, font=fhd, fill=pal["panel"])
+        px_, py_ = round(28 * scale), round(14 * scale)
+        x0, y0 = (w - tw) / 2 - px_, h - round(190 * scale)
+        d2.rectangle((x0, y0, x0 + tw + 2 * px_, y0 + fhd.size + 2 * py_), fill=pal["ink"])
+        d2.text((x0 + px_, y0 + py_ - round(4 * scale)), handle, font=fhd, fill=pal["panel"])
     return img.convert("RGB")
 
 
@@ -143,8 +178,12 @@ def build_timeline(spec: dict, base: Path, pal: dict) -> list[dict]:
     title_big = cover_crop(title_img, W, H, 1 + ZOOM)
     segs.append({"dur": TITLE_S, "draw": lambda t, im=title_big: kenburns(im, t, TITLE_S, False)})
     for i, s in enumerate(spec["slides"]):
-        photo = cover_crop(Image.open(base / s["image"]), W, H, 1 + ZOOM)
-        pnl = panel(s["heading"], s.get("text", ""), pal)
+        if s.get("images"):  # a collage: two or three photos stacked, one heading
+            photo = collage([Image.open(base / x) for x in s["images"]], W, H)
+        else:
+            photo = cover_crop(Image.open(base / s["image"]), W, H, 1 + ZOOM)
+        pnl = points_panel(s["heading"], s["points"], pal) if s.get("points") else \
+            panel(s["heading"], s.get("text", ""), pal)
 
         def draw(t, photo=photo, pnl=pnl, zin=i % 2 == 0):
             frame = kenburns(photo, t, SLIDE_S, zin).convert("RGBA")
