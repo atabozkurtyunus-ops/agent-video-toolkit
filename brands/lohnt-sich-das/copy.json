@@ -1,0 +1,64 @@
+{
+  "spelling": "de-DE",
+  "sources": [
+    "Instagram lohnt.sich.das.de: bio, welcome tile, tea-light carousel, cushion Reel (3 December 2026)",
+    "brands/lohnt-sich-das/copy.md"
+  ],
+  "prefer": [
+    {
+      "avoid": "Deal",
+      "use": "Angebot",
+      "why": "copy.md: plain German where it has a word"
+    },
+    {
+      "avoid": "must-have",
+      "use": "lohnt sich, wenn ...",
+      "why": "copy.md: a verdict names who it is for"
+    }
+  ],
+  "avoid": [
+    {
+      "phrase": "Testsieger",
+      "level": "check",
+      "why": "copy.md: needs a source on the day it is posted"
+    },
+    {
+      "phrase": "der beste",
+      "level": "check",
+      "why": "copy.md: needs a source on the day it is posted"
+    },
+    {
+      "phrase": "die beste",
+      "level": "check",
+      "why": "copy.md: needs a source on the day it is posted"
+    },
+    {
+      "phrase": "der günstigste",
+      "level": "check",
+      "why": "copy.md: needs a source on the day it is posted"
+    },
+    {
+      "phrase": "nur heute",
+      "level": "check",
+      "why": "copy.md: Amazon prices change; date it or drop it"
+    },
+    {
+      "phrase": "getestet",
+      "level": "check",
+      "why": "copy.md: only if the product was bought and used"
+    },
+    {
+      "phrase": "garantiert",
+      "level": "check",
+      "why": "copy.md: a promise the channel cannot make"
+    },
+    {
+      "phrase": "Geheimtipp",
+      "why": "copy.md: hype, not a reason to buy"
+    },
+    {
+      "phrase": "unglaublich",
+      "why": "copy.md: hype, not a reason to buy"
+    }
+  ]
+}
