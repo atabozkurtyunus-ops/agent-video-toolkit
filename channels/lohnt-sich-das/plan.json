@@ -316,7 +316,28 @@
         7657415,
         9680870,
         10544196
-      ]
+      ],
+      "photos": {
+        "cover": 2979621,
+        "slide1": 4716895,
+        "slide2": 3191515,
+        "slide2b": 5733626,
+        "slide3": 8429720
+      },
+      "credits": {
+        "cover": "Majabel_Creaciones on Pixabay (https://pixabay.com/photos/christmas-pine-tree-lights-decor-2979621/)",
+        "slide1": "MauraLBU on Pixabay (https://pixabay.com/photos/lady-blonde-december-winter-4716895/)",
+        "slide2": "Chukovskaya on Pixabay (https://pixabay.com/photos/winter-christmas-new-year-3191515/)",
+        "slide2b": "Ragy800 on Pixabay (https://pixabay.com/photos/christmas-ornaments-christmas-tree-5733626/)",
+        "slide3": "StoryTaler on Pixabay (https://pixabay.com/photos/christmas-gift-decoration-holiday-8429720/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g4b9a0bdd6755d9f221664a6301f38463e7338e85e08494d7150a0b0e37fa89e353423d89036319dfe85713e684cc39acfd8ff8356f9a46493ea668aec83b8f04_1280.png",
+        "slide1": "https://pixabay.com/get/g313de37ebf25742ab574ff154760c276e2ba847224ee9cc2cf88813c12be2bab08b8a965336460706ab395c643ba7018ad0d2041ac26647098f60656701b7135_1280.jpg",
+        "slide2": "https://pixabay.com/get/g9fe19751448dbbfadb0d7aedcfa3b6fc8965c034dbdd6282f9ff684c7e59380541a0853d985a52d075d6444002cd6a170a2ea2bac7dcc65768f6a196bec1a6a5_1280.png",
+        "slide2b": "https://pixabay.com/get/gba618cad995be2c1c490225ac4c118cb7eb9f9e555e6320ea5d1d4972b730a82bb0db9b1bd0ee12847bcba37a8e23ba9d17274df24a5a5fde2a0d1888f1fa3da_1280.jpg",
+        "slide3": "https://pixabay.com/get/gc9715543a6e47d267f2204d73e1678fcfd68892864d7da58744633b44764e10e93d9bf582cd0905358d0d7084c6797abc5175e0a09394a4afe6cb6f7265f6635_1280.jpg"
+      }
     }
   ]
 }
