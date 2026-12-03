@@ -40,8 +40,11 @@ def generate(prompt: str, out: Path, width: int = 768, height: int = 1344, seed:
         body["num_inference_steps"] = steps
     r = requests.post(f"https://fal.run/{model}", json=body, timeout=300,
                       headers={"Authorization": f"Key {key}"})
-    if r.status_code in (401, 403):
-        raise FalError(f"fal.ai refused the key ({r.status_code}): check FAL_KEY.")
+    if r.status_code == 401:
+        raise FalError("fal.ai refused the key (401): check FAL_KEY.")
+    if r.status_code == 403:  # fal: do not retry; the body says why (often "Exhausted balance")
+        raise FalError(f"fal.ai locked the request (403): {r.text[:300]}. If it says the balance is exhausted, "
+                       "add credit at fal.ai/dashboard/usage-billing/credits. Do not retry before that.")
     if r.status_code == 402 or "balance" in r.text.lower():
         raise FalError(f"fal.ai: no credit left ({r.status_code}). Add credit on fal.ai, Billing.")
     if r.status_code >= 400:
