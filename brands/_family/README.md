@@ -36,6 +36,13 @@ This folder has no `brand.json`, so the toolkit doesn't list it as a brand.
 | Ground in posts | Flat navy, icon motion graphics | Warm home photos under a cream card |
 | Second accent | Red for a warning | Orange for "Der Haken" |
 
+## Narration
+
+Both brands voice with Qwen3-TTS (`--provider qwen3`, Apache-2.0, commercial use allowed), on Modal's
+monthly free credits. Not the ElevenLabs free plan: it carries no commercial licence and requires
+"elevenlabs.io" in the title, and both channels earn through affiliate links. Use ElevenLabs only on a paid
+plan, and only for audio generated while that plan is active.
+
 ## Files
 
 - `brands/alltag-klar/assets/mark.svg`, `brands/lohnt-sich-das/assets/mark.svg`: the two marks, fills only,
