@@ -35,6 +35,8 @@ jobs:
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
           TOOLKIT_PROXY_AUTH: "1"
+          # A short URL: https://<workspace>--<app>.modal.run
+          TOOLKIT_ENDPOINT_LABEL: ${{ inputs.app }}
           # Wide enough that the CLI never wraps a URL across lines, which the mask
           # below would miss.
           COLUMNS: "1000"

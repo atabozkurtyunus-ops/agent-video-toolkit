@@ -23,6 +23,11 @@ app = modal.App("video-toolkit-qwen3-tts")
 # the only secret, so anyone who sees it can spend your Modal credits.
 REQUIRES_PROXY_AUTH = os.environ.get("TOOLKIT_PROXY_AUTH") == "1"
 
+# Set TOOLKIT_ENDPOINT_LABEL (e.g. "qwen3-tts") for a short URL,
+# https://<workspace>--qwen3-tts.modal.run, instead of the long default built
+# from the app, class and method names.
+ENDPOINT_LABEL = os.environ.get("TOOLKIT_ENDPOINT_LABEL") or None
+
 # Container image — mirrors docker/runpod-qwen3-tts/Dockerfile.
 # Three models baked: CustomVoice + Base + VoiceDesign (~10GB total weights)
 image = (
@@ -117,7 +122,9 @@ class Qwen3TTS:
             print("VoiceDesign model loaded")
         return self._voice_design_model
 
-    @modal.fastapi_endpoint(method="POST", requires_proxy_auth=REQUIRES_PROXY_AUTH)
+    @modal.fastapi_endpoint(
+        method="POST", requires_proxy_auth=REQUIRES_PROXY_AUTH, label=ENDPOINT_LABEL
+    )
     def generate(self, request: dict) -> dict:
         """Web endpoint — accepts same payload format as RunPod handler.
 
