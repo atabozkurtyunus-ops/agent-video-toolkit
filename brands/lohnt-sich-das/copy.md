@@ -71,9 +71,9 @@ Look: home photos in warm light, a cream card (`bgOverlay`) carrying a dark-brow
 only for the brand itself (avatar, welcome tile, the "LOHNT SICH DAS?" pill). A yellow pill or a teal tick
 for "lohnt sich", orange for "Der Haken".
 
-The mark, the type, the label pill and the last frame are shared with Alltag klar, so the two read as one
+The mark, the type, the label pill and the last frame are shared with Alltag Klar, so the two read as one
 family: the rules are in `brands/_family/README.md`. The first carousel set its headline in a serif; from
-now on headlines are Nunito like everything else.
+now on headlines are Fira Sans like everything else.
 
 Images with legible text in them go to Ideogram 4 (`docs/image-tools.md`); a photo that Remotion or a
 template puts text over goes to FLUX.2.

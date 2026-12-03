@@ -17,7 +17,7 @@
     "shadow": "rgba(0, 0, 0, 0.12)"
   },
   "fonts": {
-    "primary": "\"Nunito\", system-ui, sans-serif",
+    "primary": "\"Fira Sans\", system-ui, sans-serif",
     "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
   },
   "spacing": {

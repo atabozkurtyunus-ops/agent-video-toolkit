@@ -1,8 +1,14 @@
 # One family, no umbrella name
 
-Alltag klar (YouTube Shorts) and Lohnt sich das? (Instagram, Pinterest) are separate brands with separate
-topics. There is no parent name on screen. Someone who sees both should still guess they come from the same
-hands, so a few things are identical in both and everything else belongs to each brand.
+Alltag Klar (YouTube Shorts, @AlltagKlarDE) and Lohnt sich das? (Instagram lohnt.sich.das.de, Pinterest) are
+separate brands with separate topics. There is no parent name on screen. Someone who sees both should still
+guess they come from the same hands, so a few things are identical in both and everything else belongs to
+each brand.
+
+The family grew out of what Alltag Klar already had (December 2026): a navy avatar with a building and a
+check badge bottom right, and a navy banner with the name in a bold sans, a short yellow rule under it and
+the promise in grey. Lohnt sich das? had arrived at nearly the same mark on its own (navy, a yellow bag, a
+badge bottom right), so the rules below make the two match exactly.
 
 This folder has no `brand.json`, so the toolkit doesn't list it as a brand.
 
@@ -10,29 +16,30 @@ This folder has no `brand.json`, so the toolkit doesn't list it as a brand.
 
 | Element | Rule |
 |---|---|
-| Navy | `#0e2750`: the avatar ground, the welcome or channel tile, Alltag klar's whole video ground |
-| Yellow | `#f2c94c`: the icon in the mark, the hook headline, the call to action |
+| Navy | `#0e2750`: the avatar, the banner or cover, Alltag Klar's whole video ground |
+| Yellow | `#f2c94c`: the object in the mark, the rule under a name, the hook headline, the call to action |
 | Teal | `#66d2bf`: only the badge on the mark and a "yes" tick |
-| Type | Nunito, Black (900) for headlines, ExtraBold (800) for labels, SemiBold (600) for body. No second face |
-| The mark | A navy circle; one flat yellow object in the middle with a white tick on it; a teal badge bottom right with one white sign. Same sizes, same positions, same line widths: only the object and the sign change |
+| Type | Fira Sans, ExtraBold (800) for names and headlines, SemiBold (600) for labels, Regular for body. No second face |
+| The mark | A navy circle; one flat yellow object in the middle; a teal badge bottom right with one white sign. Same sizes, same positions, same line widths: only the object and the sign change |
+| Banner or cover | Navy; the name centred in white ExtraBold; a short yellow rule under it; the promise in one grey line |
 | Label pill | Rounded pill, capitals, letter spacing 2, top left: "ALLTAG KLAR", "LOHNT SICH DAS?" |
-| Last frame | The mark at 160 px centred, the brand name under it in the label style, one line of call to action in yellow. Same layout in a Short, a Reel, the last carousel slide and a pin |
-| Bio | The same three-line shape: what it is, the promise in three words with dots, where the links are |
+| Last frame | The mark at 160 px centred, the name under it, one line of call to action in yellow. Same layout in a Short, a Reel, the last carousel slide and a pin |
+| Bio | The same shape: what it is in one line, the promise, where the links are |
 
 ## Each brand's own
 
-| | Alltag klar | Lohnt sich das? |
+| | Alltag Klar | Lohnt sich das? |
 |---|---|---|
-| Object in the mark | Calendar (a date to keep) | Shopping bag (a thing to buy) |
-| Sign in the badge | `!` (here is the answer) | `?` (is it worth it) |
-| Ground | Flat navy, icon motion graphics | Warm home photos under a cream card |
-| Second accent | Red for a warning, green for "allowed" | Orange for "Der Haken" |
-| Bio promise | Frist · Regel · Tipp | Preis · Haken · Fazit |
-
-The `!` and the `?` are the pair that ties them: one channel asks, the other answers.
+| Object in the mark | A Behörde building | A shopping bag with a tick |
+| Sign in the badge | A tick (it is sorted) | `?` (is it worth it) |
+| Promise | Geld, Behörden und Papierkram in Deutschland, einfach erklärt | Ehrliche Amazon-Funde für Zuhause: Preis, Haken, Fazit |
+| Ground in posts | Flat navy, icon motion graphics | Warm home photos under a cream card |
+| Second accent | Red for a warning | Orange for "Der Haken" |
 
 ## Files
 
-- `brands/alltag-klar/assets/mark.svg`, `brands/lohnt-sich-das/assets/mark.svg`: the two marks.
+- `brands/alltag-klar/assets/mark.svg`, `brands/lohnt-sich-das/assets/mark.svg`: the two marks, fills only,
+  so `tools/mark_sheet.py` and the Blender ident can read them.
+- `brands/*/assets/avatar.png`: 1080 px renders of the marks to upload as a profile picture.
+- `brands/lohnt-sich-das/assets/cover.png`: the Pinterest profile cover in the banner layout.
 - `brands/*/brand.json`: navy, yellow, teal and the type are the same values in both.
-- Check a mark before using it: `uv run tools/mark_sheet.py --svg brands/<brand>/assets/mark.svg --brand <brand>`.
