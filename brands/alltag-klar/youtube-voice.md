@@ -9,8 +9,8 @@ The yt-* skills read this from `~/.claude/youtube/voice.md`. In a new session:
 
 ## Who I am talking to
 
-One person living in Germany who handles their own paperwork in German that is not their first
-language. They pay a Krankenkasse, have a job with holidays and ride on a Deutschlandticket. They do
+Anyone living in Germany who handles their own paperwork: born here or moved here, any age. Plain
+words are for everyone, not a sign of a learner audience. They pay a Krankenkasse, have a job with holidays and ride on a Deutschlandticket. They do
 not read the letters from their insurer, employer or the Bahn closely, and they miss deadlines
 because nobody told them in plain words. They want to know in twenty seconds: does this affect me,
 what is the date, what do I do.
@@ -18,7 +18,7 @@ what is the date, what do I do.
 ## How I actually talk
 
 German, always "du", never "Sie". Short sentences, one fact each, mostly under eight words. Plain
-words a B1 learner knows; an official term (Zusatzbeitrag, Aboportal) appears once and the picture
+words anyone knows without looking them up; an official term (Zusatzbeitrag, Aboportal) appears once and the picture
 explains it. Questions carry the structure: a question, then its answer.
 
 Transcripts:
