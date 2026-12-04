@@ -113,27 +113,21 @@
     },
     {
       "date": "2026-12-04",
-      "title": "Adventsdeko ohne Kitsch",
-      "subtitle": "3 schlichte Ideen",
-      "cover_query": "advent decoration table candles",
+      "title": "Tannenzweige in der Vase",
+      "subtitle": "Adventsdeko ohne Kitsch",
+      "cover_query": "pine branch glass vase",
       "slides": [
         {
-          "heading": "1. Tannenzweige in der Vase",
-          "text": "Duftet, kostet wenig und wirkt natürlich",
+          "heading": "Warum es passt",
+          "points": [
+            "Duftet nach Wald",
+            "Kostet wenig",
+            "Wirkt natürlich"
+          ],
           "query": "pine branch glass vase"
-        },
-        {
-          "heading": "2. Ein schlichter Kranz",
-          "text": "Vier Kerzen auf einem Holzbrett reichen",
-          "query": "advent wreath candles"
-        },
-        {
-          "heading": "3. Lichterkette im Glas",
-          "text": "Warmes Licht für Regal und Fensterbank",
-          "query": "fairy lights jar window"
         }
       ],
-      "caption": "Advent darf schlicht sein. Drei Ideen für Deko, die festlich wirkt und trotzdem ruhig bleibt.",
+      "caption": "Advent darf schlicht sein. Ein paar Tannenzweige in einer Glasvase reichen für festliche Deko. Wäre das was für dich?",
       "hashtags": [
         "adventsdeko",
         "weihnachtsdeko",
@@ -141,25 +135,19 @@
         "skandinavisch",
         "advent"
       ],
-      "pin_title": "Adventsdeko ohne Kitsch: 3 schlichte Ideen",
-      "pin_description": "Tannenzweige in der Vase, ein schlichter Adventskranz und eine Lichterkette im Glas: festliche Deko, die ruhig und natürlich wirkt.",
-      "alt_text": "Schlichte Adventsdeko mit Tannenzweigen und Kerzen",
+      "pin_title": "Adventsdeko ohne Kitsch: Tannenzweige in der Vase",
+      "pin_description": "Tannenzweige in einer Glasvase: festliche Adventsdeko, die ruhig und natürlich wirkt, duftet und wenig kostet.",
+      "alt_text": "Tannenzweige mit Beeren und Zapfen in einer Glasvase",
       "photos": {
-        "slide3": 6362404,
-        "cover": 83149,
-        "slide2": 2996627,
+        "cover": 5810014,
         "slide1": 5810014
       },
       "credits": {
-        "slide3": "fascinatedbythesky on Pixabay (https://pixabay.com/photos/beach-jar-lights-fairy-lights-6362404/)",
-        "cover": "PublicDomainPictures on Pixabay (https://pixabay.com/photos/advent-candle-celebration-christmas-83149/)",
-        "slide2": "garten-gg on Pixabay (https://pixabay.com/photos/advent-christmas-time-advent-season-2996627/)",
+        "cover": "lnitsyk on Pixabay (https://pixabay.com/photos/vase-spruce-berries-branch-5810014/)",
         "slide1": "lnitsyk on Pixabay (https://pixabay.com/photos/vase-spruce-berries-branch-5810014/)"
       },
       "sources": {
-        "slide3": "https://pixabay.com/get/ga82d30c11b564c15dae93302a02c48e39ccedcad3dca827f8aff1ca9422cc4d217d8fbe833677d7eceb3c50d00e7522659a6e19d50bd799044501886b7855ca2_1280.jpg",
-        "cover": "https://pixabay.com/get/gda388702787e9ff1b866d86a7b2ae58d9b834670a37e0c87d891921c0e8dda17ad124d56b9cf2df85e62fe3dc45ecec1_1280.jpg",
-        "slide2": "https://pixabay.com/get/g4df31ccef61c298d860a1fcf2c62b516b7cfdf0ac0bca845ecc703c55e0c8595892c2dc2f022cc0d1b87139e1c1b1a325914bfd569a47f0cfa30d837c9150691_1280.jpg",
+        "cover": "https://pixabay.com/get/gef932e1100ad593c2c1695fea32957afea3e71dc40c773b279e16275655a0c1c776305f7c5fa4328bcdab2a22c29f674de9f6162c6cf25bfbcea98a90b116da4_1280.jpg",
         "slide1": "https://pixabay.com/get/gef932e1100ad593c2c1695fea32957afea3e71dc40c773b279e16275655a0c1c776305f7c5fa4328bcdab2a22c29f674de9f6162c6cf25bfbcea98a90b116da4_1280.jpg"
       },
       "rejected": [
