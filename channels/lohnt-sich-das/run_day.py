@@ -67,7 +67,7 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
     chosen = entry.setdefault("photos", {})
     skip = used_photo_ids(plan, entry["date"]) | set(chosen.values()) | set(entry.get("rejected", []))
     wanted = {"cover": entry["cover_query"]}
-    people = set()
+    people = {"cover"} if entry.get("cover_people") else set()
     for i, s in enumerate(entry["slides"]):
         wanted[f"slide{i + 1}"] = s["query"]
         if s.get("query_b"):

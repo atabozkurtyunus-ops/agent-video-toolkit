@@ -22,6 +22,13 @@ does not fit, rerun with `--reject slide2` (several: `--reject cover,slide3`): t
 entry's `rejected` list and another photo is picked. If the search keeps missing, change that slide's `query`
 to the plain object ("floor lamp", "wool blanket").
 
+## Product posts
+
+From 5 December each day is one product with the owner's affiliate link (`link`, tag `lohntsichda04-21`).
+The photos are stock photos of the setting, never the product itself, so captions say "Symbolbilder"; every
+caption starts with "Anzeige". Copy names only what the product's name says, with no prices, ratings,
+bestseller claims or health claims. `cover_people` lets the cover show animals or people (the cat litter post).
+
 ## Own or AI images
 
 An entry can name its own pictures under `images` (slot to a path in the repo, for example
