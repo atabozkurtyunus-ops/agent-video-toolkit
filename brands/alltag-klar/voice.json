@@ -1,0 +1,16 @@
+{
+  "description": "Alltag Klar narrator: a designed German voice, not a real person's. Use with --provider qwen3.",
+  "maxWpm": 165,
+  "qwen3": {
+    "language": "German",
+    "clone": {
+      "design": {
+        "instruct": "Eine Frau Anfang dreißig aus Deutschland, Muttersprachlerin, warme und klare Stimme, ruhig und freundlich, spricht wie eine gute Freundin, die etwas Wichtiges erklärt. Hochdeutsch ohne Akzent.",
+        "seedText": "Hast du dein Deutschlandticket bei der Bahn? Dann pass auf! Ab Januar kostet es mehr. Du musst dem neuen Preis zustimmen. Machst du nichts? Dann endet dein Abo.",
+        "language": "German",
+        "cachedRef": "assets/voice-design-ref.wav"
+      }
+    }
+  },
+  "notes": "Chosen on 4 December 2026 from three designed voices (warm woman, early thirties). The cached reference keeps every Short in the same voice; delete it only to design a new one. Qwen3-TTS is Apache-2.0, so commercial use is allowed."
+}
