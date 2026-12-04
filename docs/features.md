@@ -240,6 +240,12 @@ uv run tools/blender_render.py render spec.json --clips --alpha --to projects/my
 # Publish a finished render to YouTube (OAuth 2.0 + Data API v3), contributed by @dascope (#29)
 uv run tools/youtube_upload.py --auth                                   # one-time browser login
 uv run tools/youtube_upload.py --video out/video.mp4 --title "My video" --privacy private --json-out
+
+# Publish a render or an image to Pinterest as a Pin (API v5)
+uv run tools/pinterest_publish.py --project projects/my-video --board "Videos" --json-out
+
+# Publish a render to Instagram as a Reel (or --story)
+uv run tools/instagram_publish.py --project projects/my-video --json-out
 ```
 </details>
 
@@ -253,7 +259,7 @@ uv run tools/youtube_upload.py --video out/video.mp4 --title "My video" --privac
 | **Cloud GPU** | image_edit, upscale, dewatermark, sadtalker, soulx, qwen3_tts, flux2, music_gen, ltx2 | AI processing via Modal or RunPod |
 | **Hosted API** | ideogram4, sixtydb_tts | Images with legible text, and a second hosted voice provider |
 | **Checks** | qc, sync_check, contact_sheet, copy_lint | Before showing a render: freezes and motion that stops dead, loudness, layout, sound effects on their movement; and public words before they leave |
-| **Publishing** | youtube_upload, publish_kit, youtube_stats | Upload a finished render to YouTube (or use `/publish`), write its title, description and chapters, and see how it did |
+| **Publishing** | youtube_upload, pinterest_publish, instagram_publish, publish_kit, youtube_stats | Upload a finished render to YouTube (or use `/publish`), publish it as a Pinterest Pin or an Instagram Reel, write its title, description and chapters, and see how it did |
 | **3D (optional)** | blender_render, lecture, reference_capture | Character acting, 3D reveals, product shots and logo idents from a shot spec, a lecture's presenter clips, and reference photos for a fitted character; `blender_render` does nothing unless Blender is installed |
 | **Animation (optional)** | manim_render | Diagrams, code listings, 2D idents and looping backgrounds from a Manim scene file (experimental); does nothing unless Manim is installed |
 | **Brand** | mark_sheet | A logo at every size, on every ground, in a circle and as a watermark, with warnings, before it is used |
