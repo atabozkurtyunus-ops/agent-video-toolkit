@@ -356,6 +356,7 @@ to use.
 | Social cut-downs of a 16:9 render | `cutdown.py --input out.mp4 --platform shorts` (`--mode track` keeps a talking head in frame; `--segment 4-11@0.6,0.4` moves a crop across the frame by hand) | |
 | A highlight reel from a long recording | `highlights.py` (picks final takes from a word-timed transcript), then `cutdown.py --segment` | cutting by eye |
 | Upload to YouTube | `youtube_upload.py` (OAuth, private by default; `--check` first) | |
+| Post to Instagram, read post stats | `instagram.py` (Graph API token; a dry run unless `--publish`; checks the caption and the ad label) | |
 | Subtitles and chapters for the upload | `publish_kit.py --project DIR` (one transcription of the render, ~$0.01 a 90 s video) | adding scene caption offsets by hand |
 
 ### Voiceover

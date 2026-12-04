@@ -1463,6 +1463,26 @@
       },
       "documentation": "docs/manim.md",
       "created": "2026-11-23"
+    },
+    "instagram": {
+      "path": "tools/instagram.py",
+      "description": "Publish a post, carousel or Reel to an Instagram professional account, and read likes, comments and (with the insights permission) reach, saves and shares per post",
+      "usage": "uv run tools/instagram.py carousel --image s1.jpg --image s2.jpg --caption-file caption.txt --brand lohnt-sich-das [--publish]",
+      "options": {
+        "commands": "whoami, limit, insights [--save], post, carousel, reel",
+        "publish": "without --publish every publish command is a dry run",
+        "brand": "applies the brand's copy rules; a brand whose copy.md has a Disclosure section needs Werbung or Anzeige in the caption's first line (--not-ad for a post without a link)",
+        "media": "https URL or local file; a local file is uploaded with file_transfer.py (Cloudflare R2), since Instagram fetches media from a public URL"
+      },
+      "env": [
+        "INSTAGRAM_ACCESS_TOKEN",
+        "INSTAGRAM_USER_ID",
+        "INSTAGRAM_API"
+      ],
+      "status": "beta",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "category": "publishing"
     }
   },
   "optionalComponents": {
