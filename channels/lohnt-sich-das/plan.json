@@ -273,7 +273,29 @@
       "pin_title": "Hitster: Das Musik-Partyspiel",
       "pin_description": "Anzeige | Lieder raten und nach Jahr sortieren: ein Spiel, bei dem alle mitsingen. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Hitster",
-      "link": "https://www.amazon.de/dp/B09T3K9ZC6?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B09T3K9ZC6?tag=lohntsichda04-21",
+      "photos": {
+        "cover": 3557749,
+        "slide2": 21775,
+        "slide1": 7498656,
+        "slide3": 3794420
+      },
+      "credits": {
+        "cover": "artjoao on Pixabay (https://pixabay.com/photos/vinyl-plate-music-analog-vintage-3557749/)",
+        "slide2": "PublicDomainPictures on Pixabay (https://pixabay.com/photos/abstract-audio-background-black-21775/)",
+        "slide1": "GeriArt on Pixabay (https://pixabay.com/photos/music-headphones-guitar-musician-7498656/)",
+        "slide3": "Ylloh on Pixabay (https://pixabay.com/photos/poker-poker-chip-to-play-gambling-3794420/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/ga1dfb7983877fdf609088a2840e60426feb348967fb35d879b173da961d40bcd82828794400e76c74f01a164e440852e20c486dadf4fe1acd8e47ba577730926_1280.jpg",
+        "slide2": "https://pixabay.com/get/g413ec808dc14ec97c8be1f15ca889e4fdcaa5e55da37cb38465f6fedf62b5743df42e83cbaa478c1d2e0ac237e8638ce_1280.jpg",
+        "slide1": "https://pixabay.com/get/g09b248ace59be6d36d4feed1ba9e8a691acad36a3bc99ed235e5d8d3133e77551bdc630e248476a51b047c8de51cac2dc18e7bd77d51b7f4ef12fe966383359a_1280.jpg",
+        "slide3": "https://pixabay.com/get/g0421447629cd7e430e41d2dfe67ab629e3e4fd5ad58f5af718a52492cb663bf4c54dd9be78a33c5653f3e80e71d1e23e1eedc94dffeb1283edfc684b01130fe3_1280.jpg"
+      },
+      "rejected": [
+        5816680,
+        5604590
+      ]
     },
     {
       "date": "2026-12-06",
