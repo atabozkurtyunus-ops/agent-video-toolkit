@@ -295,7 +295,15 @@
       "rejected": [
         5816680,
         5604590
-      ]
+      ],
+      "published": {
+        "instagram": {
+          "success": true,
+          "url": "https://www.instagram.com/reel/DgksK0pNdWo/",
+          "mediaId": "18103158713676849",
+          "at": "2026-12-05T17:18+01:00"
+        }
+      }
     },
     {
       "date": "2026-12-06",
