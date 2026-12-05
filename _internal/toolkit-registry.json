@@ -1526,6 +1526,18 @@
       "installCommand": "brew install manim (macOS; it upgrades ffmpeg, and Homebrew's ffmpeg 9 has drawtext only in ffmpeg-full). Other systems: https://docs.manim.community/en/stable/installation.html",
       "statusCommand": "uv run tools/manim_render.py doctor",
       "documentation": "docs/manim.md"
+    },
+    "earshot": {
+      "name": "earshot",
+      "description": "Sound effects written as code from a plain description (922 designs: clicks, whooshes, footsteps, UI sounds). CPU only, no key, renders free for commercial use without credit (MIT)",
+      "repository": "https://github.com/Leonxlnx/earshot",
+      "diskSpace": "~150MB",
+      "hardware": {
+        "recommended": "Any CPU"
+      },
+      "installCommand": "uvx --from \"git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97\" earshot make \"soft UI click\" -o click.wav",
+      "statusCommand": "uvx --from \"git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97\" earshot --help",
+      "documentation": "docs/music-and-sound.md"
     }
   },
   "cloudProviders": {

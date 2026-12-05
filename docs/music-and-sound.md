@@ -77,10 +77,30 @@ uv run tools/qc.py --render mixed.loudnorm.mp4
 ```
 
 Effects use `[{"path":"chime.wav","atSeconds":1.5,"gain":0.5}]`, with paths relative to the JSON
-(generate them with `sfx.py` or find a recording with `sfx_search.py`).
+(make them with earshot or `sfx.py`, or find a recording with `sfx_search.py`).
 Attack/release controls (`--duck-attack`, `--duck-release`) use milliseconds. The peak limiter does
 not set integrated loudness; use QC's normalized output for the -14 LUFS delivery target. Reruns
 replace completed outputs atomically. `--dry-run` performs no writes or API calls.
+
+## Sound Effects From Code (earshot)
+
+[earshot](https://github.com/Leonxlnx/earshot) builds a sound from a plain description out of 922 designs written as
+code: clicks, whooshes, pops, footsteps, UI sounds. It runs on the CPU with no key, and its renders are free for any
+use, commercial too, with no credit. Prefer it over `sfx.py` on an ElevenLabs free plan, whose sounds can't be used
+commercially.
+
+```bash
+E="git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+uvx --from "$E" earshot make "soft UI click" -o public/audio/click.wav
+uvx --from "$E" earshot make "airy whoosh for a scene change" -o public/audio/whoosh.wav
+```
+
+- Install it from GitHub, as above. The `earshot` name on PyPI is another project.
+- It prints the design it picked, its length and loudness, and close alternatives (`also: switch/push, ...`). Ask
+  for one of those by name when the first pick is wrong.
+- Words it can't map are listed under `not understood`; speed words such as "quick" are ignored, since a design
+  plays at its own length.
+- WAV and FLAC need nothing else; OGG and MP3 need ffmpeg.
 
 ## Stock Sound Effects (Openverse)
 

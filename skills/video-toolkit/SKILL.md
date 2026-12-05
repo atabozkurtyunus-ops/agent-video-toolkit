@@ -350,7 +350,7 @@ to use.
 | Voiceover | `voiceover.py --provider qwen3 --cloud modal --max-wpm 165` (free, self-hosted), `--provider elevenlabs`, or `--provider 60db` (`sixtydb_tts.py` standalone) | |
 | Talking head anyone will watch | `soulx.py` (SoulX-FlashHead Pro, Modal only) | `sadtalker.py` is drafts, or when Modal is down |
 | Music | `music_gen.py --variations 3`, then `pick_music.py` to rule takes out and `audition.py` to choose by watching | picking a take by ear alone |
-| Sound effects | `sfx.py` (ElevenLabs, generated) or `sfx_search.py` (real recordings from Freesound via Openverse, free, no key) | |
+| Sound effects | earshot (from code, free for commercial use, `docs/music-and-sound.md`), `sfx.py` (ElevenLabs, generated) or `sfx_search.py` (real recordings from Freesound via Openverse, free, no key) | |
 | Before delivering any render | `qc.py --render out.mp4 --fix` (on a vertical short it also measures the opening: first movement, first cut, first sound) | shipping unchecked |
 | Captions for a Remotion template | `captions.py public/audio/scenes` (`--srt`/`--vtt` for subtitle files too) | burning the recogniser's own transcript |
 | Social cut-downs of a 16:9 render | `cutdown.py --input out.mp4 --platform shorts` (`--mode track` keeps a talking head in frame; `--segment 4-11@0.6,0.4` moves a crop across the frame by hand) | |
@@ -431,7 +431,8 @@ uv run tools/audition.py --video out/video.nomusic.mp4 --music bg_*.mp3 --volume
     --recommend --under voice    # -> out/audition/video.bg_1.mp4 ..., each normalised to -14 LUFS
 ```
 
-Sound effects: `uv run tools/sfx.py --prompt "soft whoosh" --output whoosh.mp3` generates one;
+Sound effects: `uvx --from "git+https://github.com/Leonxlnx/earshot" earshot make "soft whoosh" -o whoosh.wav` builds one
+from code, free for commercial use; `uv run tools/sfx.py --prompt "soft whoosh" --output whoosh.mp3` generates one;
 `uv run tools/sfx_search.py --query "whoosh" --output whoosh.mp3` finds a real recording (CC0 and CC BY only by
 default, with a `<name>.attribution.txt` to credit; Openverse doesn't guarantee its licence data, so check the
 Freesound page before commercial use). To lay them on a finished video at set times, under ducked music:
