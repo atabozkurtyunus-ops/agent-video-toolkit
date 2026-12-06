@@ -370,7 +370,8 @@
       ],
       "hook": "Lohnt sich Quickstop für den Spieleabend?",
       "needs_price": true,
-      "music": "synth:upbeat"
+      "music": "synth:upbeat",
+      "approved": "2026-12-06T19:41+01:00"
     },
     {
       "date": "2026-12-07",
