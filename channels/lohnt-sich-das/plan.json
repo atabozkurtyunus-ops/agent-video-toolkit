@@ -310,7 +310,7 @@
       "product": "ATM Gaming Quickstop",
       "title": "ATM Gaming Quickstop",
       "subtitle": "Schnelles Spiel für den Spieleabend",
-      "cover_query": "board game table",
+      "cover_query": "house of cards",
       "slides": [
         {
           "heading": "Was ist das?",
@@ -345,26 +345,28 @@
       "alt_text": "Symbolbild zu ATM Gaming Quickstop",
       "link": "https://www.amazon.de/dp/B0CYZZ1SQ2?tag=lohntsichda04-21",
       "photos": {
-        "cover": 529581,
         "slide1": 5970900,
         "slide2": 658643,
-        "slide3": 4878995
+        "slide3": 4878995,
+        "cover": 719701
       },
       "credits": {
-        "cover": "MorningbirdPhoto on Pixabay (https://pixabay.com/photos/board-game-settlers-of-catan-game-529581/)",
         "slide1": "11082974 on Pixabay (https://pixabay.com/photos/cards-playing-cards-float-floating-5970900/)",
         "slide2": "cocozi on Pixabay (https://pixabay.com/photos/dice-role-playing-game-pay-658643/)",
-        "slide3": "ds_30 on Pixabay (https://pixabay.com/photos/snack-popcorn-food-glass-bowl-4878995/)"
+        "slide3": "ds_30 on Pixabay (https://pixabay.com/photos/snack-popcorn-food-glass-bowl-4878995/)",
+        "cover": "wilhei on Pixabay (https://pixabay.com/photos/house-of-cards-fragile-playing-cards-719701/)"
       },
       "sources": {
-        "cover": "https://pixabay.com/get/g70ff9fdddf997f5663ebaa9e968291e42cdf75a1b91462794688c4ca2d7f1b7cdca20f9efa08df486d81690ca77ffef11305306625df244ffea1f1b592bd3301_1280.jpg",
         "slide1": "https://pixabay.com/get/g0bffb8725c054b01ffd746be90b9a27c23dcca06369fb30469de8f9711db221dedfcba108bc1824107cfdd0b1fb973faba9f292c0e67c8adc2212133893adf51_1280.jpg",
         "slide2": "https://pixabay.com/get/ge2b0a9921ff8f42857c4700e039d2e90118a1cd4ab3412e629285890ea82ba4bbc5d93c282782220e0e695306347beb502764248437367838c7bb14534b295de_1280.jpg",
-        "slide3": "https://pixabay.com/get/g2e6d78436079c0b9e1af02cbb8c82bc9cba97b1de723ffbc687d72638a99d017c941ddf518c4564e0ca8423b48ab55690b1a8475ebd04c68c5e7e6420f0b40ee_1280.jpg"
+        "slide3": "https://pixabay.com/get/g2e6d78436079c0b9e1af02cbb8c82bc9cba97b1de723ffbc687d72638a99d017c941ddf518c4564e0ca8423b48ab55690b1a8475ebd04c68c5e7e6420f0b40ee_1280.jpg",
+        "cover": "https://pixabay.com/get/g00af2697d77e1fb3cc1a8749fd07829df8216c3bd69972c7f40437156495b2bd23bc16a23a45dda60fefa24c8441112b1613b2f9ca62a8450db1e8aa9ca92867_1280.jpg"
       },
       "rejected": [
         10444646,
-        10528056
+        10528056,
+        529581,
+        5604590
       ],
       "hook": "Lohnt sich Quickstop für den Spieleabend?",
       "needs_price": true
