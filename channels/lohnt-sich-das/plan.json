@@ -313,18 +313,18 @@
       "cover_query": "board game table",
       "slides": [
         {
-          "heading": "Kurze Runden",
-          "text": "Schnell erklärt und sofort gespielt",
+          "heading": "Was ist das?",
+          "text": "Ein schnelles Spiel für Familie und Freunde",
           "query": "card game"
         },
         {
-          "heading": "Für viele Spieler",
-          "text": "Passt gut zu Familie und Freunden",
+          "heading": "Der Haken",
+          "text": "Wer lange Strategiespiele mag, wird hier nicht glücklich",
           "query": "dice game table"
         },
         {
-          "heading": "Klein verpackt",
-          "text": "Leicht mitzunehmen zu jedem Treffen",
+          "heading": "Fazit",
+          "text": "Lohnt sich für kurze, lustige Runden",
           "query": "popcorn bowl"
         }
       ],
@@ -365,7 +365,9 @@
       "rejected": [
         10444646,
         10528056
-      ]
+      ],
+      "hook": "Lohnt sich Quickstop für den Spieleabend?",
+      "needs_price": true
     },
     {
       "date": "2026-12-07",
@@ -375,18 +377,18 @@
       "cover_query": "coffee machine kitchen",
       "slides": [
         {
-          "heading": "Regelmäßig entkalken",
-          "text": "Hält die Maschine sauber",
+          "heading": "Was ist das?",
+          "text": "Entkalker für De'Longhi Kaffeemaschinen",
           "query": "coffee maker"
         },
         {
-          "heading": "Für De'Longhi gemacht",
-          "text": "Passend für die Kaffeemaschinen der Marke",
+          "heading": "Der Haken",
+          "text": "Teurer als einfache Entkalker aus der Drogerie",
           "query": "coffee cup kitchen"
         },
         {
-          "heading": "Kaffee wie am ersten Tag",
-          "text": "Kalk weg, Geschmack bleibt",
+          "heading": "Fazit",
+          "text": "Lohnt sich, wenn du auf Nummer sicher gehen willst",
           "query": "clean kitchen counter"
         }
       ],
@@ -428,7 +430,9 @@
         3759024,
         4413345,
         4803275
-      ]
+      ],
+      "hook": "Kaffeemaschine voller Kalk?",
+      "needs_price": true
     },
     {
       "date": "2026-12-08",
@@ -438,20 +442,20 @@
       "cover_query": "cat home",
       "slides": [
         {
-          "heading": "Klumpt fest",
-          "text": "Einfach herausschaufeln",
+          "heading": "Was ist das?",
+          "text": "Klumpende Katzenstreu mit Duft",
           "query": "cat sleeping",
           "people": true
         },
         {
-          "heading": "Mit frischem Duft",
-          "text": "Für ein angenehmes Zuhause",
+          "heading": "Der Haken",
+          "text": "Nicht jede Katze mag Duft im Streu",
           "query": "cat living room",
           "people": true
         },
         {
-          "heading": "Großer Sack",
-          "text": "Hält eine ganze Weile",
+          "heading": "Fazit",
+          "text": "Lohnt sich, wenn deine Katze Duft akzeptiert",
           "query": "cat window",
           "people": true
         }
@@ -490,7 +494,9 @@
         "slide1": "https://pixabay.com/get/g24495fb9b3ed09384fd973e490f42b9443d2284edd5e81ca0b143a5db9970992e546200ab55da302ad1f6699e1f20f3d16f6cdcc686883871eae1a6d85373d46_1280.jpg",
         "slide2": "https://pixabay.com/get/g2961831ad39cad83adfee3dc45b917a23d5bfed9520db4838f521b4a4dece840e3bc12767bceb1be4dfc3dc625e0bba1d76b174411cb60251c9e8f045cfeae63_1280.jpg",
         "slide3": "https://pixabay.com/get/g47c9205b8743697e90bf501b44712b0e51f7deb8641418da800c8da7b9b5d804cdec1eb66bddc8a6244eb8dc42970fa8ca2acf7824eef746cab35b4a588687df_1280.jpg"
-      }
+      },
+      "hook": "Riecht das Katzenklo?",
+      "needs_price": true
     },
     {
       "date": "2026-12-09",
@@ -500,18 +506,18 @@
       "cover_query": "board game family table",
       "slides": [
         {
-          "heading": "Live Quiz",
-          "text": "Fragen mit App und Brett gemeinsam spielen",
+          "heading": "Was ist das?",
+          "text": "Ein Quiz Brettspiel mit App",
           "query": "dice"
         },
         {
-          "heading": "Für die ganze Familie",
-          "text": "Fragen für Groß und Klein",
+          "heading": "Der Haken",
+          "text": "Ohne Smartphone oder Tablet geht es nicht",
           "query": "board game"
         },
         {
-          "heading": "Spieleabend gerettet",
-          "text": "Lange Runden, viel Lachen",
+          "heading": "Fazit",
+          "text": "Lohnt sich für Familien, die gern rätseln",
           "query": "board game"
         }
       ],
@@ -559,7 +565,9 @@
         1518160,
         5024412,
         4491449
-      ]
+      ],
+      "hook": "Wer weiß mehr: du oder deine Familie?",
+      "needs_price": true
     },
     {
       "date": "2026-12-10",
@@ -569,18 +577,18 @@
       "cover_query": "home office desk",
       "slides": [
         {
-          "heading": "Mehrere Farben",
-          "text": "Schwarz und Farbe in einem Pack",
+          "heading": "Was ist das?",
+          "text": "Original HP Patronen im Mehrfachpack",
           "query": "printer office"
         },
         {
-          "heading": "Original Patronen",
-          "text": "Gemacht für HP Drucker",
+          "heading": "Der Haken",
+          "text": "Original Patronen kosten mehr als Nachbauten",
           "query": "desk paper"
         },
         {
-          "heading": "Vorrat zuhause",
-          "text": "Nie mehr ohne Tinte, wenn es eilt",
+          "heading": "Fazit",
+          "text": "Lohnt sich, wenn du ohne Ärger drucken willst",
           "query": "home office"
         }
       ],
@@ -621,7 +629,9 @@
       "rejected": [
         6789501,
         5243232
-      ]
+      ],
+      "hook": "Drucker leer, wenn es eilt?",
+      "needs_price": true
     },
     {
       "date": "2026-12-11",
@@ -631,18 +641,18 @@
       "cover_query": "coffee machine",
       "slides": [
         {
-          "heading": "Gefiltertes Wasser",
-          "text": "Für den Kaffee aus dem Vollautomaten",
+          "heading": "Was ist das?",
+          "text": "Filterpatrone für Jura Kaffeevollautomaten",
           "query": "water carafe"
         },
         {
-          "heading": "Passend für Jura",
-          "text": "Die Filterpatrone der Marke",
+          "heading": "Der Haken",
+          "text": "Muss regelmäßig gewechselt werden",
           "query": "water glass kitchen"
         },
         {
-          "heading": "Einfach wechseln",
-          "text": "Alte Patrone raus, neue rein",
+          "heading": "Fazit",
+          "text": "Lohnt sich für alle mit Jura Vollautomat",
           "query": "coffee cup"
         }
       ],
@@ -684,7 +694,9 @@
         563800,
         5037800,
         1900194
-      ]
+      ],
+      "hook": "Wann hast du den Wasserfilter gewechselt?",
+      "needs_price": true
     },
     {
       "date": "2026-12-12",
@@ -694,18 +706,18 @@
       "cover_query": "teddy bear",
       "slides": [
         {
-          "heading": "Weich zum Kuscheln",
-          "text": "Ein Plüschotter für das Bettchen",
+          "heading": "Was ist das?",
+          "text": "Kuschelotter mit Musik und Licht",
           "query": "teddy bear bed"
         },
         {
-          "heading": "Mit Musik und Licht",
-          "text": "Beruhigende Klänge zum Einschlafen",
+          "heading": "Der Haken",
+          "text": "Braucht Batterien",
           "query": "baby mobile"
         },
         {
-          "heading": "Schöne Geschenkidee",
-          "text": "Für Babys und junge Eltern",
+          "heading": "Fazit",
+          "text": "Lohnt sich als Geschenk für junge Eltern",
           "query": "night lamp"
         }
       ],
@@ -754,7 +766,9 @@
         9984139,
         4946425,
         6927350
-      ]
+      ],
+      "hook": "Schläft dein Baby schwer ein?",
+      "needs_price": true
     },
     {
       "date": "2026-12-13",
@@ -1516,5 +1530,10 @@
       "alt_text": "Symbolbild zu roborock Saros 10R",
       "link": "https://www.amazon.de/dp/B0FC2VSX1R?tag=lohntsichda04-21"
     }
-  ]
+  ],
+  "settings": {
+    "series": "Lohnt sich das?",
+    "trial_reels": true,
+    "format": "hook question on the first frame, then Was ist das?, Der Haken, Fazit; 10 to 20 seconds"
+  }
 }

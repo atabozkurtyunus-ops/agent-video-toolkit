@@ -29,6 +29,13 @@ The photos are stock photos of the setting, never the product itself, so caption
 caption starts with "Anzeige". Copy names only what the product's name says, with no prices, ratings,
 bestseller claims or health claims. `cover_people` lets the cover show animals or people (the cat litter post).
 
+## Series format
+
+Product posts are a numbered series, "Lohnt sich das? #N" (counted over product entries in date order). The first
+frame is the entry's `hook`, a question; then three slides: "Was ist das?", "Der Haken", "Fazit"; 10 to 20 seconds.
+A price goes into the hook only when the owner gives it, with the day it was checked: this toolkit cannot read
+Amazon prices. `settings.trial_reels` posts each Reel as a trial (shown to non-followers first).
+
 ## Own or AI images
 
 An entry can name its own pictures under `images` (slot to a path in the repo, for example

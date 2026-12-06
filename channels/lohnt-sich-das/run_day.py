@@ -108,13 +108,31 @@ def slide_spec(i: int, s: dict) -> dict:
     return spec
 
 
-def render(entry: dict, folder: Path) -> dict:
+def series_number(entry: dict, plan: dict) -> int | None:
+    """The entry's number in the product series: product entries counted in date order."""
+    if not entry.get("product"):
+        return None
+    dated = sorted((e for e in plan["entries"] if e.get("product") and e["date"][:1].isdigit()),
+                   key=lambda e: e["date"])
+    return next((i + 1 for i, e in enumerate(dated) if e["date"] == entry["date"]), None)
+
+
+def series_label(entry: dict, plan: dict) -> str:
+    n = series_number(entry, plan)
+    name = plan.get("settings", {}).get("series", "Lohnt sich das?")
+    return f"{name} #{n}" if n else ""
+
+
+def render(entry: dict, folder: Path, plan: dict | None = None) -> dict:
     import ambient_bed
     import photo_reel
     seed = int(hashlib.sha1(entry["date"].encode()).hexdigest(), 16) % 1000
     ambient_bed.write(ambient_bed.compose(20, seed), folder / "bed.mp3")
+    label = series_label(entry, plan) if plan else ""
     spec = {
-        "title": entry["title"], "subtitle": entry.get("subtitle", ""), "cover_image": "cover.jpg",
+        # A series post opens on its hook question, with the series number under it
+        "title": entry.get("hook") or entry["title"],
+        "subtitle": label or entry.get("subtitle", ""), "cover_image": "cover.jpg",
         "handle": HANDLE, "music": "bed.mp3", "end": entry.get("end", END),
         "slides": [slide_spec(i, s) for i, s in enumerate(entry["slides"])],
     }
@@ -145,9 +163,11 @@ def contact_sheet(folder: Path, entry: dict) -> Path:
     return out
 
 
-def caption(entry: dict) -> str:
+def caption(entry: dict, plan: dict | None = None) -> str:
     tags = " ".join(f"#{t}" for t in entry.get("hashtags", []))
-    return f"{entry['caption']}\n\n{tags}".strip()
+    label = series_label(entry, plan) if plan else ""
+    head = f"{label}: {entry['title']}\n\n" if label else ""
+    return f"{head}{entry['caption']}\n\n{tags}".strip()
 
 
 def run_tool(args: list[str]) -> dict:
@@ -159,14 +179,17 @@ def run_tool(args: list[str]) -> dict:
     return result
 
 
-def publish_instagram(entry: dict, media: dict, dry: bool) -> dict:
-    args = ["tools/instagram_publish.py", "--video", media["video"], "--caption", caption(entry), "--thumb-offset", "0"]
+def publish_instagram(entry: dict, media: dict, dry: bool, plan: dict | None = None) -> dict:
+    args = ["tools/instagram_publish.py", "--video", media["video"], "--caption", caption(entry, plan),
+            "--thumb-offset", "0"]
+    if (plan or {}).get("settings", {}).get("trial_reels"):
+        args.append("--trial")
     if entry.get("ai_generated"):
         args.append("--ai-generated")
     return run_tool(args + (["--dry-run"] if dry else []))
 
 
-def publish_pinterest(entry: dict, media: dict, dry: bool) -> dict:
+def publish_pinterest(entry: dict, media: dict, dry: bool, plan: dict | None = None) -> dict:
     boards = run_tool(["tools/pinterest_publish.py", "--boards"]) if not dry else {"boards": [{"name": BOARD}]}
     if not dry and boards.get("success") and not any((b.get("name") or "").lower() == BOARD.lower()
                                                      for b in boards.get("boards", [])):
@@ -209,7 +232,7 @@ def main():
 
     fetch_photos(entry, plan, folder)
     save_plan(plan)
-    media = render(entry, folder)
+    media = render(entry, folder, plan)
     media["sheet"] = str(contact_sheet(folder, entry))
     print(f"Rendered {media['video']} ({media['seconds']} s); photos to check: {media['sheet']}", file=sys.stderr)
     if a.render_only:
@@ -222,7 +245,7 @@ def main():
             continue
         if results.get(platform, {}).get("success") and not a.dry_run:
             continue
-        r = fn(entry, media, a.dry_run)
+        r = fn(entry, media, a.dry_run, plan)
         if not a.dry_run:
             results[platform] = {k: r.get(k) for k in ("success", "url", "mediaId", "pinId", "error") if r.get(k)}
             results[platform]["at"] = datetime.now(ZoneInfo("Europe/Berlin")).isoformat(timespec="minutes")

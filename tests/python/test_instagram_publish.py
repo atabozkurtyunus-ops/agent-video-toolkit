@@ -41,6 +41,11 @@ class Resp:
 
 
 class ParamsTest(unittest.TestCase):
+    def test_trial_reel(self):
+        p = ig.build_container_params(args(trial=True), "reel")
+        self.assertEqual(json.loads(p["trial_params"]), {"graduation_strategy": "MANUAL"})
+        self.assertNotIn("trial_params", ig.build_container_params(args(), "reel"))
+
     def test_reel(self):
         p = ig.build_container_params(args(video="v.mp4", thumb_offset=2.5, ai_generated=True), "reel")
         self.assertEqual(p["media_type"], "REELS")
@@ -171,8 +176,12 @@ class PublishFlowTest(unittest.TestCase):
             {"name": "my-video", "title": "Three charts, one dataset", "description": "Same numbers. #dataviz",
              "render": {"file": "out/short.mp4"}}))
         self.calls = []
+        # the session's own settings must not pick the Facebook host for these tests
+        self.env = mock.patch.dict(os.environ, {"INSTAGRAM_API": "instagram"})
+        self.env.start()
 
     def tearDown(self):
+        self.env.stop()
         self.dir.cleanup()
 
     def fake(self, method, url, **kw):

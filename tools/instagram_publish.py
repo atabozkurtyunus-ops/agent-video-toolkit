@@ -343,6 +343,8 @@ def build_container_params(args, kind: str, image_url: Optional[str] = None) -> 
             params["thumb_offset"] = str(int(args.thumb_offset * 1000))
         if args.cover_url:
             params["cover_url"] = args.cover_url
+        if getattr(args, "trial", False):  # shown to non-followers first; graduate it by hand in the app
+            params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
     elif kind == "story":
         params.update({"media_type": "STORIES", "upload_type": "resumable"})
     else:
@@ -444,6 +446,8 @@ def build_parser() -> argparse.ArgumentParser:
     meta.add_argument("--alt-text", help="Alt text for an image post")
     meta.add_argument("--collaborators", help="Comma-separated usernames to invite as collaborators")
     meta.add_argument("--no-feed", action="store_true", help="Show the Reel in the Reels tab only, not the feed")
+    meta.add_argument("--trial", action="store_true",
+                      help="Post as a trial Reel: shown to non-followers first, shared to followers when you choose")
     meta.add_argument("--ai-generated", action="store_true", help="Label the post as made with AI")
     acct = p.add_argument_group("account")
     acct.add_argument("--api", choices=sorted(HOSTS), default=os.getenv("INSTAGRAM_API", "instagram"),
