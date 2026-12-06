@@ -1,0 +1,74 @@
+{
+  "account": {
+    "id": "17841429190343573",
+    "followers_count": 2,
+    "media_count": 5,
+    "username": "lohnt.sich.das.de"
+  },
+  "posts": [
+    {
+      "date": "2026-12-05",
+      "type": "REELS",
+      "caption": "Anzeige | Lieder raten und nach Jahr sortieren: ein Spiel, b",
+      "likes": 0,
+      "comments": 0,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "views": 9,
+      "permalink": "https://www.instagram.com/reel/DgksK0pNdWo/"
+    },
+    {
+      "date": "2026-09-16",
+      "type": "REELS",
+      "caption": "Werbung | Affiliate-Link",
+      "likes": 1,
+      "comments": 1,
+      "reach": 95,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 99,
+      "permalink": "https://www.instagram.com/reel/DdW_9EfMGah/"
+    },
+    {
+      "date": "2026-09-13",
+      "type": "FEED",
+      "caption": "🍂 Gemütliche Herbststimmung in wenigen Sekunden!",
+      "likes": 1,
+      "comments": 0,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "permalink": "https://www.instagram.com/p/DdPSMc9jPym/"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "FEED",
+      "caption": "Willkommen bei „Lohnt sich das?“ 👋",
+      "likes": 1,
+      "comments": 0,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "permalink": "https://www.instagram.com/p/DdHLnHMMgn6/"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "REELS",
+      "caption": "WERBUNG | Affiliate-Links",
+      "likes": 1,
+      "comments": 0,
+      "reach": 7,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 10,
+      "permalink": "https://www.instagram.com/reel/DdG6UF9sXeN/"
+    }
+  ],
+  "taken": "2026-12-06T10:58:45+00:00"
+}
