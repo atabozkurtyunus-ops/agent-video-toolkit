@@ -123,17 +123,68 @@ def series_label(entry: dict, plan: dict) -> str:
     return f"{name} #{n}" if n else ""
 
 
-def render(entry: dict, folder: Path, plan: dict | None = None) -> dict:
+MUSIC_DIR = Path(__file__).resolve().parent / "music"
+MUSIC_EXTS = {".mp3", ".wav", ".m4a", ".ogg"}
+GAME_WORDS = {"spiel", "spieleabend", "kartenspiel", "brettspiel", "familienspiel", "partyspiel", "lego",
+              "nintendo", "switch", "playstation", "ps5", "minecraft", "uno", "quiz"}
+FESTIVE_WORDS = {"weihnachten", "weihnachtsdeko", "advent", "adventsdeko", "wichteln", "wichtelgeschenk",
+                 "nikolaus", "silvester", "zinngießen", "bleigießen", "schleifen", "christbaum"}
+
+
+def mood_of(entry: dict) -> str:
+    """calm, upbeat or festive: the entry's own "mood", else guessed from its hashtags and title."""
+    if entry.get("mood"):
+        return entry["mood"]
+    words = {w.lower() for w in entry.get("hashtags", [])}
+    words |= {w.strip("?!.,:").lower() for w in (entry.get("title", "") + " " + entry.get("product", "")).split()}
+    if any(any(f in w for f in FESTIVE_WORDS) for w in words):
+        return "festive"
+    if any(any(g in w for g in GAME_WORDS) for w in words):
+        return "upbeat"
+    return "calm"
+
+
+def pick_track(entry: dict, plan: dict | None, mood: str) -> Path | None:
+    """A track the owner put in music/<mood>/, the one used least recently by other entries."""
+    folder = MUSIC_DIR / mood
+    tracks = sorted(p for p in folder.glob("*") if p.suffix.lower() in MUSIC_EXTS) if folder.is_dir() else []
+    if not tracks:
+        return None
+    last_used = {}
+    for e in (plan or {}).get("entries", []):
+        if e is not entry and e.get("music"):
+            last_used[e["music"]] = max(last_used.get(e["music"], ""), e["date"])
+    if entry.get("music") in {f"{mood}/{t.name}" for t in tracks}:
+        return MUSIC_DIR / entry["music"]
+    return min(tracks, key=lambda t: (last_used.get(f"{mood}/{t.name}", ""), t.name))
+
+
+def music_bed(entry: dict, folder: Path, plan: dict | None) -> str:
+    """Write the music bed into the folder and record what was used in entry["music"]."""
+    import shutil
     import ambient_bed
-    import photo_reel
+    mood = mood_of(entry)
+    track = pick_track(entry, plan, mood)
+    if track:
+        name = "bed" + track.suffix.lower()
+        shutil.copyfile(track, folder / name)
+        entry["music"] = f"{mood}/{track.name}"
+        return name
     seed = int(hashlib.sha1(entry["date"].encode()).hexdigest(), 16) % 1000
-    ambient_bed.write(ambient_bed.compose(20, seed), folder / "bed.mp3")
+    ambient_bed.write(ambient_bed.compose(20, seed, mood), folder / "bed.mp3")
+    entry["music"] = f"synth:{mood}"
+    return "bed.mp3"
+
+
+def render(entry: dict, folder: Path, plan: dict | None = None) -> dict:
+    import photo_reel
+    music = music_bed(entry, folder, plan)
     label = series_label(entry, plan) if plan else ""
     spec = {
         # A series post opens on its hook question, with the series number under it
         "title": entry.get("hook") or entry["title"],
         "subtitle": label or entry.get("subtitle", ""), "cover_image": "cover.jpg",
-        "handle": HANDLE, "music": "bed.mp3", "end": entry.get("end", END),
+        "handle": HANDLE, "music": music, "end": entry.get("end", END),
         "slides": [slide_spec(i, s) for i, s in enumerate(entry["slides"])],
     }
     (folder / "spec.json").write_text(json.dumps(spec, indent=2, ensure_ascii=False))
@@ -246,6 +297,7 @@ def main():
     fetch_photos(entry, plan, folder)
     save_plan(plan)
     media = render(entry, folder, plan)
+    save_plan(plan)  # records the music used
     media["sheet"] = str(contact_sheet(folder, entry))
     print(f"Rendered {media['video']} ({media['seconds']} s); photos to check: {media['sheet']}", file=sys.stderr)
     if a.render_only:

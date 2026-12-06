@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """
-A calm music bed synthesised from scratch: soft pad chords, a slow piano-like arpeggio and a little
-echo. Nothing is sampled, so there is no licence to check and nothing to pay. Each seed picks a key,
-a progression and a tempo, so a week of videos does not share one loop.
+A music bed synthesised from scratch. Nothing is sampled, so there is no licence to check and nothing
+to pay. Each seed picks a key, a progression and a tempo, so a week of videos does not share one loop.
 
-  uv run tools/ambient_bed.py --seconds 20 --seed 3 --out music/bed.mp3
+Moods:
+  calm     soft pad chords, a slow piano-like arpeggio and a little echo (68 to 80 BPM)
+  upbeat   bright plucks, a bass on the beat, kick, hi-hat and claps (108 to 120 BPM)
+  festive  sleigh bells, a glockenspiel melody over warm chords (96 to 104 BPM)
+
+  uv run tools/ambient_bed.py --seconds 20 --seed 3 --mood upbeat --out music/bed.mp3
 """
 from __future__ import annotations
 
@@ -77,7 +81,122 @@ def echo(x: np.ndarray, delay: float = 0.33, feedback: float = 0.35, taps: int =
     return out
 
 
-def compose(seconds: float, seed: int) -> np.ndarray:
+MOODS = ("calm", "upbeat", "festive")
+UPBEAT_PROGRESSIONS = [
+    [(0, "add9"), (7, "sus"), (9, "m7"), (5, "maj7")],
+    [(5, "maj7"), (7, "6"), (0, "add9"), (9, "m7")],
+    [(0, "6"), (5, "add9"), (7, "sus"), (7, "6")],
+]
+
+
+def noise_hit(seconds: float, decay: float, rng, cutoff: float | None = None) -> np.ndarray:
+    n = int(seconds * SR)
+    t = np.arange(n) / SR
+    x = rng.uniform(-1, 1, n)
+    if cutoff:  # crude high-pass: noise minus its low-passed self
+        x = x - lowpass(x, cutoff)
+    return x * np.exp(-t * decay)
+
+
+def kick(seconds: float = 0.35) -> np.ndarray:
+    t = np.arange(int(seconds * SR)) / SR
+    sweep = 50 + 90 * np.exp(-t * 30)
+    return np.sin(2 * np.pi * np.cumsum(sweep) / SR) * np.exp(-t * 9)
+
+
+def bell(freq: float, seconds: float) -> np.ndarray:
+    """A glockenspiel-like tone: inharmonic partials that ring and fade."""
+    t = np.arange(int(seconds * SR)) / SR
+    tone = (np.sin(2 * np.pi * freq * t) + 0.4 * np.sin(2 * np.pi * freq * 2.76 * t) * np.exp(-t * 6)
+            + 0.2 * np.sin(2 * np.pi * freq * 5.4 * t) * np.exp(-t * 10))
+    return tone * np.exp(-t * 2.5) * envelope(len(t), 0.002, 0.05)
+
+
+def _add(mix: np.ndarray, sig: np.ndarray, at: float, gain: float) -> None:
+    s = int(at * SR)
+    if s >= len(mix):
+        return
+    e = min(s + len(sig), len(mix))
+    mix[s:e] += sig[:e - s] * gain
+
+
+def _finish(mix: np.ndarray, perc: np.ndarray, seconds: float, cutoff: float, wet: float) -> np.ndarray:
+    """Soften the tonal parts; the percussion stays bright and dry so it is not filtered away."""
+    mix = lowpass(mix, cutoff)
+    mix = mix * (1 - wet) + echo(mix, feedback=0.3, taps=3) * wet + perc
+    mix = mix[:int(seconds * SR)]
+    mix *= envelope(len(mix), 0.3, 1.2)
+    peak = np.max(np.abs(mix)) or 1
+    return mix / peak * 0.8
+
+
+def compose_upbeat(seconds: float, seed: int) -> np.ndarray:
+    rng = np.random.default_rng(seed)
+    key = KEYS[seed % len(KEYS)] + 2
+    prog = UPBEAT_PROGRESSIONS[seed % len(UPBEAT_PROGRESSIONS)]
+    beat = 60 / [108, 112, 116, 120][(seed // 3) % 4]
+    bar = beat * 4
+    mix = np.zeros(int((seconds + 2) * SR))
+    perc = np.zeros_like(mix)
+    k, hat, clap = kick(), noise_hit(0.06, 60, rng, 6000), noise_hit(0.18, 25, rng, 1500)
+    t0, i = 0.0, 0
+    while t0 < seconds + 1:
+        root, quality = prog[i % len(prog)]
+        notes = [key + root + n for n in QUALITIES[quality]]
+        for n in notes[:3]:
+            _add(mix, pad(hz(n), bar + 0.3, rng), t0, 0.05)
+        for b in range(4):
+            at = t0 + b * beat
+            _add(perc, k, at, 0.55)
+            _add(mix, pluck(hz(key + root - 12), beat * 0.9), at, 0.22)  # bass on every beat
+            if b in (1, 3):
+                _add(perc, clap, at, 0.25)
+            for h in (0, 0.5):
+                _add(perc, hat, at + h * beat, 0.12 if h else 0.07)
+        pattern = (0, 1, 2, 3, 2, 1, 0, 2) if i % 2 == 0 else (2, 3, 1, 2, 0, 3, 2, 1)
+        for j, idx in enumerate(pattern):
+            if rng.random() < 0.12:
+                continue
+            _add(mix, pluck(hz(notes[idx % len(notes)] + 12), 0.5), t0 + j * beat / 2, 0.11)
+        t0 += bar
+        i += 1
+    return _finish(mix, perc, seconds, 6000, 0.25)
+
+
+def compose_festive(seconds: float, seed: int) -> np.ndarray:
+    rng = np.random.default_rng(seed)
+    key = KEYS[seed % len(KEYS)] + 5
+    prog = [(0, "6"), (5, "maj7"), (7, "sus"), (0, "add9")] if seed % 2 else \
+        [(0, "maj7"), (9, "m7"), (5, "6"), (7, "sus")]
+    beat = 60 / [96, 100, 104][seed % 3]
+    bar = beat * 4
+    mix = np.zeros(int((seconds + 2) * SR))
+    perc = np.zeros_like(mix)
+    shake = noise_hit(0.12, 30, rng, 7000)
+    t0, i = 0.0, 0
+    while t0 < seconds + 1:
+        root, quality = prog[i % len(prog)]
+        notes = [key + root + n for n in QUALITIES[quality]]
+        for n in notes:
+            _add(mix, pad(hz(n), bar + 0.8, rng), t0, 0.07)
+        _add(mix, pad(hz(key + root - 12), bar + 0.4, rng), t0, 0.12)
+        for b in range(8):  # sleigh bells on every eighth, accented on the beat
+            _add(perc, shake, t0 + b * beat / 2, 0.16 if b % 2 == 0 else 0.08)
+        melody = [notes[idx] + 24 for idx in ((0, 2, 1, 3) if i % 2 == 0 else (3, 1, 2, 0))]
+        for j, n in enumerate(melody):
+            if j and rng.random() < 0.2:
+                continue
+            _add(mix, bell(hz(n), 1.5), t0 + j * beat, 0.12)
+        t0 += bar
+        i += 1
+    return _finish(mix, perc, seconds, 8000, 0.35)
+
+
+def compose(seconds: float, seed: int, mood: str = "calm") -> np.ndarray:
+    if mood == "upbeat":
+        return compose_upbeat(seconds, seed)
+    if mood == "festive":
+        return compose_festive(seconds, seed)
     rng = np.random.default_rng(seed)
     key = KEYS[seed % len(KEYS)]
     prog = PROGRESSIONS[(seed // len(KEYS)) % len(PROGRESSIONS)]
@@ -135,12 +254,13 @@ def write(samples: np.ndarray, out: Path) -> Path:
 
 
 def main():
-    p = argparse.ArgumentParser(description="A calm synthesised music bed, free of any licence.")
+    p = argparse.ArgumentParser(description="A synthesised music bed, free of any licence.")
     p.add_argument("--seconds", type=float, default=20)
     p.add_argument("--seed", type=int, default=0, help="Picks key, progression and tempo")
+    p.add_argument("--mood", choices=MOODS, default="calm")
     p.add_argument("--out", required=True, help="MP3 or WAV")
     a = p.parse_args()
-    print(write(compose(a.seconds, a.seed), Path(a.out)))
+    print(write(compose(a.seconds, a.seed, a.mood), Path(a.out)))
 
 
 if __name__ == "__main__":

@@ -52,6 +52,13 @@ class PhotoReelTest(unittest.TestCase):
         self.assertGreater(abs(a - b).mean(), 0.01)
         self.assertLessEqual(abs(a).max(), 0.81)
 
+    def test_every_mood_renders(self):
+        for mood in ambient_bed.MOODS:
+            x = ambient_bed.compose(3, seed=2, mood=mood)
+            self.assertEqual(len(x), 3 * ambient_bed.SR, mood)
+            self.assertLessEqual(abs(x).max(), 0.81, mood)
+        self.assertGreater(abs(ambient_bed.compose(3, 2, "upbeat") - ambient_bed.compose(3, 2, "calm")).mean(), 0.01)
+
 
 if __name__ == "__main__":
     unittest.main()

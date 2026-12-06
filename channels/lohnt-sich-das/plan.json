@@ -369,7 +369,8 @@
         5604590
       ],
       "hook": "Lohnt sich Quickstop für den Spieleabend?",
-      "needs_price": true
+      "needs_price": true,
+      "music": "synth:upbeat"
     },
     {
       "date": "2026-12-07",
@@ -1010,7 +1011,8 @@
       "pin_title": "Stadt Land Vollpfosten: Christmas Edition",
       "pin_description": "Anzeige | Stadt Land Fluss, nur lustiger: die Christmas Edition für die Feiertage. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Stadt Land Vollpfosten",
-      "link": "https://www.amazon.de/dp/B0BD69NVNH?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0BD69NVNH?tag=lohntsichda04-21",
+      "mood": "upbeat"
     },
     {
       "date": "2026-12-19",
@@ -1250,7 +1252,8 @@
       "pin_title": "Apple iPhone 17 Pro: 256 GB",
       "pin_description": "Anzeige | Das iPhone 17 Pro mit 256 GB. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Apple iPhone 17 Pro",
-      "link": "https://www.amazon.de/dp/B0FQG15YVP?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0FQG15YVP?tag=lohntsichda04-21",
+      "mood": "festive"
     },
     {
       "date": "2026-12-25",
@@ -1290,7 +1293,8 @@
       "pin_title": "Apple AirPods Pro 3: Kabellose Kopfhörer",
       "pin_description": "Anzeige | Die AirPods Pro 3: kabellose Kopfhörer mit Ladecase. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Apple AirPods Pro 3",
-      "link": "https://www.amazon.de/dp/B0FQF32239?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0FQF32239?tag=lohntsichda04-21",
+      "mood": "festive"
     },
     {
       "date": "2026-12-26",
