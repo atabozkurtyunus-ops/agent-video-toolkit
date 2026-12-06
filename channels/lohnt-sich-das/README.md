@@ -12,7 +12,8 @@ A daily German Wohnideen video for Instagram (Reel) and Pinterest (video Pin), p
   fails does not stop the other, and a rerun retries only what failed.
 - A weekly scheduled session writes the next seven entries and commits them. A daily scheduled session renders
   the day's post with `--render-only`, sends the preview to the owner and waits: it publishes only after the
-  owner approves in that session. Nothing is posted without that approval. Rendering costs nothing; only writing the plan uses the model.
+  owner approves in that session; the approval is recorded with `--approve`. At 20:00 a second scheduled session
+  runs `run_day.py --require-approval`, which posts only an approved entry. Nothing is posted without that approval. Rendering costs nothing; only writing the plan uses the model.
 
 ## Checking the photos
 

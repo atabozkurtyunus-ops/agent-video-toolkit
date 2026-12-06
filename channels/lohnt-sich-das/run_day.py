@@ -213,6 +213,10 @@ def main():
     p.add_argument("--only", choices=("instagram", "pinterest"), help="Publish to one platform only")
     p.add_argument("--reject", metavar="SLOTS", help="Comma-separated slots (cover, slide1...) whose photo does not "
                                                       "fit: remembered in 'rejected' and picked again")
+    p.add_argument("--approve", action="store_true",
+                   help="Record the owner's approval for the entry (publishes nothing) and exit")
+    p.add_argument("--require-approval", action="store_true",
+                   help="Publish only an entry the owner approved; otherwise exit without publishing")
     a = p.parse_args()
 
     plan = load_plan()
@@ -229,6 +233,15 @@ def main():
             entry.get("credits", {}).pop(slot, None)
             entry.get("sources", {}).pop(slot, None)
             (folder / f"{slot}.jpg").unlink(missing_ok=True)
+
+    if a.approve:
+        entry["approved"] = datetime.now(ZoneInfo("Europe/Berlin")).isoformat(timespec="minutes")
+        save_plan(plan)
+        print(json.dumps({"success": True, "date": entry["date"], "approved": entry["approved"]}))
+        return
+    if a.require_approval and not a.render_only and not a.dry_run and not entry.get("approved"):
+        print(json.dumps({"success": True, "date": entry["date"], "skipped": "not approved by the owner"}))
+        return
 
     fetch_photos(entry, plan, folder)
     save_plan(plan)
