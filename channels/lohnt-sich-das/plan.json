@@ -325,7 +325,7 @@
         {
           "heading": "Klein verpackt",
           "text": "Leicht mitzunehmen zu jedem Treffen",
-          "query": "game night snacks"
+          "query": "popcorn bowl"
         }
       ],
       "end": {
@@ -343,7 +343,29 @@
       "pin_title": "ATM Gaming Quickstop: Schnelles Spiel für den Spieleabend",
       "pin_description": "Anzeige | Ein schnelles Spiel für den nächsten Spieleabend, schnell erklärt und schnell gespielt. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu ATM Gaming Quickstop",
-      "link": "https://www.amazon.de/dp/B0CYZZ1SQ2?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0CYZZ1SQ2?tag=lohntsichda04-21",
+      "photos": {
+        "cover": 529581,
+        "slide1": 5970900,
+        "slide2": 658643,
+        "slide3": 4878995
+      },
+      "credits": {
+        "cover": "MorningbirdPhoto on Pixabay (https://pixabay.com/photos/board-game-settlers-of-catan-game-529581/)",
+        "slide1": "11082974 on Pixabay (https://pixabay.com/photos/cards-playing-cards-float-floating-5970900/)",
+        "slide2": "cocozi on Pixabay (https://pixabay.com/photos/dice-role-playing-game-pay-658643/)",
+        "slide3": "ds_30 on Pixabay (https://pixabay.com/photos/snack-popcorn-food-glass-bowl-4878995/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g70ff9fdddf997f5663ebaa9e968291e42cdf75a1b91462794688c4ca2d7f1b7cdca20f9efa08df486d81690ca77ffef11305306625df244ffea1f1b592bd3301_1280.jpg",
+        "slide1": "https://pixabay.com/get/g0bffb8725c054b01ffd746be90b9a27c23dcca06369fb30469de8f9711db221dedfcba108bc1824107cfdd0b1fb973faba9f292c0e67c8adc2212133893adf51_1280.jpg",
+        "slide2": "https://pixabay.com/get/ge2b0a9921ff8f42857c4700e039d2e90118a1cd4ab3412e629285890ea82ba4bbc5d93c282782220e0e695306347beb502764248437367838c7bb14534b295de_1280.jpg",
+        "slide3": "https://pixabay.com/get/g2e6d78436079c0b9e1af02cbb8c82bc9cba97b1de723ffbc687d72638a99d017c941ddf518c4564e0ca8423b48ab55690b1a8475ebd04c68c5e7e6420f0b40ee_1280.jpg"
+      },
+      "rejected": [
+        10444646,
+        10528056
+      ]
     },
     {
       "date": "2026-12-07",
@@ -355,7 +377,7 @@
         {
           "heading": "Regelmäßig entkalken",
           "text": "Hält die Maschine sauber",
-          "query": "espresso machine"
+          "query": "coffee maker"
         },
         {
           "heading": "Für De'Longhi gemacht",
@@ -383,7 +405,30 @@
       "pin_title": "De'Longhi EcoDecalk: Entkalker für die Kaffeemaschine",
       "pin_description": "Anzeige | Kalk ist der Feind jeder Kaffeemaschine. Mit dem passenden Entkalker bleibt sie lange in Form. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu De'Longhi EcoDecalk",
-      "link": "https://www.amazon.de/dp/B008YETL18?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B008YETL18?tag=lohntsichda04-21",
+      "photos": {
+        "cover": 9550534,
+        "slide2": 56340,
+        "slide3": 3098477,
+        "slide1": 7454951
+      },
+      "credits": {
+        "cover": "Tho-Ge on Pixabay (https://pixabay.com/photos/coffee-machine-coffee-espresso-9550534/)",
+        "slide2": "MirellaST on Pixabay (https://pixabay.com/photos/coffee-seeds-drink-cup-fresh-food-56340/)",
+        "slide3": "jeanvdmeulen on Pixabay (https://pixabay.com/photos/modern-minimalist-kitchen-3098477/)",
+        "slide1": "bbom100892 on Pixabay (https://pixabay.com/photos/cafe-coffee-shop-vintage-aesthetic-7454951/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g544ff0dc3ec379a9d3aad8fe634535885183ba7519a1ca35e972918642bff6eea147d5d5afdff41b8b015a203c2a251382a8ac270ecce04539f329410cdb82db_1280.jpg",
+        "slide2": "https://pixabay.com/get/gb112db75bf1eb6427791ebcc3d64a778413211c7322d43c843aa4e7de97cbbe30dfc3f18629366b3387e782bc5c2774b_1280.jpg",
+        "slide3": "https://pixabay.com/get/g77ed2bb4e8d970f46839763d867becabbdd26e65f9a83c36e3759748a54c65aefb310a902c177f99f9bb7cc25cb471d805cc61860b7fef4950dcaef05baf1e05_1280.jpg",
+        "slide1": "https://pixabay.com/get/g7e3bd6add64f132e65294aa9005db2e823108bb3349c7be1fd22e202686ab7847a099d1143b0008d3eeb9e1ccba48ceff1c9b55ce457a6e1f475b256fc9d3cf5_1280.jpg"
+      },
+      "rejected": [
+        3759024,
+        4413345,
+        4803275
+      ]
     },
     {
       "date": "2026-12-08",
@@ -427,7 +472,25 @@
       "pin_description": "Anzeige | Katzenstreu, die klumpt und frisch riecht: so bleibt das Katzenklo sauber und die Wohnung angenehm. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Biokat's Diamond Care Fresh",
       "link": "https://www.amazon.de/dp/B07CPK4T22?tag=lohntsichda04-21",
-      "cover_people": true
+      "cover_people": true,
+      "photos": {
+        "cover": 8436843,
+        "slide1": 5727135,
+        "slide2": 10238963,
+        "slide3": 1373879
+      },
+      "credits": {
+        "cover": "Karlee-J-Photography on Pixabay (https://pixabay.com/photos/cat-feline-whiskers-pet-chair-8436843/)",
+        "slide1": "Tikovka1355 on Pixabay (https://pixabay.com/photos/cat-pet-sleeping-ginger-cat-animal-5727135/)",
+        "slide2": "erwinbosman on Pixabay (https://pixabay.com/photos/cat-dog-pets-white-cat-black-dog-10238963/)",
+        "slide3": "g3gg0 on Pixabay (https://pixabay.com/photos/young-cat-window-sad-scratch-1373879/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g986c9d2a8ad10c12f3c7d87fa6aaeaa2e55436546371d5755c7f2d647fac65163e30413835ab2dfe711be958845e9099c30fcda0bcaf972b7fc896a0956bd520_1280.jpg",
+        "slide1": "https://pixabay.com/get/g24495fb9b3ed09384fd973e490f42b9443d2284edd5e81ca0b143a5db9970992e546200ab55da302ad1f6699e1f20f3d16f6cdcc686883871eae1a6d85373d46_1280.jpg",
+        "slide2": "https://pixabay.com/get/g2961831ad39cad83adfee3dc45b917a23d5bfed9520db4838f521b4a4dece840e3bc12767bceb1be4dfc3dc625e0bba1d76b174411cb60251c9e8f045cfeae63_1280.jpg",
+        "slide3": "https://pixabay.com/get/g47c9205b8743697e90bf501b44712b0e51f7deb8641418da800c8da7b9b5d804cdec1eb66bddc8a6244eb8dc42970fa8ca2acf7824eef746cab35b4a588687df_1280.jpg"
+      }
     },
     {
       "date": "2026-12-09",
@@ -439,7 +502,7 @@
         {
           "heading": "Live Quiz",
           "text": "Fragen mit App und Brett gemeinsam spielen",
-          "query": "quiz cards"
+          "query": "dice"
         },
         {
           "heading": "Für die ganze Familie",
@@ -449,7 +512,7 @@
         {
           "heading": "Spieleabend gerettet",
           "text": "Lange Runden, viel Lachen",
-          "query": "tablet table"
+          "query": "board game"
         }
       ],
       "end": {
@@ -467,7 +530,36 @@
       "pin_title": "Outsmarted Ultimate: Das Quiz für alle",
       "pin_description": "Anzeige | Wer weiß am meisten? Ein Quizspiel für Familie und Freunde, perfekt für lange Winterabende. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Outsmarted Ultimate",
-      "link": "https://www.amazon.de/dp/B0DZP4TN5X?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0DZP4TN5X?tag=lohntsichda04-21",
+      "photos": {
+        "slide2": 7568000,
+        "cover": 6856033,
+        "slide1": 765526,
+        "slide3": 6183301
+      },
+      "credits": {
+        "slide2": "jbooba on Pixabay (https://pixabay.com/photos/chess-king-chess-board-strategy-7568000/)",
+        "cover": "ignartonosbg on Pixabay (https://pixabay.com/photos/dices-game-cubes-play-board-game-6856033/)",
+        "slide1": "TanteTati on Pixabay (https://pixabay.com/photos/dice-to-play-game-happiness-craps-765526/)",
+        "slide3": "Rudonni on Pixabay (https://pixabay.com/photos/strategy-chess-knight-chess-pieces-6183301/)"
+      },
+      "sources": {
+        "slide2": "https://pixabay.com/get/g56fca8ee08aaee00d1f61fb3de6ee49d507565228ccd5d489ad26aecb4581e991fa4498db19ea34668ab73b71678d284aeb66124ee5b3007fb1b3b455901bb5c_1280.jpg",
+        "cover": "https://pixabay.com/get/gc8f5a8db2a2be76f7e9e108628f12cc29bf154556e419386039a9548bcee4210165bf6a472374224fca320df017e9140905198afe5c1baf00773f9f9f95fb474_1280.jpg",
+        "slide1": "https://pixabay.com/get/gd50a3e4be5b1b5b02ad792071122fe2981b70647db6a4eb5e6defcf4165613323c6b2bd9e6f5c84df2a985a05abd7ee880aefa6786948c9c01064660b5d27f6a_1280.jpg",
+        "slide3": "https://pixabay.com/get/g4ddaf9b38959fb9d90f3f31ba7f1650247151e13a8767a426085e3b8645919a80bf181d9a5a29be9b3b6addcfefd3bb2115b73db614e3bef6314560a3349a9f0_1280.jpg"
+      },
+      "rejected": [
+        6125952,
+        1373314,
+        10234773,
+        4975370,
+        3881417,
+        5604590,
+        1518160,
+        5024412,
+        4491449
+      ]
     },
     {
       "date": "2026-12-10",
@@ -507,7 +599,29 @@
       "pin_title": "HP Druckerpatronen Multipack: Original Patronen im Vorteilspack",
       "pin_description": "Anzeige | Drucker leer, wenn es eilt? Mit einem Multipack Original Patronen hast du immer Vorrat zuhause. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu HP Druckerpatronen Multipack",
-      "link": "https://www.amazon.de/dp/B08T1HR5CS?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B08T1HR5CS?tag=lohntsichda04-21",
+      "photos": {
+        "slide1": 4837230,
+        "slide2": 5433224,
+        "cover": 1196697,
+        "slide3": 617277
+      },
+      "credits": {
+        "slide1": "Photosbychalo on Pixabay (https://pixabay.com/photos/furniture-interior-corporate-4837230/)",
+        "slide2": "jrmlalmeida on Pixabay (https://pixabay.com/photos/notebook-desk-office-writing-5433224/)",
+        "cover": "janeb13 on Pixabay (https://pixabay.com/photos/telephone-mobile-cell-phone-1196697/)",
+        "slide3": "markusspiske on Pixabay (https://pixabay.com/photos/urban-neourban-hipster-office-617277/)"
+      },
+      "sources": {
+        "slide1": "https://pixabay.com/get/gea05daf70591ff29abb7f00a25dc90f98c0b06db3c57f2ba24d5d300a58fb3faadba3637729ac9bff333a5bdd53bd2eb3710698f0d02eff97d5752397b3841d2_1280.jpg",
+        "slide2": "https://pixabay.com/get/g14a5750296c31364cdcbcdd5e6bf4f35575299071a377b0f00213a25ef78179aef0c07f197227cd394a84468722238ddcb8e3c909540f4a5c61edd41dbbcae03_1280.jpg",
+        "cover": "https://pixabay.com/get/gea32b5efe810ff2759bec5fafb540a430595e6a4fb899c2cb559cbfaee4b4d4bc6faf6a42d22f5936e4239e587255e19b14b44a5d97e48911ee820528854ed78_1280.jpg",
+        "slide3": "https://pixabay.com/get/g6242c6ee9add23a3e217f208d00e66128b6f3d6012dab77b65b9622b722acf60265816711664fcca05e3ac485505bd2015f3deeea72e255adc907e1797ed1f30_1280.jpg"
+      },
+      "rejected": [
+        6789501,
+        5243232
+      ]
     },
     {
       "date": "2026-12-11",
@@ -519,7 +633,7 @@
         {
           "heading": "Gefiltertes Wasser",
           "text": "Für den Kaffee aus dem Vollautomaten",
-          "query": "coffee beans"
+          "query": "water carafe"
         },
         {
           "heading": "Passend für Jura",
@@ -547,14 +661,37 @@
       "pin_title": "Jura CLARIS Smart+: Filterpatrone für Jura Kaffeevollautomaten",
       "pin_description": "Anzeige | Guter Kaffee beginnt beim Wasser. Die passende Filterpatrone für Jura Vollautomaten. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Jura CLARIS Smart+",
-      "link": "https://www.amazon.de/dp/B0BF9W3WC4?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0BF9W3WC4?tag=lohntsichda04-21",
+      "photos": {
+        "cover": 6487099,
+        "slide2": 3132833,
+        "slide3": 8342636,
+        "slide1": 2176787
+      },
+      "credits": {
+        "cover": "ClaroCafe on Pixabay (https://pixabay.com/photos/coffee-coffee-roasting-6487099/)",
+        "slide2": "HeikoAL on Pixabay (https://pixabay.com/photos/glass-clear-crystal-water-glass-3132833/)",
+        "slide3": "Arturo_Anez on Pixabay (https://pixabay.com/photos/coffee-cup-cappuccino-drink-8342636/)",
+        "slide1": "Jabbacake on Pixabay (https://pixabay.com/photos/water-carafe-sea-sun-drink-2176787/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g8660ee9bb0f55482a90ea0a01da14b6b7568f6339aea54d976e15294815050255087c175d07e473e13255f7d2abb3625302d6ca6136aaab185f70830bf81d920_1280.jpg",
+        "slide2": "https://pixabay.com/get/g58a216bc9d184963b036ca08b71adbf2b075d8d3acdaa822a9cda1eea88de574275f17b1a0fbb893901c87af80593ab6b18c43fe3006639441e30af9b6b9aabc_1280.jpg",
+        "slide3": "https://pixabay.com/get/gdc6d7d58157abdd5336e35ffb71faa839901079fd63521a90f19e95aa7dd9abcee178f3a71886a1cebe3e482ccd4e5cdad7f82f9775190bf5b954d05c79b05de_1280.jpg",
+        "slide1": "https://pixabay.com/get/gd7b8ad6069a95747ff4744db8a121a2756666b4cb6f71495c7ce5692740252507f2105649628cb2b457092af9ef54cccd676049e3f06f94eb72d257cc0e7311d_1280.jpg"
+      },
+      "rejected": [
+        563800,
+        5037800,
+        1900194
+      ]
     },
     {
       "date": "2026-12-12",
       "product": "Fisher-Price Schlummer Otter",
       "title": "Fisher-Price Schlummer Otter",
       "subtitle": "Kuschelfreund zum Einschlafen",
-      "cover_query": "nursery baby room",
+      "cover_query": "teddy bear",
       "slides": [
         {
           "heading": "Weich zum Kuscheln",
@@ -564,12 +701,12 @@
         {
           "heading": "Mit Musik und Licht",
           "text": "Beruhigende Klänge zum Einschlafen",
-          "query": "baby room"
+          "query": "baby mobile"
         },
         {
           "heading": "Schöne Geschenkidee",
           "text": "Für Babys und junge Eltern",
-          "query": "night light"
+          "query": "night lamp"
         }
       ],
       "end": {
@@ -587,7 +724,37 @@
       "pin_title": "Fisher-Price Schlummer Otter: Kuschelfreund zum Einschlafen",
       "pin_description": "Anzeige | Ein weicher Kuschelotter mit Musik und Licht, der beim Einschlafen begleitet. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Fisher-Price Schlummer Otter",
-      "link": "https://www.amazon.de/dp/B07N1JP56L?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B07N1JP56L?tag=lohntsichda04-21",
+      "photos": {
+        "slide1": 6872367,
+        "slide3": 3178133,
+        "slide2": 2148,
+        "cover": 7779627
+      },
+      "credits": {
+        "slide1": "JillWellington on Pixabay (https://pixabay.com/photos/christmas-teddy-bear-toy-holiday-6872367/)",
+        "slide3": "Bru-nO on Pixabay (https://pixabay.com/photos/night-dark-light-lighting-lantern-3178133/)",
+        "slide2": "PublicDomainPictures on Pixabay (https://pixabay.com/photos/soft-toy-bumblebee-spring-mobile-2148/)",
+        "cover": "Bru-nO on Pixabay (https://pixabay.com/photos/bear-teddy-bear-cuddly-toy-heart-7779627/)"
+      },
+      "sources": {
+        "slide1": "https://pixabay.com/get/g5cdd893ea007d39f44688fa07535f307c2c61d9365aaf7bb4a36f85a549315145d87dedc6f2ea25f503aa0dbc0bcfad8bb1c03affc73ca629de6a972ae431379_1280.jpg",
+        "slide3": "https://pixabay.com/get/g14dde93b789e5ef719a1f8ef75854f97f16de1aaac6e32d6fa998b0db42fbf785e1a4cbf19be15ea337703c9859731d5c1592016c9d37e8f19e58f2cc2a93d74_1280.jpg",
+        "slide2": "https://pixabay.com/get/g6fc16e5acd638b5bdb40d624922f4d2ced65e1f19cf0133a4ac1560579aae846d613369ae6c3066e3c87a6dca73a3341_1280.jpg",
+        "cover": "https://pixabay.com/get/g79190b84aceacbf427b82100da9f8ff02377e593aa456691b772f538ca2406fec36525d3bde4463fe67d46b55d4ca748b893b3dc0f9b3886ba11282cbb117914_1280.jpg"
+      },
+      "rejected": [
+        5095328,
+        10102767,
+        10484019,
+        10099106,
+        514217,
+        6526807,
+        1177291,
+        9984139,
+        4946425,
+        6927350
+      ]
     },
     {
       "date": "2026-12-13",
