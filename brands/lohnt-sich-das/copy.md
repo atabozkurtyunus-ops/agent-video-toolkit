@@ -33,7 +33,11 @@ German, always "du". Short lines. Warm and plain, a friend who already bought it
   Flamme?", "Sofa-Update für unter 20 €?").
 - Headline in two lines at most: a noun phrase plus a qualifier ("Gemütliches Herbstlicht / ganz ohne offene
   Flamme", "SOFA-UPDATE / für den Herbst").
-- Name the catch with "Der Haken:" and the verdict with "Fazit:".
+- Natural flow comes first (the owner's choice, 7 December 2026). Every post still answers Preis, Haken
+  and Fazit, but in spoken sentences, not as labels: no "Der Haken:" or "Fazit:" read out or as a
+  headline. Say the catch the way a friend would ("Für Kinder unter zehn ist es noch nichts.", "Was mich
+  stört: ...") and the verdict as who it is for ("Für laute Abende mit Freunden? Lohnt sich."). On
+  screen the structure stays visible through colour: orange for the catch, a teal tick for the verdict.
 - Close: "Link im Profil, Nummer 3." or "Welche Farbe würdest du nehmen? Schreib es in die Kommentare."
 
 ## Disclosure (not optional)
