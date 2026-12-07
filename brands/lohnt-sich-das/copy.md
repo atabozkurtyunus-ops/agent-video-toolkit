@@ -52,6 +52,18 @@ German law (UWG, MStV) and Amazon's programme both require it. On every post, in
 - **Generated or staged images**: "Deko-Beispiel, Produktdarstellung kann abweichen." on every slide that
   shows the product in a scene it was not photographed in, not only on the last one.
 
+## Images: where they may come from
+
+Amazon's Associates policies forbid changing programme content in any way except scaling it in proportion,
+and forbid putting it on social networks where that needs a sublicence (Instagram and Pinterest take one on
+upload). Product photos on Amazon also belong to the seller. So in Reels, carousels, Stories and pins:
+
+- **Never** an image downloaded from an Amazon product page or a seller's listing, cropped, overlaid or not.
+- **Allowed**: photos or clips the owner took of a product they have; licensed stock with commercial use
+  (Pixabay, Pexels), labelled "Symbolbilder" and never presented as the product; generated scenes, labelled
+  as such ("Deko-Beispiel"); written permission from the brand, kept with the project.
+- Keep each stock photo's page URL in the project (`QUELLEN.txt`).
+
 ## What I will not claim
 
 - A price as current. Amazon prices change daily: say "ca.", give the date ("Stand: 03.12."), or say
