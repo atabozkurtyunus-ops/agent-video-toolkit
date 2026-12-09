@@ -43,6 +43,7 @@ Geld vom Finanzamt zurück? (447), Wohnung kündigen? (416).
 |---|---|---|
 | **Grundsicherung Short** ("Jobcenter-Termin verpasst? Ab dem 2. Mal 30 % weniger"), 35 sn | Render hazır, ses standart (tasarlanmış marka sesi). Paket: grundsicherung-12-12-paket.zip | 12.12 20:00 yükle |
 | **Fristen 2027 Short** ("Ab Januar: 6 Dinge für dein Geld 2027"), 33,5 sn | Render hazır (tasarlanmış marka sesi), kaynaklar 9.12.2026 | Tarih seç (öneri 27–29.12); "Alle Details am 30. Dezember" ancak uzun video kesinse; ses standart (kullanıcı 9.12'de onayladı); Bundesrat 18.12 sonrası "Noch offen" satırını güncelle |
+| **Geschenk umtauschen Short** ("Geschenk umtauschen? Online 14 Tage, im Laden kein Recht"), 31 sn | Render hazır, standart ses, kaynaklar 9.12.2026 (BGB) | 13.12 20:00 yükle; 12.12 videosu bunu vaat ediyor |
 | **Fristen 2027 kartı** (4:5 ve 9:16) | Hazır, Stand 9.12.2026 | Kullanım: Short (yukarıda), 30.12 videosunun içerik listesi, YouTube gönderisi ("Beiträge" açıksa), ileride Fristen-Liste |
 
 Kaynak dosyaları: `brands/alltag-klar/videos/` (commit edildiyse). Videoların kendisi oturum makinesinde durur;
@@ -52,7 +53,8 @@ makine kapanınca silinir, o yüzden kullanıcıya gönderilen kopyalar esas.
 
 - [ ] **12.12 Grundsicherung:** ses standart, yeniden seslendirme gerekmiyor. Yükle ve 12.12 20:00'ye zamanla
   (telefondan ya da PC oturumundan; bu bulut oturumunda YouTube girişi yok).
-- [ ] **13.12 "Geschenk umtauschen"** gerçekten çıkmalı: 12.12 videosu "Morgen geht es um Geschenke" diyor.
+- [x] **13.12 "Geschenk umtauschen"** hazır (9.12.2026), yüklenmesi bekliyor. 12.12 videosu bunu vaat ediyor.
+- [ ] 14.12 ve sonrası için konular: PLAN-KW50/51 PC'de; kullanıcıdan alınacak.
 - [ ] 10.12 Vermieter ve 11.12 Riester'ı kaynak kartıyla yeniden yapmak (isteğe bağlı; eskileri ancak yenisi
   zamanlandıktan sonra sil). Yayındaki videolara (7.12, 8.12, 9.12) dokunma.
 - [ ] İlgili video: her video yayına girdiği akşam Studio'da ayarlanır (zamanlanmış videoda seçilemiyor).
