@@ -15,7 +15,7 @@ const ROWS = [
   { s: 1, d: '1.1.', w: 'Mindestlohn: 14,60 € pro Stunde', n: 'Bisher 13,90 €, brutto.', t: 'Prüf deine Lohnabrechnung im Februar.' },
   { s: 2, d: '1.1.', w: 'Minijob: bis 633 € im Monat', n: 'Bisher 603 €.', t: 'Du darfst mehr verdienen.' },
   { s: 3, d: '1.1.', w: 'Deutschlandticket: 66,80 € im Monat', n: 'Bisher 63 €.', t: 'Prüf dein Abo. Manche brauchen deine Zustimmung.' },
-  { s: 4, d: 'Jan.', w: 'Frühstart-Rente: 10 € im Monat', n: 'Für Kinder von 6 bis 18, ab Jahrgang 2020.', t: 'Kein Antrag nötig.' },
+  { s: 4, d: 'neu', w: 'Frühstart-Rente: 10 € im Monat', n: 'Kinder von 6 bis 18, ab Jahrgang 2020. Gilt rückwirkend ab 2026.', t: 'Kein Antrag nötig.' },
   { s: 6, d: '1.1.', w: 'Riester endet für neue Verträge', n: 'Neue Produkte, z. B. ein Altersvorsorgedepot.', t: 'Alter Vertrag? Wechsel ist freiwillig.' },
   { s: 7, d: '2.8.', w: 'Steuererklärung 2026 abgeben', n: 'Wenn du musst und ohne Steuerberatung.', t: 'Der 31. Juli ist ein Samstag, also gilt Montag.' },
 ];

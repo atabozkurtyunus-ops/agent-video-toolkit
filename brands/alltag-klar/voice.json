@@ -12,5 +12,5 @@
       }
     }
   },
-  "notes": "Chosen on 4 December 2026 from three designed voices (warm woman, early thirties). The cached reference keeps every Short in the same voice; delete it only to design a new one. Qwen3-TTS is Apache-2.0, so commercial use is allowed."
+  "notes": "Chosen on 4 December 2026 from three designed voices (warm woman, early thirties). Since 9 December 2026 the standard voice for every Alltag Klar video, replacing the Stimme A clone (first used: Grundsicherung and Fristen 2027 Shorts). The cached reference keeps every video in the same voice; delete it only to design a new one. Qwen3-TTS is Apache-2.0, so commercial use is allowed. Command: uv run tools/voiceover.py --provider qwen3 --brand alltag-klar --cloud modal --script <file> --output <mp3>"
 }

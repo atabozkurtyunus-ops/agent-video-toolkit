@@ -4,7 +4,7 @@ rows = [
  ("1.1.", "Mindestlohn: 14,60 € pro Stunde", "Bisher 13,90 €, brutto.", "Prüf deine Lohnabrechnung im Februar."),
  ("1.1.", "Minijob: bis 633 € im Monat", "Bisher 603 €.", "Du darfst mehr verdienen."),
  ("1.1.", "Deutschlandticket: 66,80 € im Monat", "Bisher 63 €.", "Prüf dein Abo. Manche brauchen deine Zustimmung."),
- ("Jan.", "Frühstart-Rente: 10 € im Monat", "Für Kinder von 6 bis 18, ab Jahrgang 2020.", "Kein Antrag nötig."),
+ ("neu", "Frühstart-Rente: 10 € im Monat", "Kinder von 6 bis 18, ab Jahrgang 2020. Gilt rückwirkend ab 2026.", "Kein Antrag nötig."),
  ("1.1.", "Riester endet für neue Verträge", "Neue Produkte, z. B. ein Altersvorsorgedepot.", "Alter Vertrag? Wechsel ist freiwillig."),
  ("2.8.", "Steuererklärung 2026 abgeben", "Wenn du musst und ohne Steuerberatung.", "Der 31. Juli ist ein Samstag, also gilt Montag."),
 ]

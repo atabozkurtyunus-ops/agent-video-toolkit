@@ -34,14 +34,15 @@ Geld vom Finanzamt zurück? (447), Wohnung kündigen? (416).
 - Başlık her bölümde değişsin, ikinci satır sarı (izin/olumlu: yeşil).
 - Başlık en fazla 60 karakter, içinde rakam; hashtag'ler açıklamaya.
 - Açıklamada kaynak linkleri ve "abgerufen am".
-- Ses: Stimme A (projects/alltag-shorts/voice/). Ses tekrar değişmesin.
+- Ses: 9.12.2026'dan itibaren HER videoda Alltag Klar tasarlanmış sesi (brands/alltag-klar/voice.json,
+  `--provider qwen3 --brand alltag-klar`). Stimme A artık kullanılmıyor. Ses tekrar değişmesin.
 
 ## Hazır bekleyen videolar ve kartlar
 
 | Ne | Durum | Yayından önce |
 |---|---|---|
-| **Grundsicherung Short** ("Jobcenter-Termin verpasst? Ab dem 2. Mal 30 % weniger"), 35 sn | Render hazır (tasarlanmış marka sesi). Paket: grundsicherung-12-12-paket.zip | Stimme A ile yeniden seslendir; 12.12 20:00 |
-| **Fristen 2027 Short** ("Ab Januar: 6 Dinge für dein Geld 2027"), 33,5 sn | Render hazır (tasarlanmış marka sesi), kaynaklar 9.12.2026 | Tarih seç (öneri 27–29.12); "Alle Details am 30. Dezember" ancak uzun video kesinse; "Frühstart-Rente" telaffuzunu dinle, en iyisi Stimme A; Bundesrat 18.12 sonrası "Noch offen" satırını güncelle |
+| **Grundsicherung Short** ("Jobcenter-Termin verpasst? Ab dem 2. Mal 30 % weniger"), 35 sn | Render hazır, ses standart (tasarlanmış marka sesi). Paket: grundsicherung-12-12-paket.zip | 12.12 20:00 yükle |
+| **Fristen 2027 Short** ("Ab Januar: 6 Dinge für dein Geld 2027"), 33,5 sn | Render hazır (tasarlanmış marka sesi), kaynaklar 9.12.2026 | Tarih seç (öneri 27–29.12); "Alle Details am 30. Dezember" ancak uzun video kesinse; ses standart (kullanıcı 9.12'de onayladı); Bundesrat 18.12 sonrası "Noch offen" satırını güncelle |
 | **Fristen 2027 kartı** (4:5 ve 9:16) | Hazır, Stand 9.12.2026 | Kullanım: Short (yukarıda), 30.12 videosunun içerik listesi, YouTube gönderisi ("Beiträge" açıksa), ileride Fristen-Liste |
 
 Kaynak dosyaları: `brands/alltag-klar/videos/` (commit edildiyse). Videoların kendisi oturum makinesinde durur;
@@ -49,8 +50,8 @@ makine kapanınca silinir, o yüzden kullanıcıya gönderilen kopyalar esas.
 
 ## Açık işler
 
-- [ ] **12.12 Grundsicherung:** PC oturumunda Stimme A ile yeniden seslendir (paket:
-  grundsicherung-12-12-paket.zip, AUFGABE-PC.md). Onaydan sonra 12.12 20:00'ye zamanla.
+- [ ] **12.12 Grundsicherung:** ses standart, yeniden seslendirme gerekmiyor. Yükle ve 12.12 20:00'ye zamanla
+  (telefondan ya da PC oturumundan; bu bulut oturumunda YouTube girişi yok).
 - [ ] **13.12 "Geschenk umtauschen"** gerçekten çıkmalı: 12.12 videosu "Morgen geht es um Geschenke" diyor.
 - [ ] 10.12 Vermieter ve 11.12 Riester'ı kaynak kartıyla yeniden yapmak (isteğe bağlı; eskileri ancak yenisi
   zamanlandıktan sonra sil). Yayındaki videolara (7.12, 8.12, 9.12) dokunma.
@@ -60,6 +61,10 @@ makine kapanınca silinir, o yüzden kullanıcıya gönderilen kopyalar esas.
 - [ ] ElevenLabs ücretsiz planla yapılmış 14 video (20.11–3.12): ticari lisans durumu.
 - [ ] PC'deki git deposu bozuk ("unable to read tree"); bu haftanın dosyaları commit edilmedi.
 - [ ] Kindergeld ve Grundfreibetrag videoları: Bundesrat 18.12 kararından sonra.
+- Not (uzun video oturumu, 9.12.2026): ortalama Zusatzbeitrag 2027 = %2,9, 2026 ile aynı (BMG, BAnz AT
+  30.10.2026 B5). "Krankenkasse wird teurer" genellemesi yapılmasın; bu oturumda ayrıca doğrulanmadı.
+- Düzeltme (9.12.2026): Frühstart-Rente geriye dönük 2026 başından geçerli (Bundesrat 20.11.2026,
+  bundesregierung.de/breg-de/suche/fruehstartrente-2449404). Kart ve Short buna göre düzeltildi.
 
 ## Para kazanma (bilgi, 9.12.2026)
 
