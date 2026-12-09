@@ -1,0 +1,603 @@
+[
+ {
+  "text": "Zweimal den Termin im Jobcenter verpasst?",
+  "start": 0.0,
+  "end": 2.5,
+  "words": [
+   {
+    "w": "Zweimal",
+    "s": 0.0,
+    "e": 0.68
+   },
+   {
+    "w": "den",
+    "s": 0.68,
+    "e": 0.84
+   },
+   {
+    "w": "Termin",
+    "s": 0.84,
+    "e": 1.2
+   },
+   {
+    "w": "im",
+    "s": 1.2,
+    "e": 1.36
+   },
+   {
+    "w": "Jobcenter",
+    "s": 1.36,
+    "e": 1.88
+   },
+   {
+    "w": "verpasst?",
+    "s": 1.88,
+    "e": 2.5
+   }
+  ]
+ },
+ {
+  "text": "Dann fehlen dir 30 Prozent.",
+  "start": 2.96,
+  "end": 4.36,
+  "words": [
+   {
+    "w": "Dann",
+    "s": 2.96,
+    "e": 3.12
+   },
+   {
+    "w": "fehlen",
+    "s": 3.12,
+    "e": 3.4
+   },
+   {
+    "w": "dir",
+    "s": 3.4,
+    "e": 3.54
+   },
+   {
+    "w": "30",
+    "s": 3.54,
+    "e": 3.88
+   },
+   {
+    "w": "Prozent.",
+    "s": 3.88,
+    "e": 4.36
+   }
+  ]
+ },
+ {
+  "text": "Für einen Monat.",
+  "start": 4.88,
+  "end": 5.64,
+  "words": [
+   {
+    "w": "Für",
+    "s": 4.88,
+    "e": 4.96
+   },
+   {
+    "w": "einen",
+    "s": 4.96,
+    "e": 5.18
+   },
+   {
+    "w": "Monat.",
+    "s": 5.18,
+    "e": 5.64
+   }
+  ]
+ },
+ {
+  "text": "Seit Juli gilt die neue Grundsicherung.",
+  "start": 6.08,
+  "end": 7.72,
+  "words": [
+   {
+    "w": "Seit",
+    "s": 6.08,
+    "e": 6.28
+   },
+   {
+    "w": "Juli",
+    "s": 6.28,
+    "e": 6.66
+   },
+   {
+    "w": "gilt",
+    "s": 6.66,
+    "e": 6.84
+   },
+   {
+    "w": "die",
+    "s": 6.84,
+    "e": 7.0
+   },
+   {
+    "w": "neue",
+    "s": 7.0,
+    "e": 7.16
+   },
+   {
+    "w": "Grundsicherung.",
+    "s": 7.16,
+    "e": 7.72
+   }
+  ]
+ },
+ {
+  "text": "Das Bürgergeld heißt jetzt Grundsicherungsgeld.",
+  "start": 8.26,
+  "end": 10.58,
+  "words": [
+   {
+    "w": "Das",
+    "s": 8.26,
+    "e": 8.38
+   },
+   {
+    "w": "Bürgergeld",
+    "s": 8.38,
+    "e": 8.9
+   },
+   {
+    "w": "heißt",
+    "s": 8.9,
+    "e": 9.12
+   },
+   {
+    "w": "jetzt",
+    "s": 9.12,
+    "e": 9.42
+   },
+   {
+    "w": "Grundsicherungsgeld.",
+    "s": 9.42,
+    "e": 10.58
+   }
+  ]
+ },
+ {
+  "text": "Einmal verpasst?",
+  "start": 10.98,
+  "end": 11.78,
+  "words": [
+   {
+    "w": "Einmal",
+    "s": 10.98,
+    "e": 11.28
+   },
+   {
+    "w": "verpasst?",
+    "s": 11.28,
+    "e": 11.78
+   }
+  ]
+ },
+ {
+  "text": "Dann passiert erst mal nichts.",
+  "start": 12.26,
+  "end": 13.36,
+  "words": [
+   {
+    "w": "Dann",
+    "s": 12.26,
+    "e": 12.38
+   },
+   {
+    "w": "passiert",
+    "s": 12.38,
+    "e": 12.74
+   },
+   {
+    "w": "erst",
+    "s": 12.74,
+    "e": 12.96
+   },
+   {
+    "w": "mal",
+    "s": 12.96,
+    "e": 13.12
+   },
+   {
+    "w": "nichts.",
+    "s": 13.12,
+    "e": 13.36
+   }
+  ]
+ },
+ {
+  "text": "Dreimal hintereinander nicht da?",
+  "start": 13.78,
+  "end": 15.02,
+  "words": [
+   {
+    "w": "Dreimal",
+    "s": 13.78,
+    "e": 14.08
+   },
+   {
+    "w": "hintereinander",
+    "s": 14.08,
+    "e": 14.62
+   },
+   {
+    "w": "nicht",
+    "s": 14.62,
+    "e": 14.8
+   },
+   {
+    "w": "da?",
+    "s": 14.8,
+    "e": 15.02
+   }
+  ]
+ },
+ {
+  "text": "Im schlimmsten Fall fällt alles weg.",
+  "start": 15.56,
+  "end": 17.12,
+  "words": [
+   {
+    "w": "Im",
+    "s": 15.56,
+    "e": 15.68
+   },
+   {
+    "w": "schlimmsten",
+    "s": 15.68,
+    "e": 16.12
+   },
+   {
+    "w": "Fall",
+    "s": 16.12,
+    "e": 16.38
+   },
+   {
+    "w": "fällt",
+    "s": 16.38,
+    "e": 16.58
+   },
+   {
+    "w": "alles",
+    "s": 16.58,
+    "e": 16.86
+   },
+   {
+    "w": "weg.",
+    "s": 16.86,
+    "e": 17.12
+   }
+  ]
+ },
+ {
+  "text": "Auch das Geld für die Wohnung.",
+  "start": 17.6,
+  "end": 18.6,
+  "words": [
+   {
+    "w": "Auch",
+    "s": 17.6,
+    "e": 17.78
+   },
+   {
+    "w": "das",
+    "s": 17.78,
+    "e": 17.94
+   },
+   {
+    "w": "Geld",
+    "s": 17.94,
+    "e": 18.14
+   },
+   {
+    "w": "für",
+    "s": 18.14,
+    "e": 18.3
+   },
+   {
+    "w": "die",
+    "s": 18.3,
+    "e": 18.4
+   },
+   {
+    "w": "Wohnung.",
+    "s": 18.4,
+    "e": 18.6
+   }
+  ]
+ },
+ {
+  "text": "Aber: Das geht Schritt für Schritt, nicht sofort.",
+  "start": 19.16,
+  "end": 21.66,
+  "words": [
+   {
+    "w": "Aber:",
+    "s": 19.16,
+    "e": 19.46
+   },
+   {
+    "w": "Das",
+    "s": 19.46,
+    "e": 20.18
+   },
+   {
+    "w": "geht",
+    "s": 20.18,
+    "e": 20.36
+   },
+   {
+    "w": "Schritt",
+    "s": 20.36,
+    "e": 20.6
+   },
+   {
+    "w": "für",
+    "s": 20.6,
+    "e": 20.8
+   },
+   {
+    "w": "Schritt,",
+    "s": 20.8,
+    "e": 21.06
+   },
+   {
+    "w": "nicht",
+    "s": 21.06,
+    "e": 21.28
+   },
+   {
+    "w": "sofort.",
+    "s": 21.28,
+    "e": 21.66
+   }
+  ]
+ },
+ {
+  "text": "Wegen der Umstellung musst du nichts tun.",
+  "start": 22.26,
+  "end": 23.88,
+  "words": [
+   {
+    "w": "Wegen",
+    "s": 22.26,
+    "e": 22.5
+   },
+   {
+    "w": "der",
+    "s": 22.5,
+    "e": 22.6
+   },
+   {
+    "w": "Umstellung",
+    "s": 22.6,
+    "e": 22.98
+   },
+   {
+    "w": "musst",
+    "s": 22.98,
+    "e": 23.28
+   },
+   {
+    "w": "du",
+    "s": 23.28,
+    "e": 23.42
+   },
+   {
+    "w": "nichts",
+    "s": 23.42,
+    "e": 23.56
+   },
+   {
+    "w": "tun.",
+    "s": 23.56,
+    "e": 23.88
+   }
+  ]
+ },
+ {
+  "text": "Dein alter Bescheid gilt weiter.",
+  "start": 24.38,
+  "end": 25.8,
+  "words": [
+   {
+    "w": "Dein",
+    "s": 24.38,
+    "e": 24.56
+   },
+   {
+    "w": "alter",
+    "s": 24.56,
+    "e": 24.86
+   },
+   {
+    "w": "Bescheid",
+    "s": 24.86,
+    "e": 25.34
+   },
+   {
+    "w": "gilt",
+    "s": 25.34,
+    "e": 25.5
+   },
+   {
+    "w": "weiter.",
+    "s": 25.5,
+    "e": 25.8
+   }
+  ]
+ },
+ {
+  "text": "Morgen geht es um Geschenke.",
+  "start": 26.3,
+  "end": 27.5,
+  "words": [
+   {
+    "w": "Morgen",
+    "s": 26.3,
+    "e": 26.6
+   },
+   {
+    "w": "geht",
+    "s": 26.6,
+    "e": 26.8
+   },
+   {
+    "w": "es",
+    "s": 26.8,
+    "e": 26.94
+   },
+   {
+    "w": "um",
+    "s": 26.94,
+    "e": 27.06
+   },
+   {
+    "w": "Geschenke.",
+    "s": 27.06,
+    "e": 27.5
+   }
+  ]
+ },
+ {
+  "text": "Darfst du jedes umtauschen?",
+  "start": 27.96,
+  "end": 29.08,
+  "words": [
+   {
+    "w": "Darfst",
+    "s": 27.96,
+    "e": 28.22
+   },
+   {
+    "w": "du",
+    "s": 28.22,
+    "e": 28.28
+   },
+   {
+    "w": "jedes",
+    "s": 28.28,
+    "e": 28.46
+   },
+   {
+    "w": "umtauschen?",
+    "s": 28.46,
+    "e": 29.08
+   }
+  ]
+ },
+ {
+  "text": "Folge mir, dann verpasst du es nicht.",
+  "start": 29.08,
+  "end": 31.24,
+  "words": [
+   {
+    "w": "Folge",
+    "s": 29.08,
+    "e": 29.68
+   },
+   {
+    "w": "mir,",
+    "s": 29.68,
+    "e": 29.9
+   },
+   {
+    "w": "dann",
+    "s": 30.2,
+    "e": 30.42
+   },
+   {
+    "w": "verpasst",
+    "s": 30.42,
+    "e": 30.84
+   },
+   {
+    "w": "du",
+    "s": 30.84,
+    "e": 30.92
+   },
+   {
+    "w": "es",
+    "s": 30.92,
+    "e": 31.04
+   },
+   {
+    "w": "nicht.",
+    "s": 31.04,
+    "e": 31.24
+   }
+  ]
+ },
+ {
+  "text": "Und wann ist dein nächster Termin?",
+  "start": 31.66,
+  "end": 32.8,
+  "words": [
+   {
+    "w": "Und",
+    "s": 31.66,
+    "e": 31.72
+   },
+   {
+    "w": "wann",
+    "s": 31.72,
+    "e": 31.88
+   },
+   {
+    "w": "ist",
+    "s": 31.88,
+    "e": 32.0
+   },
+   {
+    "w": "dein",
+    "s": 32.0,
+    "e": 32.1
+   },
+   {
+    "w": "nächster",
+    "s": 32.1,
+    "e": 32.4
+   },
+   {
+    "w": "Termin?",
+    "s": 32.4,
+    "e": 32.8
+   }
+  ]
+ },
+ {
+  "text": "Schreib es in die Kommentare.",
+  "start": 33.04,
+  "end": 34.1,
+  "words": [
+   {
+    "w": "Schreib",
+    "s": 33.04,
+    "e": 33.46
+   },
+   {
+    "w": "es",
+    "s": 33.46,
+    "e": 33.58
+   },
+   {
+    "w": "in",
+    "s": 33.58,
+    "e": 33.68
+   },
+   {
+    "w": "die",
+    "s": 33.68,
+    "e": 33.76
+   },
+   {
+    "w": "Kommentare.",
+    "s": 33.76,
+    "e": 34.1
+   }
+  ]
+ }
+]

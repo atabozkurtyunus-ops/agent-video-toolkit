@@ -1,0 +1,93 @@
+{
+ "card": {
+  "w": 381.15625,
+  "h": 340
+ },
+ "lines": [
+  [
+   {
+    "x": 156.453125,
+    "y": 10,
+    "w": 199.828125,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 37,
+    "w": 358.171875,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 64,
+    "w": 184.125,
+    "h": 23
+   }
+  ],
+  [
+   {
+    "x": 195.84375,
+    "y": 64,
+    "w": 124.859375,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 91,
+    "w": 353.359375,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 118,
+    "w": 255.03125,
+    "h": 23
+   }
+  ],
+  [
+   {
+    "x": 287.34375,
+    "y": 199,
+    "w": 71.046875,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 226,
+    "w": 334.59375,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 253,
+    "w": 326.75,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 280,
+    "w": 73.34375,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 280,
+    "w": 73.34375,
+    "h": 23
+   },
+   {
+    "x": 81.34375,
+    "y": 280,
+    "w": 278.890625,
+    "h": 23
+   },
+   {
+    "x": 8,
+    "y": 307,
+    "w": 120.0625,
+    "h": 23
+   }
+  ]
+ ],
+ "text": "Meldeversäumnis: Wer den ersten Termin im Jobcenter versäumt, muss zunächst mit keinen Konsequenzen rechnen. Ab dem zweiten Versäumnis wird die Geldleistung dann um 30 Prozent für einen Monat gekürzt. Wenn jemand dreimal in Folge nicht zu einem vereinbarten Termin im Jobcenter erscheint, ist ein gestuftes Verfahren vorgesehen. In letzter Konsequenz kann hier der Anspruch auf die Leistung aufgrund von Nichterreichbarkeit komplett entfallen, das heißt auch die Kosten der Unterkunft."
+}

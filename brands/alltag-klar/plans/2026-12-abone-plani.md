@@ -36,6 +36,17 @@ Geld vom Finanzamt zurück? (447), Wohnung kündigen? (416).
 - Açıklamada kaynak linkleri ve "abgerufen am".
 - Ses: Stimme A (projects/alltag-shorts/voice/). Ses tekrar değişmesin.
 
+## Hazır bekleyen videolar ve kartlar
+
+| Ne | Durum | Yayından önce |
+|---|---|---|
+| **Grundsicherung Short** ("Jobcenter-Termin verpasst? Ab dem 2. Mal 30 % weniger"), 35 sn | Render hazır (tasarlanmış marka sesi). Paket: grundsicherung-12-12-paket.zip | Stimme A ile yeniden seslendir; 12.12 20:00 |
+| **Fristen 2027 Short** ("Ab Januar: 6 Dinge für dein Geld 2027"), 33,5 sn | Render hazır (tasarlanmış marka sesi), kaynaklar 9.12.2026 | Tarih seç (öneri 27–29.12); "Alle Details am 30. Dezember" ancak uzun video kesinse; "Frühstart-Rente" telaffuzunu dinle, en iyisi Stimme A; Bundesrat 18.12 sonrası "Noch offen" satırını güncelle |
+| **Fristen 2027 kartı** (4:5 ve 9:16) | Hazır, Stand 9.12.2026 | Kullanım: Short (yukarıda), 30.12 videosunun içerik listesi, YouTube gönderisi ("Beiträge" açıksa), ileride Fristen-Liste |
+
+Kaynak dosyaları: `brands/alltag-klar/videos/` (commit edildiyse). Videoların kendisi oturum makinesinde durur;
+makine kapanınca silinir, o yüzden kullanıcıya gönderilen kopyalar esas.
+
 ## Açık işler
 
 - [ ] **12.12 Grundsicherung:** PC oturumunda Stimme A ile yeniden seslendir (paket:
