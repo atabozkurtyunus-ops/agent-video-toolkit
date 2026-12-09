@@ -125,3 +125,29 @@ Einblendungen.
 - Schlusssatz als Regel, die man sich merken kann, statt nur "Folge für mehr Tipps".
 - Stichwort-CTA taucht in 3 von 4 Videos auf. Für Alltag Klar nur mit echtem Angebot (z. B. eine
   Fristen-Liste für 2027), sonst Kommentarfrage.
+
+## 2026-12-09 · @yasinkumrusm: "Agent Browser: Claude spart Tokens" (Instagram Reel, 02.12.2026, 38 s, Türkisch)
+
+363 Likes, 565 Kommentare: mehr Kommentare als Likes. Nur das Bild geladen, gelesen aus Einblendungen.
+
+**Was es macht**
+- Geteilter Bildschirm: oben das Bild (Bildschirmaufnahme, Webseite, Code), unten das Gesicht, dazwischen
+  ein bis zwei Wörter groß als Untertitel.
+- Die Überschrift wechselt mit jedem Abschnitt und ist zweizeilig (weiße Zeile, darunter blaue
+  kursive Zeile): "Token-Problem / verschwindet", "Andere Tools / raten vom Bildschirm", "Jeder Knopf /
+  eigene Kennung", "Kein Raten / Klick auf Kennung". Die Überschrift ist zugleich Kapitelmarke.
+- Vorher und nachher auf derselben Seite: dieselbe Wikipedia-Seite einmal mit Raten (Mauszeiger,
+  Fragezeichen), einmal mit Kennungen an jedem Knopf.
+- Fremde Stimmen als Beleg: Screenshots von Posts anderer Entwickler, eine Zeile markiert.
+- CTA in der Beschreibung: "Schreib TARAYICI in die Kommentare, ich schicke dir den Link per DM."
+
+**Was wir lernen**
+- Der Stichwort-CTA wirkt, wenn die Belohnung konkret ist (ein Link): 565 Kommentare. Viertes von fünf
+  Videos mit diesem Muster.
+- Aber: Es lebt von Instagram-Direktnachrichten. YouTube hat keine DMs. Auf YouTube ginge nur
+  "Schreib FRIST, die Liste ist im angepinnten Kommentar oder in der Beschreibung". Das bringt
+  Kommentare, aber nicht den persönlichen Kontakt. Für Alltag Klar erst testen, wenn es die Liste gibt.
+- Überschrift pro Abschnitt statt einer für das ganze Video: bei uns z. B. "Strom teurer?" → "Du darfst
+  kündigen" → "Bis 31. Dezember". Zweite Zeile in Gelb statt Blau.
+- Vorher/nachher am selben Dokument: dieselbe Lohnabrechnung oder derselbe Brief, einmal so, wie man
+  ihn sieht, einmal mit markierter Zeile und Erklärung.
