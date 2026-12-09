@@ -63,3 +63,36 @@ die Machart, nicht das Ergebnis. Gelesen aus Einblendungen und Untertiteln.
 **Vorsicht**
 - Das Ziel "4.000 Stunden" gilt für die YouTube-Monetarisierung; ob Shorts-Aufrufe dazu zählen, steht
   nicht im Video. Vor jeder Planung damit die offizielle YouTube-Partnerprogramm-Seite prüfen.
+
+## 2026-12-09 · @dijitalbilgec: "YouTube'a yüklerken 4 hata" (Instagram Reel, 08.12.2026, 73 s, Türkisch)
+
+113 Likes, 2 Kommentare am Tag nach dem Upload. Gelesen aus Einblendungen.
+
+**Was es macht**
+- Die Fortschrittsanzeige ist das Thema: oben ein Upload-Balken "Wird hochgeladen … 2 % → 98 %", mit
+  einem Punkt pro Fehler. Der Zuschauer sieht, wie weit das Video ist, und das Bild passt zum Inhalt.
+- Wieder das Paar aus Video 1: rot "FEHLER 1/4", danach grün "KORRIGIEREN 1/4". Zweites Video mit
+  diesem Muster, also ein Format, das in der Nische üblich ist.
+- Quelle im Bild: die offizielle YouTube-Hilfeseite als Screenshot in einem Handy-Rahmen, die
+  entscheidende Stelle markiert, darunter klein "YouTube-Hilfe · Seitenname (Türkisch)".
+- Kennzeichnung, was Regel und was Meinung ist: kleine Fußnote "* Empfehlung des Sprechers" oder
+  "* Beispiel" unter allem, was nicht aus der Hilfeseite stammt.
+- Schluss: die vier Punkte als Checkliste, die sich abhakt, plus "Miss den Unterschied selbst".
+
+**Was wir übernehmen können**
+- Quelle sichtbar machen: bei Gesetzen und Ämtern einen Ausschnitt der offiziellen Seite zeigen
+  (Gesetzestext, DRV, Verbraucherzentrale), die Stelle markiert, Quelle klein darunter. Das stärkt
+  Vertrauen und zeigt, dass hier eigene Arbeit drinsteckt (siehe Video 1, "gleiche Vorlage").
+- Fußnote "Normalerweise" oder "* Tipp" für alles, was keine Regel ist. Passt zu voice.md ("nie
+  immer").
+- Thematischer Fortschrittsbalken: bei Fristen ein Kalender oder eine Uhr, bei Formularen "Schritt
+  2/4".
+
+**Tipps zum Hochladen (Meinung des Creators, nicht geprüft)**
+- Erst privat oder geplant hochladen, nicht sofort veröffentlichen: Urheberrechtsprüfung und
+  HD-Verarbeitung abwarten (er nennt 3 bis 24 Stunden). Alltag Klar plant ohnehin im Voraus.
+- Für das lange Video am 30.12.: Infokarten mitten im Video sparsam, lieber Endbildschirm; automatische
+  Kapitel aus und eigene Kapitel setzen (yt-chapters).
+- "Abonnenten benachrichtigen" ausschalten bei kleinen Kanälen: als Meinung markiert, nicht ohne Test
+  übernehmen.
+- Am Computer in YouTube Studio hochladen statt in der App; Dateiname = Videotitel.
