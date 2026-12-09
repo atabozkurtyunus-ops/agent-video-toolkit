@@ -34,3 +34,32 @@ gesperrt), gelesen aus Einblendungen und Untertiteln.
   Farblogik (rot = Warnung, grün = erlaubt).
 - Stichwort-CTA nur, wenn wir wirklich etwas schicken können (z. B. eine Frist-Liste). Ohne Angebot
   bleibt es bei der Kommentarfrage aus voice.md.
+
+## 2026-12-09 · @atakantechtr: "4.000 Saat İçin Tek Video Yeter" (Instagram Reel, 08.12.2026, 37 s, Türkisch)
+
+3 Likes, 0 Kommentare einen Tag nach dem Upload: kein Beweis, dass es funktioniert. Gelernt wird hier
+die Machart, nicht das Ergebnis. Gelesen aus Einblendungen und Untertiteln.
+
+**Was es macht**
+- Eine Überschrift steht das ganze Video oben ("4.000 SAAT İÇİN / TEK VİDEO YETER"), zweite Zeile in
+  der Akzentfarbe. Darunter baut sich eine Grafik Karte für Karte auf, darunter der gesprochene Satz.
+  Das ist fast unser Aufbau (Überschrift oben, Bild in der Mitte, Untertitel unten).
+- Die Rechnung wird sichtbar gemacht, Schritt für Schritt: 4.000 Stunden, ÷ 30 Minuten pro Aufruf,
+  = 8.000 Aufrufe (240.000 min ÷ 30 = 8.000, stimmt). Jede Karte kommt mit dem Wort, das sie nennt.
+  Genau unsere Regel "Zahl in Bedeutung übersetzen", nur als Grafik.
+- Untertitel Wort für Wort: gesprochenes Wort weiß, der Rest grau.
+- Am Ende zwei Zahlen und je eine Handlung: Zuschauer bei Sekunde 30 (fällt es, Anfang ändern) und
+  Klickrate aufs Cover (ist sie niedrig, Cover ändern).
+- Kein CTA im Video, nur in der Beschreibung ("Speichern nicht vergessen").
+
+**Was wir übernehmen können**
+- Rechnungen als Kartenreihe bauen: Mindestlohn (14,60 − 13,90 = 0,70 × 40 h × 4,33 = etwa 121 €),
+  Riester-Zulage, Frühstart (10 € × 12 × 12 = 1.440 €). Jede Karte erscheint mit ihrem Wort.
+- Plan-Idee passt zu Januar: ein langes Video, Shorts daraus geschnitten.
+- Monatlicher Blick auf zwei Zahlen aus YouTube Studio (Halten am Anfang, Klickrate aufs Cover), mit
+  vorher festgelegter Handlung. Bei Shorts ist "Sekunde 30" zu spät: dort die ersten 3 Sekunden und
+  "angesehen vs. weggewischt".
+
+**Vorsicht**
+- Das Ziel "4.000 Stunden" gilt für die YouTube-Monetarisierung; ob Shorts-Aufrufe dazu zählen, steht
+  nicht im Video. Vor jeder Planung damit die offizielle YouTube-Partnerprogramm-Seite prüfen.
