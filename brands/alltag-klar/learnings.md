@@ -151,3 +151,30 @@ Einblendungen.
   kündigen" → "Bis 31. Dezember". Zweite Zeile in Gelb statt Blau.
 - Vorher/nachher am selben Dokument: dieselbe Lohnabrechnung oder derselbe Brief, einmal so, wie man
   ihn sieht, einmal mit markierter Zeile und Erklärung.
+
+## 2026-12-09 · @jvezmar: "Don't publish your YouTube video without these 3 steps" (Instagram Reel, 25.11.2026, 66 s, Englisch)
+
+1.230 Likes, 14 Kommentare. Ton transkribiert (Whisper) und Bilder gelesen.
+
+**Was es macht**
+- Gefilmt mit dem Handy vom Bildschirm: YouTube Studio, ein Finger zeigt auf jeden Knopf. Roh, aber man
+  sieht genau, wo man klicken muss. Oben ein Label "Setting #1", "#2", "#3": wieder der Zähler.
+- Hook in einem Satz mit Verbot und Zahl: "Never ever publish your YouTube video without making these
+  three changes first."
+
+**Die drei Einstellungen (für lange Videos; Shorts haben weder Endbildschirm noch Karten)**
+1. Endbildschirm: nur EIN Video, nicht zwei Videos plus Abo-Knopf. Zu viele Ziele verwirren, der
+   Zuschauer klickt gar nichts. Sein Ziel ist sein bestes Video.
+2. Karten: ein bis zwei beste Videos, an Stellen im Video, wo sie passen.
+3. Tags: Suchbegriffe der Zielgruppe.
+
+**Für Alltag Klar**
+- Gilt für das lange Video am 30.12. (eigene Session). Endbildschirm mit einem Ziel. Weil unser Problem
+  Abos sind (3 Abos, 9.12.), ist das Ziel offen: ein Video oder der Abo-Knopf. Testen, nicht raten.
+- Karten: an der Stelle, wo ein Kapitel ein Thema aus einem Short berührt, auf den Short oder die
+  Playlist zeigen.
+- Tags: der Creator hält sie für wichtig. Wie viel YouTube sie selbst gewichtet, ist nicht geprüft; vor
+  viel Aufwand die YouTube-Hilfe lesen.
+- Format-Idee für später: "So geht's"-Shorts mit echtem Bildschirm (z. B. ELSTER, Aboportal), Finger
+  oder Cursor zeigt auf den Knopf, oben "Schritt 1/3". Nur mit echten Bildschirmen, keine nachgebauten
+  Behördenseiten, die wie echt aussehen.
