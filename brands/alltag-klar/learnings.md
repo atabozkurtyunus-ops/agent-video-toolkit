@@ -178,3 +178,28 @@ Einblendungen.
 - Format-Idee für später: "So geht's"-Shorts mit echtem Bildschirm (z. B. ELSTER, Aboportal), Finger
   oder Cursor zeigt auf den Knopf, oben "Schritt 1/3". Nur mit echten Bildschirmen, keine nachgebauten
   Behördenseiten, die wie echt aussehen.
+
+## 2026-12-09 · @ramofflow: "Claude'u bir video editörüne dönüştür" (Instagram-Karte, 28.11.2026, Türkisch)
+
+Ein Bild, kein Video. 97 Likes, 2 Kommentare, 3 Reposts, 580 Mal geteilt: fast sechsmal so oft geteilt wie
+geliked. Gelesen vom Screenshot.
+
+**Was es macht**
+- Eine Nachschlage-Karte: Titel mit einem Wort in Akzentfarbe, Versprechen darunter ("Tek ihtiyacın 15
+  ücretsiz GitHub reposu"), dann 15 gleich große Kästchen mit Nummer, Name, einer Zeile Nutzen, Icon und
+  einer Zahl (GitHub-Sterne).
+- Quelle und Datum klein unten: "Yıldız sayıları GitHub, 28 Kasım 2026".
+- Warm, hell, ruhig; eine Akzentfarbe (Orange) für Nummern und das Schlüsselwort.
+
+**Was wir lernen**
+- Listen, die man aufheben will, werden geteilt und gespeichert, nicht geliked. Für Alltag Klar: eine
+  Karte "Fristen und Änderungen 2027" (jede Zeile: Datum, was, was du tust, Quelle), Stand-Datum unten.
+  Passt zur Idee "2027 Fristen-Liste" (Abo-Plan) und als Vorschau für das lange Video am 30.12.
+- Quelle und Stand-Datum gehören auch auf ein Bild, nicht nur ins Video.
+- Achtung: Bei uns gilt "keine Reihen identischer Kacheln" (Design-Regel im Toolkit) für Videos. Für eine
+  Nachschlage-Karte ist das Raster das Format; dort zählt Lesbarkeit.
+
+**Die Werkzeuge selbst**
+- yt-dlp, Whisper, Remotion und FFmpeg nutzt das Toolkit schon (damit sind diese Lektionen und das
+  Grundsicherung-Video entstanden). Auto-Editor (Stille schneiden) braucht Alltag Klar nicht, weil der
+  Ton aus TTS kommt. Nichts Neues zu installieren.
