@@ -371,7 +371,13 @@
       "hook": "Lohnt sich Quickstop für den Spieleabend?",
       "needs_price": true,
       "music": "synth:upbeat",
-      "approved": "2026-12-06T19:41+01:00"
+      "approved": "2026-12-06T19:41+01:00",
+      "published": {
+        "instagram": {
+          "error": "Instagram error 400: Instagram hesabı, deneme Reels videoları oluşturmak için deneme Reels videosu takipçi koşulunu karşılamıyor. The token lacks a permission: instagram_business_content_publish (Instagram Login) or instagram_content_publish (Facebook Login).",
+          "at": "2026-12-09T01:25+01:00"
+        }
+      }
     },
     {
       "date": "2026-12-07",
