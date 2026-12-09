@@ -96,3 +96,32 @@ die Machart, nicht das Ergebnis. Gelesen aus Einblendungen und Untertiteln.
 - "Abonnenten benachrichtigen" ausschalten bei kleinen Kanälen: als Meinung markiert, nicht ohne Test
   übernehmen.
 - Am Computer in YouTube Studio hochladen statt in der App; Dateiname = Videotitel.
+
+## 2026-12-09 · @ahmetbuilder: "Token-Spar-Plugins im echten Test" (Instagram Reel, 07.12.2026, 46 s, Türkisch)
+
+8 Likes, 6 Kommentare. Nur das Bild geladen (Ton lag auf einem gesperrten Server), gelesen aus
+Einblendungen.
+
+**Was es macht**
+- Format "Versprochen gegen gemessen": oben eine feste Leiste mit drei Chips, einer pro Produkt. Jeder
+  Chip zeigt zuerst das Versprechen (−45 %, −65 %, −60 bis 90 %) und springt, sobald das Ergebnis
+  gesagt wird, auf den gemessenen Wert in Rot (−10,3 %, −8,5 %, +7,6 %). Die Leiste bleibt bis zum
+  Ende stehen und ist am Schluss die Zusammenfassung.
+- Belege als Karten: Ausschnitt des Testberichts mit Quelle (Domain darunter), die eine Zeile
+  markiert ("Advertised saving: 65 %. Measured saving: 8.5 %.").
+- Ein Raster aus 80 Kästchen zeigt die Zahl der Testaufgaben, statt sie nur zu sagen.
+- Schluss als Regel zum Mitnehmen, gelb markiert: "Sagt jemand 60 %, gibt es zuerst einen
+  unabhängigen Test?"
+- Danach ein nachgebauter Instagram-Bildschirm, in dem jemand "test" kommentiert: der CTA als Bild
+  ("Schreib test, ich schicke es dir"). Drittes Video mit Stichwort-Kommentar.
+- Heller, ruhiger Stil: viel Weiß, kleine Labels, ein Akzent (Blau, Rot für "schlechter").
+
+**Was wir übernehmen können**
+- Eine Reihe "Stimmt das?": ein verbreiteter Satz gegen die Regel mit Quelle, z. B. "Urlaub verfällt
+  am 31. Dezember" gegen "Normalerweise ja, aber …" (Resturlaub-Short). Jeder Mythos braucht eine
+  geprüfte Quelle, bevor er in die Liste kommt.
+- Feste Leiste oben, die sich während des Videos füllt: bei "3 Dinge bis 31. Dezember" drei Chips,
+  die sich beim Erklären abhaken. Am Ende ist die Leiste die Zusammenfassung (gut für den Loop).
+- Schlusssatz als Regel, die man sich merken kann, statt nur "Folge für mehr Tipps".
+- Stichwort-CTA taucht in 3 von 4 Videos auf. Für Alltag Klar nur mit echtem Angebot (z. B. eine
+  Fristen-Liste für 2027), sonst Kommentarfrage.
