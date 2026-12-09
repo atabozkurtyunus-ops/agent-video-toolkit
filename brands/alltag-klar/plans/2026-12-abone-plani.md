@@ -1,0 +1,59 @@
+# Alltag Klar: Abone planı ve açık işler
+
+Başlangıç: 9 Aralık 2026. Her oturumun başında bu dosyayı oku; biten maddeyi [x] yap ve tarih yaz.
+
+## Neden
+
+9.12.2026 itibarıyla (herkese açık veriler, yt-dlp): 19 yayında Short, toplam yaklaşık 6.150 izlenme, 3 abone.
+İzlenme kanalın yaşına göre normal (her Short ilk gün 200–400). Eksik olan abone: izleyiciye geri gelmesi için
+bir sebep verilmiyor. En iyi gidenler: 3 Dinge bis 31. Dezember (1.000), Vertrag verlängert? (896),
+Geld vom Finanzamt zurück? (447), Wohnung kündigen? (416).
+
+## Abone planı (sırayla)
+
+1. [ ] **Veri: hangi video abone getirdi?** Studio → Analytics → İçerik → video → Abone kazanımı. En çok
+   abone getiren 3 videonun ekran görüntüsü. Sonraki kararlar buna göre.
+2. [ ] **Kapanış: yarına vaat.** Her Short'un sonu: "Morgen: [gerçek konu]. Folge mir, dann verpasst du es
+   nicht." ve ardından yorum sorusu. Yalnızca o konu gerçekten çıkacaksa. İlk uygulandığı video: 12.12.
+3. [ ] **Seri: "Ab 1.1.2027".** Ayrı oynatma listesi aç. Her bölümde üstte "Teil X". Her bölümün ilgili
+   videosu bir öncekini göstersin.
+4. [ ] **30.12 uzun video ile bağ.** Seri bölümlerinin kapanışına: "Alle Änderungen 2027 in einem Video:
+   am 30. Dezember." Yayından sonra Shorts'ların ilgili videosu uzun video olsun.
+5. [ ] **Kanal sayfası** (Studio'da yaklaşık 10 dk):
+   - Kanal açıklaması:
+     "Geld, Behörden und Papierkram in Deutschland, einfach erklärt. Jeden Tag um 20 Uhr ein Short: eine Frist
+     oder eine Regel, und was du jetzt tun musst. Jede Zahl mit Quelle in der Beschreibung."
+   - En üstte seri oynatma listesi.
+6. [ ] **Her yoruma cevap.** Taslakları yt-comment ile Claude hazırlar, kullanıcı gönderir.
+7. Yapılmayacak: "abone olursan şunu gönderirim" gibi abone karşılığı ödül (YouTube kurallarına takılabilir).
+8. **Ölçü:** iki hafta boyunca video başına abone kazanımı. 23.12.2026'da bak.
+
+## Her yeni videoda (öğrenilenlerden, bkz. ../learnings.md)
+
+- Kaynak kartı: resmi sayfanın ilgili cümlesi ekranda, söylendiği anda sarı (kit: ../kit/).
+- Başlık her bölümde değişsin, ikinci satır sarı (izin/olumlu: yeşil).
+- Başlık en fazla 60 karakter, içinde rakam; hashtag'ler açıklamaya.
+- Açıklamada kaynak linkleri ve "abgerufen am".
+- Ses: Stimme A (projects/alltag-shorts/voice/). Ses tekrar değişmesin.
+
+## Açık işler
+
+- [ ] **12.12 Grundsicherung:** PC oturumunda Stimme A ile yeniden seslendir (paket:
+  grundsicherung-12-12-paket.zip, AUFGABE-PC.md). Onaydan sonra 12.12 20:00'ye zamanla.
+- [ ] **13.12 "Geschenk umtauschen"** gerçekten çıkmalı: 12.12 videosu "Morgen geht es um Geschenke" diyor.
+- [ ] 10.12 Vermieter ve 11.12 Riester'ı kaynak kartıyla yeniden yapmak (isteğe bağlı; eskileri ancak yenisi
+  zamanlandıktan sonra sil). Yayındaki videolara (7.12, 8.12, 9.12) dokunma.
+- [ ] İlgili video: her video yayına girdiği akşam Studio'da ayarlanır (zamanlanmış videoda seçilemiyor).
+- [ ] "Veränderte oder synthetische Inhalte" sorusu: yapay zekâ sesi için YouTube kuralını kontrol et.
+- [ ] Oynatma listesi ID'lerini Studio'dan doğrula (devir özetindekiler kısa görünüyor).
+- [ ] ElevenLabs ücretsiz planla yapılmış 14 video (20.11–3.12): ticari lisans durumu.
+- [ ] PC'deki git deposu bozuk ("unable to read tree"); bu haftanın dosyaları commit edilmedi.
+- [ ] Kindergeld ve Grundfreibetrag videoları: Bundesrat 18.12 kararından sonra.
+
+## Para kazanma (bilgi, 9.12.2026)
+
+YouTube Help'e göre şu an: 1.000 abone + (son 90 günde 10 milyon Shorts izlenmesi veya son 12 ayda 4.000 saat
+uzun video). Shorts akışı izlenmeleri 4.000 saate sayılmaz. YouTube blogunda 1.2.2027'den yeni başvurular için
+daha yüksek eşik yazıyor (arama sonucunda görüldü, resmi sayfa açılıp doğrulanmadı). Sonuç: gelir için uzun
+videolar (30.12 ile başlar) ve YouTube dışı gelir (affiliate, ileride bir Fristen-Liste).
+https://support.google.com/youtube/answer/72851

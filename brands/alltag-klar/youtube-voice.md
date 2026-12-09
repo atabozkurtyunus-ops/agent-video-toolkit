@@ -64,6 +64,10 @@ The shape every time:
 7. Close: a question to comment on plus "Schreib es in die Kommentare.", "Schick das Video an
    Freunde mit ...", or "Folge mir für mehr Geld-Tipps." On screen: "Folge für mehr Tipps". A comment
    question is the default; the follow line alone is the weakest of the three.
+   Since 12 December 2026: when the next video is set, promise it before the comment question
+   ("Morgen geht es um Geschenke. Darfst du jedes umtauschen? Folge mir, dann verpasst du es
+   nicht."). Only promise a video that will come. Reason: 3 subscribers on about 6,150 views
+   (9.12.2026); see plans/2026-12-abone-plani.md.
 
 ## Words I never use
 
