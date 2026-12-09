@@ -374,8 +374,10 @@
       "approved": "2026-12-06T19:41+01:00",
       "published": {
         "instagram": {
-          "error": "Instagram error 400: Instagram hesabı, deneme Reels videoları oluşturmak için deneme Reels videosu takipçi koşulunu karşılamıyor. The token lacks a permission: instagram_business_content_publish (Instagram Login) or instagram_content_publish (Facebook Login).",
-          "at": "2026-12-09T01:25+01:00"
+          "success": true,
+          "url": "https://www.instagram.com/reel/DgtU_hrB20n/",
+          "mediaId": "17952952626359619",
+          "at": "2026-12-09T01:49+01:00"
         }
       }
     },
@@ -1546,7 +1548,7 @@
   ],
   "settings": {
     "series": "Lohnt sich das?",
-    "trial_reels": true,
+    "trial_reels": false,
     "format": "hook question on the first frame, then Was ist das?, Der Haken, Fazit; 10 to 20 seconds"
   }
 }
