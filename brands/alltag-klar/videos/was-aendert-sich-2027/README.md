@@ -11,3 +11,6 @@ dieser Ordner hält den Stand, damit eine neue Sitzung weitermachen kann.
 - audio/: Ton pro Kapitel (Markenstimme, Qwen3) mit Satz-Zeiten in NN-timing.json
 - quellen/: Bildschirmfotos der Quellen vom 9.12.2026
 - tts_satzweise.py: erzeugt den Ton Satz für Satz (Pfade zeigen auf projects/alltag-2027-lang/)
+- remotion/: das Video (Lang2027). Ton aus ../audio nach public/audio kopieren, dann `npm install` und
+  `npx remotion render src/index.ts Lang2027 out/lang2027.mp4`. art.tsx zeichnet die Alltagsbilder,
+  episode.ts legt fest, was bei welchem Satz zu sehen ist. shot_quote.cjs fotografiert eine Quelle (nicht mehr im Bild).

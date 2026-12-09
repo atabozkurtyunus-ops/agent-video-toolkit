@@ -1,0 +1,16 @@
+{
+  "name": "alltag-2027-lang",
+  "private": true,
+  "scripts": {
+    "studio": "npx remotion studio",
+    "render": "npx remotion render src/index.ts Lang2027 out/lang2027.mp4"
+  },
+  "dependencies": {
+    "@fontsource/fira-sans": "^5.0.0",
+    "@remotion/cli": "4.0.544",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "4.0.544"
+  },
+  "devDependencies": { "@types/react": "^18.2.0", "typescript": "^5.0.0" }
+}

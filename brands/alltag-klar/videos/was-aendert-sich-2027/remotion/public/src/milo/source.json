@@ -1,0 +1,22 @@
+{
+ "card": {
+  "w": 820,
+  "h": 142.625
+ },
+ "lines": [
+  {
+   "x": 29.65625,
+   "y": 78.078125,
+   "w": 759.515625,
+   "h": 25
+  },
+  {
+   "x": 595.921875,
+   "y": 109.96875,
+   "w": 108.84375,
+   "h": 25
+  }
+ ],
+ "quote": "ab 1. Januar 2027 14,60 Euro brutto je Zeitstunde.",
+ "url": "https://www.gesetze-im-internet.de/milov5/__1.html"
+}

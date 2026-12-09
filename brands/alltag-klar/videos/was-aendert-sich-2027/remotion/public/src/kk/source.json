@@ -1,0 +1,40 @@
+{
+ "card": {
+  "w": 620,
+  "h": 1279.734375
+ },
+ "lines": [
+  {
+   "x": 273.890625,
+   "y": 850.15625,
+   "w": 232.421875,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 882.046875,
+   "w": 558.875,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 913.9375,
+   "w": 564.921875,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 945.828125,
+   "w": 549.09375,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 977.71875,
+   "w": 40.34375,
+   "h": 25
+  }
+ ],
+ "quote": "kann die Kündigung der Mitgliedschaft abweichend von Satz 1 bis zum Ablauf des Monats erklärt werden, für den der Zusatzbeitrag erstmals erhoben wird oder für den der Zusatzbeitragssatz erhöht wird",
+ "url": "https://www.gesetze-im-internet.de/sgb_5/__175.html"
+}

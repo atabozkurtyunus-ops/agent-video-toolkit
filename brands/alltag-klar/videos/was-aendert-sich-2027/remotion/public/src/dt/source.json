@@ -1,0 +1,22 @@
+{
+ "card": {
+  "w": 620,
+  "h": 291.125
+ },
+ "lines": [
+  {
+   "x": 111.234375,
+   "y": 21,
+   "w": 391.328125,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 52.890625,
+   "w": 509.953125,
+   "h": 25
+  }
+ ],
+ "quote": "Zum 1. Januar 2027 steigt der Preis des Deutschlandtickets von 63 auf 66,80 Euro im Monat.",
+ "url": "https://www.bundesregierung.de/breg-de/suche/deutschlandticket-2134074"
+}

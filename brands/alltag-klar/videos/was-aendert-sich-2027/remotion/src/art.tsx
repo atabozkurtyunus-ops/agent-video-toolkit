@@ -1,0 +1,234 @@
+import React from 'react';
+import { interpolate, spring } from 'remotion';
+
+// Flat everyday objects in the brand colours, drawn in code. Each takes the frame since its beat began.
+const C = { navy: '#0e2750', mid: '#334a73', light: '#8a9bbd', bone: '#f4efe6', yellow: '#f2c94c', red: '#e5484d', green: '#66d2bf', white: '#ffffff', paper: '#ffffff', line: '#d9d2c4' };
+const F = 'Fira Sans, system-ui, sans-serif';
+const sp = (f: number, d = 14) => spring({ frame: f, fps: 30, config: { damping: d, stiffness: 140 } });
+const cl = { extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const };
+
+export type Art =
+  | { a: 'ticket'; price: string; old?: string }
+  | { a: 'phone'; button: string; status?: string; tapAt?: number }
+  | { a: 'calendar'; day: string; month: string; tone?: 'red' | 'navy'; cross?: boolean }
+  | { a: 'payslip'; label: string; value: string }
+  | { a: 'wallet'; amount: string }
+  | { a: 'card'; value: string }
+  | { a: 'switch' }
+  | { a: 'house' }
+  | { a: 'letter'; label: string }
+  | { a: 'piggy'; coin: string }
+  | { a: 'child'; coin: string }
+  | { a: 'weekend' }
+  | { a: 'mailbox' }
+  | { a: 'list'; dates: string[] };
+
+const Stage: React.FC<{ f: number; children: React.ReactNode }> = ({ f, children }) => {
+  const e = sp(f, 16);
+  const bob = Math.sin(f / 22) * 10, tilt = Math.sin(f / 37) * 1.5; // a slow idle float, so a held picture still breathes
+  return <div style={{ position: 'absolute', right: 120, top: 210, width: 700, height: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `translateY(${(1 - e) * 40 + bob}px) rotate(${tilt}deg) scale(${0.92 + 0.08 * e})`, opacity: e }}>{children}</div>;
+};
+
+const Calendar: React.FC<{ day: string; month: string; tone?: 'red' | 'navy'; cross?: boolean; f: number; size?: number }> = ({ day, month, tone = 'red', cross, f, size = 460 }) => (
+  <svg width={size} height={size} viewBox="0 0 460 460">
+    <rect x="30" y="60" width="400" height="370" rx="44" fill={C.white} stroke={C.navy} strokeWidth="14" />
+    <path d="M30 104 a44 44 0 0 1 44 -44 h312 a44 44 0 0 1 44 44 v56 h-400 z" fill={tone === 'red' ? C.red : C.navy} />
+    <line x1="130" y1="30" x2="130" y2="96" stroke={C.navy} strokeWidth="22" strokeLinecap="round" />
+    <line x1="330" y1="30" x2="330" y2="96" stroke={C.navy} strokeWidth="22" strokeLinecap="round" />
+    <text x="230" y="140" textAnchor="middle" fill={C.white} style={{ font: `900 52px ${F}`, letterSpacing: 4 }}>{month}</text>
+    <text x="230" y="350" textAnchor="middle" fill={C.navy} style={{ font: `900 ${day.length > 2 ? 120 : 170}px ${F}` }}>{day}</text>
+    {cross && <path d="M110 200 L350 400 M350 200 L110 400" stroke={C.red} strokeWidth="26" strokeLinecap="round"
+      strokeDasharray="320" strokeDashoffset={interpolate(f, [10, 26], [320, 0], cl)} />}
+  </svg>
+);
+
+export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
+  switch (art.a) {
+    case 'ticket': {
+      const flip = sp(f - 20);
+      return (
+        <Stage f={f}>
+          <div style={{ width: 620, height: 360, background: C.yellow, borderRadius: 36, position: 'relative', transform: 'rotate(-6deg)', boxShadow: `inset 0 0 0 12px ${C.navy}` }}>
+            <div style={{ position: 'absolute', left: -36, top: 144, width: 72, height: 72, borderRadius: 36, background: C.bone }} />
+            <div style={{ position: 'absolute', right: -36, top: 144, width: 72, height: 72, borderRadius: 36, background: C.bone }} />
+            <div style={{ position: 'absolute', left: 70, top: 56, font: `900 44px ${F}`, color: C.navy, letterSpacing: 2 }}>MONATSTICKET</div>
+            <div style={{ position: 'absolute', left: 70, top: 112, width: 470, borderTop: `8px dashed ${C.navy}` }} />
+            {art.old && <div style={{ position: 'absolute', left: 70, top: 150, font: `700 56px ${F}`, color: C.mid, opacity: 1 - flip * 0.6, textDecoration: flip > 0.5 ? 'line-through' : 'none', textDecorationColor: C.red }}>{art.old}</div>}
+            <div style={{ position: 'absolute', left: 70, top: 210, font: `900 110px ${F}`, color: C.navy, opacity: art.old ? flip : 1, transform: `translateY(${(1 - (art.old ? flip : 1)) * 20}px)` }}>{art.price}</div>
+          </div>
+        </Stage>
+      );
+    }
+    case 'phone': {
+      const tap = art.tapAt ?? 30; const pressed = f >= tap;
+      const ring = interpolate(f, [tap, tap + 18], [0, 1], cl);
+      return (
+        <Stage f={f}>
+          <div style={{ width: 360, height: 680, borderRadius: 56, background: C.navy, padding: 22, boxSizing: 'border-box' }}>
+            <div style={{ width: '100%', height: '100%', borderRadius: 38, background: C.white, position: 'relative', overflow: 'hidden', fontFamily: F }}>
+              <div style={{ height: 90, background: C.bone, display: 'flex', alignItems: 'center', padding: '0 28px', font: `900 30px ${F}`, color: C.navy }}>Mein Abo</div>
+              {art.status && <div style={{ margin: '40px 28px 0', padding: '18px 20px', borderRadius: 18, background: '#fde8e8', color: C.red, font: `700 28px ${F}`, lineHeight: 1.2 }}>{art.status}</div>}
+              <div style={{ position: 'absolute', left: 28, right: 28, bottom: 70, height: 96, borderRadius: 48, background: pressed ? C.green : C.yellow, color: C.navy, display: 'flex', alignItems: 'center', justifyContent: 'center', font: `900 30px ${F}`, transform: `scale(${pressed ? 0.96 + 0.04 * sp(f - tap - 4) : 1})` }}>{art.button}</div>
+              {pressed && <div style={{ position: 'absolute', left: 150 - 60 * ring, bottom: 118 - 60 * ring, width: 40 + 120 * ring, height: 40 + 120 * ring, borderRadius: 999, border: `6px solid ${C.navy}`, opacity: 1 - ring }} />}
+            </div>
+          </div>
+        </Stage>
+      );
+    }
+    case 'calendar':
+      return <Stage f={f}><Calendar day={art.day} month={art.month} tone={art.tone} cross={art.cross} f={f} /></Stage>;
+    case 'weekend': {
+      const arrow = interpolate(f, [30, 50], [0, 1], cl);
+      return (
+        <Stage f={f}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <Calendar day="31" month="SA JULI" cross f={f} size={300} />
+            <svg width="90" height="80"><path d={`M5 40 H${5 + 70 * arrow}`} stroke={C.navy} strokeWidth="12" strokeLinecap="round" />{arrow > 0.9 && <path d="M55 15 L80 40 L55 65" stroke={C.navy} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" />}</svg>
+            <div style={{ opacity: interpolate(f, [44, 56], [0, 1], cl) }}><Calendar day="2" month="MO AUG" tone="navy" f={f} size={300} /></div>
+          </div>
+        </Stage>
+      );
+    }
+    case 'payslip': {
+      const hi = interpolate(f, [24, 40], [0, 1], cl);
+      return (
+        <Stage f={f}>
+          <div style={{ width: 520, height: 640, background: C.paper, borderRadius: 20, boxShadow: `0 0 0 6px ${C.navy}`, padding: '48px 46px', boxSizing: 'border-box', fontFamily: F, transform: 'rotate(3deg)' }}>
+            <div style={{ font: `900 38px ${F}`, color: C.navy }}>Lohnabrechnung</div>
+            <div style={{ font: `700 26px ${F}`, color: C.light, marginTop: 6 }}>Januar 2027</div>
+            {[0, 1, 2].map((i) => <div key={i} style={{ height: 18, borderRadius: 9, background: C.line, marginTop: 34, width: `${90 - i * 18}%` }} />)}
+            <div style={{ marginTop: 44, position: 'relative', display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', padding: '14px 10px' }}>
+              <div style={{ position: 'absolute', inset: 0, background: C.yellow, borderRadius: 10, transform: `scaleX(${hi})`, transformOrigin: 'left' }} />
+              <span style={{ position: 'relative', font: `700 32px ${F}`, color: C.navy }}>{art.label}</span>
+              <span style={{ position: 'relative', font: `900 44px ${F}`, color: C.navy }}>{art.value}</span>
+            </div>
+            {[0, 1].map((i) => <div key={i} style={{ height: 18, borderRadius: 9, background: C.line, marginTop: 34, width: `${70 + i * 15}%` }} />)}
+          </div>
+        </Stage>
+      );
+    }
+    case 'wallet': {
+      const coin = sp(f - 18, 10);
+      return (
+        <Stage f={f}>
+          <svg width="560" height="480" viewBox="0 0 560 480">
+            <g transform={`translate(0 ${(1 - coin) * -160})`} opacity={coin}>
+              <circle cx="380" cy="110" r="92" fill={C.yellow} stroke={C.navy} strokeWidth="12" />
+              <text x="380" y="132" textAnchor="middle" style={{ font: `900 58px ${F}` }} fill={C.navy}>€</text>
+            </g>
+            <rect x="40" y="170" width="460" height="280" rx="40" fill={C.navy} />
+            <rect x="330" y="250" width="200" height="120" rx="30" fill={C.mid} />
+            <circle cx="390" cy="310" r="20" fill={C.yellow} />
+          </svg>
+          <div style={{ position: 'absolute', left: 120, top: 470, font: `900 76px ${F}`, color: C.white }}>{art.amount}</div>
+        </Stage>
+      );
+    }
+    case 'card':
+      return (
+        <Stage f={f}>
+          <div style={{ width: 600, height: 380, borderRadius: 36, background: C.white, boxShadow: `0 0 0 10px ${C.navy}`, position: 'relative', fontFamily: F, transform: 'rotate(-4deg)' }}>
+            <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 100, background: C.green, borderRadius: '36px 36px 0 0' }} />
+            <div style={{ position: 'absolute', left: 40, top: 26, font: `900 40px ${F}`, color: C.navy }}>Krankenkasse</div>
+            <div style={{ position: 'absolute', left: 40, top: 140, width: 90, height: 70, borderRadius: 12, background: C.yellow }} />
+            <div style={{ position: 'absolute', left: 40, top: 250, font: `700 30px ${F}`, color: C.mid }}>Zusatzbeitrag</div>
+            <div style={{ position: 'absolute', right: 40, top: 220, font: `900 100px ${F}`, color: C.navy }}>{art.value}</div>
+          </div>
+        </Stage>
+      );
+    case 'switch': {
+      const m = interpolate(f, [20, 50], [0, 1], cl);
+      const mini = (label: string, bg: string, o: number) => (
+        <div style={{ width: 260, height: 170, borderRadius: 24, background: C.white, boxShadow: `0 0 0 8px ${C.navy}`, overflow: 'hidden', opacity: o, fontFamily: F }}>
+          <div style={{ height: 52, background: bg }} /><div style={{ padding: '22px 20px', font: `900 34px ${F}`, color: C.navy }}>{label}</div>
+        </div>
+      );
+      return (
+        <Stage f={f}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+            {mini('alte Kasse', C.light, 1 - 0.5 * m)}
+            <svg width="120" height="80"><path d={`M5 40 H${5 + 90 * m}`} stroke={C.navy} strokeWidth="12" strokeLinecap="round" />{m > 0.9 && <path d="M75 12 L105 40 L75 68" stroke={C.navy} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" />}</svg>
+            {mini('neue Kasse', C.green, 0.3 + 0.7 * m)}
+          </div>
+        </Stage>
+      );
+    }
+    case 'house':
+      return (
+        <Stage f={f}>
+          <svg width="520" height="500" viewBox="0 0 520 500">
+            <path d="M60 240 L260 70 L460 240" fill="none" stroke={C.navy} strokeWidth="26" strokeLinejoin="round" strokeLinecap="round" />
+            <rect x="110" y="230" width="300" height="230" fill={C.yellow} stroke={C.navy} strokeWidth="18" />
+            <rect x="225" y="330" width="70" height="130" fill={C.navy} />
+            <rect x="140" y="270" width="60" height="60" fill={C.white} stroke={C.navy} strokeWidth="10" />
+            <rect x="320" y="270" width="60" height="60" fill={C.white} stroke={C.navy} strokeWidth="10" />
+          </svg>
+        </Stage>
+      );
+    case 'letter': {
+      const st = sp(f - 24, 9);
+      return (
+        <Stage f={f}>
+          <div style={{ width: 500, height: 620, background: C.paper, borderRadius: 16, boxShadow: `0 0 0 6px ${C.navy}`, padding: 46, boxSizing: 'border-box', position: 'relative', transform: 'rotate(-3deg)', fontFamily: F }}>
+            <div style={{ font: `900 40px ${F}`, color: C.navy }}>{art.label}</div>
+            {[92, 80, 86, 60, 75, 88, 50].map((w, i) => <div key={i} style={{ height: 16, borderRadius: 8, background: C.line, marginTop: 30, width: `${w}%` }} />)}
+            <div style={{ position: 'absolute', right: 40, bottom: 50, width: 200, height: 200, borderRadius: 100, border: `10px solid ${C.red}`, color: C.red, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', font: `900 34px ${F}`, transform: `rotate(-14deg) scale(${1.6 - 0.6 * st})`, opacity: st }}>1 Monat<br />Einspruch</div>
+          </div>
+        </Stage>
+      );
+    }
+    case 'piggy':
+    case 'child': {
+      const drop = interpolate(f % 45, [0, 30], [0, 1], cl);
+      return (
+        <Stage f={f}>
+          <svg width="600" height="560" viewBox="0 0 600 560">
+            <g transform={`translate(0 ${-200 + drop * 200})`} opacity={1 - drop * 0.9}>
+              <circle cx="300" cy="140" r="58" fill={C.yellow} stroke={C.navy} strokeWidth="10" />
+            </g>
+            {art.a === 'piggy' ? (
+              <g>
+                <ellipse cx="300" cy="360" rx="220" ry="160" fill={C.yellow} stroke={C.navy} strokeWidth="16" />
+                <rect x="250" y="210" width="100" height="18" rx="9" fill={C.navy} />
+                <circle cx="430" cy="320" r="16" fill={C.navy} />
+                <ellipse cx="510" cy="370" rx="40" ry="50" fill={C.yellow} stroke={C.navy} strokeWidth="14" />
+                <rect x="150" y="480" width="50" height="60" rx="14" fill={C.navy} /><rect x="400" y="480" width="50" height="60" rx="14" fill={C.navy} />
+              </g>
+            ) : (
+              <g>
+                <circle cx="300" cy="270" r="70" fill={C.yellow} stroke={C.navy} strokeWidth="14" />
+                <path d="M190 540 v-110 a110 110 0 0 1 220 0 v110 z" fill={C.green} stroke={C.navy} strokeWidth="14" />
+                <rect x="400" y="430" width="140" height="110" rx="20" fill={C.navy} /><rect x="440" y="415" width="60" height="30" rx="10" fill={C.navy} />
+              </g>
+            )}
+          </svg>
+          <div style={{ position: 'absolute', left: 0, right: 0, top: 40, textAlign: 'center', font: `900 64px ${F}`, color: C.navy }}>{art.coin}</div>
+        </Stage>
+      );
+    }
+    case 'mailbox':
+      return (
+        <Stage f={f}>
+          <svg width="560" height="520" viewBox="0 0 560 520">
+            <rect x="250" y="300" width="50" height="200" fill={C.navy} />
+            <path d="M80 300 v-110 a110 110 0 0 1 110 -110 h200 a110 110 0 0 1 110 110 v110 z" fill={C.yellow} stroke={C.navy} strokeWidth="16" />
+            <g transform={`translate(${interpolate(f, [10, 40], [-260, 0], cl)} 0)`}>
+              <rect x="150" y="150" width="200" height="130" rx="12" fill={C.white} stroke={C.navy} strokeWidth="10" />
+              <path d="M150 160 L250 230 L350 160" fill="none" stroke={C.navy} strokeWidth="10" />
+            </g>
+          </svg>
+        </Stage>
+      );
+    case 'list':
+      return (
+        <Stage f={f}>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 30 }}>
+            {art.dates.map((d, i) => {
+              const [day, month] = d.split(' ');
+              return <div key={i} style={{ opacity: sp(f - i * 10), transform: `scale(${0.8 + 0.2 * sp(f - i * 10)})` }}><Calendar day={day} month={month} tone={i === 0 ? 'red' : 'navy'} f={f} size={300} /></div>;
+            })}
+          </div>
+        </Stage>
+      );
+  }
+};

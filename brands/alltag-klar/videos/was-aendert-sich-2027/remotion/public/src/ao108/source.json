@@ -1,0 +1,28 @@
+{
+ "card": {
+  "w": 620,
+  "h": 131.671875
+ },
+ "lines": [
+  {
+   "x": 55,
+   "y": 21,
+   "w": 495.3125,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 52.890625,
+   "w": 569.984375,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 84.78125,
+   "w": 508.296875,
+   "h": 25
+  }
+ ],
+ "quote": "Fällt das Ende einer Frist auf einen Sonntag, einen gesetzlichen Feiertag oder einen Sonnabend, so endet die Frist mit dem Ablauf des nächstfolgenden Werktags.",
+ "url": "https://www.gesetze-im-internet.de/ao_1977/__108.html"
+}

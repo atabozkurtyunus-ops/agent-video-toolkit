@@ -1,0 +1,28 @@
+{
+ "card": {
+  "w": 620,
+  "h": 1088.390625
+ },
+ "lines": [
+  {
+   "x": 250.40625,
+   "y": 467.46875,
+   "w": 319.046875,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 499.359375,
+   "w": 553.8125,
+   "h": 25
+  },
+  {
+   "x": 22,
+   "y": 531.25,
+   "w": 90.5,
+   "h": 25
+  }
+ ],
+ "quote": "Diese Funktion ist nur bis zum eingetragenen Kündigungsdatum 31. Dezember 2026 aktiviert.",
+ "url": "https://www.bahn.de/angebot/regio/deutschland-ticket"
+}
