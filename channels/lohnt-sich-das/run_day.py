@@ -188,7 +188,10 @@ def render(entry: dict, folder: Path, plan: dict | None = None) -> dict:
         "slides": [slide_spec(i, s) for i, s in enumerate(entry["slides"])],
     }
     (folder / "spec.json").write_text(json.dumps(spec, indent=2, ensure_ascii=False))
-    return photo_reel.render(folder / "spec.json", folder / "reel.mp4")
+    media = photo_reel.render(folder / "spec.json", folder / "reel.mp4")
+    if entry.get("format") == "carousel":  # the owner chose a 4:5 carousel instead of a Reel
+        media["carousel"] = photo_reel.render_carousel(folder / "spec.json", folder)
+    return media
 
 
 def contact_sheet(folder: Path, entry: dict) -> Path:
@@ -231,6 +234,11 @@ def run_tool(args: list[str]) -> dict:
 
 
 def publish_instagram(entry: dict, media: dict, dry: bool, plan: dict | None = None) -> dict:
+    if media.get("carousel"):
+        args = ["tools/instagram_publish.py", "--carousel", *media["carousel"], "--caption", caption(entry, plan)]
+        if entry.get("ai_generated"):
+            args.append("--ai-generated")
+        return run_tool(args + (["--dry-run"] if dry else []))
     args = ["tools/instagram_publish.py", "--video", media["video"], "--caption", caption(entry, plan),
             "--thumb-offset", "0"]
     if (plan or {}).get("settings", {}).get("trial_reels"):

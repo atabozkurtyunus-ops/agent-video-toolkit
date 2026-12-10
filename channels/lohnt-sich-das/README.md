@@ -58,3 +58,19 @@ as AI content.
 
 `PIXABAY_API_KEY` (an environment variable: Pixabay reads the key from the URL) or `PEXELS_API_KEY`, an Instagram token and a Pinterest token (see `docs/instagram-publish.md` and
 `docs/pinterest-publish.md`). Without the tokens, `--render-only` still makes the video and covers.
+
+## The morning check of @amazonhome
+
+Each morning's preview starts with `amazonhome_watch.py`:
+
+1. `uv run channels/lohnt-sich-das/amazonhome_watch.py posts --hours 30` lists @amazonhome's recent posts. Pick
+   one whose caption names a product that fits the channel (Deko, Haushalt, Technik).
+2. `uv run channels/lohnt-sich-das/amazonhome_watch.py search "<product name>"` searches amazon.de and returns
+   partner links. Check the hit is the same product before using it. On `"blocked": true`, ask the owner for the
+   link.
+3. With no fitting post, the plan's entry for the day stays. A replaced entry moves to the plan's `backlog`.
+4. Nothing of Amazon's post or product page is reused: no image, video or description. The post is our own
+   (`brands/lohnt-sich-das/copy.md`, "Images: where they may come from").
+5. The owner chooses the format: a Reel, or a 4:5 carousel (`"format": "carousel"` in the entry;
+   `photo_reel.render_carousel` makes the pages and `instagram_publish.py --carousel` posts them).
+6. Nothing is posted until the owner approves.

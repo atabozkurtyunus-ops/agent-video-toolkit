@@ -46,6 +46,21 @@ class ParamsTest(unittest.TestCase):
         self.assertEqual(json.loads(p["trial_params"]), {"graduation_strategy": "MANUAL"})
         self.assertNotIn("trial_params", ig.build_container_params(args(), "reel"))
 
+    def test_carousel(self):
+        import tempfile
+        a = args(carousel=["a.jpg", "b.jpg"])
+        self.assertEqual(ig.kind_of(a), "carousel")
+        p = ig.build_container_params(a, "carousel", children=["1", "2"])
+        self.assertEqual((p["media_type"], p["children"]), ("CAROUSEL", "1,2"))
+        self.assertEqual(p["caption"], "Three charts. #dataviz")
+        self.assertIn("2 to 10", ig.validate(args(carousel=["a.jpg"]), "carousel", None, None))
+        with tempfile.TemporaryDirectory() as d:
+            files = []
+            for n in ("1.jpg", "2.jpg"):
+                (Path(d) / n).write_bytes(b"x")
+                files.append(str(Path(d) / n))
+            self.assertIsNone(ig.validate(args(carousel=files), "carousel", None, None))
+
     def test_reel(self):
         p = ig.build_container_params(args(video="v.mp4", thumb_offset=2.5, ai_generated=True), "reel")
         self.assertEqual(p["media_type"], "REELS")

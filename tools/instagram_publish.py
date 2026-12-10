@@ -285,7 +285,12 @@ def count_mentions(text: str) -> int:
     return len(re.findall(r"(?<![\w.])@[\w.]+", text or ""))
 
 
+CAROUSEL_MIN, CAROUSEL_MAX = 2, 10
+
+
 def kind_of(args) -> str:
+    if getattr(args, "carousel", None):
+        return "carousel"
     if args.video:
         return "story" if args.story else "reel"
     return "story_image" if args.story else "image"
@@ -293,8 +298,17 @@ def kind_of(args) -> str:
 
 def validate(args, kind: str, media_path: Optional[Path], shape: Optional[dict]) -> Optional[str]:
     """The first problem that would make Instagram refuse the post, or None."""
-    if media_path is None and not args.image_url:
-        return "Give --video, --image, --image-url or --project."
+    if kind == "carousel":
+        files = [Path(p) for p in args.carousel]
+        if not CAROUSEL_MIN <= len(files) <= CAROUSEL_MAX:
+            return f"A carousel takes {CAROUSEL_MIN} to {CAROUSEL_MAX} images; got {len(files)}."
+        for p in files:
+            if not p.is_file():
+                return f"File not found: {p}"
+            if p.suffix.lower() not in IMAGE_EXTS:
+                return f"A carousel takes JPEG (or PNG, converted); got {p.suffix}."
+    elif media_path is None and not args.image_url:
+        return "Give --video, --image, --image-url, --carousel or --project."
     if media_path is not None and not media_path.is_file():
         return f"File not found: {media_path}"
     if kind in ("reel", "story"):
@@ -323,9 +337,9 @@ def validate(args, kind: str, media_path: Optional[Path], shape: Optional[dict])
 def post_notes(kind: str, caption: Optional[str], shape: Optional[dict]) -> list[str]:
     """Advice before publishing, never a refusal."""
     notes = []
-    if kind in ("reel", "image") and not caption:
+    if kind in ("reel", "image", "carousel") and not caption:
         notes.append("no caption: it is what people and Instagram search read under the post.")
-    if kind in ("reel", "image") and caption and count_hashtags(caption) == 0:
+    if kind in ("reel", "image", "carousel") and caption and count_hashtags(caption) == 0:
         notes.append("no hashtags: three to five that name the topic help the post be found.")
     if shape and kind in ("reel", "story") and shape["width"] >= shape["height"]:
         notes.append(f"the video is {shape['width']}x{shape['height']}. Reels and Stories fill the screen at "
@@ -333,7 +347,8 @@ def post_notes(kind: str, caption: Optional[str], shape: Optional[dict]) -> list
     return notes
 
 
-def build_container_params(args, kind: str, image_url: Optional[str] = None) -> dict:
+def build_container_params(args, kind: str, image_url: Optional[str] = None,
+                           children: Optional[list] = None) -> dict:
     """The POST /{user}/media form fields."""
     params: dict = {}
     if kind == "reel":
@@ -347,6 +362,9 @@ def build_container_params(args, kind: str, image_url: Optional[str] = None) -> 
             params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
     elif kind == "story":
         params.update({"media_type": "STORIES", "upload_type": "resumable"})
+    elif kind == "carousel":
+        params["media_type"] = "CAROUSEL"
+        params["children"] = ",".join(children) if children else "<child container ids>"
     else:
         params["image_url"] = image_url or "<image_url>"
         if kind == "story_image":
@@ -434,6 +452,9 @@ def build_parser() -> argparse.ArgumentParser:
     what.add_argument("--video", help="Video for a Reel (or a Story with --story): MP4 or MOV")
     what.add_argument("--image", help="JPEG or PNG for an image post (needs R2 to host it, or use --image-url)")
     what.add_argument("--image-url", help="Public JPEG URL for an image post")
+    what.add_argument("--carousel", nargs="+", metavar="IMAGE",
+                      help=f"{CAROUSEL_MIN} to {CAROUSEL_MAX} JPEG or PNG files for one carousel post, in order "
+                           "(hosted on R2 for an hour)")
     what.add_argument("--project", help="Project folder: video and caption from project.json, and the post "
                                         "written back to it")
     what.add_argument("--story", action="store_true", help="Publish as a Story instead of a Reel or post")
@@ -553,12 +574,23 @@ def main():
             sys.exit(0)
 
         # --- Publish ----------------------------------------------------------------
+        r2_keys = []
+        children = None
+        if kind == "carousel":
+            log(f"Hosting {len(args.carousel)} images on R2 for an hour", "info")
+            children = []
+            for p in args.carousel:
+                url_i, key_i = public_image_url(jpeg_for(Path(p)))
+                r2_keys.append(key_i)
+                child = client.create_container(user_id, {"image_url": url_i, "is_carousel_item": "true"})
+                wait_for_container(client, child["id"])
+                children.append(child["id"])
         image_url = args.image_url
         if kind in ("image", "story_image") and not image_url:
             log("Hosting the image on R2 for an hour", "info")
             image_url, r2_key = public_image_url(jpeg_for(media_path))
 
-        container = client.create_container(user_id, build_container_params(args, kind, image_url))
+        container = client.create_container(user_id, build_container_params(args, kind, image_url, children))
         container_id = container["id"]
         if kind in ("reel", "story"):
             log(f"Uploading {media_path.stat().st_size / 1e6:.1f} MB", "info")
@@ -580,12 +612,13 @@ def main():
     except requests.RequestException as e:
         fail(args, f"Could not reach Instagram: {e}", "network")
     finally:
-        if r2_key:
-            try:
-                from file_transfer import delete_from_r2
-                delete_from_r2(r2_key)
-            except Exception:
-                pass
+        for key in [r2_key] + list(locals().get("r2_keys") or []):
+            if key:
+                try:
+                    from file_transfer import delete_from_r2
+                    delete_from_r2(key)
+                except Exception:
+                    pass
 
 
 if __name__ == "__main__":

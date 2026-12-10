@@ -203,6 +203,43 @@ def build_timeline(spec: dict, base: Path, pal: dict) -> list[dict]:
     return segs
 
 
+CW, CH = 1080, 1350  # Instagram carousel, 4:5
+
+
+def render_carousel(spec_path: Path, out_dir: Path) -> list[str]:
+    """The same spec as stills for a 4:5 carousel: title, one slide per slide, the end card."""
+    spec_path = Path(spec_path)
+    spec, base = json.loads(spec_path.read_text()), spec_path.parent
+    pal = {**DEFAULT_PALETTE, **spec.get("palette", {})}
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cover = Image.open(base / spec["cover_image"])
+    pages = [title_frame(cover, spec["title"], spec.get("subtitle", ""), spec.get("handle", ""), pal, CW, CH)]
+    width = CW - 2 * MARGIN
+    for s in spec["slides"]:
+        if s.get("images"):
+            photo = collage([Image.open(base / x) for x in s["images"]], CW, CH)
+        else:
+            photo = cover_crop(Image.open(base / s["image"]), CW, CH)
+        pnl = points_panel(s["heading"], s["points"], pal, width) if s.get("points") else \
+            panel(s["heading"], s.get("text", ""), pal, width)
+        page = photo.convert("RGBA")
+        page.alpha_composite(pnl, (MARGIN, CH - pnl.height - 120))
+        pages.append(page.convert("RGB"))
+    end = spec.get("end")
+    if end:
+        page = cover_crop(Image.open(base / (end.get("image") or spec["cover_image"])), CW, CH).convert("RGBA")
+        pnl = panel(end["heading"], end.get("text", ""), pal, width)
+        page.alpha_composite(pnl, (MARGIN, (CH - pnl.height) // 2))
+        pages.append(page.convert("RGB"))
+    paths = []
+    for i, page in enumerate(pages[:10], 1):
+        p = out_dir / f"carousel_{i:02d}.jpg"
+        page.save(p, "JPEG", quality=92)
+        paths.append(str(p))
+    return paths
+
+
 def render_frames(segs: list[dict], pipe) -> int:
     """Write every frame to the encoder, crossfading FADE_S between segments."""
     n = 0
