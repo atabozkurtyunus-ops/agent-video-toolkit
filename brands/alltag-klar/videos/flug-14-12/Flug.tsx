@@ -3,6 +3,7 @@ import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurr
 import '@fontsource/fira-sans/400.css';
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
+import { Sfx, Cue } from './Sfx';
 import timing from './flug-timing.json';
 
 const FPS = 30;
@@ -135,12 +136,15 @@ const Captions: React.FC = () => {
   );
 };
 
+const SFX_CUTS = SCENES.map((_, k) => sceneStart(k)).filter(f => f > 0);
+const SFX_SENT = timing.map((s: { start: number }) => Math.round(s.start * FPS)).filter((f: number) => f > 0);
 export const Flug: React.FC = () => {
   const { durationInFrames } = useVideoConfig();
   const rel = (k: number, i: number) => t(i) - sceneStart(k);
   return (
     <AbsoluteFill style={{ background: C.navy }}>
       <Audio src={staticFile('flug/vo.mp3')} />
+      <Sfx cues={[...SFX_CUTS.map(f => ({ frame: f, src: 'sfx/whoosh_fast.wav' as const, vol: 0.5 })), ...SFX_SENT.map(f => ({ frame: f, src: 'sfx/click.wav' as const, vol: 0.3 }))] as Cue[]} />
       <div style={{ position: 'absolute', top: 90, width: '100%', textAlign: 'center', color: C.light, fontFamily: F, fontWeight: 700, fontSize: 30, letterSpacing: 5 }}>ALLTAG KLAR</div>
       {SCENES.map((s, k) => (
         <Sequence key={k} from={sceneStart(k)} durationInFrames={sceneEnd(k, durationInFrames) - sceneStart(k)}>

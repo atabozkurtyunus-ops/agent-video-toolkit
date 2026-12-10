@@ -4,6 +4,7 @@ import '@fontsource/fira-sans/400.css';
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import timing from './fr-timing.json';
+import { Sfx, Cue } from './Sfx';
 
 const FPS = 30;
 const C = { bone: '#f4efe6', navy: '#0e2750', mid: '#334a73', yellow: '#f2c94c', red: '#e5484d' };
@@ -40,6 +41,7 @@ export const Fristen2027: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: C.bone, fontFamily: F, color: C.navy }}>
       <Audio src={staticFile('fr/vo.mp3')} />
+      <Sfx cues={[...ROWS.map(r => ({ frame: at(r.s), src: 'sfx/click.wav' as const, vol: 0.35 })), { frame: at(SHOT), src: 'sfx/whoosh_fast.wav' as const, vol: 0.5 }, { frame: at(LONG), src: 'sfx/whoosh_fast.wav' as const, vol: 0.5 }] as Cue[]} />
       <div style={{ position: 'absolute', left: 64, right: 64, top: 150, opacity: dim }}>
         <div style={{ fontWeight: 700, fontSize: 26, letterSpacing: 5, color: C.mid, display: 'flex', alignItems: 'center', gap: 12 }}>
           <span style={{ width: 14, height: 14, borderRadius: 7, background: C.yellow, display: 'inline-block' }} />ALLTAG KLAR

@@ -4,6 +4,7 @@ import '@fontsource/fira-sans/400.css';
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import { SourceCard } from './SourceCard';
+import { Sfx, Cue } from './Sfx';
 import timing from './gs-timing.json';
 import src from './gs-source.json';
 
@@ -190,12 +191,15 @@ const SourceLine: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: 'absolute', top: 1220, width: '100%', textAlign: 'center', color: C.light, fontFamily: F, fontSize: 30 }}>{text}</div>
 );
 
+const SFX_CUTS = SCENES.map((_, k) => sceneStart(k)).filter(f => f > 0);
+const SFX_SENT = timing.map((s: { start: number }) => Math.round(s.start * FPS)).filter((f: number) => f > 0);
 export const Umtausch: React.FC = () => {
   const { durationInFrames } = useVideoConfig();
   const rel = (k: number, i: number) => t(i) - sceneStart(k);
   return (
     <AbsoluteFill style={{ background: C.navy }}>
       <Audio src={staticFile('gs/vo.mp3')} />
+      <Sfx cues={[{ frame: sceneStart(2) + rel(2, 7) + 10, src: 'sfx/pen.wav' as const, vol: 0.4 }, ...SFX_CUTS.map(f => ({ frame: f, src: 'sfx/whoosh_fast.wav' as const, vol: 0.5 })), ...SFX_SENT.map(f => ({ frame: f, src: 'sfx/click.wav' as const, vol: 0.3 }))] as Cue[]} />
       <div style={{ position: 'absolute', top: 90, width: '100%', textAlign: 'center', color: C.light, fontFamily: F, fontWeight: 700, fontSize: 30, letterSpacing: 5 }}>ALLTAG KLAR</div>
       {SCENES.map((s, k) => (
         <Sequence key={k} from={sceneStart(k)} durationInFrames={sceneEnd(k, durationInFrames) - sceneStart(k)}>
