@@ -52,6 +52,14 @@ German law (UWG, MStV) and Amazon's programme both require it. On every post, in
 - **Generated or staged images**: "Deko-Beispiel, Produktdarstellung kann abweichen." on every slide that
   shows the product in a scene it was not photographed in, not only on the last one.
 
+## Hashtags and music
+
+- **At most five hashtags** per post, the last line of the caption. Always `#lohntsichdas` and `#amazonfunde`,
+  then three for the product and the season (for example `#spieleabend #musikquiz #geschenkidee`).
+- **Music:** a post published through the API cannot take a song from Instagram's library. A Reel carries its
+  sound in the video file (our narration and score). A carousel published through the API has no music; when a
+  carousel should have music, the owner posts it by hand and picks the song in the app, or it is made as a Reel.
+
 ## Images: where they may come from
 
 Amazon's Associates policies forbid changing programme content in any way except scaling it in proportion,
