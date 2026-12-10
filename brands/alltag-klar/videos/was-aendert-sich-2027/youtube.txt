@@ -13,17 +13,35 @@ Die Fristen auf einen Blick:
 KAPITEL
 (werden nach dem Schnitt aus der Timeline gesetzt)
 
-Quellen (abgerufen am 9.12.2026):
-Mindestlohn: MiLoV5 § 1 https://www.gesetze-im-internet.de/milov5/__1.html
-Minijob-Grenze: BMAS, Bekanntmachung vom 7.11.2025, BAnz AT 20.11.2025 B1 (bundesanzeiger.de)
-Durchschnittlicher Zusatzbeitrag 2027: BMG, BAnz AT 30.10.2026 B5 (bundesanzeiger.de)
-Krankenkasse wechseln: § 175 SGB V https://www.gesetze-im-internet.de/sgb_5/__175.html
-Liste der Krankenkassen: https://www.gkv-spitzenverband.de/service/krankenkassenliste/krankenkassen.jsp
-Deutschlandticket: https://www.bundesregierung.de/breg-de/suche/deutschlandticket-2134074 und https://www.bahn.de/angebot/regio/deutschland-ticket
-Grundsteuer: §§ 25, 27, 28 GrStG https://www.gesetze-im-internet.de/grstg_1973/__28.html, Einspruch § 355 AO
-Rente: https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Moeglichkeiten-der-Altersvorsorge/Altervorsorgereformgesetz
-Frühstart-Rente: https://www.bundesregierung.de/breg-de/suche/fruehstartrente-2449404
-Steuererklärung: § 149 und § 108 AO https://www.gesetze-im-internet.de/ao_1977/__149.html
+Offizielle Links zu jedem Thema (abgerufen am 9. und 10.12.2026):
+
+Deutschlandticket
+Bundesregierung, Fragen und Antworten: https://www.bundesregierung.de/breg-de/suche/deutschlandticket-2134074
+Deutsche Bahn, Preis 2027 und Abo reaktivieren: https://www.bahn.de/angebot/regio/deutschland-ticket
+
+Mindestlohn und Minijob
+Bundesregierung, Mindestlohn steigt (14,60 € ab 2027): https://www.bundesregierung.de/breg-de/suche/mindestlohn-steigt-2391010
+Bundesregierung, Mindestlohn und Minijob, Fragen und Antworten: https://www.bundesregierung.de/breg-de/suche/mindestlohn-faq-1688186
+Verordnung (MiLoV5 § 1): https://www.gesetze-im-internet.de/milov5/__1.html
+Minijob-Grenze 633 €: BMAS, Bekanntmachung vom 7.11.2025, Bundesanzeiger BAnz AT 20.11.2025 B1 (bundesanzeiger.de)
+
+Krankenkasse
+Durchschnittlicher Zusatzbeitrag 2027 (2,9 %): BMG, Bundesanzeiger BAnz AT 30.10.2026 B5 (bundesanzeiger.de)
+Liste aller Kassen und ihrer Zusatzbeiträge: https://www.gkv-spitzenverband.de/service/krankenkassenliste/krankenkassen.jsp
+Wechsel bei Erhöhung (§ 175 SGB V): https://www.gesetze-im-internet.de/sgb_5/__175.html
+
+Grundsteuer
+Fälligkeit der Raten (§ 28 GrStG): https://www.gesetze-im-internet.de/grstg_1973/__28.html
+Einspruch innerhalb eines Monats (§ 355 AO): https://www.gesetze-im-internet.de/ao_1977/__355.html
+
+Rente
+Bundesregierung, Reform der privaten Altersvorsorge: https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072
+Deutsche Rentenversicherung, Altersvorsorge-Reformgesetz: https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Moeglichkeiten-der-Altersvorsorge/Altervorsorgereformgesetz
+Bundesregierung, Frühstartrente beschlossen: https://www.bundesregierung.de/breg-de/suche/fruehstartrente-2449404
+
+Steuererklärung für 2026
+Abgabefrist (§ 149 AO): https://www.gesetze-im-internet.de/ao_1977/__149.html
+Fristende am Wochenende (§ 108 AO): https://www.gesetze-im-internet.de/ao_1977/__108.html
 
 Allgemeine Infos, keine Beratung im Einzelfall.
 

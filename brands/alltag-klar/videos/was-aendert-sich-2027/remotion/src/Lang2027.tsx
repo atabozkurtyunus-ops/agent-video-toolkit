@@ -5,6 +5,27 @@ import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import { Beat, CHAPTERS, CHECKED, Chapter } from './episode';
 import { ArtView } from './art';
+
+// Sound effects, same set as the Shorts (brands/alltag-klar/videos/sfx) plus alert and pop for "Achtung!".
+type SfxName = 'click' | 'whoosh_fast' | 'pen' | 'alert' | 'pop';
+type Cue = { frame: number; src: SfxName; vol: number };
+const Sfx: React.FC<{ cues: Cue[] }> = ({ cues }) => (
+  <>{cues.filter((c) => c.frame >= 0).map((c, i) => (
+    <Sequence key={i} from={c.frame} durationInFrames={45} layout="none"><Audio src={staticFile(`sfx/${c.src}.wav`)} volume={c.vol} /></Sequence>
+  ))}</>
+);
+const sfxFor = (c: Chapter, at: (s: number) => number): Cue[] => {
+  const out: Cue[] = [];
+  c.beats.forEach((b, i) => {
+    const t = at(b.s);
+    if (i > 0 || c.n === 0) out.push({ frame: t, src: 'click', vol: 0.3 });
+    if (b.k === 'card' && b.kind === 'achtung') { out.push({ frame: t, src: 'alert', vol: 0.6 }); out.push({ frame: t + 4, src: 'pop', vol: 0.5 }); }
+    if (b.k === 'card' && b.kind === 'frist') out.push({ frame: t + 12, src: 'pen', vol: 0.4 });
+    if (b.k === 'change') { out.push({ frame: t + 10, src: 'pen', vol: 0.4 }); out.push({ frame: t + 34, src: 'pop', vol: 0.4 }); }
+    if (b.k === 'rows') b.rows.forEach((r, j) => { const rt = at(r.s) + b.rows.slice(0, j).filter((q) => q.s === r.s).length * 10; if (rt > t) out.push({ frame: rt, src: 'click', vol: 0.25 }); if (r.strong) out.push({ frame: rt + 6, src: 'pen', vol: 0.3 }); });
+  });
+  return out;
+};
 const Narrow = React.createContext(false);
 const useN = () => React.useContext(Narrow);
 import t0 from '../public/audio/00-timing.json';
@@ -144,7 +165,7 @@ const Rows: React.FC<{ b: Extract<Beat, { k: 'rows' }>; f: number; at: (s: numbe
 };
 
 const KIND = {
-  achtung: { label: 'Achtung', bar: C.red, labelInk: C.white },
+  achtung: { label: 'Achtung!', bar: C.red, labelInk: C.white },
   vergiss: { label: 'Vergiss nicht', bar: C.yellow, labelInk: C.navy },
   frist: { label: 'Letzter Tag', bar: C.red, labelInk: C.white },
   tipp: { label: '* Tipp', bar: C.green, labelInk: C.navy },
@@ -155,8 +176,15 @@ const Card: React.FC<{ b: Extract<Beat, { k: 'card' }>; f: number }> = ({ b, f }
   const frist = b.kind === 'frist';
   return (
     <div style={{ position: 'absolute', left: X, right: X, top: 250, opacity: e, transform: `translateY(${(1 - e) * 30}px)` }}>
-      <div style={{ display: 'inline-block', background: k.bar, color: k.labelInk, fontWeight: 900, fontSize: 30, padding: '6px 20px', borderRadius: 999 }}>{k.label}</div>
+      <div style={{ display: 'inline-block', background: k.bar, color: k.labelInk, fontWeight: 900, fontSize: b.kind === 'achtung' ? 44 : 30, padding: b.kind === 'achtung' ? '8px 28px' : '6px 20px', borderRadius: 999 }}>{k.label}</div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 50, marginTop: 30 }}>
+        {b.kind === 'achtung' && (() => {
+          const pop = spring({ frame: f - 2, fps: FPS, config: { damping: 7, stiffness: 220 } });
+          const wig = f < 26 ? Math.sin(f * 1.1) * 12 * (1 - f / 26) : 0;
+          return (
+            <div style={{ flex: 'none', width: 150, height: 150, borderRadius: 75, background: C.red, color: C.white, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, fontSize: 120, lineHeight: 1, transform: `scale(${pop}) rotate(${wig}deg)` }}>!</div>
+          );
+        })()}
         {frist && !n && (
           <svg width="170" height="170" viewBox="0 0 170 170" style={{ flex: 'none' }}>
             <rect x="8" y="22" width="154" height="140" rx="20" fill={C.white} stroke={C.navy} strokeWidth="8" />
@@ -294,6 +322,10 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
   return (
     <AbsoluteFill style={{ background: dark ? C.navy : C.bone, fontFamily: F }}>
       <Audio src={staticFile(`audio/0${c.n}.mp3`)} />
+      <Sfx cues={sfxFor(c, at)} />
+      {b.k === 'card' && b.kind === 'achtung' && bf < 24 && (
+        <div style={{ position: 'absolute', inset: 0, boxShadow: `inset 0 0 0 ${18 * (1 - bf / 24)}px ${C.red}`, zIndex: 5 }} />
+      )}
       <TopBar active={c.n >= 1 && c.n <= 6 ? c.n : -1} dark={dark} doneUpTo={c.n === 7 ? 6 : c.n - 1} hi={closeHi} />
       {c.n >= 1 && c.n <= 6 && (
         <div style={{ position: 'absolute', left: X, top: 140, fontSize: 34, fontWeight: 700, color: C.mid }}>
@@ -346,7 +378,8 @@ export const Lang2027: React.FC = () => (
       const c = CHAPTERS.find((x) => x.n === l.n)!;
       return (
         <React.Fragment key={l.n}>
-          {l.card !== undefined && <Sequence from={l.card} durationInFrames={CARD} name={`Karte ${l.n}`}><ChapterCard c={c} /></Sequence>}
+          {l.card !== undefined && <Sequence from={l.card} durationInFrames={CARD} name={`Karte ${l.n}`}><ChapterCard c={c} /><Audio src={staticFile('sfx/whoosh_fast.wav')} volume={0.5} /></Sequence>}
+          {l.n > 0 && <Sequence from={l.from} durationInFrames={30} layout="none"><Audio src={staticFile('sfx/whoosh_fast.wav')} volume={0.35} /></Sequence>}
           <Sequence from={l.from} durationInFrames={l.len} name={`Kapitel ${l.n}`}><ChapterBody c={c} /></Sequence>
         </React.Fragment>
       );

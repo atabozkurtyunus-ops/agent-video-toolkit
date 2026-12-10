@@ -39,7 +39,7 @@ export const CHAPTERS: Chapter[] = [
     n: 1, title: 'Deutschlandticket', chip: 'Ticket', date: '31.12.', frist: 'Letzter Tag fürs Bahn-Abo: 31.12.2026', beats: [
       { s: 1, k: 'change', old: '63 €', now: '66,80 €', unit: 'im Monat, ab 1. Januar 2027', pill: '+3,80 €', tone: 'red', art: { a: 'ticket', old: '63 €', price: '66,80 €' }, src: 'Bundesregierung, Deutschlandticket' },
       { s: 4, k: 'rows', rows: [{ s: 4, text: '3,80 € × 12 Monate' }, { s: 4, text: '= 45,60 € mehr im Jahr', strong: true }, { s: 6, text: 'Viele Abos: automatisch angepasst' }], art: { a: 'wallet', amount: '45,60 €' } },
-      { s: 8, k: 'card', kind: 'achtung', text: 'Abo bei der Bahn?\nZustimmung bis 30. November.', sub: 'Ohne Zustimmung endet das Abo am 31. Dezember.', art: { a: 'phone', status: 'Kündigung eingeleitet', button: 'Zustimmen', tapAt: 9999 }, src: 'Deutsche Bahn, Deutschland-Ticket' },
+      { s: 8, k: 'card', kind: 'achtung', text: 'Abo bei der Bahn?\nZustimmung nötig.', sub: 'Frist war der 30. November. Ohne Zustimmung endet das Abo am 31. Dezember.', art: { a: 'phone', status: 'Kündigung eingeleitet', button: 'Zustimmen', tapAt: 9999 }, src: 'Deutsche Bahn, Deutschland-Ticket' },
       { s: 13, k: 'card', kind: 'frist', text: '31. Dezember 2026', sub: 'Bis dahin kannst du dein Bahn-Abo reaktivieren.', art: { a: 'calendar', day: '31', month: 'DEZEMBER' } },
       { s: 15, k: 'rows', head: 'So geht es:', rows: [
         { s: 15, text: 'DB Navigator oder Aboportal öffnen' }, { s: 16, text: 'Steht da „Kündigung eingeleitet“?' },
@@ -70,7 +70,7 @@ export const CHAPTERS: Chapter[] = [
       { s: 1, k: 'statement', text: 'Den Zusatzbeitrag legt\njede Kasse selbst fest.', art: { a: 'card', value: '?' } },
       { s: 3, k: 'figure', value: '2,9 %', unit: 'Durchschnitt 2027', note: 'Genau wie 2026', art: { a: 'card', value: '2,9 %' }, src: 'BMG, Bundesanzeiger 30.10.2026' },
       { s: 7, k: 'statement', text: 'Der Durchschnitt ist\nnur ein Rechenwert.', sub: 'Deine Kasse kann trotzdem teurer werden.', art: { a: 'card', value: '?' } },
-      { s: 9, k: 'card', kind: 'achtung', text: 'Normalerweise 12 Monate\ngebunden. Erhöht sie,\ndarfst du wechseln.', art: { a: 'switch' }, src: 'SGB V § 175 Absatz 4' },
+      { s: 9, k: 'card', kind: 'achtung', text: 'Kasse erhöht?\nDann darfst\ndu wechseln.', sub: 'Auch wenn du normalerweise 12 Monate gebunden bist.', art: { a: 'switch' }, src: 'SGB V § 175 Absatz 4' },
       { s: 14, k: 'card', kind: 'frist', text: '31. Januar 2027', sub: 'wenn deine Kasse im Januar erhöht', art: { a: 'calendar', day: '31', month: 'JANUAR' }, src: 'SGB V § 175 Absatz 4' },
       { s: 15, k: 'rows', rows: [
         { s: 15, text: 'Du kündigst nicht selbst' }, { s: 16, text: 'Die neue Kasse meldet das für dich' },

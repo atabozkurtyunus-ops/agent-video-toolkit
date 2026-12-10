@@ -7,3 +7,6 @@ Gemacht mit earshot (Leonxlnx/earshot, Commit 7a7f7c5), CPU, ohne Schlüssel, Nu
 - pen.wav: "pencil/write" auf 0,8 s gekürzt, Kaynak-Markierung und Durchstreichen
 
 Einbau: Sfx.tsx im Projekt unter src/ ablegen, Dateien nach public/sfx/ kopieren.
+
+- alert.wav: "short attention alert" (warning/knock, 0,46 s), für "Achtung!" im langen Video 2027
+- pop.wav: "pop/soft" (0,27 s), wenn das rote Ausrufezeichen erscheint
