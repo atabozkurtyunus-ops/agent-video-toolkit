@@ -7,7 +7,7 @@ import { Beat, CHAPTERS, CHECKED, Chapter } from './episode';
 import { ArtView } from './art';
 
 // Sound effects, same set as the Shorts (brands/alltag-klar/videos/sfx) plus alert and pop for "Achtung!".
-type SfxName = 'click' | 'whoosh_fast' | 'pen' | 'alert' | 'pop';
+type SfxName = 'click' | 'whoosh_fast' | 'pen' | 'alert' | 'pop' | 'dink_tick' | 'dink_chime';
 type Cue = { frame: number; src: SfxName; vol: number };
 const Sfx: React.FC<{ cues: Cue[] }> = ({ cues }) => (
   <>{cues.filter((c) => c.frame >= 0).map((c, i) => (
@@ -20,9 +20,10 @@ const sfxFor = (c: Chapter, at: (s: number) => number): Cue[] => {
     const t = at(b.s);
     if (i > 0 || c.n === 0) out.push({ frame: t, src: 'click', vol: 0.3 });
     if (b.k === 'card' && b.kind === 'achtung') { out.push({ frame: t, src: 'alert', vol: 0.6 }); out.push({ frame: t + 4, src: 'pop', vol: 0.5 }); }
-    if (b.k === 'card' && b.kind === 'frist') out.push({ frame: t + 12, src: 'pen', vol: 0.4 });
+    if (b.k === 'card' && b.kind === 'frist') { out.push({ frame: t + 2, src: 'dink_chime', vol: 0.45 }); out.push({ frame: t + 12, src: 'pen', vol: 0.35 }); }
+    if (b.k === 'close') { [3, 4, 5, 6].forEach((k) => out.push({ frame: at(k), src: 'dink_tick', vol: 0.4 })); out.push({ frame: at(2) + 8, src: 'pop', vol: 0.4 }); out.push({ frame: at(8), src: 'dink_chime', vol: 0.5 }); }
     if (b.k === 'change') { out.push({ frame: t + 10, src: 'pen', vol: 0.4 }); out.push({ frame: t + 34, src: 'pop', vol: 0.4 }); }
-    if (b.k === 'rows') b.rows.forEach((r, j) => { const rt = at(r.s) + b.rows.slice(0, j).filter((q) => q.s === r.s).length * 10; if (rt > t) out.push({ frame: rt, src: 'click', vol: 0.25 }); if (r.strong) out.push({ frame: rt + 6, src: 'pen', vol: 0.3 }); });
+    if (b.k === 'rows') b.rows.forEach((r, j) => { const rt = at(r.s) + b.rows.slice(0, j).filter((q) => q.s === r.s).length * 10; if (rt > t) out.push({ frame: rt, src: 'dink_tick', vol: 0.35 }); if (r.strong) out.push({ frame: rt + 6, src: 'pen', vol: 0.3 }); });
   });
   return out;
 };
