@@ -646,71 +646,6 @@
       "needs_price": true
     },
     {
-      "date": "2026-12-11",
-      "product": "Jura CLARIS Smart+",
-      "title": "Jura CLARIS Smart+",
-      "subtitle": "Filterpatrone für Jura Kaffeevollautomaten",
-      "cover_query": "coffee machine",
-      "slides": [
-        {
-          "heading": "Was ist das?",
-          "text": "Filterpatrone für Jura Kaffeevollautomaten",
-          "query": "water carafe"
-        },
-        {
-          "heading": "Der Haken",
-          "text": "Muss regelmäßig gewechselt werden",
-          "query": "water glass kitchen"
-        },
-        {
-          "heading": "Fazit",
-          "text": "Lohnt sich für alle mit Jura Vollautomat",
-          "query": "coffee cup"
-        }
-      ],
-      "end": {
-        "heading": "Link in Bio",
-        "text": "Direkt zum Produkt (Anzeige)"
-      },
-      "caption": "Anzeige | Guter Kaffee beginnt beim Wasser. Die passende Filterpatrone für Jura Vollautomaten. Link in meiner Bio (Affiliate-Link). Symbolbilder.",
-      "hashtags": [
-        "anzeige",
-        "kaffee",
-        "kaffeevollautomat",
-        "küche",
-        "kaffeeliebe"
-      ],
-      "pin_title": "Jura CLARIS Smart+: Filterpatrone für Jura Kaffeevollautomaten",
-      "pin_description": "Anzeige | Guter Kaffee beginnt beim Wasser. Die passende Filterpatrone für Jura Vollautomaten. Affiliate-Link, Symbolbilder.",
-      "alt_text": "Symbolbild zu Jura CLARIS Smart+",
-      "link": "https://www.amazon.de/dp/B0BF9W3WC4?tag=lohntsichda04-21",
-      "photos": {
-        "cover": 6487099,
-        "slide2": 3132833,
-        "slide3": 8342636,
-        "slide1": 2176787
-      },
-      "credits": {
-        "cover": "ClaroCafe on Pixabay (https://pixabay.com/photos/coffee-coffee-roasting-6487099/)",
-        "slide2": "HeikoAL on Pixabay (https://pixabay.com/photos/glass-clear-crystal-water-glass-3132833/)",
-        "slide3": "Arturo_Anez on Pixabay (https://pixabay.com/photos/coffee-cup-cappuccino-drink-8342636/)",
-        "slide1": "Jabbacake on Pixabay (https://pixabay.com/photos/water-carafe-sea-sun-drink-2176787/)"
-      },
-      "sources": {
-        "cover": "https://pixabay.com/get/g8660ee9bb0f55482a90ea0a01da14b6b7568f6339aea54d976e15294815050255087c175d07e473e13255f7d2abb3625302d6ca6136aaab185f70830bf81d920_1280.jpg",
-        "slide2": "https://pixabay.com/get/g58a216bc9d184963b036ca08b71adbf2b075d8d3acdaa822a9cda1eea88de574275f17b1a0fbb893901c87af80593ab6b18c43fe3006639441e30af9b6b9aabc_1280.jpg",
-        "slide3": "https://pixabay.com/get/gdc6d7d58157abdd5336e35ffb71faa839901079fd63521a90f19e95aa7dd9abcee178f3a71886a1cebe3e482ccd4e5cdad7f82f9775190bf5b954d05c79b05de_1280.jpg",
-        "slide1": "https://pixabay.com/get/gd7b8ad6069a95747ff4744db8a121a2756666b4cb6f71495c7ce5692740252507f2105649628cb2b457092af9ef54cccd676049e3f06f94eb72d257cc0e7311d_1280.jpg"
-      },
-      "rejected": [
-        563800,
-        5037800,
-        1900194
-      ],
-      "hook": "Wann hast du den Wasserfilter gewechselt?",
-      "needs_price": true
-    },
-    {
       "date": "2026-12-12",
       "product": "Fisher-Price Schlummer Otter",
       "title": "Fisher-Price Schlummer Otter",
@@ -1550,5 +1485,73 @@
     "series": "Lohnt sich das?",
     "trial_reels": false,
     "format": "hook question on the first frame, then Was ist das?, Der Haken, Fazit; 10 to 20 seconds"
-  }
+  },
+  "backlog": [
+    {
+      "date": "2026-12-11",
+      "product": "Jura CLARIS Smart+",
+      "title": "Jura CLARIS Smart+",
+      "subtitle": "Filterpatrone für Jura Kaffeevollautomaten",
+      "cover_query": "coffee machine",
+      "slides": [
+        {
+          "heading": "Was ist das?",
+          "text": "Filterpatrone für Jura Kaffeevollautomaten",
+          "query": "water carafe"
+        },
+        {
+          "heading": "Der Haken",
+          "text": "Muss regelmäßig gewechselt werden",
+          "query": "water glass kitchen"
+        },
+        {
+          "heading": "Fazit",
+          "text": "Lohnt sich für alle mit Jura Vollautomat",
+          "query": "coffee cup"
+        }
+      ],
+      "end": {
+        "heading": "Link in Bio",
+        "text": "Direkt zum Produkt (Anzeige)"
+      },
+      "caption": "Anzeige | Guter Kaffee beginnt beim Wasser. Die passende Filterpatrone für Jura Vollautomaten. Link in meiner Bio (Affiliate-Link). Symbolbilder.",
+      "hashtags": [
+        "anzeige",
+        "kaffee",
+        "kaffeevollautomat",
+        "küche",
+        "kaffeeliebe"
+      ],
+      "pin_title": "Jura CLARIS Smart+: Filterpatrone für Jura Kaffeevollautomaten",
+      "pin_description": "Anzeige | Guter Kaffee beginnt beim Wasser. Die passende Filterpatrone für Jura Vollautomaten. Affiliate-Link, Symbolbilder.",
+      "alt_text": "Symbolbild zu Jura CLARIS Smart+",
+      "link": "https://www.amazon.de/dp/B0BF9W3WC4?tag=lohntsichda04-21",
+      "photos": {
+        "cover": 6487099,
+        "slide2": 3132833,
+        "slide3": 8342636,
+        "slide1": 2176787
+      },
+      "credits": {
+        "cover": "ClaroCafe on Pixabay (https://pixabay.com/photos/coffee-coffee-roasting-6487099/)",
+        "slide2": "HeikoAL on Pixabay (https://pixabay.com/photos/glass-clear-crystal-water-glass-3132833/)",
+        "slide3": "Arturo_Anez on Pixabay (https://pixabay.com/photos/coffee-cup-cappuccino-drink-8342636/)",
+        "slide1": "Jabbacake on Pixabay (https://pixabay.com/photos/water-carafe-sea-sun-drink-2176787/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g8660ee9bb0f55482a90ea0a01da14b6b7568f6339aea54d976e15294815050255087c175d07e473e13255f7d2abb3625302d6ca6136aaab185f70830bf81d920_1280.jpg",
+        "slide2": "https://pixabay.com/get/g58a216bc9d184963b036ca08b71adbf2b075d8d3acdaa822a9cda1eea88de574275f17b1a0fbb893901c87af80593ab6b18c43fe3006639441e30af9b6b9aabc_1280.jpg",
+        "slide3": "https://pixabay.com/get/gdc6d7d58157abdd5336e35ffb71faa839901079fd63521a90f19e95aa7dd9abcee178f3a71886a1cebe3e482ccd4e5cdad7f82f9775190bf5b954d05c79b05de_1280.jpg",
+        "slide1": "https://pixabay.com/get/gd7b8ad6069a95747ff4744db8a121a2756666b4cb6f71495c7ce5692740252507f2105649628cb2b457092af9ef54cccd676049e3f06f94eb72d257cc0e7311d_1280.jpg"
+      },
+      "rejected": [
+        563800,
+        5037800,
+        1900194
+      ],
+      "hook": "Wann hast du den Wasserfilter gewechselt?",
+      "needs_price": true,
+      "moved_from": "2026-12-11"
+    }
+  ]
 }
