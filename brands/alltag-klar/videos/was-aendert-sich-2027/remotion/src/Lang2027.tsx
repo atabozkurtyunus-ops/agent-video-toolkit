@@ -56,8 +56,9 @@ type T = { text: string; start: number; end: number }[];
 const TIMING: T[] = [t0, t1, t2, t3, t4, t5, t6, t7];
 
 export const FPS = 30;
-const CARD = 75;          // chapter card, frames
-const TAIL = 24;          // hold after a chapter's last sentence
+const TAIL = 12;          // hold after a chapter's last sentence
+// The chapter card sits over the chapter's first sentence ("Erstens: das Deutschlandticket."), so the title is spoken.
+const cardFrames = (n: number) => Math.max(60, Math.round(TIMING[n][0].end * FPS) + 8);
 const C = { navy: '#0e2750', mid: '#334a73', light: '#8a9bbd', bone: '#f4efe6', yellow: '#f2c94c', red: '#e5484d', green: '#66d2bf', white: '#ffffff', rule: '#d9d2c4' };
 const F = 'Fira Sans, system-ui, sans-serif';
 // five sizes: display 200, figure 120, title 68, label 34, note 28
@@ -65,11 +66,10 @@ const X = 120;            // one left edge for every title
 
 const audioFrames = (n: number) => Math.ceil(TIMING[n][TIMING[n].length - 1].end * FPS) + TAIL;
 export const LAYOUT = (() => {
-  let f = 0; const out: { n: number; card?: number; from: number; len: number }[] = [];
+  let f = 0; const out: { n: number; card?: number; cardLen: number; from: number; len: number }[] = [];
   CHAPTERS.forEach((c) => {
     const card = c.n >= 1 && c.n <= 6 ? f : undefined;
-    if (card !== undefined) f += CARD;
-    out.push({ n: c.n, card, from: f, len: audioFrames(c.n) }); f += audioFrames(c.n);
+    out.push({ n: c.n, card, cardLen: cardFrames(c.n), from: f, len: audioFrames(c.n) }); f += audioFrames(c.n);
   });
   return { chapters: out, total: f };
 })();
@@ -379,9 +379,9 @@ export const Lang2027: React.FC = () => (
       const c = CHAPTERS.find((x) => x.n === l.n)!;
       return (
         <React.Fragment key={l.n}>
-          {l.card !== undefined && <Sequence from={l.card} durationInFrames={CARD} name={`Karte ${l.n}`}><ChapterCard c={c} /><Audio src={staticFile('sfx/whoosh_fast.wav')} volume={0.5} /></Sequence>}
-          {l.n > 0 && <Sequence from={l.from} durationInFrames={30} layout="none"><Audio src={staticFile('sfx/whoosh_fast.wav')} volume={0.35} /></Sequence>}
           <Sequence from={l.from} durationInFrames={l.len} name={`Kapitel ${l.n}`}><ChapterBody c={c} /></Sequence>
+          {l.card !== undefined && <Sequence from={l.card} durationInFrames={l.cardLen} name={`Karte ${l.n}`}><ChapterCard c={c} /><Audio src={staticFile('sfx/whoosh_fast.wav')} volume={0.5} /></Sequence>}
+          {l.n === 7 && <Sequence from={l.from} durationInFrames={30} layout="none"><Audio src={staticFile('sfx/whoosh_fast.wav')} volume={0.35} /></Sequence>}
         </React.Fragment>
       );
     })}
