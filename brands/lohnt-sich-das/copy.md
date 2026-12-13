@@ -33,7 +33,11 @@ German, always "du". Short lines. Warm and plain, a friend who already bought it
   Flamme?", "Sofa-Update für unter 20 €?").
 - Headline in two lines at most: a noun phrase plus a qualifier ("Gemütliches Herbstlicht / ganz ohne offene
   Flamme", "SOFA-UPDATE / für den Herbst").
-- Name the catch with "Der Haken:" and the verdict with "Fazit:".
+- Natural flow comes first (the owner's choice, 7 December 2026). Every post still answers Preis, Haken
+  and Fazit, but in spoken sentences, not as labels: no "Der Haken:" or "Fazit:" read out or as a
+  headline. Say the catch the way a friend would ("Für Kinder unter zehn ist es noch nichts.", "Was mich
+  stört: ...") and the verdict as who it is for ("Für laute Abende mit Freunden? Lohnt sich."). On
+  screen the structure stays visible through colour: orange for the catch, a teal tick for the verdict.
 - Close: "Link im Profil, Nummer 3." or "Welche Farbe würdest du nehmen? Schreib es in die Kommentare."
 
 ## Disclosure (not optional)
@@ -47,6 +51,26 @@ German law (UWG, MStV) and Amazon's programme both require it. On every post, in
 - **In the bio**: "Als Amazon-Partner verdiene ich an qualifizierten Verkäufen." (already there).
 - **Generated or staged images**: "Deko-Beispiel, Produktdarstellung kann abweichen." on every slide that
   shows the product in a scene it was not photographed in, not only on the last one.
+
+## Hashtags and music
+
+- **At most five hashtags** per post, the last line of the caption. Always `#lohntsichdas` and `#amazonfunde`,
+  then three for the product and the season (for example `#spieleabend #musikquiz #geschenkidee`).
+- **Music:** a post published through the API cannot take a song from Instagram's library. A Reel carries its
+  sound in the video file (our narration and score). A carousel published through the API has no music; when a
+  carousel should have music, the owner posts it by hand and picks the song in the app, or it is made as a Reel.
+
+## Images: where they may come from
+
+Amazon's Associates policies forbid changing programme content in any way except scaling it in proportion,
+and forbid putting it on social networks where that needs a sublicence (Instagram and Pinterest take one on
+upload). Product photos on Amazon also belong to the seller. So in Reels, carousels, Stories and pins:
+
+- **Never** an image downloaded from an Amazon product page or a seller's listing, cropped, overlaid or not.
+- **Allowed**: photos or clips the owner took of a product they have; licensed stock with commercial use
+  (Pixabay, Pexels), labelled "Symbolbilder" and never presented as the product; generated scenes, labelled
+  as such ("Deko-Beispiel"); written permission from the brand, kept with the project.
+- Keep each stock photo's page URL in the project (`QUELLEN.txt`).
 
 ## What I will not claim
 
