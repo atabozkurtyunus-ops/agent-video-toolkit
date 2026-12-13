@@ -725,18 +725,18 @@
       "cover_query": "video game controller",
       "slides": [
         {
-          "heading": "Eigene Welten",
-          "text": "Bauen, was dir einfällt",
-          "query": "gaming console"
+          "heading": "Was ist das?",
+          "text": "Bauen und entdecken in eigenen Welten",
+          "query": "television"
         },
         {
-          "heading": "Gemeinsam spielen",
-          "text": "Mit Familie und Freunden",
+          "heading": "Der Haken",
+          "text": "Braucht eine Nintendo Switch zum Spielen",
           "query": "building blocks"
         },
         {
-          "heading": "Für unterwegs",
-          "text": "Auf der Switch überall dabei",
+          "heading": "Fazit",
+          "text": "Lohnt sich für Kinder und Familien, die gern bauen",
           "query": "gaming living room"
         }
       ],
@@ -755,7 +755,34 @@
       "pin_title": "Minecraft für Nintendo Switch: Bauen, entdecken, überleben",
       "pin_description": "Anzeige | Bauen, entdecken, gemeinsam spielen: Minecraft auf der Nintendo Switch. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Minecraft für Nintendo Switch",
-      "link": "https://www.amazon.de/dp/B06Y5VBFNB?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B06Y5VBFNB?tag=lohntsichda04-21",
+      "hook": "Noch ein Geschenk für Zocker?",
+      "needs_price": true,
+      "photos": {
+        "slide2": 1645509,
+        "slide3": 6893060,
+        "cover": 4677877,
+        "slide1": 9628266
+      },
+      "credits": {
+        "slide2": "Regenwolke0 on Pixabay (https://pixabay.com/photos/lego-blocks-characters-toy-legoland-1645509/)",
+        "slide3": "23555986 on Pixabay (https://pixabay.com/photos/real-estate-living-room-sofa-6893060/)",
+        "cover": "Farbsynthese on Pixabay (https://pixabay.com/photos/controller-play-gaming-play-station-4677877/)",
+        "slide1": "Mollyroselee on Pixabay (https://pixabay.com/photos/lobby-waiting-room-television-9628266/)"
+      },
+      "sources": {
+        "slide2": "https://pixabay.com/get/gf78ccff3f4445e3baf3d5fae8be70c1a02e34199c9016907171408aaa6f542a3d476694c1c3625a00af67730e21129b2a95816b3a954456740a766cdaa2386aa_1280.jpg",
+        "slide3": "https://pixabay.com/get/g04f1cb5fc6bc4a3d43355f1b78d039ecb97ade0ef9481019b77d7f5324f782788b32174bec4b2a0f9fcec20e1ae487f288ca3d34c70493967da2c9c72054b651_1280.jpg",
+        "cover": "https://pixabay.com/get/g32afcd6b1d37284a76e73704d2f47805ae05d31244bf7d4f87df4dfd22037fdd32fab3855190c0eacd8caa945d7f9ce67d5c668fc5de806e68411237ed0f36be_1280.jpg",
+        "slide1": "https://pixabay.com/get/g28ae8017fe6c02afb00871082100120167885f02c8f92e14027fc3c35b6fb6ee28359b94a4dd2b0b3fa2a04ee7d2a73c3ef763d0242a8831eb80db4b81d22ec7_1280.jpg"
+      },
+      "music": "synth:upbeat",
+      "rejected": [
+        10225432,
+        2202663,
+        2202570,
+        7845873
+      ]
     },
     {
       "date": "2026-12-14",
@@ -765,18 +792,18 @@
       "cover_query": "new year eve",
       "slides": [
         {
-          "heading": "Silvester Tradition",
-          "text": "Zinn schmelzen und ins Wasser gießen",
+          "heading": "Was ist das?",
+          "text": "Zinn schmelzen, ins Wasser gießen, Figur deuten",
           "query": "candles table"
         },
         {
-          "heading": "Figuren deuten",
-          "text": "Was bringt das neue Jahr?",
+          "heading": "Der Haken",
+          "text": "Braucht Flamme und Vorsicht mit heißem Zinn",
           "query": "fireworks"
         },
         {
-          "heading": "Für die ganze Runde",
-          "text": "Spaß für Familie und Freunde",
+          "heading": "Fazit",
+          "text": "Lohnt sich für alle, die die Tradition mögen",
           "query": "new year party table"
         }
       ],
@@ -795,7 +822,28 @@
       "pin_title": "Robin Goods Zinngießen: Das Set für Silvester",
       "pin_description": "Anzeige | Die Silvester Tradition für die ganze Runde: Zinn gießen und gemeinsam die Figuren deuten. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Robin Goods Zinngießen",
-      "link": "https://www.amazon.de/dp/B0G53GHX9Z?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0G53GHX9Z?tag=lohntsichda04-21",
+      "hook": "Silvester ohne Zinngießen?",
+      "needs_price": true,
+      "photos": {
+        "cover": 6915819,
+        "slide1": 7948554,
+        "slide2": 8182800,
+        "slide3": 1114349
+      },
+      "credits": {
+        "cover": "Annika1707 on Pixabay (https://pixabay.com/photos/champagne-sparklers-new-year-6915819/)",
+        "slide1": "Moroznaya_Photo on Pixabay (https://pixabay.com/photos/flowers-chamomile-candles-bottle-7948554/)",
+        "slide2": "Kanenori on Pixabay (https://pixabay.com/photos/fireworks-fireworks-display-lake-8182800/)",
+        "slide3": "Erbs55 on Pixabay (https://pixabay.com/photos/new-year-new-years-table-table-1114349/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/gabdbfbd6cb76502bd9e640b6271cdf9f865d453bcfdbc48a847636a84bbddb9fa4a6df22a6825e1a06ecf55cd21e0c2d35bb4beff3580dee2f0b657b16064f2c_1280.jpg",
+        "slide1": "https://pixabay.com/get/g9d51919d428e9257aabb189bb533cf7c585757021fc1e0d0303cb524008e43a85937614cf854118827737f1cfd22648ec12689a7f5a4ace3ab58cbe19d5a8e7e_1280.jpg",
+        "slide2": "https://pixabay.com/get/g4770c124d7937683d6a7acc2b2ffa31af83fa4bb250b3b7e4f5d5bac8fdbb169092f96e511ff07eff3dfc4c9a080e9481534510e5f68086f95d1bba2bb9e3a51_1280.jpg",
+        "slide3": "https://pixabay.com/get/ge341852a8995436f7a2fab830ede1d614c1dddbe96e310ed5d412e3641f2664d8e721cd1be42b70ec7aa9809592d1066d3c74865691e4b5b28f0fa4c9b0f8ed9_1280.jpg"
+      },
+      "music": "synth:festive"
     },
     {
       "date": "2026-12-15",
@@ -805,18 +853,18 @@
       "cover_query": "bathroom sink",
       "slides": [
         {
-          "heading": "Trimmen und rasieren",
-          "text": "Ein Gerät für beides",
+          "heading": "Was ist das?",
+          "text": "Rasierer und Trimmer mit Aufsätzen",
           "query": "shaving bathroom"
         },
         {
-          "heading": "Gesicht und Körper",
-          "text": "Mit Aufsätzen für verschiedene Längen",
+          "heading": "Der Haken",
+          "text": "Die Klinge muss man regelmäßig tauschen",
           "query": "bathroom shelf"
         },
         {
-          "heading": "Schöne Geschenkidee",
-          "text": "Für ihn zu Weihnachten",
+          "heading": "Fazit",
+          "text": "Lohnt sich für alle, die ein Gerät für Gesicht und Körper wollen",
           "query": "towel bathroom"
         }
       ],
@@ -835,7 +883,28 @@
       "pin_title": "Philips OneBlade 360 Face & Body: Für Gesicht und Körper",
       "pin_description": "Anzeige | Trimmen, stylen, rasieren: ein Gerät für Gesicht und Körper. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Philips OneBlade 360 Face & Body",
-      "link": "https://www.amazon.de/dp/B0DCFYVR1Z?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0DCFYVR1Z?tag=lohntsichda04-21",
+      "hook": "Rasieren und trimmen mit einem Gerät?",
+      "needs_price": true,
+      "photos": {
+        "cover": 3150293,
+        "slide1": 5146216,
+        "slide2": 8589798,
+        "slide3": 890561
+      },
+      "credits": {
+        "cover": "jeanvdmeulen on Pixabay (https://pixabay.com/photos/modern-minimalist-bathroom-interior-3150293/)",
+        "slide1": "ds_30 on Pixabay (https://pixabay.com/photos/razors-sharp-shaving-stainless-5146216/)",
+        "slide2": "alextyson195 on Pixabay (https://pixabay.com/photos/real-estate-interior-house-luxury-8589798/)",
+        "slide3": "ErikaWittlieb on Pixabay (https://pixabay.com/photos/bathtub-tub-bath-bathroom-bathe-890561/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g8ebbc9975402518976a7f703d6b30e6608ad8b6191beb4093063fcee85671a5c1e2858de92ea116281423aa734b6dd83b2b52cff5ca2018c35a75aea92edb347_1280.jpg",
+        "slide1": "https://pixabay.com/get/g97bd7b7bbb7ffadd497861bd96c227224e2276f65579723e5366a187a061032dc51b211bdf1ddf203f51506c63a51bcf4b5b74e7747ddfce749958f9e5e7456f_1280.jpg",
+        "slide2": "https://pixabay.com/get/g88fee87ff8e20aae8361445ab6435723afcede5a96918ff979d0517fa194a7e3706dc9423ff8ee85acd109c0e8527272495dbe5c971fa33e8c40bba164782f42_1280.jpg",
+        "slide3": "https://pixabay.com/get/g61ebb1011e8fbac63e070c21d31228148dd02f28e64ace530cf0b61b92b557dc8d5a5d5c1a1953ace6e7d1477d324f15c153dfb9eedd151833c6137ebc38038a_1280.jpg"
+      },
+      "music": "synth:calm"
     },
     {
       "date": "2026-12-16",
@@ -845,18 +914,18 @@
       "cover_query": "bathroom",
       "slides": [
         {
-          "heading": "Klinge tauschen",
-          "text": "Einfach aufstecken",
+          "heading": "Was ist das?",
+          "text": "Ersatzklingen für den OneBlade 360",
           "query": "shaving"
         },
         {
-          "heading": "Passend für OneBlade",
-          "text": "Original Ersatzklingen",
+          "heading": "Der Haken",
+          "text": "Muss man regelmäßig nachkaufen",
           "query": "bathroom mirror"
         },
         {
-          "heading": "Wieder glatt",
-          "text": "Frische Klinge, gleichmäßiges Ergebnis",
+          "heading": "Fazit",
+          "text": "Lohnt sich, wenn du deinen OneBlade weiter nutzt",
           "query": "bathroom shelf"
         }
       ],
@@ -875,7 +944,31 @@
       "pin_title": "Philips OneBlade 360 Ersatzklingen: Neue Klinge, neues Ergebnis",
       "pin_description": "Anzeige | Die Klinge ist stumpf? Mit einer neuen Ersatzklinge arbeitet der OneBlade wieder wie neu. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Philips OneBlade 360 Ersatzklingen",
-      "link": "https://www.amazon.de/dp/B0CVXSK4D3?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0CVXSK4D3?tag=lohntsichda04-21",
+      "hook": "Rasierer zieht nur noch?",
+      "needs_price": true,
+      "photos": {
+        "cover": 6893066,
+        "slide1": 2202295,
+        "slide2": 2094684,
+        "slide3": 9108319
+      },
+      "credits": {
+        "cover": "23555986 on Pixabay (https://pixabay.com/photos/bathroom-interior-design-6893066/)",
+        "slide1": "WikimediaImages on Pixabay (https://pixabay.com/photos/shaving-set-shaving-brush-razor-2202295/)",
+        "slide2": "jarmoluk on Pixabay (https://pixabay.com/photos/bathroom-toilets-bath-washbasin-2094684/)",
+        "slide3": "23555986 on Pixabay (https://pixabay.com/photos/real-estate-interior-house-luxury-9108319/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g07c73e5e69ffb369ff7406ea6b4de8170b161f0fde151f70ccdd91dc870b26975839d553b93452bb4434015be98495241d406596abf74d38092d2cc88186f7ad_1280.jpg",
+        "slide1": "https://pixabay.com/get/gcdb83d46c4d08efe44da5326fe6178dc298a58d540c7f75fcdbddd404037e57d86d9925021d089eac5fce40e5e8ae2248bb62b8a0d3b52534e4e06396373447f_1280.jpg",
+        "slide2": "https://pixabay.com/get/gbb89dae84c76a046604f16c5712cd076d1896ebed68bad17f4f02c88adc007c2139672a9e211bf01868b09795adaf145b2c56caf75f811a6647e8ad7c83ef261_1280.jpg",
+        "slide3": "https://pixabay.com/get/gae9f62824664ce398f00154e35a245a6a8ded4c5654d0381128e6debb3a945caff05bfc2ca9d609434237740716962465c1e5a078c78ad61e4f8c9e3a7f3ddfc_1280.jpg"
+      },
+      "music": "synth:calm",
+      "rejected": [
+        9327786
+      ]
     },
     {
       "date": "2026-12-17",
@@ -885,19 +978,19 @@
       "cover_query": "card game table",
       "slides": [
         {
-          "heading": "Schätzen",
-          "text": "Mehr oder weniger: was stimmt?",
-          "query": "playing cards"
+          "heading": "Was ist das?",
+          "text": "Kartenspiel zum Schätzen",
+          "query": "deck of cards"
         },
         {
-          "heading": "Schnell erklärt",
-          "text": "Sofort losspielen",
-          "query": "game night"
+          "heading": "Der Haken",
+          "text": "Braucht mehrere Mitspieler",
+          "query": "dice"
         },
         {
-          "heading": "Für viele Spieler",
-          "text": "Familie, Freunde, Feiern",
-          "query": "cards hands table"
+          "heading": "Fazit",
+          "text": "Lohnt sich für Spieleabende mit Familie und Freunden",
+          "query": "playing cards table"
         }
       ],
       "end": {
@@ -915,7 +1008,39 @@
       "pin_title": "More or Less: Kartenspiel für den Spieleabend",
       "pin_description": "Anzeige | Mehr oder weniger? Ein Kartenspiel zum Schätzen, das jede Runde lustiger macht. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu More or Less",
-      "link": "https://www.amazon.de/dp/B0CJTPSWJ3?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0CJTPSWJ3?tag=lohntsichda04-21",
+      "hook": "Wer schätzt am besten?",
+      "needs_price": true,
+      "photos": {
+        "cover": 3794419,
+        "slide1": 5921362,
+        "slide2": 765204,
+        "slide3": 932773
+      },
+      "credits": {
+        "cover": "Ylloh on Pixabay (https://pixabay.com/photos/poker-poker-chip-to-play-gambling-3794419/)",
+        "slide1": "19760354 on Pixabay (https://pixabay.com/photos/cards-gambling-reflection-poker-5921362/)",
+        "slide2": "SauLustig on Pixabay (https://pixabay.com/photos/dice-game-to-play-lucky-number-six-765204/)",
+        "slide3": "tookapic on Pixabay (https://pixabay.com/photos/play-cards-game-fun-playing-cards-932773/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g37e8411b50f4818109c6bb8cb76b9b0ac9f0b933797f0f9e509b1cbbd9f52c174d0c0fb79b0b47876f73c5557591ed20434df6a8eea9cc7ea87230d631fc6029_1280.jpg",
+        "slide1": "https://pixabay.com/get/g5ba3ba48c64bce897b07f62581dbc40e77b6b57be84ffb61da474c0e2d7e23797fc33dc09050f668c79ae2f8448e151cd5bfd486298ff4a7f8dde3401645e53a_1280.jpg",
+        "slide2": "https://pixabay.com/get/g0ab2dc988498acacfb5ed18d883b657609e2f819870be1107b2483e969501b0eea6cc1a493b07ebe702ef516c1113ff996fb732eb955f0a13af2b3aa00553d77_1280.jpg",
+        "slide3": "https://pixabay.com/get/ga8cfa9e1758c0c046a4a0cdd4d97101d3dbdc25caf055fd3fe01e67a649c92237bf450b3deb1eaea53668d0515cd20ca234e2eeebf9453fa88e78ecf14bfbb6b_1280.jpg"
+      },
+      "music": "synth:upbeat",
+      "rejected": [
+        5604590,
+        5024412,
+        1518160,
+        921339,
+        4491449,
+        1503586,
+        4189394,
+        9265386,
+        9735441
+      ]
     },
     {
       "date": "2026-12-18",
@@ -925,18 +1050,18 @@
       "cover_query": "christmas table game",
       "slides": [
         {
-          "heading": "Der Klassiker neu",
-          "text": "Stadt Land Fluss mit witzigen Kategorien",
+          "heading": "Was ist das?",
+          "text": "Der Klassiker mit witzigen Kategorien",
           "query": "christmas table"
         },
         {
-          "heading": "Weihnachtsedition",
-          "text": "Mit Kategorien rund um Weihnachten",
+          "heading": "Der Haken",
+          "text": "Der Humor ist nicht für jeden",
           "query": "notepad pen"
         },
         {
-          "heading": "Für die Feiertage",
-          "text": "Lachen mit Familie und Freunden",
+          "heading": "Fazit",
+          "text": "Lohnt sich für Runden, die gern lachen",
           "query": "christmas living room"
         }
       ],
@@ -956,7 +1081,28 @@
       "pin_description": "Anzeige | Stadt Land Fluss, nur lustiger: die Christmas Edition für die Feiertage. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Stadt Land Vollpfosten",
       "link": "https://www.amazon.de/dp/B0BD69NVNH?tag=lohntsichda04-21",
-      "mood": "upbeat"
+      "mood": "upbeat",
+      "hook": "Stadt Land Fluss mal lustig?",
+      "needs_price": true,
+      "photos": {
+        "cover": 5041357,
+        "slide1": 4725181,
+        "slide2": 5547066,
+        "slide3": 10601978
+      },
+      "credits": {
+        "cover": "danielabirrer on Pixabay (https://pixabay.com/photos/christmas-table-christmas-party-5041357/)",
+        "slide1": "Andypoland on Pixabay (https://pixabay.com/photos/holidays-christmas-eve-table-candle-4725181/)",
+        "slide2": "gamagapix on Pixabay (https://pixabay.com/photos/ring-binder-pen-journal-notebook-5547066/)",
+        "slide3": "luz91827 on Pixabay (https://pixabay.com/photos/christmas-christmas-tree-living-room-10601978/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g4184cf8b64735f61b355a050e8a9e9f14762bcb7817119ede3ef8efbb73bfa5ec92434e5790f8444d69a46dd4fa4175fe7eb766c485fd15f9b07bb98be1af50b_1280.jpg",
+        "slide1": "https://pixabay.com/get/gc27f002e4781baa812caa42761b3c0b2f30cbd300689e32bf2d4855ea4fd344fbd86d79917874bf3a0a41512e5028ed14e0a031bfef2c3ab55293fb3d3871424_1280.jpg",
+        "slide2": "https://pixabay.com/get/g00b7df898a3e2055770a72ca8cdc7fb1719724e0b8826eb48be68c4b1bbb242720ab02b23f51adb96f7af6dda226fb54b7bb61da1d96e33faed1106c0a1e2990_1280.jpg",
+        "slide3": "https://pixabay.com/get/g550727b0659e7347be629b803fedaa18fa80a202cd1ed25038fef92bdd30f448b45b159957fddc1fd78b4e70e375b35d43ef3ea8d02237eb5638b594314cc8fe_1280.jpg"
+      },
+      "music": "synth:upbeat"
     },
     {
       "date": "2026-12-19",
@@ -966,18 +1112,18 @@
       "cover_query": "glass water table",
       "slides": [
         {
-          "heading": "Kapseln",
-          "text": "Einfach mit Wasser einnehmen",
-          "query": "capsules"
+          "heading": "Was ist das?",
+          "text": "Magnesium Kapseln als Nahrungsergänzung",
+          "query": "glass jar kitchen"
         },
         {
-          "heading": "Großer Vorrat",
-          "text": "Eine Dose für viele Wochen",
+          "heading": "Der Haken",
+          "text": "Ersetzt keine ausgewogene Ernährung",
           "query": "healthy breakfast"
         },
         {
-          "heading": "Hinweis",
-          "text": "Kein Ersatz für eine ausgewogene Ernährung",
+          "heading": "Fazit",
+          "text": "Lohnt sich nur als Ergänzung, bei Fragen frag Arzt oder Apotheke",
           "query": "water glass"
         }
       ],
@@ -996,7 +1142,32 @@
       "pin_title": "natural elements Magnesium Komplex: Magnesium Kapseln",
       "pin_description": "Anzeige | Magnesium Kapseln im Vorratsglas. Nahrungsergänzungsmittel sind kein Ersatz für eine ausgewogene Ernährung. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu natural elements Magnesium Komplex",
-      "link": "https://www.amazon.de/dp/B07NS4RX11?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B07NS4RX11?tag=lohntsichda04-21",
+      "hook": "Magnesium auf Vorrat?",
+      "needs_price": true,
+      "photos": {
+        "cover": 2609317,
+        "slide2": 3928800,
+        "slide3": 2001912,
+        "slide1": 2715315
+      },
+      "credits": {
+        "cover": "StockSnap on Pixabay (https://pixabay.com/photos/still-items-things-interior-home-2609317/)",
+        "slide2": "DagnyWalter on Pixabay (https://pixabay.com/photos/breakfast-dessert-yoghurt-delicious-3928800/)",
+        "slide3": "mrganso on Pixabay (https://pixabay.com/photos/water-glass-bottles-bottles-2001912/)",
+        "slide1": "monicore on Pixabay (https://pixabay.com/photos/spices-jar-kitchen-cooking-wooden-2715315/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g17a19951a5a91154f74894537f9b6a0d28e592c291e714aae267da1345f1cad20fd5be144ca38b9329985fbed8c161aff4952683ac3d77dac185683eac9d91ab_1280.jpg",
+        "slide2": "https://pixabay.com/get/g44c0ef456e2ff9ba0234c6d1db310060d824f50b6f66f87f20953ab6a67ef3d084b83bb16e2b3a02d34a1be4ba1e701a9492b190b2026529fcbc0e60e7fd938a_1280.jpg",
+        "slide3": "https://pixabay.com/get/g931d26789278c5149579edaea536386cf93ec0927a11aa49f730da142178131eb257d2d76163df6d3e277d991f3a674765342947f120cffa82e90d55050c981e_1280.jpg",
+        "slide1": "https://pixabay.com/get/gf45e0b5b4effdd86e09ef23f89e48a98d8c047b4f083f4d3b75b503870e2eff27e94154e6999de61bee72e3f502cab7e99312f5184f5ebf413d1ca0166e33b13_1280.jpg"
+      },
+      "music": "synth:calm",
+      "rejected": [
+        651052,
+        7794266
+      ]
     },
     {
       "date": "2026-12-20",
