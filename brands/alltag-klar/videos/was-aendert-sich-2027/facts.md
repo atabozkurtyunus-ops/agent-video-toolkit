@@ -1,6 +1,10 @@
 # Was ändert sich 2027? Quellen und Prüfungen
 
-Jede Zahl im Video steht hier mit Quelle und Prüfdatum. Nichts ins Skript, was hier nicht steht.
+Jede Zahl im Video steht hier mit Quelle und Prüfdatum.
+
+**Zweite Prüfung 16.12.2026:** Alle Seiten unten erneut geöffnet: Deutschlandticket (Bundesregierung und bahn.de, "Stand: Dezember 2026"),
+Mindestlohn und Minijob (Bundesregierung, MiLoV5, SGB IV § 8), Zusatzbeitrag 2,9 % (BAnz AT 30.10.2026 B5), SGB V § 175, GrStG § 28,
+AO §§ 108, 149, 355, Frühstartrente (Bundesregierung), Grundzulage und Bestandsschutz (DRV). Keine Änderung. Nichts ins Skript, was hier nicht steht.
 
 ## 1. Mindestlohn und Minijob-Grenze
 
