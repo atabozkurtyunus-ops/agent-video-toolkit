@@ -1,82 +1,62 @@
 [
  {
-  "text": "Sechstens: die Steuererklärung für 2026.",
+  "text": "Und das letzte Thema: die Grundsteuer.",
   "start": 0.0,
-  "end": 3.46
+  "end": 2.26
  },
  {
-  "text": "Musst du eine abgeben?",
-  "start": 3.81,
-  "end": 5.12
+  "text": "Die zahlt normalerweise, wem die Wohnung oder das Haus gehört.",
+  "start": 2.61,
+  "end": 5.83
  },
  {
-  "text": "Dann hast du bis zum 31. Juli 2027 Zeit.",
-  "start": 5.47,
+  "text": "Bundesweit ändert sich 2027 nichts Neues.",
+  "start": 6.18,
   "end": 9.33
  },
  {
-  "text": "Aber Achtung: Der 31. Juli 2027 ist ein Samstag.",
+  "text": "Aber deine Gemeinde darf ihren Hebesatz ändern.",
   "start": 9.68,
-  "end": 14.22
+  "end": 12.01
  },
  {
-  "text": "Dann endet die Frist am nächsten Werktag.",
-  "start": 14.57,
-  "end": 16.79
+  "text": "Ändert sie ihn, bekommst du einen neuen Bescheid.",
+  "start": 12.36,
+  "end": 14.88
  },
  {
-  "text": "Das ist Montag, der 2. August.",
-  "start": 17.14,
-  "end": 19.04
+  "text": "Aber Achtung: Kommt ein neuer Bescheid, prüf ihn sofort.",
+  "start": 15.23,
+  "end": 18.56
  },
  {
-  "text": "Machst du die Erklärung mit Steuerberater oder Lohnsteuerhilfeverein?",
-  "start": 19.39,
-  "end": 23.07
+  "text": "Für einen Einspruch hast du nur einen Monat.",
+  "start": 18.91,
+  "end": 21.52
  },
  {
-  "text": "Dann hast du länger Zeit.",
-  "start": 23.42,
-  "end": 24.69
+  "text": "Und vergiss die erste Rate nicht.",
+  "start": 21.87,
+  "end": 23.81
  },
  {
-  "text": "Normalerweise bis Ende Februar 2028.",
-  "start": 25.04,
-  "end": 27.73
+  "text": "Normalerweise zahlst du in vier Teilen.",
+  "start": 24.16,
+  "end": 26.06
  },
  {
-  "text": "Gibst du freiwillig ab, zum Beispiel für Geld zurück?",
-  "start": 28.08,
-  "end": 30.84
+  "text": "Die erste Rate ist am 15. Februar fällig.",
+  "start": 26.41,
+  "end": 29.13
  },
  {
-  "text": "Dann hast du vier Jahre Zeit.",
-  "start": 31.19,
-  "end": 32.68
+  "text": "In Hamburg gelten eigene Regeln.",
+  "start": 29.48,
+  "end": 31.53
  },
  {
-  "text": "Für 2026 also bis Ende 2030.",
-  "start": 33.03,
-  "end": 36.32
- },
- {
-  "text": "Ein Tipp: Dein Chef schickt deine Lohndaten bis Ende Februar ans Finanzamt.",
-  "start": 36.67,
-  "end": 41.61
- },
- {
-  "text": "Wartest du bis dahin, sind die Daten schon da.",
-  "start": 41.96,
-  "end": 44.69
- },
- {
-  "text": "Merk dir: 2. August.",
-  "start": 45.04,
-  "end": 47.55
- },
- {
-  "text": "Wenn du abgeben musst.",
-  "start": 47.9,
-  "end": 49.11
+  "text": "Merk dir: 15. Februar.",
+  "start": 31.88,
+  "end": 34.22
  }
 ]

@@ -16,12 +16,14 @@ export type Art =
   | { a: 'card'; value: string }
   | { a: 'switch' }
   | { a: 'house' }
-  | { a: 'letter'; label: string }
+  | { a: 'letter'; label: string; stamp?: string }
   | { a: 'piggy'; coin: string }
   | { a: 'child'; coin: string }
   | { a: 'weekend' }
   | { a: 'mailbox' }
   | { a: 'list'; dates: string[] };
+
+const lines2 = (t: string) => t.split('\n').map((l, i) => <React.Fragment key={i}>{i > 0 && <br />}{l}</React.Fragment>);
 
 const Stage: React.FC<{ f: number; children: React.ReactNode }> = ({ f, children }) => {
   const e = sp(f, 16);
@@ -76,7 +78,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
       );
     }
     case 'calendar':
-      return <Stage f={f}><Calendar day={art.day} month={art.month} tone={art.tone} cross={art.cross} f={f} /></Stage>;
+      return <Stage f={f}><div style={{ transform: `scale(${1 + 0.12 * sp(f - 6, 10) - 0.06 * sp(f - 30, 20)})` }}><Calendar day={art.day} month={art.month} tone={art.tone} cross={art.cross} f={f} /></div></Stage>;
     case 'weekend': {
       const arrow = interpolate(f, [30, 50], [0, 1], cl);
       return (
@@ -172,7 +174,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
           <div style={{ width: 500, height: 620, background: C.paper, borderRadius: 16, boxShadow: `0 0 0 6px ${C.navy}`, padding: 46, boxSizing: 'border-box', position: 'relative', transform: 'rotate(-3deg)', fontFamily: F }}>
             <div style={{ font: `900 40px ${F}`, color: C.navy }}>{art.label}</div>
             {[92, 80, 86, 60, 75, 88, 50].map((w, i) => <div key={i} style={{ height: 16, borderRadius: 8, background: C.line, marginTop: 30, width: `${w}%` }} />)}
-            <div style={{ position: 'absolute', right: 40, bottom: 50, width: 200, height: 200, borderRadius: 100, border: `10px solid ${C.red}`, color: C.red, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', font: `900 34px ${F}`, transform: `rotate(-14deg) scale(${1.6 - 0.6 * st})`, opacity: st }}>1 Monat<br />Einspruch</div>
+            {art.stamp && <div style={{ position: 'absolute', right: 40, bottom: 50, width: 200, height: 200, borderRadius: 100, border: `10px solid ${C.red}`, color: C.red, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', font: `900 34px ${F}`, transform: `rotate(-14deg) scale(${1.6 - 0.6 * st})`, opacity: st }}>{lines2(art.stamp)}</div>}
           </div>
         </Stage>
       );

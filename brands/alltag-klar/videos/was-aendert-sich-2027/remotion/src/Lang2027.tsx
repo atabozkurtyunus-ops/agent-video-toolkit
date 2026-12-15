@@ -21,7 +21,9 @@ const sfxFor = (c: Chapter, at: (s: number) => number): Cue[] => {
     if (i > 0 || c.n === 0) out.push({ frame: t, src: 'click', vol: 0.3 });
     if (b.k === 'card' && b.kind === 'achtung') { out.push({ frame: t, src: 'alert', vol: 0.6 }); out.push({ frame: t + 4, src: 'pop', vol: 0.5 }); }
     if (b.k === 'card' && b.kind === 'frist') { out.push({ frame: t + 2, src: 'dink_chime', vol: 0.45 }); out.push({ frame: t + 12, src: 'pen', vol: 0.35 }); }
-    if (b.k === 'close') { [3, 4, 5, 6].forEach((k) => out.push({ frame: at(k), src: 'dink_tick', vol: 0.4 })); out.push({ frame: at(2) + 8, src: 'pop', vol: 0.4 }); out.push({ frame: at(8), src: 'dink_chime', vol: 0.5 }); }
+    if (b.k === 'close') { [3, 4, 5, 6].forEach((k) => out.push({ frame: at(k), src: 'dink_tick', vol: 0.4 })); out.push({ frame: at(2) + 8, src: 'pop', vol: 0.4 }); }
+    if (b.k === 'end') { out.push({ frame: at(8), src: 'dink_chime', vol: 0.5 }); out.push({ frame: at(12), src: 'dink_chime', vol: 0.35 }); }
+    if (b.k === 'hook') out.push({ frame: t + 2, src: 'pop', vol: 0.35 });
     if (b.k === 'change') { out.push({ frame: t + 10, src: 'pen', vol: 0.4 }); out.push({ frame: t + 34, src: 'pop', vol: 0.4 }); }
     if (b.k === 'rows') b.rows.forEach((r, j) => { const rt = at(r.s) + b.rows.slice(0, j).filter((q) => q.s === r.s).length * 10; if (rt > t) out.push({ frame: rt, src: 'dink_tick', vol: 0.35 }); if (r.strong) out.push({ frame: rt + 6, src: 'pen', vol: 0.3 }); });
   });
@@ -64,7 +66,8 @@ const F = 'Fira Sans, system-ui, sans-serif';
 // five sizes: display 200, figure 120, title 68, label 34, note 28
 const X = 120;            // one left edge for every title
 
-const audioFrames = (n: number) => Math.ceil(TIMING[n][TIMING[n].length - 1].end * FPS) + TAIL;
+const END_HOLD = 165;      // the end screen stays at least 20 s (YouTube end screen elements go on the right)
+const audioFrames = (n: number) => Math.ceil(TIMING[n][TIMING[n].length - 1].end * FPS) + (n === 7 ? END_HOLD : TAIL);
 export const LAYOUT = (() => {
   let f = 0; const out: { n: number; card?: number; cardLen: number; from: number; len: number }[] = [];
   CHAPTERS.forEach((c) => {
@@ -156,7 +159,7 @@ const Rows: React.FC<{ b: Extract<Beat, { k: 'rows' }>; f: number; at: (s: numbe
           return (
             <div key={i} style={{ opacity: e, transform: `translateX(${(1 - e) * 40}px)`, fontSize: r.strong ? (n ? 56 : 68) : (n ? 44 : 56), fontWeight: r.strong ? 900 : 700, color: ink, display: 'flex', gap: 22, alignItems: 'center' }}>
               <span style={{ width: 16, height: 16, borderRadius: 8, background: r.strong ? C.yellow : dark ? C.mid : C.rule, flex: 'none' }} />
-              <span style={r.strong ? { background: C.yellow, color: C.navy, padding: '0 14px', marginLeft: -14 } : {}}>{r.text}</span>
+              <span style={r.strong ? { background: C.yellow, color: C.navy, padding: '0 14px', marginLeft: -14, display: 'inline-block', transformOrigin: 'left center', transform: `scale(${1 + 0.12 * Math.max(0, Math.sin(Math.min(Math.max(rf, 0), 24) / 24 * Math.PI))})` } : {}}>{r.text}</span>
             </div>
           );
         })}
@@ -310,6 +313,57 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
   );
 };
 
+// Zoom on what matters: a date, a number, a rule. A quick push in, then it settles a little closer.
+const keyZoom = (b: Beat, bf: number) => {
+  const key = b.k === 'change' || b.k === 'figure' || (b.k === 'card' && (b.kind === 'frist' || b.kind === 'achtung'));
+  if (!key) return 1;
+  const at = b.k === 'change' ? 18 : 4; // change: when the new number lands
+  const p = spring({ frame: bf - at, fps: FPS, config: { damping: 12, stiffness: 120 } });
+  const s = spring({ frame: bf - at - 22, fps: FPS, config: { damping: 20 } });
+  return 1 + 0.14 * p - 0.08 * s;
+};
+
+// First frame: one big picture and 2-4 big words, moving from frame 0, no brand bar.
+const Hook: React.FC<{ b: Extract<Beat, { k: 'hook' }>; f: number }> = ({ b, f }) => {
+  const e = spring({ frame: f, fps: FPS, config: { damping: 13, stiffness: 160 } });
+  const ink = b.tone === 'red' ? C.red : b.tone === 'yellow' ? C.yellow : C.white;
+  return (
+    <div style={{ position: 'absolute', left: X, right: 800, top: 300, transform: `translateX(${(1 - e) * -60}px) scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: Math.min(1, 0.4 + e) }}>
+      <div style={{ fontWeight: 900, fontSize: 112, lineHeight: 1.0, letterSpacing: '-0.035em', color: ink, whiteSpace: 'nowrap' }}>{lines(b.words)}</div>
+    </div>
+  );
+};
+
+// Last 20 s: room on the right and at the bottom for YouTube's end screen elements.
+const End: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) => {
+  const q = f >= at(7) + 8 ? spring({ frame: f - at(7) - 8, fps: FPS, config: { damping: 14 } }) : 0;
+  const arrow = f >= at(10) ? spring({ frame: f - at(10), fps: FPS, config: { damping: 12 } }) : 0;
+  const a = f >= at(12) ? spring({ frame: f - at(12), fps: FPS, config: { damping: 16 } }) : 0;
+  const tw = (i: number) => 0.55 + 0.45 * Math.sin(f / 9 + i * 1.7);
+  return (
+    <>
+      <div style={{ position: 'absolute', left: X, top: 120, width: 820, opacity: interpolate(f - at(7), [0, 12], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>
+        <div style={{ fontSize: 34, fontWeight: 700, color: C.light }}>Alle Quellen stehen in der Beschreibung.</div>
+      </div>
+      <div style={{ position: 'absolute', left: X, top: 230, width: 840, transform: `scale(${q})`, transformOrigin: 'left top' }}>
+        <div style={{ display: 'inline-block', background: C.yellow, color: C.navy, fontWeight: 900, fontSize: 76, lineHeight: 1.05, padding: '26px 40px', borderRadius: 28 }}>Welche Änderung<br />betrifft dich<br />am meisten?</div>
+        <div style={{ marginTop: 28, fontSize: 48, fontWeight: 900, color: C.white, opacity: f >= at(9) ? 1 : 0 }}>Schreib es in die Kommentare.</div>
+      </div>
+      <div style={{ position: 'absolute', left: 1000, top: 500, display: 'flex', alignItems: 'center', gap: 16, opacity: arrow, transform: `translateX(${(1 - arrow) * -40 + Math.sin(f / 8) * 6}px)` }}>
+        <svg width="120" height="60"><path d="M6 30 H100 M78 8 L104 30 L78 52" stroke={C.yellow} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+      </div>
+      <div style={{ position: 'absolute', left: X, top: 790, display: 'flex', alignItems: 'center', gap: 22, opacity: a, transform: `translateY(${(1 - a) * 20}px)` }}>
+        <svg width="90" height="96" viewBox="0 0 90 96">
+          <path d="M45 6 L72 50 H58 L80 84 H10 L32 50 H18 Z" fill={C.green} />
+          <rect x="39" y="84" width="12" height="10" fill={C.light} />
+          {[[45, 30], [34, 62], [58, 68], [46, 76]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="5" fill={C.yellow} opacity={tw(i)} />)}
+        </svg>
+        <div style={{ fontSize: 44, fontWeight: 900, color: C.white }}>Schönen vierten Advent<br /><span style={{ color: C.yellow }}>und frohe Weihnachten!</span></div>
+      </div>
+    </>
+  );
+};
+
 // ---------- a chapter ----------
 const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
   const f = useCurrentFrame();
@@ -319,7 +373,7 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
   const idx = (() => { let a = 0; c.beats.forEach((b, i) => { if (f >= at(b.s)) a = i; }); return a; })();
   const b = c.beats[idx]; const bf = f - at(b.s);
   const sent = tm.findIndex((x, i) => f >= x.start * FPS && (i === tm.length - 1 || f < tm[i + 1].start * FPS));
-  const closeHi = c.n === 7 ? [[3, 1], [4, 3], [5, 4], [6, 6]].filter(([s]) => f >= at(s)).map(([, n]) => n) : [];
+  const closeHi = c.n === 7 ? [[3, 1], [4, 4], [5, 6], [6, 5]].filter(([s]) => f >= at(s)).map(([, n]) => n) : [];
   return (
     <AbsoluteFill style={{ background: dark ? C.navy : C.bone, fontFamily: F }}>
       <Audio src={staticFile(`audio/0${c.n}.mp3`)} />
@@ -327,15 +381,17 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
       {b.k === 'card' && b.kind === 'achtung' && bf < 24 && (
         <div style={{ position: 'absolute', inset: 0, boxShadow: `inset 0 0 0 ${18 * (1 - bf / 24)}px ${C.red}`, zIndex: 5 }} />
       )}
-      <TopBar active={c.n >= 1 && c.n <= 6 ? c.n : -1} dark={dark} doneUpTo={c.n === 7 ? 6 : c.n - 1} hi={closeHi} />
+      {b.k !== 'hook' && b.k !== 'end' && <TopBar active={c.n >= 1 && c.n <= 6 ? c.n : -1} dark={dark} doneUpTo={c.n === 7 ? 6 : c.n - 1} hi={closeHi} />}
       {c.n >= 1 && c.n <= 6 && (
         <div style={{ position: 'absolute', left: X, top: 140, fontSize: 34, fontWeight: 700, color: C.mid }}>
           <b style={{ color: C.navy, fontWeight: 900 }}>{c.n}/6</b>&nbsp;&nbsp;{c.title.replace('\n', ' ')}
         </div>
       )}
       <Narrow.Provider value={!!b.art}>
-      <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, right: b.art ? 780 : 0, transform: `scale(${1 + Math.min(bf, 450) * 0.00008})`, transformOrigin: '120px 400px' }}>
+      <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, right: b.art ? 780 : 0, transform: `scale(${(1 + Math.min(bf, 450) * 0.00008) * keyZoom(b, bf)})`, transformOrigin: '120px 420px' }}>
       {b.k === 'title' && <Title0 f={bf} />}
+      {b.k === 'hook' && <Hook b={b} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} />}
+      {b.k === 'end' && <End f={f} at={at} />}
       {b.k === 'statement' && <Statement b={b} f={bf} dark={dark} />}
       {b.k === 'change' && <Change b={b} f={bf} />}
       {b.k === 'figure' && <Figure b={b} f={bf} />}
@@ -346,13 +402,13 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
       {b.k === 'close' && <Close f={f} at={at} />}
       </div>
       </Narrow.Provider>
-      {b.art && <ArtView key={`${c.n}-${idx}`} art={b.art} f={bf} />}
+      {b.art && <ArtView key={`${c.n}-${idx}`} art={b.art} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} />}
       {b.src && (
         <div style={{ position: 'absolute', right: X, bottom: 110, fontSize: 28, fontWeight: 700, color: C.mid, display: 'flex', gap: 10, alignItems: 'center', opacity: ease(bf - 20) }}>
-          <span style={{ width: 10, height: 10, borderRadius: 5, background: C.yellow }} />Quelle: {b.src} · Stand 9.12.2026
+          <span style={{ width: 10, height: 10, borderRadius: 5, background: C.yellow }} />Quelle: {b.src} · {CHECKED}
         </div>
       )}
-      {sent >= 0 && (
+      {sent >= 0 && b.k !== 'hook' && b.k !== 'end' && (
         <div style={{ position: 'absolute', left: X, right: X, bottom: 44, fontSize: 34, fontWeight: 700, lineHeight: 1.25, color: dark ? C.light : C.mid }}>{tm[sent].text}</div>
       )}
     </AbsoluteFill>

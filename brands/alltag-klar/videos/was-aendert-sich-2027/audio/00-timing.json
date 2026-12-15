@@ -1,67 +1,62 @@
 [
  {
-  "text": "Ab Januar ändert sich viel bei deinem Geld.",
+  "text": "Vergisst du eine Sache, ist dein Deutschlandticket bei der Bahn am 31. Dezember weg.",
   "start": 0.0,
-  "end": 2.43
+  "end": 4.87
  },
  {
-  "text": "Mehr Lohn.",
-  "start": 2.78,
-  "end": 3.43
+  "text": "Ich zeige dir gleich, was du tippen musst.",
+  "start": 5.22,
+  "end": 7.32
  },
  {
-  "text": "Ein teureres Ticket.",
-  "start": 3.78,
-  "end": 4.86
+  "text": "Willkommen bei Alltag Klar.",
+  "start": 7.67,
+  "end": 9.04
  },
  {
-  "text": "Neue Regeln für die Rente.",
-  "start": 5.21,
-  "end": 6.82
+  "text": "Heute geht es um sechs Änderungen für dein Geld.",
+  "start": 9.39,
+  "end": 12.0
  },
  {
-  "text": "Und eine Frist endet schon morgen.",
-  "start": 7.17,
-  "end": 9.24
+  "text": "Das Deutschlandticket.",
+  "start": 12.35,
+  "end": 13.27
  },
  {
-  "text": "Ich zeige dir sechs Änderungen.",
-  "start": 9.59,
-  "end": 11.2
+  "text": "Mindestlohn und Minijob.",
+  "start": 13.62,
+  "end": 15.11
  },
  {
-  "text": "Bei jeder erfährst du drei Dinge.",
-  "start": 11.55,
-  "end": 13.24
+  "text": "Die Rente.",
+  "start": 15.46,
+  "end": 16.08
  },
  {
-  "text": "Was ändert sich?",
-  "start": 13.59,
-  "end": 14.54
+  "text": "Die Krankenkasse.",
+  "start": 16.43,
+  "end": 17.29
  },
  {
-  "text": "Worauf musst du achten?",
-  "start": 14.89,
-  "end": 16.17
+  "text": "Die Steuererklärung.",
+  "start": 17.64,
+  "end": 18.64
  },
  {
-  "text": "Und bis wann?",
-  "start": 16.52,
-  "end": 17.27
- },
- {
-  "text": "Alle Zahlen kommen aus offiziellen Quellen.",
-  "start": 17.62,
+  "text": "Und die Grundsteuer.",
+  "start": 18.99,
   "end": 19.86
  },
  {
-  "text": "Du siehst sie im Bild.",
+  "text": "Alle Zahlen kommen aus offiziellen Quellen.",
   "start": 20.21,
-  "end": 21.45
+  "end": 22.45
  },
  {
-  "text": "Wir fangen mit dem Dringendsten an.",
-  "start": 21.8,
-  "end": 23.5
+  "text": "Wir starten direkt mit Thema eins: dem Deutschlandticket.",
+  "start": 22.8,
+  "end": 25.71
  }
 ]

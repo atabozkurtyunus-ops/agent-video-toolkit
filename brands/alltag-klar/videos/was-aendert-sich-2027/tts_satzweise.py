@@ -3,23 +3,26 @@ import json, os, re, subprocess, sys, shutil
 ROOT = '/home/user/agent-video-toolkit'
 P = f'{ROOT}/projects/alltag-2027-lang/audio'
 GAP = 0.35
+SPOKEN = {}
 def dur(f):
     return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]).decode())
-for scene in sorted(os.listdir(f'{P}/scenes')):
+for scene in sorted(os.listdir(f'{P}/scenes2')):
     if not scene.endswith('.txt'): continue
     n = scene[:-4]
-    text = open(f'{P}/scenes/{scene}').read().strip()
+    text = open(f'{P}/scenes2/{scene}').read().strip()
     M='Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
     sents = [s.strip() for s in re.split(r'(?<=[.?!])\s+(?!(?:'+M+r')\b)(?=[A-ZÄÖÜ0-9„])', text) if s.strip()]
-    d = f'{P}/sent/{n}'; os.makedirs(d, exist_ok=True)
+    d = f'{P}/sent3/{n}'; os.makedirs(d, exist_ok=True)
     for i, s in enumerate(sents):
-        open(f'{d}/{i:03d}.txt', 'w').write(s + '\n')
-        old = f'{P}/sent_v1/{n}'
-        for of in (sorted(os.listdir(old)) if os.path.isdir(old) else []):
-            if of[0].isdigit() and of.endswith('.txt') and open(f'{old}/{of}').read().strip() == s and os.path.exists(f'{old}/{of[:-4]}.mp3') and not os.path.exists(f'{d}/{i:03d}.mp3'):
+        open(f'{d}/{i:03d}.txt', 'w').write(SPOKEN.get(s, s) + '\n')
+        olds = [f'{P}/sent2/{k}' for k in sorted(os.listdir(f'{P}/sent2')) if os.path.isdir(f'{P}/sent2/'+k)] + [f'{P}/sent/{k}' for k in sorted(os.listdir(f'{P}/sent')) if os.path.isdir(f'{P}/sent/'+k)] + [f'{P}/sent_v1/{k}' for k in sorted(os.listdir(f'{P}/sent_v1')) if os.path.isdir(f'{P}/sent_v1/'+k)]
+        for old in olds:
+          for of in sorted(os.listdir(old)):
+            if s not in SPOKEN and of[0].isdigit() and of.endswith('.txt') and open(f'{old}/{of}').read().strip() == s and os.path.exists(f'{old}/{of[:-4]}.mp3') and not os.path.exists(f'{d}/{i:03d}.mp3'):
                 shutil.copy(f'{old}/{of[:-4]}.mp3', f'{d}/{i:03d}.mp3'); shutil.copy(f'{old}/{of[:-4]}.json', f'{d}/{i:03d}.json')
     for attempt in range(5):
         todo = [f for f in sorted(os.listdir(d)) if f[0].isdigit() and f.endswith('.txt') and not os.path.exists(f'{d}/{f[:-4]}.mp3')]
+        if attempt == 0: print(n, 'neu zu sprechen:', len(todo), 'von', len(sents), flush=True)
         if not todo: break
         tmp = f'{d}/_todo'; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
         for f in todo: shutil.copy(f'{d}/{f}', tmp)
@@ -46,9 +49,9 @@ for scene in sorted(os.listdir(f'{P}/scenes')):
             timing.append({'text': sents[i], 'start': round(t,2), 'end': round(t+dd,2)})
             t += dd + GAP
             L.write(f"file '{w}'\nfile '{silence}'\n")
-    out = f'{P}/scenes/{n}.mp3'
+    out = f'{P}/scenes2/{n}.mp3'
     subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',lst,'-ar','44100','-ac','1','-b:a','128k',out], check=True)
-    json.dump(timing, open(f'{P}/scenes/{n}-timing.json','w'), ensure_ascii=False, indent=1)
+    json.dump(timing, open(f'{P}/scenes2/{n}-timing.json','w'), ensure_ascii=False, indent=1)
     words = len(text.split()); D = dur(out)
-    print(n, f'ok {len(sents)} Sätze {D:.1f}s {words/D*60:.0f} wpm', flush=True)
+    print(n, f'ok {len(sents)} Sätze, {D:.1f}s {words/D*60:.0f} wpm', flush=True)
 print('ALLE FERTIG', flush=True)
