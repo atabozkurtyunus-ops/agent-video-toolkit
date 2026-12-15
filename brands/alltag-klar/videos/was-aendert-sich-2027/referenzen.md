@@ -32,3 +32,28 @@ Daraus: Fristen mit Datum und Geld für Kinder ziehen, Krankenkasse und Riester 
 
 Daraus: Altersvorsorge (Depot, Kinder) und Minijob haben großes Interesse. Nur Titel, Länge und Aufrufe
 gelesen; Inhalte und Bilder nicht übernommen.
+
+## Interesse pro Thema auf YouTube allgemein (16.12.2026)
+
+YouTube-Suche pro Thema, nach Aufrufen sortiert, Summe der 5 meistgesehenen passenden Videos.
+
+| Thema | Suche | Top-5-Summe | Meistgesehen |
+|---|---|---|---|
+| Altersvorsorge / Rente | altersvorsorgedepot 2027 | 4.378.086 | Allianz Deutschland, 1.847.458 |
+| Riester | riester 2027 | 2.395.147 | Allianz Deutschland, 1.847.458 (gleiches Video) |
+| Krankenkasse | krankenkasse 2027 zusatzbeitrag | 1.793.448 | GegenHartz, 718.735 (Reform für Rentner) |
+| Minijob | minijob 2027 | 1.574.262 | smartsteuer, 459.165 |
+| Mindestlohn | mindestlohn 2027 | 1.025.752 | Sebastian Weyers (Short), 413.807 |
+| Steuererklärung | steuererklärung 2026 frist | 617.996 | Finanzfluss, 304.996 |
+| Kindergeld | kindergeld 2027 | 437.853 | Finanzfluss, 335.221 |
+| Frühstart-Rente | frühstart rente | 262.896 | tagesschau, 81.704 |
+| Deutschlandticket | deutschlandticket 2027 | 109.608 | tagesschau, 50.218 |
+| Grundsteuer | grundsteuer 2027 | 54.662 | Steuern mit Kopf, 54.662 |
+
+"Krankenkassen-Reform 2027" taucht in mehreren Titeln auf. Auf bundesregierung.de keine beschlossene Reform für alle
+gefunden (16.12.2026): nicht ins Video, solange keine amtliche Quelle.
+
+## Google Trends
+
+Nicht abrufbar: trends.google.com antwortet dem Cloud-Server mit "429 Too Many Requests" (auch im Browser).
+Vergleich zum Selbstöffnen: https://trends.google.com/trends/explore?date=today%203-m&geo=DE&q=Mindestlohn,Deutschlandticket,Minijob,Krankenkasse,Riester
