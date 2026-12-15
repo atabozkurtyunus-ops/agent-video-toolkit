@@ -14,3 +14,8 @@ Offen:
 - 18.12. abends: Aufrufe des Kanals erneut ablesen (referenzen.md).
 - Danach: QC, -14 LUFS, Kapitel-Zeitmarken in youtube.txt, Kapitel-Ton prüfen, Kapitel-Thumbnail prüfen, 19.12. an Kanalbetreiber senden.
 - Uhrzeit: Ask Studio schlägt 12:00 oder 16:00 statt 10:00 vor. Entscheidung offen.
+
+## 16.12 Taslak gerendert
+- out/lang2027.final.mp4 (8:00, -14.6 LUFS, -1.9 dBTP, qc PASS mit 7 Warnungen zu ruhigen Standbildern). Keine Stille über 0,61 s außer dem geplanten Endbildschirm (5,6 s).
+- KAPITEL in youtube.txt auf die neue Reihenfolge gesetzt.
+- Offen: 18.12 Bundesrat (Kindergeld, Grundfreibetrag), Kanalzahlen am Abend, Finale am 19.12.
