@@ -17,7 +17,7 @@ import uuid
 import zipfile
 
 import blender_pod as provider
-from blender_session import ROOT, lock, read, write
+from blender_session import ROOT, lock, read, write, storage_notice
 from unreal_benchmark import SLIM_DIGEST
 from unreal_smoke import bundle
 from unreal_controller import EXAMPLE, validate, digest
@@ -1138,6 +1138,12 @@ def main():
     for op in ("status", "stop", "inspect", "capture", "reconcile", "pods"):
         sub.add_parser(op)
     args = parser.parse_args()
+    if args.op == "start":
+        storage_notice()
+    if args.op == "stop":
+        import atexit
+
+        atexit.register(storage_notice)
     if args.op == "dialogue":
         scene, data = dialogue_inputs(args)
     if args.op == "perform":

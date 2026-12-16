@@ -440,6 +440,14 @@ def call(folder, op, expected_run=None, **options):
         return result
 
 
+def storage_notice():
+    # Minimal worker bundles intentionally omit the local storage tool.
+    if (ROOT / "tools/studio_storage.py").is_file():
+        from studio_storage import notice
+
+        notice(ROOT)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--session", default="default", help="Private name under scratch/blender-sessions")
@@ -477,7 +485,11 @@ def main():
         for sig in (signal.SIGTERM, getattr(signal, "SIGHUP", None)):
             if sig is not None:
                 signal.signal(sig, lambda signum, _: sys.exit(128 + signum))
-        serve(args, folder)
+        storage_notice()
+        try:
+            serve(args, folder)
+        finally:
+            storage_notice()
     elif args.op == "resolve":
         from blender_pod import resolve
 

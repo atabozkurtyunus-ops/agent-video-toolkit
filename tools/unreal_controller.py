@@ -12,7 +12,7 @@ import sys
 import time
 import uuid
 
-from blender_session import ROOT, lock, read, write, digest
+from blender_session import ROOT, lock, read, write, digest, storage_notice
 
 LIB = ROOT / "lib/unreal_studio"
 sys.path.insert(0, str(LIB))
@@ -539,7 +539,15 @@ def main():
     capture.add_argument("--camera", default="Camera")
     capture.add_argument("--mode", choices=["inspect", "draft"], default="draft")
     try:
-        print(json.dumps({"ok": True, **execute(parser.parse_args())}, allow_nan=False))
+        args = parser.parse_args()
+        if args.op == "start":
+            storage_notice()
+        try:
+            result = execute(args)
+        finally:
+            if args.op == "start":
+                storage_notice()
+        print(json.dumps({"ok": True, **result}, allow_nan=False))
     except (
         RuntimeError,
         ValueError,
