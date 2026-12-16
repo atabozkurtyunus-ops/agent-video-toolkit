@@ -24,7 +24,8 @@ const sfxFor = (c: Chapter, at: (s: number) => number): Cue[] => {
     if (b.k === 'close') { [2, 3, 4, 5].forEach((k) => out.push({ frame: at(k), src: 'dink_tick', vol: 0.4 })); out.push({ frame: at(1) + 8, src: 'pop', vol: 0.4 }); }
     if (b.k === 'end') { out.push({ frame: at(7), src: 'dink_chime', vol: 0.5 }); out.push({ frame: at(11), src: 'dink_chime', vol: 0.35 }); }
     if (b.k === 'hook') out.push({ frame: t + 2, src: 'pop', vol: 0.35 });
-    if (b.k === 'change') { out.push({ frame: t + 10, src: 'pen', vol: 0.4 }); out.push({ frame: t + 34, src: 'pop', vol: 0.4 }); }
+    if (b.k === 'change') { out.push({ frame: t + 10, src: 'pen', vol: 0.4 }); out.push({ frame: t + 34, src: 'pop', vol: 0.4 }); out.push({ frame: t + 37, src: 'pen', vol: 0.35 }); }
+    if (b.k === 'figure') out.push({ frame: t + 17, src: 'pen', vol: 0.4 });
     if (b.k === 'rows') b.rows.forEach((r, j) => { const rt = at(r.s) + b.rows.slice(0, j).filter((q) => q.s === r.s).length * 10; if (rt > t) out.push({ frame: rt, src: 'dink_tick', vol: 0.35 }); if (r.strong) out.push({ frame: rt + 6, src: 'pen', vol: 0.3 }); });
   });
   return out;
@@ -119,6 +120,18 @@ const Statement: React.FC<{ b: Extract<Beat, { k: 'statement' }>; f: number; dar
   );
 };
 
+// A hand-drawn pen ring around a date or a total, drawn from frame `from` over `len` frames.
+const PenRing: React.FC<{ f: number; from: number; len?: number; color?: string; children: React.ReactNode }> = ({ f, from, len = 16, color = C.red, children }) => {
+  const p = interpolate(f, [from, from + len], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <span style={{ position: 'relative', display: 'inline-block' }}>
+      {children}
+      {p > 0 && <span style={{ position: 'absolute', left: '-5%', top: '-38%', width: '110%', height: '176%', border: `6px solid ${color}`, borderRadius: '50%', transform: 'rotate(-1deg)', boxSizing: 'border-box', pointerEvents: 'none',
+        WebkitMaskImage: `conic-gradient(from -60deg, #000 ${p * 360}deg, transparent ${p * 360}deg)`, maskImage: `conic-gradient(from -60deg, #000 ${p * 360}deg, transparent ${p * 360}deg)` }} />}
+    </span>
+  );
+};
+
 const Change: React.FC<{ b: Extract<Beat, { k: 'change' }>; f: number }> = ({ b, f }) => {
   const n = useN(); const e = ease(f), e2 = ease(f - 18, 14), e3 = spring({ frame: f - 34, fps: FPS, config: { damping: 12, stiffness: 170 } });
   return (
@@ -127,7 +140,7 @@ const Change: React.FC<{ b: Extract<Beat, { k: 'change' }>; f: number }> = ({ b,
         {b.old}
         <div style={{ position: 'absolute', left: -6, top: '52%', height: 7, background: C.red, width: `${interpolate(f, [10, 22], [0, 106], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}%` }} />
       </div>
-      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, opacity: e2, transform: `translateY(${(1 - e2) * 30}px)`, fontVariantNumeric: 'tabular-nums' }}>{b.now}</div>
+      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, opacity: e2, transform: `translateY(${(1 - e2) * 30}px)`, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={36}>{b.now}</PenRing></div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 28, marginTop: 24 }}>
         <div style={{ fontSize: 40, fontWeight: 700, color: C.mid, opacity: e2 }}>{b.unit}</div>
         <div style={{ transform: `scale(${e3})`, background: b.tone === 'red' ? C.red : C.green, color: b.tone === 'red' ? C.white : C.navy, fontWeight: 900, fontSize: 44, padding: '10px 30px', borderRadius: 999, whiteSpace: 'nowrap', flex: 'none' }}>{b.pill}</div>
@@ -140,7 +153,7 @@ const Figure: React.FC<{ b: Extract<Beat, { k: 'figure' }>; f: number }> = ({ b,
   const e = ease(f, 16); const n = useN();
   return (
     <div style={{ position: 'absolute', left: X, right: X, top: 300 }}>
-      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, transform: `scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: e, fontVariantNumeric: 'tabular-nums' }}>{b.value}</div>
+      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, transform: `scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: e, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={16}>{b.value}</PenRing></div>
       <div style={{ marginTop: 26, fontSize: 52, fontWeight: 900, color: C.navy, opacity: ease(f - 8) }}>{b.unit}</div>
       {b.note && <div style={{ marginTop: 14, fontSize: 40, fontWeight: 700, color: C.mid, opacity: ease(f - 16) }}>{b.note}</div>}
     </div>
@@ -159,7 +172,7 @@ const Rows: React.FC<{ b: Extract<Beat, { k: 'rows' }>; f: number; at: (s: numbe
           return (
             <div key={i} style={{ opacity: e, transform: `translateX(${(1 - e) * 40}px)`, fontSize: r.strong ? (n ? 56 : 68) : (n ? 44 : 56), fontWeight: r.strong ? 900 : 700, color: ink, display: 'flex', gap: 22, alignItems: 'center' }}>
               <span style={{ width: 16, height: 16, borderRadius: 8, background: r.strong ? C.yellow : dark ? C.mid : C.rule, flex: 'none' }} />
-              <span style={r.strong ? { background: C.yellow, color: C.navy, padding: '0 14px', marginLeft: -14, display: 'inline-block', transformOrigin: 'left center', transform: `scale(${1 + 0.12 * Math.max(0, Math.sin(Math.min(Math.max(rf, 0), 24) / 24 * Math.PI))})` } : {}}>{r.text}</span>
+              <span style={r.strong ? { background: C.yellow, color: C.navy, padding: '0 14px', marginLeft: -14, display: 'inline-block', transformOrigin: 'left center', transform: `scale(${1 + 0.12 * Math.max(0, Math.sin(Math.min(Math.max(rf, 0), 24) / 24 * Math.PI))})` } : {}}>{r.strong ? <PenRing f={rf} from={8}>{r.text}</PenRing> : r.text}</span>
             </div>
           );
         })}
@@ -200,7 +213,7 @@ const Card: React.FC<{ b: Extract<Beat, { k: 'card' }>; f: number }> = ({ b, f }
               strokeDasharray="120" strokeDashoffset={interpolate(f, [12, 30], [120, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} />
           </svg>
         )}
-        <div style={{ fontWeight: 900, fontSize: frist ? (n ? 104 : 120) : (n ? 68 : 84), lineHeight: 1.05, letterSpacing: '-0.03em', color: frist ? C.red : C.navy }}>{lines(b.text)}</div>
+        <div style={{ fontWeight: 900, fontSize: frist ? (n ? 104 : 120) : (n ? 68 : 84), lineHeight: 1.05, letterSpacing: '-0.03em', color: frist ? C.red : C.navy }}>{frist ? <PenRing f={f} from={14} color={C.navy}>{lines(b.text)}</PenRing> : lines(b.text)}</div>
       </div>
       {b.sub && <div style={{ marginTop: 36, fontSize: n ? 36 : 40, fontWeight: 700, color: C.mid, maxWidth: 1500 }}>{b.sub}</div>}
     </div>

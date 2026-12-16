@@ -119,8 +119,7 @@ export const CHAPTERS: Chapter[] = [
       { s: 1, k: 'statement', text: 'Geld vom\nFinanzamt zurück?', sub: 'Dann gibst du freiwillig ab.', art: { a: 'wallet', amount: 'Geld zurück' } },
       { s: 3, k: 'figure', value: '4 Jahre', unit: 'Zeit für die freiwillige Erklärung', note: 'Für 2026 also bis Ende 2030', art: { a: 'calendar', day: '2030', month: 'BIS ENDE', tone: 'navy' }, src: 'Abgabenordnung §§ 169, 170' },
       { s: 5, k: 'figure', value: '31.7.2027', unit: 'wenn du abgeben musst', note: 'Sieben Monate nach Jahresende', art: { a: 'calendar', day: '31', month: 'JULI', tone: 'navy' }, src: 'Abgabenordnung § 149' },
-      { s: 7, k: 'card', kind: 'achtung', text: 'Der 31. Juli 2027\nist ein Samstag.', art: { a: 'weekend' }, src: 'Abgabenordnung § 108' },
-      { s: 9, k: 'card', kind: 'frist', text: 'Montag, 2. August 2027', sub: 'wenn du abgeben musst, ohne Steuerberatung', art: { a: 'calendar', day: '2', month: 'MO AUGUST' }, src: 'Abgabenordnung § 108' },
+      { s: 7, k: 'card', kind: 'achtung', text: '31. Juli 2027:\nein Samstag.', sub: 'Dann endet die Frist am Montag, 2. August 2027.', art: { a: 'weekend' }, src: 'Abgabenordnung § 108' },
       { s: 10, k: 'rows', rows: [
         { s: 10, text: 'Mit Steuerberater oder Lohnsteuerhilfeverein:' }, { s: 12, text: 'normalerweise bis Ende Februar 2028', strong: true }], art: { a: 'calendar', day: 'FEB', month: '2028', tone: 'navy' }, src: 'Abgabenordnung § 149' },
       { s: 13, k: 'card', kind: 'tipp', text: 'Dein Chef schickt die Lohndaten\nbis Ende Februar ans Finanzamt.', sub: 'Danach abgeben, dann sind die Daten schon da.', art: { a: 'payslip', label: 'Lohndaten 2026', value: '✓' } },
