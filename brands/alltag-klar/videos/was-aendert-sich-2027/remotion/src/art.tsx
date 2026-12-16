@@ -21,7 +21,8 @@ export type Art =
   | { a: 'child'; coin: string }
   | { a: 'weekend' }
   | { a: 'mailbox' }
-  | { a: 'list'; dates: string[] };
+  | { a: 'list'; dates: string[] }
+  | { a: 'smile' };
 
 const lines2 = (t: string) => t.split('\n').map((l, i) => <React.Fragment key={i}>{i > 0 && <br />}{l}</React.Fragment>);
 
@@ -205,6 +206,20 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
             )}
           </svg>
           <div style={{ position: 'absolute', left: 445, top: 95, whiteSpace: 'nowrap', font: `900 56px ${F}`, color: C.navy }}>{art.coin}</div>
+        </Stage>
+      );
+    }
+    case 'smile': {
+      const wink = (f % 60) > 50 ? 0.15 : 1;
+      return (
+        <Stage f={f}>
+          <svg width="520" height="520" viewBox="0 0 520 520">
+            {Array.from({ length: 12 }).map((_, i) => { const r = (i * 30 + f * 0.8) * Math.PI / 180; return <line key={i} x1={260 + Math.cos(r) * 205} y1={260 + Math.sin(r) * 205} x2={260 + Math.cos(r) * 245} y2={260 + Math.sin(r) * 245} stroke={C.yellow} strokeWidth="16" strokeLinecap="round" />; })}
+            <circle cx="260" cy="260" r="175" fill={C.yellow} stroke={C.navy} strokeWidth="14" />
+            <ellipse cx="200" cy="220" rx="20" ry={28 * wink} fill={C.navy} />
+            <ellipse cx="320" cy="220" rx="20" ry="28" fill={C.navy} />
+            <path d="M170 300 Q260 390 350 300" stroke={C.navy} strokeWidth="16" fill="none" strokeLinecap="round" />
+          </svg>
         </Stage>
       );
     }

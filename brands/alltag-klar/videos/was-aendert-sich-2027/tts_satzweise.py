@@ -14,7 +14,11 @@ for scene in sorted(os.listdir(f'{P}/scenes2')):
     sents = [s.strip() for s in re.split(r'(?<=[.?!])\s+(?!(?:'+M+r')\b)(?=[A-ZÄÖÜ0-9„])', text) if s.strip()]
     d = f'{P}/sent3/{n}'; os.makedirs(d, exist_ok=True)
     for i, s in enumerate(sents):
-        open(f'{d}/{i:03d}.txt', 'w').write(SPOKEN.get(s, s) + '\n')
+        tf = f'{d}/{i:03d}.txt'
+        if os.path.exists(tf) and open(tf).read().strip() != SPOKEN.get(s, s):  # text at this index changed: drop the old take
+            for ext in ('.mp3', '.json'):
+                if os.path.exists(tf[:-4] + ext): os.remove(tf[:-4] + ext)
+        open(tf, 'w').write(SPOKEN.get(s, s) + '\n')
         olds = [f'{P}/sent2/{k}' for k in sorted(os.listdir(f'{P}/sent2')) if os.path.isdir(f'{P}/sent2/'+k)] + [f'{P}/sent/{k}' for k in sorted(os.listdir(f'{P}/sent')) if os.path.isdir(f'{P}/sent/'+k)] + [f'{P}/sent_v1/{k}' for k in sorted(os.listdir(f'{P}/sent_v1')) if os.path.isdir(f'{P}/sent_v1/'+k)]
         for old in olds:
           for of in sorted(os.listdir(old)):

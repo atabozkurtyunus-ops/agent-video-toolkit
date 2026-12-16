@@ -38,7 +38,8 @@ export const CHAPTERS: Chapter[] = [
         { s: 4, text: '1  Deutschlandticket' }, { s: 5, text: '2  Mindestlohn und Minijob' }, { s: 6, text: '3  Rente' },
         { s: 7, text: '4  Krankenkasse' }, { s: 8, text: '5  Steuererklärung' }, { s: 9, text: '6  Grundsteuer' }], art: { a: 'list', dates: ['31 DEZ', '1 JAN', '31 JAN', '15 FEB'] } },
       { s: 10, k: 'statement', text: 'Alle Zahlen aus\noffiziellen Quellen.', sub: 'Die Quelle steht unten im Bild.', art: { a: 'letter', label: 'Offizielle Quelle' } },
-      { s: 11, k: 'hook', words: 'Thema eins:\nDeutschland-\nticket', tone: 'yellow', art: { a: 'ticket', old: '63 €', price: '66,80 €' } },
+      { s: 11, k: 'hook', words: 'Viel Spaß\nbeim Zuschauen!', tone: 'yellow', art: { a: 'smile' } },
+      { s: 12, k: 'hook', words: 'Thema eins:\nDeutschland-\nticket', tone: 'yellow', art: { a: 'ticket', old: '63 €', price: '66,80 €' } },
     ],
   },
   {
