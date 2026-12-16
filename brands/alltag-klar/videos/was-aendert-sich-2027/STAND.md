@@ -26,3 +26,4 @@ Offen:
 - Playlist "Fristen und Geld 2027" privat angelegt (über Session "Alltag Klar Youtube"), ID laut Meldung PLNdNAk9rwPvA, 7 Shorts. Beim Veröffentlichen öffentlich machen und als Endbildschirm-Element setzen.
 - Jeder Satz jetzt auf -24 LUFS angeglichen (tts_satzweise.py), "Thema drei: die Rente." neu gesprochen (war 10 dB zu leise).
 - Satzenden mit 70 ms Ausblendung, Anfang 15 ms Einblendung (Klick zwischen Sätzen behoben).
+- Kapak: B (31.12. Bahn-Abo weg?) gewählt. Nach dem 31.12. auf kapak_A oder kapak_alt_ab_januar wechseln.
