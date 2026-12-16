@@ -21,8 +21,8 @@ const sfxFor = (c: Chapter, at: (s: number) => number): Cue[] => {
     if (i > 0 || c.n === 0) out.push({ frame: t, src: 'click', vol: 0.3 });
     if (b.k === 'card' && b.kind === 'achtung') { out.push({ frame: t, src: 'alert', vol: 0.6 }); out.push({ frame: t + 4, src: 'pop', vol: 0.5 }); }
     if (b.k === 'card' && b.kind === 'frist') { out.push({ frame: t + 2, src: 'dink_chime', vol: 0.45 }); out.push({ frame: t + 12, src: 'pen', vol: 0.35 }); }
-    if (b.k === 'close') { [3, 4, 5, 6].forEach((k) => out.push({ frame: at(k), src: 'dink_tick', vol: 0.4 })); out.push({ frame: at(2) + 8, src: 'pop', vol: 0.4 }); }
-    if (b.k === 'end') { out.push({ frame: at(8), src: 'dink_chime', vol: 0.5 }); out.push({ frame: at(12), src: 'dink_chime', vol: 0.35 }); }
+    if (b.k === 'close') { [2, 3, 4, 5].forEach((k) => out.push({ frame: at(k), src: 'dink_tick', vol: 0.4 })); out.push({ frame: at(1) + 8, src: 'pop', vol: 0.4 }); }
+    if (b.k === 'end') { out.push({ frame: at(7), src: 'dink_chime', vol: 0.5 }); out.push({ frame: at(11), src: 'dink_chime', vol: 0.35 }); }
     if (b.k === 'hook') out.push({ frame: t + 2, src: 'pop', vol: 0.35 });
     if (b.k === 'change') { out.push({ frame: t + 10, src: 'pen', vol: 0.4 }); out.push({ frame: t + 34, src: 'pop', vol: 0.4 }); }
     if (b.k === 'rows') b.rows.forEach((r, j) => { const rt = at(r.s) + b.rows.slice(0, j).filter((q) => q.s === r.s).length * 10; if (rt > t) out.push({ frame: rt, src: 'dink_tick', vol: 0.35 }); if (r.strong) out.push({ frame: rt + 6, src: 'pen', vol: 0.3 }); });
@@ -282,14 +282,14 @@ const Mini: React.FC<{ a: 'ticket' | 'card' | 'house' | 'form' }> = ({ a }) => (
 
 const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) => {
   const rows = [
-    { s: 3, d: '31.12.', t: 'Deutschlandticket: Bahn-Abo reaktivieren', i: 'ticket' as const },
-    { s: 4, d: '31.1.', t: 'Krankenkasse wechseln, wenn sie im Januar erhöht', i: 'card' as const },
-    { s: 5, d: '15.2.', t: 'Grundsteuer: erste Rate', i: 'house' as const },
-    { s: 6, d: '2.8.', t: 'Steuererklärung für 2026, wenn du musst', i: 'form' as const },
+    { s: 2, d: '31.12.', t: 'Deutschlandticket: Bahn-Abo reaktivieren', i: 'ticket' as const },
+    { s: 3, d: '31.1.', t: 'Krankenkasse wechseln, wenn sie im Januar erhöht', i: 'card' as const },
+    { s: 4, d: '15.2.', t: 'Grundsteuer: erste Rate', i: 'house' as const },
+    { s: 5, d: '2.8.', t: 'Steuererklärung für 2026, wenn du musst', i: 'form' as const },
   ];
-  const shotF = f - at(2);
+  const shotF = f - at(1);
   const flash = interpolate(shotF, [8, 12, 22], [0, 0.85, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const ask = f >= at(8);
+  const ask = f >= at(7);
   return (
     <>
       <div style={{ position: 'absolute', left: X, right: X, top: 200, opacity: ask ? 0.25 : 1 }}>
@@ -304,9 +304,9 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
             </div>
           );
         })}
-        <div style={{ marginTop: 26, fontSize: 34, fontWeight: 700, color: C.light, opacity: f >= at(7) ? 1 : 0 }}>Alle Quellen stehen in der Beschreibung.</div>
+        <div style={{ marginTop: 26, fontSize: 34, fontWeight: 700, color: C.light, opacity: f >= at(6) ? 1 : 0 }}>Alle Quellen stehen in der Beschreibung.</div>
       </div>
-      {shotF >= 0 && f < at(3) && (
+      {shotF >= 0 && f < at(2) && (
         <svg style={{ position: 'absolute', left: 0, top: 0 }} width="1920" height="1080">
           {[[40, 30, 1, 1], [1880, 30, -1, 1], [40, 1050, 1, -1], [1880, 1050, -1, -1]].map(([x, y, sx, sy], i) => (
             <path key={i} d={`M${x} ${y + 90 * sy} V${y} H${x + 90 * sx}`} stroke={C.yellow} strokeWidth="10" fill="none" strokeLinecap="round" />
@@ -315,9 +315,9 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
       )}
       <div style={{ position: 'absolute', inset: 0, background: C.white, opacity: flash }} />
       {ask && (
-        <div style={{ position: 'absolute', left: X, right: X, top: 430, transform: `scale(${spring({ frame: f - at(8), fps: FPS, config: { damping: 14 } })})`, transformOrigin: 'left center' }}>
+        <div style={{ position: 'absolute', left: X, right: X, top: 430, transform: `scale(${spring({ frame: f - at(7), fps: FPS, config: { damping: 14 } })})`, transformOrigin: 'left center' }}>
           <div style={{ display: 'inline-block', background: C.yellow, color: C.navy, fontWeight: 900, fontSize: 84, lineHeight: 1.05, padding: '28px 44px', borderRadius: 28 }}>Welche Änderung<br />betrifft dich am meisten?</div>
-          <div style={{ marginTop: 30, fontSize: 52, fontWeight: 900, color: C.white, opacity: f >= at(9) ? 1 : 0 }}>Schreib es in die Kommentare.</div>
+          <div style={{ marginTop: 30, fontSize: 52, fontWeight: 900, color: C.white, opacity: f >= at(8) ? 1 : 0 }}>Schreib die Nummer in die Kommentare.</div>
         </div>
       )}
     </>
@@ -349,31 +349,37 @@ const Hook: React.FC<{ b: Extract<Beat, { k: 'hook' }>; f: number; light?: boole
 
 // Last 20 s: room on the right and at the bottom for YouTube's end screen elements.
 const End: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) => {
-  const q = f >= at(7) + 8 ? spring({ frame: f - at(7) - 8, fps: FPS, config: { damping: 14 } }) : 0;
-  const arrow = f >= at(10) ? spring({ frame: f - at(10), fps: FPS, config: { damping: 12 } }) : 0;
-  const a = f >= at(12) ? spring({ frame: f - at(12), fps: FPS, config: { damping: 16 } }) : 0;
+  const q = f >= at(6) + 8 ? spring({ frame: f - at(6) - 8, fps: FPS, config: { damping: 14 } }) : 0;
+  const arrow = f >= at(9) ? spring({ frame: f - at(9), fps: FPS, config: { damping: 12 } }) : 0;
+  const a = f >= at(11) ? spring({ frame: f - at(11), fps: FPS, config: { damping: 16 } }) : 0;
   const tw = (i: number) => 0.55 + 0.45 * Math.sin(f / 9 + i * 1.7);
   return (
     <>
-      <div style={{ position: 'absolute', left: X, top: 120, width: 820, opacity: interpolate(f - at(7), [0, 12], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>
+      <div style={{ position: 'absolute', left: X, top: 90, width: 820, opacity: interpolate(f - at(6), [0, 12], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>
         <div style={{ fontSize: 34, fontWeight: 700, color: C.light }}>Alle Quellen stehen in der Beschreibung.</div>
       </div>
-      <div style={{ position: 'absolute', left: X, top: 230, width: 840, transform: `scale(${q})`, transformOrigin: 'left top' }}>
-        <div style={{ display: 'inline-block', background: C.yellow, color: C.navy, fontWeight: 900, fontSize: 76, lineHeight: 1.05, padding: '26px 40px', borderRadius: 28 }}>Welche Änderung<br />betrifft dich<br />am meisten?</div>
-        <div style={{ marginTop: 28, fontSize: 48, fontWeight: 900, color: C.white, opacity: f >= at(9) ? 1 : 0 }}>Schreib es in die Kommentare.</div>
+      <div style={{ position: 'absolute', left: X, top: 170, width: 900, transform: `scale(${q})`, transformOrigin: 'left top' }}>
+        <div style={{ display: 'inline-block', background: C.yellow, color: C.navy, fontWeight: 900, fontSize: 68, lineHeight: 1.05, padding: '24px 38px', borderRadius: 28 }}>Welche Änderung<br />betrifft dich<br />am meisten?</div>
+        <div style={{ marginTop: 24, fontSize: 42, fontWeight: 900, color: C.white, whiteSpace: 'nowrap', opacity: f >= at(8) ? 1 : 0 }}>Schreib die Nummer in die Kommentare.</div>
+        <div style={{ marginTop: 22, display: 'flex', gap: 10, whiteSpace: 'nowrap' }}>
+          {['Ticket', 'Lohn', 'Rente', 'Kasse', 'Steuer', 'Grundsteuer'].map((t, i) => {
+            const pe = f >= at(8) + i * 4 ? spring({ frame: f - at(8) - i * 4, fps: FPS, config: { damping: 12 } }) : 0;
+            return <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 10, border: `3px solid ${C.light}`, borderRadius: 40, padding: '5px 14px 5px 5px', fontSize: 26, fontWeight: 700, color: C.white, transform: `scale(${pe})` }}><span style={{ width: 38, height: 38, borderRadius: 19, background: C.yellow, color: C.navy, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900 }}>{i + 1}</span>{t}</div>;
+          })}
+        </div>
       </div>
-      <div style={{ position: 'absolute', left: 1000, top: 500, display: 'flex', alignItems: 'center', gap: 16, opacity: arrow, transform: `translateX(${(1 - arrow) * -40 + Math.sin(f / 8) * 6}px)` }}>
+      <div style={{ position: 'absolute', left: 1220, top: 400, display: 'flex', alignItems: 'center', gap: 16, opacity: arrow, transform: `translateX(${(1 - arrow) * -40 + Math.sin(f / 8) * 6}px)` }}>
         <svg width="120" height="60"><path d="M6 30 H100 M78 8 L104 30 L78 52" stroke={C.yellow} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </div>
-      <div style={{ position: 'absolute', left: X, top: 640, display: 'flex', alignItems: 'flex-end', gap: 34, opacity: a, transform: `translateY(${(1 - a) * 30}px)` }}>
-        <svg width="250" height="330" viewBox="0 0 90 118">
+      <div style={{ position: 'absolute', left: X, top: 650, display: 'flex', alignItems: 'flex-end', gap: 34, opacity: a, transform: `translateY(${(1 - a) * 30}px)` }}>
+        <svg width="250" height="328" viewBox="0 0 90 118">
           <path d="M45 4 l3.5 7 l7.5 1 l-5.5 5 l1.5 7.5 l-7 -3.5 l-7 3.5 l1.5 -7.5 l-5.5 -5 l7.5 -1 z" fill={C.yellow} transform={`rotate(${Math.sin(f / 20) * 6} 45 15)`} />
           <path d="M45 18 L70 52 H58 L78 80 H64 L86 104 H4 L26 80 H12 L32 52 H20 Z" fill={C.green} />
           <rect x="38" y="104" width="14" height="12" rx="2" fill={C.light} />
           <path d="M28 60 Q45 68 62 58 M20 86 Q45 96 72 84" stroke={C.white} strokeWidth="2" fill="none" opacity="0.7" />
           {[[45, 34], [36, 48], [55, 46], [30, 70], [50, 74], [64, 70], [22, 96], [40, 98], [60, 96], [74, 94]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="3.4" fill={i % 3 === 0 ? C.red : C.yellow} opacity={tw(i)} />)}
         </svg>
-        <div style={{ fontSize: 60, fontWeight: 900, lineHeight: 1.1, color: C.white, paddingBottom: 30 }}>Schönen vierten Advent<br /><span style={{ color: C.yellow }}>und frohe Weihnachten!</span></div>
+        <div style={{ fontSize: 54, fontWeight: 900, lineHeight: 1.1, color: C.white, paddingBottom: 24 }}>Schönen vierten Advent<br /><span style={{ color: C.yellow }}>und frohe Weihnachten!</span></div>
       </div>
     </>
   );
@@ -388,7 +394,7 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
   const idx = (() => { let a = 0; c.beats.forEach((b, i) => { if (f >= at(b.s)) a = i; }); return a; })();
   const b = c.beats[idx]; const bf = f - at(b.s);
   const sent = tm.findIndex((x, i) => f >= x.start * FPS && (i === tm.length - 1 || f < tm[i + 1].start * FPS));
-  const closeHi = c.n === 7 ? [[3, 1], [4, 4], [5, 6], [6, 5]].filter(([s]) => f >= at(s)).map(([, n]) => n) : [];
+  const closeHi = c.n === 7 ? [[2, 1], [3, 4], [4, 6], [5, 5]].filter(([s]) => f >= at(s)).map(([, n]) => n) : [];
   return (
     <AbsoluteFill style={{ background: dark ? C.navy : C.bone, fontFamily: F }}>
       <Audio src={staticFile(`audio/0${c.n}.mp3`)} />

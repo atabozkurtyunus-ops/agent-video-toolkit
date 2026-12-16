@@ -19,3 +19,9 @@ Offen:
 - out/lang2027.final.mp4 (8:00, -14.6 LUFS, -1.9 dBTP, qc PASS mit 7 Warnungen zu ruhigen Standbildern). Keine Stille über 0,61 s außer dem geplanten Endbildschirm (5,6 s).
 - KAPITEL in youtube.txt auf die neue Reihenfolge gesetzt.
 - Offen: 18.12 Bundesrat (Kindergeld, Grundfreibetrag), Kanalzahlen am Abend, Finale am 19.12.
+
+## 16.12 Nachmittag
+- Teaser am Ende der Kapitel 1 bis 5, Abo-Hinweis in der Mitte (nach Rente).
+- Neuer Schluss (Screenshot zuerst, Nummer 1 bis 6 in die Kommentare, "Rechts findest du kurze Videos zu jedem Thema"), Bilder neben den Fristen, größerer Baum.
+- Playlist "Fristen und Geld 2027" privat angelegt (über Session "Alltag Klar Youtube"), ID laut Meldung PLNdNAk9rwPvA, 7 Shorts. Beim Veröffentlichen öffentlich machen und als Endbildschirm-Element setzen.
+- Jeder Satz jetzt auf -24 LUFS angeglichen (tts_satzweise.py), "Thema drei: die Rente." neu gesprochen (war 10 dB zu leise).

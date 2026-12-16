@@ -136,5 +136,5 @@ export const CHAPTERS: Chapter[] = [
       { s: 11, k: 'card', kind: 'frist', text: '15. Februar', sub: 'Merk dir: Und einen Monat Zeit für einen Einspruch.', art: { a: 'calendar', day: '15', month: 'FEBRUAR' } },
     ],
   },
-  { n: 7, title: 'Alle Fristen', beats: [{ s: 0, k: 'close' }, { s: 7, k: 'end' }] },
+  { n: 7, title: 'Alle Fristen', beats: [{ s: 0, k: 'close' }, { s: 6, k: 'end' }] },
 ];
