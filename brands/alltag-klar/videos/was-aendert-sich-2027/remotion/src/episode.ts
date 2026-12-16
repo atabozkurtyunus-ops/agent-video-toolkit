@@ -54,6 +54,7 @@ export const CHAPTERS: Chapter[] = [
       { s: 22, k: 'card', kind: 'vergiss', text: 'Lies Post und E-Mails\nvon deinem Verkehrsunternehmen.', art: { a: 'mailbox' } },
       { s: 23, k: 'statement', text: 'Zu teuer?\nMonatlich kündbar.', sub: 'Bei der Bahn bis zum 10. eines Monats.', art: { a: 'calendar', day: '10', month: 'JEDEN MONAT', tone: 'navy' } },
       { s: 26, k: 'card', kind: 'frist', text: '31. Dezember', sub: 'Merk dir: Bis dahin kannst du dein Bahn-Abo retten.', art: { a: 'calendar', day: '31', month: 'DEZEMBER' } },
+      { s: 28, k: 'hook', words: 'Gleich:\nMindestlohn', tone: 'yellow', art: { a: 'payslip', label: 'Stundenlohn', value: '? €' } },
     ],
   },
   {
@@ -69,6 +70,7 @@ export const CHAPTERS: Chapter[] = [
       { s: 20, k: 'card', kind: 'achtung', text: 'Regelmäßig mehr\nals 633 €? Dann kein\nMinijob mehr.', sub: 'Darüber nur unvorhersehbar und in höchstens zwei Monaten im Jahr.', art: { a: 'payslip', label: 'Minijob', value: '633 €' }, src: 'SGB IV § 8' },
       { s: 24, k: 'card', kind: 'vergiss', text: 'Prüf deine Lohnabrechnung\nfür Januar.', sub: 'Weniger als 14,60 € pro Stunde? Sprich mit deinem Chef.', art: { a: 'payslip', label: 'Stundenlohn', value: '14,60 €' } },
       { s: 28, k: 'card', kind: 'frist', text: 'Februar', sub: 'Merk dir: Dann kommt die erste Abrechnung mit dem neuen Lohn.', art: { a: 'calendar', day: 'FEB', month: '2027', tone: 'navy' } },
+      { s: 30, k: 'hook', words: 'Gleich:\nGeld fürs Kind', tone: 'yellow', art: { a: 'child', coin: '10 €' } },
     ],
   },
   {
@@ -90,6 +92,8 @@ export const CHAPTERS: Chapter[] = [
       { s: 26, k: 'statement', text: 'Schon Riester?\nDer Vertrag\nläuft weiter.', art: { a: 'letter', label: 'Riester-Vertrag' } },
       { s: 28, k: 'card', kind: 'achtung', text: 'Neuer Vertrag dazu?\nDann gelten die neuen\nRegeln auch für den alten.', art: { a: 'letter', label: 'Riester-Vertrag' }, src: 'Deutsche Rentenversicherung' },
       { s: 29, k: 'card', kind: 'vergiss', text: 'Nichts überstürzt\nabschließen. Lass dich\nneutral beraten.', art: { a: 'piggy', coin: '' } },
+      { s: 31, k: 'hook', words: 'Abonniere\nAlltag Klar', tone: 'white', art: { a: 'phone', status: 'Alltag Klar', button: 'Abonnieren', tapAt: 40 } },
+      { s: 35, k: 'hook', words: 'Gleich:\nKrankenkasse', tone: 'yellow', art: { a: 'card', value: '?' } },
     ],
   },
   {
@@ -104,6 +108,7 @@ export const CHAPTERS: Chapter[] = [
         { s: 17, text: 'Wechsel im Januar: neue Kasse ab 1. April', strong: true }], art: { a: 'switch' } },
       { s: 18, k: 'card', kind: 'vergiss', text: 'Prüf im Januar den\nZusatzbeitrag deiner Kasse.', sub: 'Liste aller Kassen: GKV-Spitzenverband. Neue Sätze stehen dort ab dem Tag, an dem sie gelten.', art: { a: 'card', value: '?' } },
       { s: 22, k: 'card', kind: 'frist', text: '31. Januar', sub: 'Merk dir: Bis dahin darfst du wechseln, wenn deine Kasse im Januar teurer wird.', art: { a: 'calendar', day: '31', month: 'JANUAR' } },
+      { s: 24, k: 'hook', words: 'Nicht der\n31. Juli', tone: 'red', art: { a: 'calendar', day: '31', month: 'JULI', cross: true } },
     ],
   },
   {
@@ -117,6 +122,7 @@ export const CHAPTERS: Chapter[] = [
         { s: 10, text: 'Mit Steuerberater oder Lohnsteuerhilfeverein:' }, { s: 12, text: 'normalerweise bis Ende Februar 2028', strong: true }], art: { a: 'calendar', day: 'FEB', month: '2028', tone: 'navy' }, src: 'Abgabenordnung § 149' },
       { s: 13, k: 'card', kind: 'tipp', text: 'Dein Chef schickt die Lohndaten\nbis Ende Februar ans Finanzamt.', sub: 'Danach abgeben, dann sind die Daten schon da.', art: { a: 'payslip', label: 'Lohndaten 2026', value: '✓' } },
       { s: 15, k: 'card', kind: 'frist', text: '2. August', sub: 'Merk dir: wenn du abgeben musst.', art: { a: 'calendar', day: '2', month: 'AUGUST' } },
+      { s: 17, k: 'hook', words: 'Nur 1 Monat\nZeit', tone: 'red', art: { a: 'letter', label: 'Bescheid', stamp: '1 Monat\nEinspruch' } },
     ],
   },
   {

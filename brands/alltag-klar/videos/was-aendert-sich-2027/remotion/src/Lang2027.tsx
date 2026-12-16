@@ -324,12 +324,14 @@ const keyZoom = (b: Beat, bf: number) => {
 };
 
 // First frame: one big picture and 2-4 big words, moving from frame 0, no brand bar.
-const Hook: React.FC<{ b: Extract<Beat, { k: 'hook' }>; f: number }> = ({ b, f }) => {
+const Hook: React.FC<{ b: Extract<Beat, { k: 'hook' }>; f: number; light?: boolean }> = ({ b, f, light }) => {
   const e = spring({ frame: f, fps: FPS, config: { damping: 13, stiffness: 160 } });
+  // On the light chapter ground yellow and white words would vanish: they sit in a pill there instead.
+  const pill = light && b.tone !== 'red' ? (b.tone === 'yellow' ? { background: C.yellow, color: C.navy } : { background: C.navy, color: C.white }) : null;
   const ink = b.tone === 'red' ? C.red : b.tone === 'yellow' ? C.yellow : C.white;
   return (
     <div style={{ position: 'absolute', left: X, right: 800, top: 300, transform: `translateX(${(1 - e) * -60}px) scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: Math.min(1, 0.4 + e) }}>
-      <div style={{ fontWeight: 900, fontSize: 112, lineHeight: 1.0, letterSpacing: '-0.035em', color: ink, whiteSpace: 'nowrap' }}>{lines(b.words)}</div>
+      <div style={{ display: 'inline-block', fontWeight: 900, fontSize: 112, lineHeight: 1.0, letterSpacing: '-0.035em', color: ink, whiteSpace: 'nowrap', ...(pill ? { ...pill, padding: '28px 44px', borderRadius: 28 } : {}) }}>{lines(b.words)}</div>
     </div>
   );
 };
@@ -390,7 +392,7 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
       <Narrow.Provider value={!!b.art}>
       <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, right: b.art ? 780 : 0, transform: `scale(${(1 + Math.min(bf, 450) * 0.00008) * keyZoom(b, bf)})`, transformOrigin: '120px 420px' }}>
       {b.k === 'title' && <Title0 f={bf} />}
-      {b.k === 'hook' && <Hook b={b} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} />}
+      {b.k === 'hook' && <Hook b={b} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} light={c.n !== 0} />}
       {b.k === 'end' && <End f={f} at={at} />}
       {b.k === 'statement' && <Statement b={b} f={bf} dark={dark} />}
       {b.k === 'change' && <Change b={b} f={bf} />}

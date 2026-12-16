@@ -68,7 +68,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
         <Stage f={f}>
           <div style={{ width: 360, height: 680, borderRadius: 56, background: C.navy, padding: 22, boxSizing: 'border-box' }}>
             <div style={{ width: '100%', height: '100%', borderRadius: 38, background: C.white, position: 'relative', overflow: 'hidden', fontFamily: F }}>
-              <div style={{ height: 90, background: C.bone, display: 'flex', alignItems: 'center', padding: '0 28px', font: `900 30px ${F}`, color: C.navy }}>Mein Abo</div>
+              <div style={{ height: 90, background: C.bone, display: 'flex', alignItems: 'center', padding: '0 28px', font: `900 30px ${F}`, color: C.navy }}>{art.button === 'Abonnieren' ? 'Kanal' : 'Mein Abo'}</div>
               {art.status && <div style={{ margin: '40px 28px 0', padding: '18px 20px', borderRadius: 18, background: '#fde8e8', color: C.red, font: `700 28px ${F}`, lineHeight: 1.2 }}>{art.status}</div>}
               <div style={{ position: 'absolute', left: 28, right: 28, bottom: 70, height: 96, borderRadius: 48, background: pressed ? C.green : C.yellow, color: C.navy, display: 'flex', alignItems: 'center', justifyContent: 'center', font: `900 30px ${F}`, transform: `scale(${pressed ? 0.96 + 0.04 * sp(f - tap - 4) : 1})` }}>{art.button}</div>
               {pressed && <div style={{ position: 'absolute', left: 150 - 60 * ring, bottom: 118 - 60 * ring, width: 40 + 120 * ring, height: 40 + 120 * ring, borderRadius: 999, border: `6px solid ${C.navy}`, opacity: 1 - ring }} />}
@@ -204,7 +204,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
               </g>
             )}
           </svg>
-          <div style={{ position: 'absolute', left: 405, top: 95, whiteSpace: 'nowrap', font: `900 56px ${F}`, color: C.navy }}>{art.coin}</div>
+          <div style={{ position: 'absolute', left: 445, top: 95, whiteSpace: 'nowrap', font: `900 56px ${F}`, color: C.navy }}>{art.coin}</div>
         </Stage>
       );
     }
