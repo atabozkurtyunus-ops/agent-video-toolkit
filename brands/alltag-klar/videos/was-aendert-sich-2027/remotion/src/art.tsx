@@ -45,7 +45,7 @@ const Calendar: React.FC<{ day: string; month: string; tone?: 'red' | 'navy'; cr
     <line x1="330" y1="30" x2="330" y2="96" stroke={C.navy} strokeWidth="22" strokeLinecap="round" />
     <text x="230" y="140" textAnchor="middle" fill={C.white} style={{ font: `900 52px ${F}`, letterSpacing: 4 }}>{month}</text>
     <text x="230" y="350" textAnchor="middle" fill={C.navy} style={{ font: `900 ${day.length > 2 ? 120 : 170}px ${F}` }}>{day}</text>
-    {cross && <path d="M110 200 L350 400 M350 200 L110 400" stroke={C.red} strokeWidth="26" strokeLinecap="round"
+    {cross && <path d="M110 200 L350 400 M350 200 L110 400" stroke={C.red} strokeWidth="16" strokeLinecap="round" opacity={0.7}
       strokeDasharray="320" strokeDashoffset={interpolate(f, [10, 26], [320, 0], cl)} />}
   </svg>
 );
@@ -86,13 +86,13 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
     case 'calendar':
       return <Stage f={f}><div style={{ transform: `scale(${1 + 0.12 * sp(f - 6, 10) - 0.06 * sp(f - 30, 20)})` }}><Calendar day={art.day} month={art.month} tone={art.tone} cross={art.cross} f={f} /></div></Stage>;
     case 'weekend': {
-      const arrow = interpolate(f, [30, 50], [0, 1], cl);
+      const arrow = interpolate(f, [14, 28], [0, 1], cl);
       return (
         <Stage f={f}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <Calendar day="31" month="SA JULI" cross f={f} size={300} />
             <svg width="90" height="80"><path d={`M5 40 H${5 + 70 * arrow}`} stroke={C.navy} strokeWidth="12" strokeLinecap="round" />{arrow > 0.9 && <path d="M55 15 L80 40 L55 65" stroke={C.navy} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" />}</svg>
-            <div style={{ opacity: interpolate(f, [44, 56], [0, 1], cl) }}><Calendar day="2" month="MO AUG" tone="navy" f={f} size={300} /></div>
+            <div style={{ opacity: interpolate(f, [24, 34], [0, 1], cl), transform: `scale(${0.8 + 0.2 * sp(f - 24, 12)})` }}><Calendar day="2" month="MO AUG" tone="navy" f={f} size={300} /></div>
           </div>
         </Stage>
       );

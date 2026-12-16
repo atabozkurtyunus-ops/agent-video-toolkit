@@ -31,3 +31,4 @@ Offen:
 - Frühstart-Teil bewegter: Glas, das sich mit Münzen füllt (10 € bis 120 € bzw. 1.440 €), Kind wächst von 6 auf 18 Jahre, Antrag mit Stempel 'Nicht nötig'.
 - Kap. 1, Sätze 25-27 (Bahn bis 10., Merk dir 31. Dezember, Bis dahin ...) neu gesprochen, Stimme passte nicht zu den Nachbarsätzen (F0 184-188 Hz statt ~220).
 - Riester-Teil abwechslungsreicher: Vertrag wird getauscht (Riester -> Neu 2027), Kurve ohne Garantie, Glas bis 540 €, Sprechblasen bei 'neutral beraten'. Sparschwein nur noch bei '50 Cent'.
+- Steuer: Wochenend-Kalender schneller (2. August kommt nach 1 s), Kreuz dünner, damit '31' lesbar bleibt; Karte 'Montag, 2. August' mit eigenem Kalender.
