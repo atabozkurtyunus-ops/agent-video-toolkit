@@ -29,7 +29,7 @@ const lines2 = (t: string) => t.split('\n').map((l, i) => <React.Fragment key={i
 const Stage: React.FC<{ f: number; children: React.ReactNode }> = ({ f, children }) => {
   const e = sp(f, 16);
   const bob = Math.sin(f / 22) * 10, tilt = Math.sin(f / 37) * 1.5; // a slow idle float, so a held picture still breathes
-  return <div style={{ position: 'absolute', right: 120, top: 210, width: 700, height: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `translateY(${(1 - e) * 40 + bob}px) rotate(${tilt}deg) scale(${0.92 + 0.08 * e})`, opacity: e }}>{children}</div>;
+  return <div style={{ position: 'absolute', right: 120, top: 150, width: 700, height: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `translateY(${(1 - e) * 40 + bob}px) rotate(${tilt}deg) scale(${0.84 + 0.06 * e})`, opacity: e }}>{children}</div>;
 };
 
 const Calendar: React.FC<{ day: string; month: string; tone?: 'red' | 'navy'; cross?: boolean; f: number; size?: number }> = ({ day, month, tone = 'red', cross, f, size = 460 }) => (

@@ -425,12 +425,12 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
       </Narrow.Provider>
       {b.art && <ArtView key={`${c.n}-${idx}`} art={b.art} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} />}
       {b.src && (
-        <div style={{ position: 'absolute', right: X, bottom: 110, fontSize: 28, fontWeight: 700, color: C.mid, display: 'flex', gap: 10, alignItems: 'center', opacity: ease(bf - 20) }}>
-          <span style={{ width: 10, height: 10, borderRadius: 5, background: C.yellow }} />Quelle: {b.src} · {CHECKED}
+        <div style={{ position: 'absolute', right: X, bottom: 178, fontSize: 34, fontWeight: 700, color: dark ? C.light : C.mid, background: dark ? C.navy : C.bone, padding: '4px 0 4px 12px', borderRadius: 12, zIndex: 3, display: 'flex', gap: 10, alignItems: 'center', opacity: ease(bf - 20) }}>
+          <span style={{ width: 14, height: 14, borderRadius: 7, background: C.yellow }} />Quelle: {b.src} · {CHECKED}
         </div>
       )}
       {sent >= 0 && b.k !== 'hook' && b.k !== 'end' && (
-        <div style={{ position: 'absolute', left: X, right: X, bottom: 44, fontSize: 34, fontWeight: 700, lineHeight: 1.25, color: dark ? C.light : C.mid }}>{tm[sent].text}</div>
+        <div style={{ position: 'absolute', left: X, right: X, bottom: 40, fontSize: 46, fontWeight: 700, lineHeight: 1.2, color: dark ? C.white : C.navy }}>{tm[sent].text}</div>
       )}
     </AbsoluteFill>
   );

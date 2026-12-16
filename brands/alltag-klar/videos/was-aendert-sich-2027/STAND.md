@@ -27,3 +27,4 @@ Offen:
 - Jeder Satz jetzt auf -24 LUFS angeglichen (tts_satzweise.py), "Thema drei: die Rente." neu gesprochen (war 10 dB zu leise).
 - Satzenden mit 70 ms Ausblendung, Anfang 15 ms Einblendung (Klick zwischen Sätzen behoben).
 - Kapak: B2 (31.12. Bahn-Abo weg? + 5 weitere Änderungen) gewählt. Nach dem 31.12. auf kapak_A oder kapak_alt_ab_januar wechseln.
+- Untertitel 46 px (vorher 34), Quellenschild 34 px (vorher 28) mit Hintergrund, Bilder etwas kleiner und höher, damit nichts überlappt (Handy: 82 % der Aufrufe).
