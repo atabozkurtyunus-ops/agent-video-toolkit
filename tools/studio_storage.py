@@ -15,7 +15,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[1]
 GIB = 1024**3
-DEFAULT_ARCHIVE = Path.home() / "VideoStudio" / "archives"
+DEFAULT_ARCHIVE = Path("~/VideoStudio/archives")
 
 
 def encode(record):
@@ -94,6 +94,21 @@ def fingerprint(path):
 
 
 def archive(root, base, project, full_copy=False):
+    warnings = []
+    with contextlib.ExitStack() as locks:
+        if project == "unreal-studio":
+            for stage in sorted(stages(root)):
+                if os.path.lexists(stage / "session.lock"):
+                    locks.enter_context(stage_lock(stage))
+                else:
+                    warnings.append(f"No existing lock for {stage}. Confirm writers are stopped")
+                if os.path.lexists(stage / ".save-pending"):
+                    warnings.append(f"Interrupted save at {stage}. Forensic copy only")
+        result = _archive(root, base, project, full_copy)
+        return dict(result, warnings=warnings)
+
+
+def _archive(root, base, project, full_copy):
     if base.is_relative_to(root) or base.resolve() != base:
         raise ValueError("Choose an archive outside the checkout without links")
     base.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -239,7 +254,7 @@ def audit(root, budget=10, floor=50):
 
 
 def notice(root):
-    """Advisory CLI hook. Never allocate a worker or block shutdown."""
+    """Advisory CLI hook. Synchronous size scan. Errors do not veto shutdown."""
     try:
         if os.environ.get("STUDIO_STORAGE_AUDIT") == "0":
             return
@@ -256,7 +271,7 @@ def notice(root):
 
 
 @contextlib.contextmanager
-def idle(stage):
+def stage_lock(stage):
     """Use the existing lock without creating a studio or modifying its files."""
     if os.name != "posix":
         raise RuntimeError("Stage lock checks require POSIX")
@@ -264,6 +279,12 @@ def idle(stage):
 
     with regular(stage / "session.lock").open("rb") as stream:
         fcntl.flock(stream, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        yield
+
+
+@contextlib.contextmanager
+def idle(stage):
+    with stage_lock(stage):
         if blockers(stage):
             raise RuntimeError(f"Blocked stage: {stage}")
         yield
@@ -407,6 +428,8 @@ def main():
         report = plan(ROOT, folder, 0)
         return dict(duplicates=report["plan"]["matches"], blocked=report["blocked"],
                     counts={k: v for k, v in report["summary"].items() if not k.startswith("eligible")})
+    print("A same-disk archive cannot protect against disk failure. Keep an independent backup.",
+          file=sys.stderr)
     if args.approve is not None:
         return apply_plan(ROOT, folder, args.days, args.approve)
     return plan(ROOT, folder, args.days)

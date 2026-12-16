@@ -130,6 +130,13 @@ class Retention(unittest.TestCase):
             storage.apply_plan(self.root, self.archive, 7, approved)
         self.assertTrue(self.frame.exists())
 
+    def test_archive_checks_startup_lock_and_reports_interrupted_save(self):
+        with storage.idle(self.stage), self.assertRaises(BlockingIOError):
+            self.save()
+        (self.stage / ".save-pending").touch()
+        result = storage.archive(self.root, self.base, "unreal-studio", True)
+        self.assertIn("Forensic", result["warnings"][0])
+
     def test_busy_or_linked_frames_are_skipped(self):
         self.age()
         with storage.idle(self.stage):
