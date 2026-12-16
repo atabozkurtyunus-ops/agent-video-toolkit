@@ -48,7 +48,7 @@ We changed only head rotation over an existing action and retained seven manual 
 
 Each edit returned to the laptop before its render. A fresh local restore and save reproduced each digest. After the second edit, the inventory contained exactly the two additions. We read the first edit again and its keys still matched. Both edits and the baseline sequence rendered 100 HD frames apiece at 30 fps. After termination we restored four snapshots covering the earlier sequence, the baseline and both new edits from a single private archive and reproduced all four snapshot IDs.
 
-At 480 by 270, mean absolute RGB differences from the baseline sequence on a 0 to 255 scale were 10.53 and 12.62. The two edits differed by 5.57. Comparing this baseline with its render on the previous replacement worker differed by 0.72. This comparison checks visible change. It cannot establish acting quality or exact frame equality.
+At 480 by 270, mean absolute RGB differences from the baseline sequence on a 0 to 255 scale were 10.53 and 12.62. The two edits differed by 5.57. The baseline render differed by 0.72 from the same sequence rendered on the previous trial’s replacement worker. This comparison checks visible change. It cannot establish acting quality or exact frame equality.
 
 For editorial checks, validate presentation timestamps independently. In a separate comparison of the grade and encoded movie, FFmpeg counted the last frame twice when the input time bases differed. After checking cadence and frame counts, set both time bases to 1/30 and both timestamps to the frame index before computing SSIM. Use the shorter input as the comparison limit and require one score per expected frame. For two inputs at 30 fps use this FFmpeg filter graph.
 
