@@ -797,10 +797,14 @@ def retake_marker(entry):
     return HOME / (entry["name"] + ".retake.json")
 
 
+class RejectedDelta(ValueError):
+    """The verified index cannot represent this one-package edit."""
+
+
 def sequence_delta(parent, updated, key):
     files = updated["files"]
     if key not in files or updated != dict(parent, files={**parent["files"], key: files[key]}):
-        raise ValueError("Expected only one new sequence and no other changes")
+        raise RejectedDelta("Expected only one new sequence and no other changes")
     return files[key]
 
 
@@ -856,7 +860,16 @@ def checkpoint_sequence(entry, store, arc, expected):
             raise ValueError("Expected snapshot digest")
         attempt.update(arc=arc, candidate=take)
         write(marker, attempt)
-    result = accept_sequence(entry, store, parent, arc, attempt["candidate"], parent_id=expected)
+    try:
+        result = accept_sequence(
+            entry, store, parent, arc, attempt["candidate"], parent_id=expected
+        )
+    except RejectedDelta:
+        # Preserve evidence and allow a fresh scan only for a verified bad
+        # delta. Transport errors and interrupted installs keep their pin.
+        attempt.setdefault("rejected", []).append(attempt.pop("candidate"))
+        write(marker, attempt)
+        raise
     write(marker, dict(attempt, installed=result["snapshot"]))
     return result
 

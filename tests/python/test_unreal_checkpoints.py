@@ -29,7 +29,12 @@ class Checkpoints(unittest.TestCase):
         )
         (self.stage / "Content/StudioStage.umap").write_bytes(b"map")
         self.base = snapshot.save(self.stage, self.local)["snapshot"]
-        self.entry = dict(name="studio-ue-0123456789abcdef", take=self.base)
+        self.entry = dict(
+            status="allocated",
+            id="test",
+            name="studio-ue-0123456789abcdef",
+            take=self.base,
+        )
         run = "a" * 32
         self.box = self.stage / "Saved/Studio" / run
         self.box.mkdir(parents=True)
@@ -146,18 +151,79 @@ class Checkpoints(unittest.TestCase):
 
     def test_busy_or_incomplete_stage(self):
         self.edit(self.first, None, b"one")
-        for path in (
-            self.box / "request.json",
-            self.box / "stop",
-            self.stage / ".save-pending",
+        for path, error, message in (
+            (self.box / "request.json", RuntimeError, "busy or stopping"),
+            (self.box / "stop", RuntimeError, "busy or stopping"),
+            (self.stage / ".save-pending", ValueError, "Incomplete level save"),
         ):
             path.touch()
-            with self.assertRaises((ValueError, RuntimeError)):
+            with self.assertRaisesRegex(error, message):
                 self.receive(self.first, self.base)
             path.unlink()
         self.assertFalse(self.downloads)
         with self.assertRaisesRegex(ValueError, "Stop the studio"):
             snapshot.save(self.stage, self.worker)
+        self.roundtrip(self.receive(self.first, self.base), "unblocked")
+
+    def test_rejected_delta_can_rescan_without_reauthoring(self):
+        self.edit(self.first, None, b"one")
+        extra = self.stage / "Content/unexpected.uasset"
+        extra.write_bytes(b"unexpected")
+        with self.assertRaisesRegex(cloud.RejectedDelta, "only one"):
+            self.receive(self.first, self.base)
+        receipt = studio.read(cloud.retake_marker(self.entry))
+        self.assertNotIn("candidate", receipt)
+        self.assertFalse((self.local / receipt["rejected"][0]).exists())
+        with self.assertRaisesRegex(ValueError, "already attempted"):
+            self.edit(self.first, None, b"duplicate")
+        extra.unlink()
+        self.roundtrip(self.receive(self.first, self.base), "corrected")
+        self.assertEqual(
+            self.jobs, ["retake", "checkpoint-sequence", "checkpoint-sequence"]
+        )
+
+    def test_cli_advances_only_with_explicit_parent(self):
+        self.edit(self.first, None, b"one")
+        studio.write(
+            cloud.HOME / "pod-receipts.json",
+            [self.entry],
+        )
+        self.enterContext(patch.object(cloud, "check"))
+        with patch.object(
+            sys,
+            "argv",
+            [
+                "cloud",
+                "checkpoint-sequence",
+                self.first,
+                "--parent",
+                self.base,
+                "--store",
+                str(self.local),
+            ],
+        ):
+            first = cloud.main()["snapshot"]
+        self.arc = self.second
+        args = [
+            "cloud",
+            "retake",
+            '{"push_percent":5}',
+            "--degrees",
+            "4",
+            "--clip-start",
+            "0",
+            "--allow-upload",
+        ]
+        with (
+            patch.object(sys, "argv", args),
+            self.assertRaisesRegex(ValueError, "latest checkpoint"),
+        ):
+            cloud.main()
+        with patch.object(sys, "argv", args + ["--parent", first]):
+            self.assertEqual(
+                cloud.main()["sequence"], f"/Game/{self.second}.{self.second}"
+            )
+        self.assertEqual(studio.read(cloud.retake_marker(self.entry))["parent"], first)
 
     def test_lost_author_reply_then_stopped_final_return(self):
         with patch.object(cloud, "job_result", side_effect=TimeoutError):
@@ -166,19 +232,31 @@ class Checkpoints(unittest.TestCase):
         (self.stage / f"Content/{self.first}.uasset").write_bytes(b"one")
         first = self.receive(self.first, self.base)
         self.edit(self.second, first, b"two")
-        (self.stage / "session.json").unlink()
-        final = snapshot.save(self.stage, self.worker)["snapshot"]
+        stopped = []
+        assets = [f"/Game/{arc}.{arc}" for arc in (self.first, self.second)]
         transfer = self.remote
 
         def remote(entry, command):
             if "return-request" in command[-1]:
-                return self.second
+                return ""
+            if command[-1] == "stop":
+                self.assertIn(self.second, command)
+                (self.stage / "session.json").unlink()
+                stopped.append(snapshot.save(self.stage, self.worker)["snapshot"])
+                return ""
             return transfer(entry, command)
 
         with (
             patch.object(cloud, "remote", remote),
-            patch.object(cloud, "publication_result", return_value=final),
+            patch.object(
+                cloud, "job_result", return_value=dict(assets=assets)
+            ) as inspect,
+            patch.object(
+                cloud, "publication_result", side_effect=lambda entry: stopped[0]
+            ),
         ):
             receipt = cloud.return_sequence(self.entry, self.local, self.second, first)
+        inspect.assert_called_once_with(self.entry, ["inspect"])
+        self.assertEqual(stopped, [receipt["snapshot"]])
         self.assertEqual(receipt["parent"], first)
         self.roundtrip(receipt["snapshot"], "final")

@@ -36,6 +36,7 @@ The worker inspects the asset, holds the command locks and snapshots saved files
 ## Failures and limits
 
 * After a lost authoring reply inspect the assets and keys. Never repeat an uncertain edit. A second attempt stays blocked until the checkpoint installs.
-* After a lost checkpoint reply repeat the same checkpoint command while the worker remains available. It can rescan saved files if no digest arrived. Once recorded, the digest pins the retry. Interrupted downloads restart from the beginning. An incomplete local package or index cannot advance the receipt.
+* After a lost checkpoint reply repeat the same checkpoint command while the worker remains available. It can rescan saved files if no digest arrived. The recorded digest pins a transfer retry. An earlier implementation also pinned a verified index with an invalid delta forever. The client now records that rejected ID, keeps authoring blocked and permits a fresh scan after the stage is corrected. Interrupted downloads restart from the beginning. An incomplete local package or index cannot advance the receipt.
 * An early test passed the latest parent ID as the worker's original restore ID. Those identities diverge on the second edit. Keep the lease unchanged and record the parent separately.
+* Downloads do not reset the idle timer. Allow time for the scan and transfer when choosing the idle timeout within an approved lease. A live checkpoint has no post-exit grace period.
 * A busy mailbox, pending level save, changed parent or extra package blocks recovery. Preserve evidence and investigate. The locks coordinate toolkit commands only. Do not edit the project concurrently. A lease ending before recovery can lose an unreturned revision.
