@@ -270,12 +270,22 @@ const Title0: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
+// Small pictures beside the deadline rows of the close.
+const Mini: React.FC<{ a: 'ticket' | 'card' | 'house' | 'form' }> = ({ a }) => (
+  <svg width="120" height="90" viewBox="0 0 120 90">
+    {a === 'ticket' && <g><rect x="8" y="18" width="104" height="56" rx="10" fill={C.yellow} stroke={C.white} strokeWidth="4" /><circle cx="8" cy="46" r="9" fill={C.navy} /><circle cx="112" cy="46" r="9" fill={C.navy} /><line x1="26" y1="36" x2="94" y2="36" stroke={C.navy} strokeWidth="5" strokeDasharray="7 6" /><rect x="30" y="50" width="44" height="10" rx="5" fill={C.navy} /></g>}
+    {a === 'card' && <g><rect x="8" y="14" width="104" height="66" rx="10" fill={C.white} /><path d="M8 24 a10 10 0 0 1 10 -10 h84 a10 10 0 0 1 10 10 v12 h-104 z" fill={C.green} /><rect x="20" y="46" width="20" height="16" rx="4" fill={C.yellow} /><rect x="50" y="52" width="48" height="7" rx="3" fill={C.light} /></g>}
+    {a === 'house' && <g><path d="M60 8 L108 46 H96 V84 H24 V46 H12 Z" fill={C.white} /><path d="M60 8 L108 46 H12 Z" fill={C.red} /><rect x="50" y="58" width="20" height="26" rx="3" fill={C.navy} /></g>}
+    {a === 'form' && <g><rect x="24" y="4" width="72" height="84" rx="8" fill={C.white} />{[20, 32, 44, 56].map((y, i) => <rect key={i} x="34" y={y} width={i % 2 ? 40 : 52} height="6" rx="3" fill={C.light} />)}<circle cx="82" cy="72" r="14" fill={C.yellow} /><path d="M75 72 l5 5 l9 -10" stroke={C.navy} strokeWidth="4" fill="none" strokeLinecap="round" /></g>}
+  </svg>
+);
+
 const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) => {
   const rows = [
-    { s: 3, d: '31.12.', t: 'Deutschlandticket: Bahn-Abo reaktivieren' },
-    { s: 4, d: '31.1.', t: 'Krankenkasse wechseln, wenn sie im Januar erhöht' },
-    { s: 5, d: '15.2.', t: 'Grundsteuer: erste Rate' },
-    { s: 6, d: '2.8.', t: 'Steuererklärung für 2026, wenn du musst' },
+    { s: 3, d: '31.12.', t: 'Deutschlandticket: Bahn-Abo reaktivieren', i: 'ticket' as const },
+    { s: 4, d: '31.1.', t: 'Krankenkasse wechseln, wenn sie im Januar erhöht', i: 'card' as const },
+    { s: 5, d: '15.2.', t: 'Grundsteuer: erste Rate', i: 'house' as const },
+    { s: 6, d: '2.8.', t: 'Steuererklärung für 2026, wenn du musst', i: 'form' as const },
   ];
   const shotF = f - at(2);
   const flash = interpolate(shotF, [8, 12, 22], [0, 0.85, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -287,13 +297,14 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
         {rows.map((r, i) => {
           const e = f >= at(r.s) ? ease(f - at(r.s)) : 0;
           return (
-            <div key={i} style={{ display: 'grid', gridTemplateColumns: '260px 1fr', alignItems: 'baseline', padding: '20px 0', borderTop: `3px solid ${C.mid}`, opacity: 0.25 + 0.75 * e }}>
+            <div key={i} style={{ display: 'grid', gridTemplateColumns: '150px 260px 1fr', alignItems: 'center', padding: '14px 0', borderTop: `3px solid ${C.mid}`, opacity: 0.25 + 0.75 * e }}>
+              <div style={{ transform: `scale(${0.7 + 0.3 * e}) rotate(${(1 - e) * -12}deg)` }}><Mini a={r.i} /></div>
               <div style={{ fontSize: 84, fontWeight: 900, color: C.yellow, fontVariantNumeric: 'tabular-nums' }}>{r.d}</div>
               <div style={{ fontSize: 52, fontWeight: 700, color: C.white }}>{r.t}</div>
             </div>
           );
         })}
-        <div style={{ marginTop: 26, fontSize: 34, fontWeight: 700, color: C.light, opacity: f >= at(7) ? 1 : 0 }}>Alle Quellen stehen in der Beschreibung. Stand: 9. Dezember 2026.</div>
+        <div style={{ marginTop: 26, fontSize: 34, fontWeight: 700, color: C.light, opacity: f >= at(7) ? 1 : 0 }}>Alle Quellen stehen in der Beschreibung.</div>
       </div>
       {shotF >= 0 && f < at(3) && (
         <svg style={{ position: 'absolute', left: 0, top: 0 }} width="1920" height="1080">
@@ -354,13 +365,15 @@ const End: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) => {
       <div style={{ position: 'absolute', left: 1000, top: 500, display: 'flex', alignItems: 'center', gap: 16, opacity: arrow, transform: `translateX(${(1 - arrow) * -40 + Math.sin(f / 8) * 6}px)` }}>
         <svg width="120" height="60"><path d="M6 30 H100 M78 8 L104 30 L78 52" stroke={C.yellow} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </div>
-      <div style={{ position: 'absolute', left: X, top: 790, display: 'flex', alignItems: 'center', gap: 22, opacity: a, transform: `translateY(${(1 - a) * 20}px)` }}>
-        <svg width="90" height="96" viewBox="0 0 90 96">
-          <path d="M45 6 L72 50 H58 L80 84 H10 L32 50 H18 Z" fill={C.green} />
-          <rect x="39" y="84" width="12" height="10" fill={C.light} />
-          {[[45, 30], [34, 62], [58, 68], [46, 76]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="5" fill={C.yellow} opacity={tw(i)} />)}
+      <div style={{ position: 'absolute', left: X, top: 640, display: 'flex', alignItems: 'flex-end', gap: 34, opacity: a, transform: `translateY(${(1 - a) * 30}px)` }}>
+        <svg width="250" height="330" viewBox="0 0 90 118">
+          <path d="M45 4 l3.5 7 l7.5 1 l-5.5 5 l1.5 7.5 l-7 -3.5 l-7 3.5 l1.5 -7.5 l-5.5 -5 l7.5 -1 z" fill={C.yellow} transform={`rotate(${Math.sin(f / 20) * 6} 45 15)`} />
+          <path d="M45 18 L70 52 H58 L78 80 H64 L86 104 H4 L26 80 H12 L32 52 H20 Z" fill={C.green} />
+          <rect x="38" y="104" width="14" height="12" rx="2" fill={C.light} />
+          <path d="M28 60 Q45 68 62 58 M20 86 Q45 96 72 84" stroke={C.white} strokeWidth="2" fill="none" opacity="0.7" />
+          {[[45, 34], [36, 48], [55, 46], [30, 70], [50, 74], [64, 70], [22, 96], [40, 98], [60, 96], [74, 94]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="3.4" fill={i % 3 === 0 ? C.red : C.yellow} opacity={tw(i)} />)}
         </svg>
-        <div style={{ fontSize: 44, fontWeight: 900, color: C.white }}>Schönen vierten Advent<br /><span style={{ color: C.yellow }}>und frohe Weihnachten!</span></div>
+        <div style={{ fontSize: 60, fontWeight: 900, lineHeight: 1.1, color: C.white, paddingBottom: 30 }}>Schönen vierten Advent<br /><span style={{ color: C.yellow }}>und frohe Weihnachten!</span></div>
       </div>
     </>
   );
