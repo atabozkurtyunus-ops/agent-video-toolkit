@@ -20,26 +20,37 @@ cd /home/ue4
 as_editor=(runuser -u ue4 -- env -i HOME=/home/ue4 USER=ue4 PATH=/usr/local/bin:/usr/bin:/bin XDG_RUNTIME_DIR=/home/ue4/runtime LANG=C.UTF-8)
 "${as_editor[@]}" /bin/bash -se -- "$3" <<'STUDIO'
 exec >studio.log 2>&1
+trap 'echo engine > startup-failed; sleep 40' ERR
 python3 /opt/toolkit/examples/unreal-studio/restore_engine.py --cache "/vault/epic-$1" --out "$HOME/UnrealEngine" --prefetch
 STUDIO
 wait "$packages"
 exec "${as_editor[@]}" /bin/bash -se -- "$2" "$4" "$5" "${6:-no}" <<'STUDIO'
 exec >>studio.log 2>&1
+phase=graphics
+trap 'echo "$phase" > startup-failed; sleep 40' ERR
 vulkaninfo --summary >graphics.log 2>&1
 grep 'deviceName.*NVIDIA' graphics.log
 t=/opt/toolkit/tools
 if test "$1" = blank; then
     test ! -e film && test ! -L film || exit 1
 else
-    python3 "$t/unreal_snapshot.py" --store /vault/studio-takes restore "$1" --project film
+    phase=snapshot
+    store=/vault/studio-takes
+    if test -d /opt/toolkit/private-take; then
+        store=/opt/toolkit/private-take
+    fi
+    python3 "$t/unreal_snapshot.py" --store "$store" restore "$1" --project film
 fi
+phase=preflight
 python3 "$t/unreal_smoke.py" --check
+phase=editor
 opts=()
 if [[ "$4" = yes ]]; then
     test "$1" = blank
     opts+=(--distance-fields)
 fi
 python3 "$t/unreal_controller.py" --project film start "${opts[@]}" --idle-timeout "$2" --max-seconds "$3"
+trap - ERR
 # Only an explicit publish on a new project keeps the worker for retrieval.
 if test "$1" = blank && test -f publish-request; then
     arc=$(cat publish-request)

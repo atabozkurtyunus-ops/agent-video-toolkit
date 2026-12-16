@@ -487,9 +487,60 @@ def render(token, label, profile, bounds):
         raise
 
 
+reading_asset = None
+
+
+def readback(label):
+    """Open an existing sequence, then inspect on a later game tick."""
+    global reading_asset
+    if not re.fullmatch("Arc_[0-9a-f]{10}", label):
+        raise ValueError("Choose a generated Arc sequence")
+    ed = ue.LevelSequenceEditorBlueprintLibrary
+    if reading_asset is None:
+        if ed.get_current_level_sequence():
+            raise RuntimeError("Close the current Sequencer session first")
+        seq = ue.load_asset("/Game/" + label)
+        if not seq or not ed.open_level_sequence(seq):
+            raise RuntimeError("Cannot open saved sequence")
+        reading_asset = seq
+        return None
+    seq = reading_asset
+    try:
+        if seq.get_name() != label or ed.get_current_level_sequence() != seq:
+            raise RuntimeError("Unexpected sequence")
+        result = dict(sequence=seq.get_path_name(), features=sequence_features(seq))
+        for binding in seq.get_bindings():
+            for track in binding.get_tracks():
+                rig = isinstance(track, ue.MovieSceneControlRigParameterTrack)
+                focus = isinstance(track, ue.MovieSceneFloatTrack) and str(
+                    track.get_property_path()
+                ) == "FocusSettings.ManualFocusDistance"
+                if not (rig or focus):
+                    continue
+                for section in track.get_sections():
+                    for channel in section.get_all_channels():
+                        if rig and not re.fullmatch(
+                            r"head_control\.rotation\.y(?:_\d+)?", str(channel.get_name()).lower()
+                        ):
+                            continue
+                        prop = "head_y" if rig else "focus_cm"
+                        if prop in result:
+                            raise RuntimeError("Ambiguous native channel")
+                        result[prop] = [
+                            [k.get_time().frame_number.value, k.get_value()]
+                            for k in channel.get_keys()
+                        ]
+        return result
+    finally:
+        reading_asset = None
+        ed.close_level_sequence()
+
+
 def dispatch(req):
     global pending
     op = req["op"]
+    if op == "readback":
+        return readback(req["sequence"])
     if op == "render":
         return render(
             req["id"], req["sequence"], req.get("profile", "draft"), req.get("bounds")
@@ -574,7 +625,7 @@ def tick(dt):
             pending = None
         else:
             result = dispatch(req)
-            if pending or movie:
+            if pending or movie or reading_asset is not None:
                 return
         path.unlink()
         publish(box / "reply.json", {"ok": True, "id": req["id"], "result": result})

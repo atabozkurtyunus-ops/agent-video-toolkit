@@ -14,6 +14,7 @@ import sys
 import tempfile
 import time
 import uuid
+import zipfile
 
 import blender_pod as provider
 from blender_session import ROOT, lock, read, write
@@ -169,6 +170,13 @@ def remote(entry, command):
 def upload(entry, data):
     encoded = base64.b64encode(data).decode()
     for i in range(0, len(encoded), 38000):
+        if (HOME / entry["name"]).exists():
+            raise InterruptedError("Cancelled")
+        if time.time() >= entry["expires"] - 120:
+            raise TimeoutError("Transfer exceeded lease allowance")
+        if i and i % (38000 * 50) == 0:
+            print(json.dumps({"phase": "upload", "bytes_sent": i * 3 // 4,
+                              "total": len(data)}), file=sys.stderr, flush=True)
         chunks = re.findall(".{1,3800}", encoded[i : i + 38000])
         remote(
             entry,
@@ -726,7 +734,7 @@ def publication_result(entry):
 
 def publish_take(entry, decision):
     if entry.get("distance_fields"):
-        raise ValueError("Snapshots omit the distance field project setting")
+        raise ValueError("Snapshots from distance field workers require separate publication testing")
     arc = decision["arc"]
     if not re.fullmatch("Arc_[0-9a-f]{10}", arc):
         raise ValueError("Invalid sequence")
@@ -749,26 +757,38 @@ def publish_take(entry, decision):
 def boot(entry, data):
     limit = entry["expires"] - 120
     sent = False
+    unavailable = 0
     while time.time() < limit:
         if (HOME / entry["name"]).exists():
             raise InterruptedError("Cancelled")
         try:
             if not sent:
                 remote(entry, ["true"])
+                try:
+                    upload(entry, data)
+                except provider.HostNotReady as exc:
+                    raise RuntimeError("Interrupted upload. Do not append again") from exc
                 sent = True
-                upload(entry, data)
+                unavailable = 0
             state = remote(
                 entry,
                 [
                     "/bin/bash",
                     "-c",
-                    "if test -f /home/ue4/film/session.json; then echo ready; elif test -f /home/ue4/studio.log; then echo restoring; else echo setup; fi",
+                    "if test -s /home/ue4/startup-failed; then echo failed-$(cat /home/ue4/startup-failed); elif test -f /home/ue4/film/session.json; then echo ready; elif test -d /home/ue4/film; then echo editor; elif test -f /home/ue4/studio.log; then echo restoring; else echo setup; fi",
                 ],
             )
+            unavailable = 0
         except provider.HostNotReady:
-            if sent:
+            unavailable += 1
+            if sent and unavailable >= 3:
                 raise
-            state = "starting"
+            state = "reconnecting" if sent else "starting"
+        if state.startswith("failed-"):
+            if state in {"failed-engine", "failed-graphics", "failed-snapshot",
+                         "failed-preflight", "failed-editor"}:
+                print(json.dumps({"phase": state}), file=sys.stderr, flush=True)
+            raise RuntimeError("Worker startup failed")
         if state == "ready":
             status = json.loads(remote(entry, USER + STUDIO + ["status"]))
             if status["build"] != 61469031:
@@ -851,7 +871,34 @@ def start(args, entries):
         return allocate(args, entries)
 
 
+def add_take(target, store, take):
+    """Add only verified snapshot objects, with no machine paths or raw config."""
+    files = snapshot.inventory(store, take)
+    objects = sorted(set(files.values()) | {take})
+    if len(files) > 512:
+        raise ValueError("Use a volume for restores with over 512 files")
+    if sum((store / h).stat().st_size for h in objects) > 128 * 1024**2:
+        raise ValueError("Use a volume for restores larger than 128 MiB")
+    with zipfile.ZipFile(target, "a", compression=zipfile.ZIP_DEFLATED) as archive:
+        for h in objects:
+            source = store / h
+            if source.is_symlink() or not source.is_file():
+                raise ValueError("Expected regular snapshot object")
+            data = source.read_bytes()
+            if hashlib.sha256(data).hexdigest() != h:
+                raise ValueError("Corrupt snapshot object")
+            archive.writestr("private-take/" + h, data)
+    if target.stat().st_size > 24 * 1024**2:
+        raise ValueError("Use a volume for compressed bundles larger than 24 MiB")
+    return digest(target)
+
+
 def allocate(args, entries):
+    store = getattr(args, "local_store", None)
+    if store is None and getattr(args, "allow_upload", False):
+        raise ValueError("Supply --local-store when allowing a startup upload")
+    if store is not None and (not args.take or not getattr(args, "allow_upload", False)):
+        raise ValueError("Local restore requires --take and --allow-upload")
     if getattr(args, "distance_fields", False) and args.take is not None:
         raise ValueError("Distance fields require a new blank project")
     if getattr(args, "blank", False) == (args.take is not None):
@@ -875,6 +922,8 @@ def allocate(args, entries):
     with tempfile.TemporaryDirectory() as tmp:
         target = Path(tmp) / "worker.zip"
         sha = bundle(target, worker=True)["sha256"]
+        if store is not None:
+            sha = add_take(target, store, args.take)
         data = target.read_bytes()
     now = int(time.time())
     expires = now + args.max_seconds
@@ -950,6 +999,8 @@ def main():
     source.add_argument("--take")
     source.add_argument("--blank", action="store_true")
     p.add_argument("--distance-fields", action="store_true")
+    p.add_argument("--local-store", type=Path, help="Restore --take from this private store")
+    p.add_argument("--allow-upload", action="store_true")
     p.add_argument("--idle-timeout", type=int, default=600)
     for field in ("budget-usd", "project-budget-usd", "max-hourly-usd"):
         p.add_argument("--" + field, type=float, required=True)
@@ -993,7 +1044,10 @@ def main():
     choose.add_argument("--reason", required=True)
     sub.add_parser("publish").add_argument("journal", type=Path)
     sub.add_parser("verify").add_argument("receipt", type=Path)
-    sub.add_parser("render").add_argument("sequence")
+    sub.add_parser("readback").add_argument("sequence")
+    render = sub.add_parser("render")
+    render.add_argument("sequence")
+    render.add_argument("--bounds", type=int, nargs=2, help="HD start and exclusive stop")
     sub.add_parser("cancel").add_argument("name")
     release = sub.add_parser("resolve")
     release.add_argument("name")
@@ -1088,8 +1142,12 @@ def main():
         if args.op == "verify":
             verify_state(job_result(entry, ["inspect"]), decision)
             return dict(verified=entry["take"], arc=decision["arc"])
+        if args.op == "readback":
+            if not re.fullmatch("Arc_[0-9a-f]{10}", args.sequence):
+                raise ValueError("Choose a generated Arc sequence")
+            return job_result(entry, ["readback", args.sequence])
         if args.op in ("capture", "render"):
-            return media(entry, getattr(args, "sequence", None))
+            return media(entry, getattr(args, "sequence", None), hd_bounds=getattr(args, "bounds", None))
         return json.loads(remote(entry, USER + STUDIO + [args.op]))
 
 

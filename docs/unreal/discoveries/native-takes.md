@@ -35,4 +35,4 @@ For each pair, decode both movies to RGB at 480 by 270 and average absolute chan
 
 The comparisons above used the engine default tangent mode. The shipped helper explicitly uses linear interpolation for focus and head channels to prevent overshoot between bounded keys. Curves may differ between the same key times. The spray has no controlled seed or dedicated warm-up. Do not expect identical particle paths.
 
-Studio snapshots omit project configuration. Managed publication is blocked on workers started with distance fields. Keep those trials disposable. Rebuild them from approved inputs with the same startup option.
+The original trial omitted project configuration. [Portable replay](portable-replay.md) now records the studio mesh distance field flag separately. Managed publication remains blocked on workers started with distance fields until the return path is qualified.

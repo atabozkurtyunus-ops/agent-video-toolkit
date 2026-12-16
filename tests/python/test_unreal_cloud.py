@@ -64,6 +64,20 @@ class Lifecycle(unittest.TestCase):
         self.api.assert_not_called()
         self.pods.assert_not_called()
 
+    def test_local_take_requires_explicit_upload_and_digest(self):
+        self.args.allow_upload = True
+        with self.assertRaisesRegex(ValueError, "local-store"):
+            cloud.start(self.args, self.entries)
+        self.args.allow_upload = False
+        self.args.local_store = self.root
+        with self.assertRaisesRegex(ValueError, "allow-upload"):
+            cloud.start(self.args, self.entries)
+        self.args.allow_upload = True
+        self.args.take, self.args.blank = None, True
+        with self.assertRaisesRegex(ValueError, "take"):
+            cloud.start(self.args, self.entries)
+        self.api.assert_not_called()
+
     def test_blank_boot_has_no_snapshot(self):
         self.args.blank, self.args.take = True, None
         cloud.start(self.args, self.entries)
@@ -459,12 +473,16 @@ class Authoring(unittest.TestCase):
         entry = dict(self.entry, started=time.time(), expires=time.time() + 1800)
         lines = [dict(launched=False, elapsed_s=350), dict(ready_for_test=True)]
         with (
-            patch.object(cloud, "upload"),
+            patch.object(cloud, "upload") as upload,
+            patch.object(cloud.time, "sleep"),
             patch.object(
                 cloud,
                 "remote",
                 side_effect=[
+                    cloud.provider.HostNotReady(),
+                    cloud.provider.HostNotReady(),
                     "",
+                    cloud.provider.HostNotReady(),
                     "ready",
                     json.dumps(dict(build=61469031, startup_s=20)),
                     "\n".join(map(json.dumps, lines)),
@@ -472,8 +490,37 @@ class Authoring(unittest.TestCase):
             ),
         ):
             result = cloud.boot(entry, b"bundle")
+        upload.assert_called_once()
         self.assertEqual(result["project_s"], 0)
         self.assertEqual(result["engine_s"], 350)
+
+    def test_startup_reconnect_does_not_repeat_upload(self):
+        import time
+
+        entry = dict(self.entry, started=time.time(), expires=time.time() + 1800)
+        with (
+            patch.object(cloud, "upload") as upload,
+            patch.object(cloud.time, "sleep"),
+            patch.object(cloud, "remote", side_effect=[
+                cloud.provider.HostNotReady(), cloud.provider.HostNotReady(),
+                "", cloud.provider.HostNotReady(), "failed-snapshot"
+            ]),
+            self.assertRaisesRegex(RuntimeError, "startup failed"),
+        ):
+            cloud.boot(entry, b"bundle")
+        upload.assert_called_once()
+
+    def test_partial_upload_is_never_retried(self):
+        import time
+
+        entry = dict(self.entry, started=time.time(), expires=time.time() + 1800)
+        with (
+            patch.object(cloud, "upload", side_effect=cloud.provider.HostNotReady()) as upload,
+            patch.object(cloud, "remote", return_value=""),
+            self.assertRaisesRegex(RuntimeError, "Interrupted upload"),
+        ):
+            cloud.boot(entry, b"bundle")
+        upload.assert_called_once()
 
     def test_disconnect_before_publication_receipt(self):
         import json
