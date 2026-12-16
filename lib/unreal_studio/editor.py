@@ -221,6 +221,38 @@ def import_product():
     }
 
 
+def sequence_features(seq):
+    """Report editor observations without altering the shot or loading system assets."""
+    def observe(query):
+        try:
+            return query()
+        except Exception:
+            return None
+
+    def systems():
+        registry = ue.AssetRegistryHelpers.get_asset_registry()
+        if registry.is_loading_assets():
+            return None
+        path = ue.TopLevelAssetPath("/Script/Niagara", "NiagaraSystem")
+        return len(registry.get_assets_by_class(path, False))
+
+    return {
+        "control_rigs": observe(lambda: len(ue.ControlRigSequencerLibrary.get_control_rigs(seq))),
+        "niagara_systems_indexed": observe(systems),
+        "bindings": observe(lambda: len(seq.get_bindings())),
+        "settings": {
+            name: observe(lambda: ue.SystemLibrary.get_console_variable_int_value(name))
+            for name in (
+                "r.DynamicGlobalIlluminationMethod",
+                "r.ReflectionMethod",
+                "r.GenerateMeshDistanceFields",
+                "r.Lumen.DiffuseIndirect.Allow",
+                "r.Lumen.Reflections.Allow",
+            )
+        },
+    }
+
+
 def sequence(token, degrees=None, reading=None, clip_start=None):
     from stage import camera, selected_view
 
@@ -280,6 +312,7 @@ def sequence(token, degrees=None, reading=None, clip_start=None):
     result = {"sequence": seq.get_path_name(), "frames": ARC_FRAMES}
     if clip_start is not None:
         result["clip_start"] = clip_start
+        result["features"] = sequence_features(seq)
     if degrees is not None:
         result.update(first=start, last=view, degrees=degrees)
     return result

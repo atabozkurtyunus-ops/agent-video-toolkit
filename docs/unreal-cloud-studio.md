@@ -7,6 +7,7 @@ Living specification and implementation plan, 15 December 2026. Target UE 5.9.0.
 | Goal | Start here | Evidence |
 |---|---|---|
 | Light a primitive set | Add an optional surface to a cube, cylinder or sphere | [Interior lighting and edit recovery](unreal/discoveries/night-call.md) |
+| Check moving contacts and sequence features | [Physical acting](unreal/discoveries/physical-acting.md) | [Character finishes](unreal/discoveries/character-finishes.md) |
 | Compare a jointed performance | [Beacon walkthrough](../examples/unreal-studio/README.md#compare-two-beacon-performances) | [Timing checks](unreal/discoveries/beacon.md) |
 | Direct a fresh product shot | [Blank stage and selection journal](../examples/unreal-studio/README.md#direct-a-new-radio-shot) | [Managed authoring trials](unreal/discoveries/managed-authoring.md) |
 | Operate an existing cloud take | [Runpod lifecycle commands](../examples/unreal-studio/README.md#operate-a-saved-take-from-the-laptop) | [Startup measurements](unreal/discoveries/managed-startup.md) |
