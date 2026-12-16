@@ -473,12 +473,16 @@ class Authoring(unittest.TestCase):
         entry = dict(self.entry, started=time.time(), expires=time.time() + 1800)
         lines = [dict(launched=False, elapsed_s=350), dict(ready_for_test=True)]
         with (
-            patch.object(cloud, "upload"),
+            patch.object(cloud, "upload") as upload,
+            patch.object(cloud.time, "sleep"),
             patch.object(
                 cloud,
                 "remote",
                 side_effect=[
+                    cloud.provider.HostNotReady(),
+                    cloud.provider.HostNotReady(),
                     "",
+                    cloud.provider.HostNotReady(),
                     "ready",
                     json.dumps(dict(build=61469031, startup_s=20)),
                     "\n".join(map(json.dumps, lines)),
@@ -486,6 +490,7 @@ class Authoring(unittest.TestCase):
             ),
         ):
             result = cloud.boot(entry, b"bundle")
+        upload.assert_called_once()
         self.assertEqual(result["project_s"], 0)
         self.assertEqual(result["engine_s"], 350)
 
@@ -497,6 +502,7 @@ class Authoring(unittest.TestCase):
             patch.object(cloud, "upload") as upload,
             patch.object(cloud.time, "sleep"),
             patch.object(cloud, "remote", side_effect=[
+                cloud.provider.HostNotReady(), cloud.provider.HostNotReady(),
                 "", cloud.provider.HostNotReady(), "failed-snapshot"
             ]),
             self.assertRaisesRegex(RuntimeError, "startup failed"),

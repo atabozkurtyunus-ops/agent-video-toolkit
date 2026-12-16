@@ -769,6 +769,7 @@ def boot(entry, data):
                 except provider.HostNotReady as exc:
                     raise RuntimeError("Interrupted upload. Do not append again") from exc
                 sent = True
+                unavailable = 0
             state = remote(
                 entry,
                 [
