@@ -56,7 +56,7 @@ For editorial checks, validate presentation timestamps independently. In a separ
 [0:v]settb=1/30,setpts=N[src];[1:v]settb=1/30,setpts=N[film];[src][film]ssim=stats_file=scores.log:shortest=1
 ```
 
-The live trial used uninterrupted transfers. Failure injection remains offline. Readback covers key times and values, with no tangent comparison.
+The live checkpoint trial used uninterrupted transfers. Failure injection remains offline. Readback covers key times and values, with no tangent comparison.
 
 ## Replay on a fresh worker
 
@@ -79,7 +79,7 @@ Decode each original and replay with FFmpeg using `-vf scale=480:270 -pix_fmt rg
 | First edit | 0.744 | 0.856 | 0 frames |
 | Refinement | 0.754 | 0.887 | 0 frames |
 
-The two edits differed from each other by 5.570 levels on the original worker and 5.553 on replay. The two 100-frame difference curves had Pearson correlation 0.99998 and both peaked at zero-based frame 59. Before replay, the comparison rejected swapped originals and a one-frame shift. The trial required zero best offset for both clips, a replay error below half the smaller between-edit difference, correlation above 0.97 and peak separation of at most two frames. These are checks for this shot. Pixel values still vary across renders.
+The two edits differed from each other by 5.570 levels on the original worker and 5.553 on replay. We measured the difference between the two edits at each frame, separately on each worker’s renders. The resulting curves had Pearson correlation 0.99998 and both peaked at zero-based frame 59. Before replay, the comparison rejected swapped originals and a one-frame shift. The trial required zero best offset for both clips, a replay error below half the smaller between-edit difference, correlation above 0.97 and peak separation of at most two frames. These are checks for this shot. Pixel values still vary across renders.
 
 ## Failures and limits
 
