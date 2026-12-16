@@ -38,6 +38,10 @@ class Finishes(unittest.TestCase):
         registry.get_assets_by_class.return_value = [1]
         ue.SystemLibrary.get_console_variable_int_value.return_value = 0
         data = self.editor.sequence_features(seq)
+        ue.ControlRigSequencerLibrary.get_control_rigs.assert_called_once_with(seq)
+        ue.TopLevelAssetPath.assert_called_once_with("/Script/Niagara", "NiagaraSystem")
+        registry.get_assets_by_class.assert_called_once_with(ue.TopLevelAssetPath.return_value, False)
+        ue.SystemLibrary.get_console_variable_int_value.assert_any_call("r.DynamicGlobalIlluminationMethod")
         self.assertEqual(data["bindings"], 2)
         self.assertEqual(data["control_rigs"], 0)
         self.assertEqual(data["niagara_systems_indexed"], 1)
