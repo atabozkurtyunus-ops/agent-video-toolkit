@@ -51,6 +51,9 @@ for scene in sorted(os.listdir(f'{P}/scenes2')):
             w2 = w[:-4] + '_n.wav'
             subprocess.run(['ffmpeg','-y','-v','error','-i',w,'-af',f'volume={g:.2f}dB,alimiter=limit=0.95:level=disabled','-c:a','pcm_s16le',w2], check=True)
             os.replace(w2, w)
+            d0 = dur(w)  # soft edges: a hard cut into digital silence is heard as a click
+            subprocess.run(['ffmpeg','-y','-v','error','-i',w,'-af',f'afade=t=in:st=0:d=0.015,afade=t=out:st={max(0, d0-0.07):.3f}:d=0.07,apad=pad_dur=0.04','-c:a','pcm_s16le',w2], check=True)
+            os.replace(w2, w)
             dd = dur(w)
             timing.append({'text': sents[i], 'start': round(t,2), 'end': round(t+dd,2)})
             t += dd + GAP
