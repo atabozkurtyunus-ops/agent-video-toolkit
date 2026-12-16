@@ -57,3 +57,12 @@ gefunden (16.12.2026): nicht ins Video, solange keine amtliche Quelle.
 
 Nicht abrufbar: trends.google.com antwortet dem Cloud-Server mit "429 Too Many Requests" (auch im Browser).
 Vergleich zum Selbstöffnen: https://trends.google.com/trends/explore?date=today%203-m&geo=DE&q=Mindestlohn,Deutschlandticket,Minijob,Krankenkasse,Riester
+
+## Geräte (YouTube Analytics, 18.11.–16.12.2026, nur Shorts, abgefragt am 16.12. über Session "Alltag Klar Youtube")
+| Gerät | Aufrufe | Anteil | Wiedergabezeit (Min.) | Anteil | Sekunden je Aufruf |
+|---|---|---|---|---|---|
+| Handy | 7.134 | 81,7 % | 507 | 65,2 % | 4,3 |
+| Tablet | 810 | 9,3 % | 57 | 7,3 % | 4,2 |
+| PC | 525 | 6,0 % | 123 | 15,8 % | 14,1 |
+| TV | 259 | 3,0 % | 91 | 11,7 % | 21,1 |
+Folgerung: Cover und Bildtexte zuerst fürs Handy. PC und TV schauen je Aufruf drei- bis fünfmal länger.
