@@ -32,11 +32,12 @@ export const ThumbA: React.FC = () => (
 );
 
 // B: the warning. A phone with the cancelled ticket and a red "!" badge. "Bahn-Abo weg?" plus the date.
-export const ThumbB: React.FC = () => (
+export const ThumbB: React.FC<{ more?: boolean }> = ({ more }) => (
   <AbsoluteFill style={{ background: C.bone, fontFamily: F }}>
-    <div style={{ position: 'absolute', left: 60, top: 110 }}>
-      <div style={{ ...big(200, C.red) }}>31.12.</div>
-      <div style={{ ...big(150, C.navy), marginTop: 18 }}>Bahn-Abo<br />weg?</div>
+    <div style={{ position: 'absolute', left: 60, top: more ? 60 : 110 }}>
+      <div style={{ ...big(more ? 180 : 200, C.red) }}>31.12.</div>
+      <div style={{ ...big(more ? 135 : 150, C.navy), marginTop: 18 }}>Bahn-Abo<br />weg?</div>
+      {more && <div style={{ display: 'inline-block', marginTop: 34, background: C.navy, color: C.yellow, fontWeight: 900, fontSize: 60, padding: '10px 30px', borderRadius: 20 }}>+ 5 weitere Änderungen</div>}
     </div>
     <svg style={{ position: 'absolute', left: 800, top: 40 }} width="440" height="640" viewBox="0 0 440 640">
       <rect x="70" y="30" width="300" height="580" rx="48" fill={C.white} stroke={C.ink} strokeWidth="16" transform="rotate(6 220 320)" />
@@ -78,3 +79,5 @@ export const ThumbC: React.FC = () => (
     </svg>
   </AbsoluteFill>
 );
+
+export const ThumbB2: React.FC = () => <ThumbB more />;
