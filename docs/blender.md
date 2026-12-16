@@ -39,6 +39,7 @@ its own page, so read the one the job needs.
 | A swept mesh disappears at a flat rim | [Repeated ring centres](blender/discoveries/sweep-endpoints.md) |
 | Paint that follows a deforming surface | [A small painted mark](blender/discoveries/painted-mark.md) |
 | One shadow across the iris and the white of an eye | [Lid shade](blender/discoveries/lid-shade.md) |
+| Check a costume edge from the camera | [Visible skin below a collar](blender/discoveries/visible-collar.md) |
 | Checking a generated texture after reopening a scene | [Packed paint](blender/discoveries/packed-paint.md) |
 | Checking finger contact and slip on a moving prop | [Grasp diagnostics](blender/discoveries/grasp-contact.md) |
 | Inspecting bend and angular speed across adjacent frames | [Joint motion](blender/discoveries/joint-motion.md) |
