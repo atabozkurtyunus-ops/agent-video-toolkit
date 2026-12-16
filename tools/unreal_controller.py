@@ -135,11 +135,16 @@ def editor_env(run):
     return dict(env, STUDIO_RUN=run)
 
 
-def supervise(root, idle, maximum, startup):
+def supervise(root, idle, maximum, startup, distance_fields=False):
     engine = discover()
     root.mkdir(mode=0o700, parents=True, exist_ok=True)
     with lock(root / "session.lock"):
+        if distance_fields and any(p.name != "session.lock" for p in root.iterdir()):
+            raise ValueError("Enable distance fields on a new project only")
         prepare(root)
+        if distance_fields:
+            with (root / "Config/DefaultEngine.ini").open("x") as config:
+                config.write("[/Script/Engine.RendererSettings]\nr.GenerateMeshDistanceFields=True\n")
         (root / "session.json").unlink(missing_ok=True)
         run = uuid.uuid4().hex
         box = root / "Saved/Studio" / run
@@ -306,6 +311,7 @@ def command(args):
             number(args.idle_timeout, 1, 3600),
             number(args.max_seconds, 1, 7200),
             number(args.startup, 1, 1800),
+            distance_fields=getattr(args, "distance_fields", False),
         )
     if op == "stop":
         session(root).joinpath("stop").touch()
@@ -504,6 +510,7 @@ def main():
     start.add_argument("--cloud", choices=["runpod", "modal", "aws", "azure", "gcp"])
     start.add_argument("--idle-timeout", type=int, default=600)
     start.add_argument("--max-seconds", type=int, default=1800)
+    start.add_argument("--distance-fields", action="store_true")
     start.add_argument("--startup", type=int, default=600)
     sub.add_parser("load").add_argument(
         "file", type=Path, nargs="?", default=EXAMPLE / "stage.json"

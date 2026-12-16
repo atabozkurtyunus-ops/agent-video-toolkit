@@ -158,6 +158,7 @@ def validate(scene):
         fields = {
             "camera": {"target", "lens"},
             "light": {"intensity", "color"},
+            "spray": {"size"},
             "cube": {"scale"},
             "cylinder": {"scale"},
             "sphere": {"scale"},
@@ -170,6 +171,29 @@ def validate(scene):
         if kind == "camera" and "exposure_bias" in keys:
             number(actor["exposure_bias"], -8, 8)
             keys.remove("exposure_bias")
+        if kind == "camera":
+            if "lumen" in keys:
+                if actor["lumen"] is not True:
+                    raise ValueError("Omit lumen or request true")
+                keys.remove("lumen")
+            if "push_percent" in keys:
+                number(actor["push_percent"], 0, 30)
+                keys.remove("push_percent")
+            for prop, lo, hi in (("head_y", -25, 25), ("focus_cm", 5, 5000)):
+                if prop in keys:
+                    curve = actor[prop]
+                    if label != "Camera" or not isinstance(curve, list) or not 2 <= len(curve) <= 32:
+                        raise ValueError("Use 2 to 32 keys on Camera")
+                    previous = -1
+                    for pair in curve:
+                        if not isinstance(pair, list) or len(pair) != 2:
+                            raise ValueError("Expected frame and value")
+                        frame, value = pair
+                        if type(frame) is not int or not previous < frame < ARC_FRAMES:
+                            raise ValueError("Use increasing shot frames")
+                        previous = frame
+                        number(value, lo, hi)
+                    keys.remove(prop)
         if "surface" in keys:
             if (
                 kind not in ("cube", "cylinder", "sphere")
@@ -184,6 +208,8 @@ def validate(scene):
             value = actor[key]
             if key == "lens":
                 number(value, 10, 200)
+            elif key == "size":
+                number(value, 0.01, 3)
             elif key == "intensity":
                 number(value, 0, 1000000)
             else:
@@ -212,7 +238,7 @@ def camera(angle, lens=50, height=95, radius=260):
 
 
 def selected_view(start, frame, degrees):
-    """Orbit the selected target without changing height, focus distance or lens."""
+    """Orbit and optionally move toward the selected target."""
     number(degrees, -45, 45)
     number(frame, 0, ARC_FRAMES - 1)
     if not frame:
@@ -220,13 +246,10 @@ def selected_view(start, frame, degrees):
     t = frame / (ARC_FRAMES - 1)
     angle = math.radians(degrees) * t * t * (3 - 2 * t)
     x, y, z = start["position"]
-    cx, cy, _ = start["target"]
+    cx, cy, cz = start["target"]
+    reach = 1 - start.get("push_percent", 0) * t * t * (3 - 2 * t) / 100
     c, s = math.cos(angle), math.sin(angle)
-    return dict(
-        start,
-        position=[
-            cx + (x - cx) * c - (y - cy) * s,
-            cy + (x - cx) * s + (y - cy) * c,
-            z,
-        ],
-    )
+    position = [cx + (x - cx) * c - (y - cy) * s, cy + (x - cx) * s + (y - cy) * c, z]
+    if reach != 1:
+        position = [a + (b - a) * reach for a, b in zip(start["target"], position)]
+    return dict(start, position=position)

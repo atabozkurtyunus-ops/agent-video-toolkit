@@ -70,6 +70,17 @@ class Lifecycle(unittest.TestCase):
         self.assertIsNone(self.entries[0]["take"])
         self.assertEqual(self.pod["cmd"][3], "blank")
 
+    def test_distance_fields_only_on_new_project(self):
+        self.args.distance_fields = True
+        with self.assertRaisesRegex(ValueError, "blank"):
+            cloud.start(self.args, self.entries)
+        self.api.assert_not_called()
+        self.args.blank, self.args.take = True, None
+        cloud.start(self.args, self.entries)
+        self.assertEqual(self.pod["cmd"][-1], "yes")
+        with self.assertRaisesRegex(ValueError, "Snapshots"):
+            cloud.publish_take(self.entries[0], {})
+
     def test_deadline_and_cleanup(self):
         cloud.start(self.args, self.entries)
         self.assertEqual(self.pod["ports"], [])
