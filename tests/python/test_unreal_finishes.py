@@ -28,6 +28,28 @@ class Finishes(unittest.TestCase):
             self.editor = load("editor")
             self.performer = load("performer")
 
+    def test_feature_observations(self):
+        seq = MagicMock()
+        seq.get_bindings.return_value = [1, 2]
+        ue = self.ue
+        ue.ControlRigSequencerLibrary.get_control_rigs.return_value = []
+        registry = ue.AssetRegistryHelpers.get_asset_registry.return_value
+        registry.is_loading_assets.return_value = False
+        registry.get_assets_by_class.return_value = [1]
+        ue.SystemLibrary.get_console_variable_int_value.return_value = 0
+        data = self.editor.sequence_features(seq)
+        self.assertEqual(data["bindings"], 2)
+        self.assertEqual(data["control_rigs"], 0)
+        self.assertEqual(data["niagara_systems_indexed"], 1)
+        self.assertEqual(data["settings"]["r.ReflectionMethod"], 0)
+        registry.is_loading_assets.return_value = True
+        ue.ControlRigSequencerLibrary.get_control_rigs.side_effect = RuntimeError
+        ue.SystemLibrary.get_console_variable_int_value.side_effect = AttributeError
+        data = self.editor.sequence_features(seq)
+        self.assertIsNone(data["niagara_systems_indexed"])
+        self.assertIsNone(data["control_rigs"])
+        self.assertIsNone(data["settings"]["r.ReflectionMethod"])
+
     def test_separate_material_names(self):
         p = self.performer
         self.assertFalse(set(p.FINISHES) & (set(p.COLORS) | set(p.EMISSION)))
