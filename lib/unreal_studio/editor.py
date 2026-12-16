@@ -324,7 +324,7 @@ def key_head(seq, curve):
     return key_curve(channels[0], curve)
 
 
-def sequence(token, degrees=None, reading=None, clip_start=None):
+def sequence(token, degrees=None, reading=None, clip_start=None, changes=None):
     from stage import camera, selected_view
 
     if clip_start is not None:
@@ -336,6 +336,10 @@ def sequence(token, degrees=None, reading=None, clip_start=None):
         _, clip = performer.action(actors, asset)
         clip_ticks(clip_start, clip.get_play_length(), ARC_FPS, 1)
     start = current["Camera"]
+    if changes is not None:
+        from stage import retake_camera
+
+        start = retake_camera(start, changes)
     if "head_y" in start and clip_start is None:
         raise ValueError("A layered head adjustment requires a clip offset")
     if degrees is None and ("push_percent" in start or "focus_cm" in start):
@@ -545,6 +549,9 @@ def dispatch(req):
         return render(
             req["id"], req["sequence"], req.get("profile", "draft"), req.get("bounds")
         )
+    if op == "retake":
+        return sequence(req["id"], req["degrees"], clip_start=req["clip_start"],
+                        changes=req["changes"])
     if op == "sequence":
         return sequence(
             req["id"], req.get("degrees"), req.get("reading"), req.get("clip_start")

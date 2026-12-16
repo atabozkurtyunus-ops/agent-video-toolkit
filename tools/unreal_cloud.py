@@ -23,7 +23,7 @@ from unreal_smoke import bundle
 from unreal_controller import EXAMPLE, validate, digest
 from unreal_experiment import variants
 from blender_render import contact_sheet
-from stage import ARC_FRAMES, selected_view, render_range
+from stage import ARC_FRAMES, selected_view, render_range, retake_camera, camera, number
 import unreal_snapshot as snapshot
 
 sys.path.insert(0, str(EXAMPLE))
@@ -267,7 +267,7 @@ def download(entry, file, sha):
         data.extend(base64.b64decode(chunk, validate=True))
     if len(data) != size or hashlib.sha256(data).hexdigest() != sha:
         raise ValueError("Media digest mismatch")
-    return data
+    return bytes(data)
 
 
 def performer_source(path, expected, *, dialogue=False):
@@ -754,6 +754,80 @@ def publish_take(entry, decision):
     return dict(snapshot=take, store=store, receipt=str(receipt), arc=arc)
 
 
+def create_retake(entry, args):
+    """Add one sequence without saving a level or replacing existing assets."""
+    if not entry.get("take") or args.clip_start < 0:
+        raise ValueError("Restore a take and choose a nonnegative clip offset")
+    number(args.degrees, -45, 45)
+    changes = json.loads(args.changes)
+    retake_camera(camera(0), changes)
+    # A transport failure can hide a successful save. Do not silently add an
+    # unrecoverable second Arc, even when the previous reply was lost.
+    marker = HOME / (entry["name"] + ".retake.json")
+    if marker.exists():
+        raise ValueError("Retake already attempted. Inspect the saved Arc before returning")
+    write(marker, dict(parent=entry["take"], clip_start=args.clip_start,
+                       degrees=args.degrees, changes=changes))
+    result = job_result(entry, [
+        "retake", json.dumps(changes, separators=(",", ":")),
+        "--clip-start", str(args.clip_start), "--degrees", str(args.degrees),
+    ])
+    if (result["clip_start"] != args.clip_start or result["degrees"] != args.degrees
+            or any(result["first"].get(k) != v for k, v in changes.items())):
+        raise RuntimeError("Unexpected retake")
+    return result
+
+
+def accept_sequence(entry, store, parent, arc, take):
+    """Reuse verified local assets and retrieve only one new package and its index."""
+    key = "Content/" + arc + ".uasset"
+    if not re.fullmatch("Arc_[0-9a-f]{10}", arc) or key in parent["files"]:
+        raise ValueError("Choose a new sequence")
+    if not snapshot.HASH.fullmatch(take):
+        raise ValueError("Expected snapshot digest")
+    with tempfile.TemporaryDirectory(dir=HOME) as tmp:
+        folder = Path(tmp)
+        index = download(entry, "/home/ue4/store/" + take, take)
+        (folder / take).write_bytes(index)
+        updated = snapshot.snapshot_record(folder, take)
+        files = updated["files"]
+        if key not in files or updated != dict(parent, files={**parent["files"], key: files[key]}):
+            raise ValueError("Expected only one new sequence and no other changes")
+        sha = files[key]
+        payload = download(entry, "/home/ue4/store/" + sha, sha)
+        snapshot.publish(store, payload, sha)
+        for obj in set(files.values()):
+            snapshot.check(store / obj, obj)
+        snapshot.publish(store, index, take)
+    return dict(parent=entry["take"], snapshot=take, arc=arc, store=str(store))
+
+
+def return_sequence(entry, store, arc, expected):
+    if not entry.get("take") or entry["take"] != expected:
+        raise ValueError("Restore the expected parent first")
+    parent = snapshot.snapshot_record(store, expected)
+    if not re.fullmatch("Arc_[0-9a-f]{10}", arc) or arc in snapshot.sequences(parent["files"]):
+        raise ValueError("Return a new Arc only")
+    for sha in set(parent["files"].values()):
+        snapshot.check(store / sha, sha)
+    requested = remote(entry, USER + ["bash", "-c",
+        "if test -f /home/ue4/return-request; then cat /home/ue4/return-request; fi"])
+    if requested and requested != arc:
+        raise ValueError("Different sequence already requested")
+    if not requested:
+        state = job_result(entry, ["inspect"])
+        if f"/Game/{arc}.{arc}" not in state["assets"]:
+            raise ValueError("Missing new sequence")
+        previous = set(snapshot.sequences(parent["files"]))
+        arcs = {s.split(".")[-1] for s in state["assets"] if s.startswith("/Game/Arc_")}
+        if arcs != previous | {arc}:
+            raise ValueError("Expected exactly one new sequence")
+        remote(entry, USER + ["bash", "-c",
+            'set -Ce; echo "$1" > /home/ue4/return-request; shift; exec "$@"',
+            "-", arc, *STUDIO, "stop"])
+    return accept_sequence(entry, store, parent, arc, publication_result(entry))
+
+
 def boot(entry, data):
     limit = entry["expires"] - 120
     sent = False
@@ -1044,6 +1118,15 @@ def main():
     choose.add_argument("--reason", required=True)
     sub.add_parser("publish").add_argument("journal", type=Path)
     sub.add_parser("verify").add_argument("receipt", type=Path)
+    retake = sub.add_parser("retake", help="Add one keyed sequence to a restored performance")
+    retake.add_argument("changes", help="JSON with head_y, focus_cm or push_percent")
+    retake.add_argument("--degrees", type=float, required=True)
+    retake.add_argument("--clip-start", type=int, required=True)
+    retake.add_argument("--allow-upload", action="store_true", required=True)
+    recover_arc = sub.add_parser("return-sequence", help="Stop editor and recover one new Arc")
+    recover_arc.add_argument("sequence")
+    recover_arc.add_argument("--parent", required=True)
+    recover_arc.add_argument("--store", type=Path, required=True)
     sub.add_parser("readback").add_argument("sequence")
     render = sub.add_parser("render")
     render.add_argument("sequence")
@@ -1142,6 +1225,10 @@ def main():
         if args.op == "verify":
             verify_state(job_result(entry, ["inspect"]), decision)
             return dict(verified=entry["take"], arc=decision["arc"])
+        if args.op == "retake":
+            return create_retake(entry, args)
+        if args.op == "return-sequence":
+            return return_sequence(entry, args.store, args.sequence, args.parent)
         if args.op == "readback":
             if not re.fullmatch("Arc_[0-9a-f]{10}", args.sequence):
                 raise ValueError("Choose a generated Arc sequence")

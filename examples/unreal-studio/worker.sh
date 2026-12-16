@@ -51,7 +51,14 @@ if [[ "$4" = yes ]]; then
 fi
 python3 "$t/unreal_controller.py" --project film start "${opts[@]}" --idle-timeout "$2" --max-seconds "$3"
 trap - ERR
-# Only an explicit publish on a new project keeps the worker for retrieval.
+# Returning a sequence from a restored take never writes to the shared volume.
+if test "$1" != blank && test -f return-request; then
+    arc=$(cat return-request)
+    [[ "$arc" =~ ^Arc_[0-9a-f]{10}$ ]]
+    python3 "$t/unreal_snapshot.py" --store store save --project film --expect-sequence "$arc" > returned.tmp
+    mv returned.tmp published.json
+    sleep 240
+fi
 if test "$1" = blank && test -f publish-request; then
     arc=$(cat publish-request)
     [[ "$arc" =~ ^Arc_[0-9a-f]{10}$ ]]

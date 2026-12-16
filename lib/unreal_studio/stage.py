@@ -237,6 +237,17 @@ def camera(angle, lens=50, height=95, radius=260):
     )
 
 
+def retake_camera(start, changes):
+    """Allow only sequence keys. Leave all actor and level properties alone."""
+    if not isinstance(changes, dict) or not changes or changes.keys() - {
+        "focus_cm", "head_y", "push_percent"
+    }:
+        raise ValueError("Supply only focus_cm, head_y or push_percent")
+    selected = dict(start, **changes)
+    validate({"Camera": selected})
+    return selected
+
+
 def selected_view(start, frame, degrees):
     """Orbit and optionally move toward the selected target."""
     number(degrees, -45, 45)

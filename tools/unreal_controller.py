@@ -322,6 +322,11 @@ def command(args):
     if op == "status":
         session(root)
         return read(root / "session.json")
+    if op == "retake":
+        if args.clip_start < 0:
+            raise ValueError("Choose a nonnegative clip start")
+        return request(root, op, changes=json.loads(args.changes),
+                       clip_start=args.clip_start, degrees=number(args.degrees, -45, 45))
     if op == "sequence":
         first = getattr(args, "clip_start", None)
         if first is not None:
@@ -489,6 +494,10 @@ def main():
     sub.add_parser("apply").add_argument(
         "parts", nargs="+", help="Scene JSON, optionally split for transport"
     )
+    retake = sub.add_parser("retake")
+    retake.add_argument("changes")
+    retake.add_argument("--clip-start", type=int, required=True)
+    retake.add_argument("--degrees", type=float, required=True)
     sub.add_parser("readback").add_argument("sequence")
     for op in ("doctor", "inspect", "save", "status", "import"):
         sub.add_parser(op)
