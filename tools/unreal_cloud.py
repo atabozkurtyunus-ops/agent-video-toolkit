@@ -267,7 +267,7 @@ def download(entry, file, sha):
         data.extend(base64.b64decode(chunk, validate=True))
     if len(data) != size or hashlib.sha256(data).hexdigest() != sha:
         raise ValueError("Media digest mismatch")
-    return data
+    return bytes(data)
 
 
 def performer_source(path, expected, *, dialogue=False):

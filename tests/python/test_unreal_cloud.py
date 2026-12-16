@@ -302,6 +302,54 @@ class Retake(unittest.TestCase):
                 cloud.create_retake(entry, args)
             job.assert_called_once()
 
+    def test_chunked_download_installs_new_index_and_package(self):
+        import base64
+
+        data = b"sequence" * 64000
+        digest = cloud.hashlib.sha256(data).hexdigest()
+        record = dict(self.parent, files={**self.parent["files"], self.key: digest})
+        index = cloud.json.dumps(record).encode()
+        take = cloud.hashlib.sha256(index).hexdigest()
+        replies = [str(len(index)), base64.b64encode(index).decode(), str(len(data)),
+                   base64.b64encode(data[:480000]).decode(),
+                   base64.b64encode(data[480000:]).decode()]
+        with patch.object(cloud, "remote", side_effect=replies):
+            cloud.accept_sequence({"take": "a" * 64}, self.store, self.parent, self.arc, take)
+        self.assertEqual((self.store / digest).read_bytes(), data)
+        self.assertEqual(cloud.snapshot.snapshot_record(self.store, take), record)
+
+    def test_return_checks_parent_and_inventory_before_stopping(self):
+        raw = cloud.json.dumps(self.parent).encode()
+        take = cloud.hashlib.sha256(raw).hexdigest()
+        (self.store / take).write_bytes(raw)
+        entry = {"take": take}
+        with patch.object(cloud, "remote", return_value="") as remote:
+            with self.assertRaisesRegex(ValueError, "parent"):
+                cloud.return_sequence(entry, self.store, self.arc, "a" * 64)
+            remote.assert_not_called()
+            state = {"assets": [f"/Game/{self.arc}.{self.arc}", "/Game/Arc_other.Arc_other"]}
+            with patch.object(cloud, "job_result", return_value=state):
+                with self.assertRaisesRegex(ValueError, "exactly one"):
+                    cloud.return_sequence(entry, self.store, self.arc, take)
+            remote.assert_called_once()
+            self.assertNotIn("stop", remote.call_args.args[1])
+
+    def test_recover_after_stop_does_not_repeat_stop(self):
+        raw = cloud.json.dumps(self.parent).encode()
+        take = cloud.hashlib.sha256(raw).hexdigest()
+        (self.store / take).write_bytes(raw)
+        with (
+            patch.object(cloud, "remote", return_value=self.arc) as remote,
+            patch.object(cloud, "job_result") as job,
+            patch.object(cloud, "publication_result", return_value="b" * 64),
+            patch.object(cloud, "accept_sequence", return_value={"ok": True}),
+        ):
+            self.assertEqual(cloud.return_sequence(
+                {"take": take}, self.store, self.arc, take
+            ), {"ok": True})
+            remote.assert_called_once()
+            job.assert_not_called()
+
     def test_only_one_new_package(self):
         result = self.receive()
         files = cloud.snapshot.inventory(self.store, result["snapshot"])
