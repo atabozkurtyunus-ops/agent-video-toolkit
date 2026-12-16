@@ -344,6 +344,8 @@ def command(args):
         if result.get("subdivisions") != 8:
             raise RuntimeError("Restart with a focus-capable supervisor")
         return result
+    if op == "readback":
+        return request(root, op, sequence=args.sequence)
     if op in ("inspect", "save", "import", "cast", "sample"):
         return request(root, op)
     if op == "render":
@@ -487,6 +489,7 @@ def main():
     sub.add_parser("apply").add_argument(
         "parts", nargs="+", help="Scene JSON, optionally split for transport"
     )
+    sub.add_parser("readback").add_argument("sequence")
     for op in ("doctor", "inspect", "save", "status", "import"):
         sub.add_parser(op)
     sub.add_parser("stop").add_argument(

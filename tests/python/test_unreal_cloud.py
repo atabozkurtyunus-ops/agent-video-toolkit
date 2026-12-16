@@ -64,6 +64,16 @@ class Lifecycle(unittest.TestCase):
         self.api.assert_not_called()
         self.pods.assert_not_called()
 
+    def test_local_take_requires_explicit_upload_and_digest(self):
+        self.args.local_store = self.root
+        with self.assertRaisesRegex(ValueError, "allow-upload"):
+            cloud.start(self.args, self.entries)
+        self.args.allow_upload = True
+        self.args.take, self.args.blank = None, True
+        with self.assertRaisesRegex(ValueError, "take"):
+            cloud.start(self.args, self.entries)
+        self.api.assert_not_called()
+
     def test_blank_boot_has_no_snapshot(self):
         self.args.blank, self.args.take = True, None
         cloud.start(self.args, self.entries)

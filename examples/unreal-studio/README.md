@@ -397,6 +397,8 @@ uv run tools/unreal_cloud.py start --volume "${VOLUME:?private volume ID}" --tak
   --budget-usd 0.48 --project-budget-usd 1 --authorize-spend
 ```
 
+For a trusted snapshot held on the laptop, keep the same engine volume and take ID. Add `--local-store "$STORE" --allow-upload` to the start command above. This supplies the snapshot objects from the private directory in place of the replica on the volume. It transfers all assets referenced by that snapshot, including other sequences in the same project. Confirm permission for the entire snapshot. The engine still comes from the volume. The upload consumes lease time. Allow for both transfer and engine startup. See [portable replay](../../docs/unreal/discoveries/portable-replay.md).
+
 The worker checks the ZIP, restores verified layers to temporary disk, checks Vulkan and the restored take and starts a non-root editor. A slow package mirror or unavailable cache can consume the whole allowance. No automatic retry of a billable create occurs. Commands use authenticated provider exec with no inbound ports. The Pod receives neither the local Runpod credential nor an Epic pull token.
 
 ```sh
@@ -404,7 +406,10 @@ uv run tools/unreal_cloud.py status
 uv run tools/unreal_cloud.py inspect
 uv run tools/unreal_cloud.py capture
 # Choose an existing Arc name from inspect, without /Game/ or the dot suffix
-uv run tools/unreal_cloud.py render "${ARC:?saved Arc name}"
+uv run tools/unreal_cloud.py readback "${ARC:?saved Arc name}"
+uv run tools/unreal_cloud.py render "$ARC"
+# For HD, choose the saved shot interval instead of a full draft
+uv run tools/unreal_cloud.py render "$ARC" --bounds 6 106
 ```
 
 Capture and render return a local file and SHA256. The limit is 16 MiB per file. Inspect the result, run QC and save accepted footage outside scratch. Always finish with stop and check the Pod list, including after an idle exit or media failure. Stop deletes the leased worker and all temporary files. The private volume survives.

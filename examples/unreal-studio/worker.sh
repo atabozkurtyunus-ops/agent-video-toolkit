@@ -31,7 +31,11 @@ t=/opt/toolkit/tools
 if test "$1" = blank; then
     test ! -e film && test ! -L film || exit 1
 else
-    python3 "$t/unreal_snapshot.py" --store /vault/studio-takes restore "$1" --project film
+    store=/vault/studio-takes
+    if test -d /opt/toolkit/private-take; then
+        store=/opt/toolkit/private-take
+    fi
+    python3 "$t/unreal_snapshot.py" --store "$store" restore "$1" --project film
 fi
 python3 "$t/unreal_smoke.py" --check
 opts=()

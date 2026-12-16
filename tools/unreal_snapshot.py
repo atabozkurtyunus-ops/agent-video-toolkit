@@ -61,6 +61,25 @@ def sequences(files):
     )
 
 
+def mesh_fields(root):
+    """Recognize only the studio setting. Never package machine configuration."""
+    config = root / "Config/DefaultEngine.ini"
+    if not config.exists():
+        return False
+    section, value = "", False
+    for line in config.read_text(encoding="utf-8-sig").splitlines():
+        line = line.strip().lower()
+        if line.startswith("["):
+            section = line
+        elif section == "[/script/engine.renderersettings]":
+            key, _, raw = line.partition("=")
+            if key.strip() == "r.generatemeshdistancefields":
+                if raw.strip() not in ("true", "false", "0", "1"):
+                    raise ValueError("Unsupported mesh distance field setting")
+                value = raw.strip() in ("true", "1")
+    return value
+
+
 def save(root, store, expected_sequence=None):
     if not (root / ".studio").is_file() or (root / "session.lock").is_symlink():
         raise ValueError("Expected a managed studio")
@@ -86,7 +105,10 @@ def save(root, store, expected_sequence=None):
                 raise ValueError("Unsupported stage content")
         store.mkdir(mode=0o700, parents=True, exist_ok=True)
         added = sum(publish(store, root / k, h) for k, h in files.items())
-        data = json.dumps({"format": 1, "files": files}, sort_keys=True).encode()
+        record = {"format": 1, "files": files}
+        if mesh_fields(root):
+            record.update(format=2, distance_fields=True)
+        data = json.dumps(record, sort_keys=True).encode()
         snapshot = hashlib.sha256(data).hexdigest()
         publish(store, data, snapshot)
         return dict(
@@ -97,7 +119,7 @@ def save(root, store, expected_sequence=None):
         )
 
 
-def inventory(store, snapshot):
+def snapshot_record(store, snapshot):
     if not HASH.fullmatch(snapshot):
         raise ValueError("Use a SHA256 snapshot ID")
     index = store / snapshot
@@ -106,14 +128,20 @@ def inventory(store, snapshot):
     files = data.get("files") if isinstance(data, dict) else None
     if (
         not isinstance(files, dict)
-        or data.get("format") != 1
+        or type(data.get("format")) is not int
+        or data["format"] not in (1, 2)
+        or (data["format"] == 2 and data.get("distance_fields") is not True)
         or not REQUIRED <= files.keys()
     ):
         raise ValueError("Invalid snapshot manifest")
     for key, sha in files.items():
         if not included(key) or not isinstance(sha, str) or not HASH.fullmatch(sha):
             raise ValueError("Invalid snapshot entry")
-    return files
+    return data
+
+
+def inventory(store, snapshot):
+    return snapshot_record(store, snapshot)["files"]
 
 
 def replicate(store, snapshot, destination):
@@ -151,10 +179,14 @@ def replicate(store, snapshot, destination):
 def restore(root, store, snapshot):
     if root.exists() or root.is_symlink():
         raise ValueError("Use a new destination")
-    files = inventory(store, snapshot)
+    record = snapshot_record(store, snapshot)
+    files = record["files"]
     with tempfile.TemporaryDirectory(dir=root.parent) as temp:
         stage = Path(temp) / "stage"
         prepare(stage)
+        if record["format"] == 2:
+            with (stage / "Config/DefaultEngine.ini").open("x") as config:
+                config.write("[/Script/Engine.RendererSettings]\nr.GenerateMeshDistanceFields=True\n")
         for key, sha in files.items():
             src = store / sha
             if src.is_symlink() or not src.is_file():

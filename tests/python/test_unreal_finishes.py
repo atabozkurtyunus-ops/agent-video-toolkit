@@ -28,6 +28,21 @@ class Finishes(unittest.TestCase):
             self.editor = load("editor")
             self.performer = load("performer")
 
+    def test_saved_readback_waits_a_tick_and_never_authors(self):
+        ed = self.ue.LevelSequenceEditorBlueprintLibrary
+        seq = self.ue.load_asset.return_value
+        label = "Arc_0123456789"
+        seq.get_name.return_value = label
+        ed.get_current_level_sequence.side_effect = [None, seq]
+        self.assertIsNone(self.editor.readback(label))
+        seq.get_bindings.assert_not_called()
+        result = self.editor.readback(label)
+        self.assertIn("features", result)
+        ed.close_level_sequence.assert_called_once()
+        self.ue.EditorAssetLibrary.save_loaded_asset.assert_not_called()
+        with self.assertRaises(ValueError):
+            self.editor.readback("../Bad")
+
     def test_native_curve_bounds(self):
         camera = stage.camera(30)
         for key, bad in (

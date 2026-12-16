@@ -466,6 +466,40 @@ class Studio(unittest.TestCase):
         (stage / "Config/DefaultEngine.ini").write_bytes(b"private-setting")
         return stage, self.root / "store", self.root / "copy"
 
+    def test_snapshot_preserves_only_studio_mesh_setting(self):
+        import json
+        import zipfile
+        import unreal_cloud as cloud
+
+        stage, store, dest = self.saved_stage()
+        setting = "[/Script/Engine.RendererSettings]\nr.GenerateMeshDistanceFields=True\n"
+        (stage / "Config/DefaultEngine.ini").write_text(setting + "[Other]\nOther=omit-me\n")
+        take = snapshot.save(stage, store)["snapshot"]
+        self.assertEqual(studio.read(store / take)["format"], 2)
+        (store / "unrelated").write_text("omit-me")
+        archive = self.root / "trial.zip"
+        with zipfile.ZipFile(archive, "w") as out:
+            out.writestr("public", b"test")
+        sha = cloud.add_take(archive, store, take)
+        self.assertEqual(sha, studio.digest(archive))
+        with zipfile.ZipFile(archive) as reader:
+            self.assertTrue(all(b"omit-me" not in reader.read(k) for k in reader.namelist()))
+            reader.extractall(self.root / "worker")
+        replica = self.root / "worker/private-take"
+        snapshot.restore(dest, replica, take)
+        self.assertEqual((dest / "Config/DefaultEngine.ini").read_text(), setting)
+        self.assertEqual(snapshot.save(dest, store)["snapshot"], take)
+        bad = studio.read(store / take)
+        bad["distance_fields"] = "True"
+        raw = json.dumps(bad).encode()
+        key = snapshot.hashlib.sha256(raw).hexdigest()
+        (store / key).write_bytes(raw)
+        with self.assertRaisesRegex(ValueError, "manifest"):
+            snapshot.inventory(store, key)
+        (store / bad["files"]["Content/StudioStage.umap"]).write_bytes(b"bad")
+        with self.assertRaisesRegex(ValueError, "Corrupt"):
+            cloud.add_take(self.root / "bad.zip", store, take)
+
     def test_snapshot_round_trip(self):
         stage, store, dest = self.saved_stage()
         first = snapshot.save(stage, store)
