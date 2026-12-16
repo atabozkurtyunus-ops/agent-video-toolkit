@@ -804,7 +804,10 @@ class RejectedDelta(ValueError):
 def sequence_delta(parent, updated, key):
     files = updated["files"]
     if key not in files or updated != dict(parent, files={**parent["files"], key: files[key]}):
-        raise RejectedDelta("Expected only one new sequence and no other changes")
+        raise RejectedDelta(
+            "Expected only one new sequence and no other changes. "
+            "Inspect the stage and preserve the parent. Do not repeat the edit."
+        )
     return files[key]
 
 
@@ -1340,6 +1343,7 @@ if __name__ == "__main__":
         if type(exc) in (
             RuntimeError,
             ValueError,
+            RejectedDelta,
             provider.ProviderError,
             InterruptedError,
             TimeoutError,
