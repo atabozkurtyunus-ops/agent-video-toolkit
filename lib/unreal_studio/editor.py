@@ -282,6 +282,15 @@ def verified_keys(channel, curve):
     return keys
 
 
+def key_curve(channel, curve):
+    for frame, value in curve:
+        channel.add_key(
+            ue.FrameNumber(frame), float(value),
+            interpolation=ue.MovieSceneKeyInterpolation.LINEAR,
+        )
+    return verified_keys(channel, curve)
+
+
 def key_focus(seq, binding, cine, curve):
     component = seq.add_possessable(cine)
     component.set_parent(binding)
@@ -290,9 +299,7 @@ def key_focus(seq, binding, cine, curve):
     section = track.add_section()
     section.set_range(0, ARC_FRAMES)
     channel, = section.get_all_channels()
-    for frame, value in curve:
-        channel.add_key(ue.FrameNumber(frame), float(value))
-    return verified_keys(channel, curve)
+    return key_curve(channel, curve)
 
 
 def key_head(seq, curve):
@@ -314,9 +321,7 @@ def key_head(seq, curve):
     ]
     if len(channels) != 1:
         raise RuntimeError("Expected one FK Head rotation Y channel")
-    for frame, value in curve:
-        channels[0].add_key(ue.FrameNumber(frame), float(value))
-    return verified_keys(channels[0], curve)
+    return key_curve(channels[0], curve)
 
 
 def sequence(token, degrees=None, reading=None, clip_start=None):

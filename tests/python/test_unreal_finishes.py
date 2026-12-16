@@ -74,6 +74,17 @@ class Finishes(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 self.editor.verified_keys(channel, curve)
 
+    def test_key_curve_explicit_linear_interpolation(self):
+        channel = MagicMock()
+        curve = [[0, 5000], [10, 5], [149, 5]]
+        self.ue.FrameNumber.side_effect = int
+        with patch.object(self.editor, "verified_keys", return_value=curve):
+            self.editor.key_curve(channel, curve)
+        channel.add_key.assert_has_calls([
+            call(f, v, interpolation=self.ue.MovieSceneKeyInterpolation.LINEAR)
+            for f, v in curve
+        ])
+
     def test_feature_observations(self):
         seq = MagicMock()
         seq.get_bindings.return_value = [1, 2]

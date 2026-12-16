@@ -30,3 +30,9 @@ In one 100 frame HD test all seven times and values survived. Across decoded RGB
 On Linux UE 5.9 with a 4090, one private cast and one level produced separate 100 frame HD shots. The baseline had zero Control Rigs. The layered take had one and changed the turn while retaining the expression. The rack moved focus from the harbour to the face. The full push crowded the face. The fountain produced large, bright discs and changed the exposure. Removing the source and restoring the original camera recovered the original look.
 
 For each pair, decode both movies to RGB at 480 by 270 and average absolute channel differences over all 100 frames. This includes compression and render variation. The repeated baseline measured 0.70 levels, the head adjustment 6.75, focus 4.50, push 22.76, spray 38.57 and Lumen 5.99. The camera reported both Lumen overrides, mesh distance fields and both allow flags were on, and global GI and reflection methods remained 0 and 2. Compare the light on the housing and water. A large difference alone is a poor selection criterion.
+
+## Limits after review
+
+The comparisons above used the engine default tangent mode. The shipped helper explicitly uses linear interpolation for focus and head channels to prevent overshoot between bounded keys. Curves may differ between the same key times. The spray has no controlled seed or dedicated warm-up. Do not expect identical particle paths.
+
+Studio snapshots omit project configuration. Managed publication is blocked on workers started with distance fields. Keep those trials disposable. Rebuild them from approved inputs with the same startup option.

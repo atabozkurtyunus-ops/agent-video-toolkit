@@ -725,6 +725,8 @@ def publication_result(entry):
 
 
 def publish_take(entry, decision):
+    if entry.get("distance_fields"):
+        raise ValueError("Snapshots omit the distance field project setting")
     arc = decision["arc"]
     if not re.fullmatch("Arc_[0-9a-f]{10}", arc):
         raise ValueError("Invalid sequence")
@@ -886,6 +888,7 @@ def allocate(args, entries):
         ),
         volume=args.volume,
         take=args.take,
+        distance_fields=getattr(args, "distance_fields", False),
         rate=plan["gpu_usd_h"],
         model=plan["model"],
         locations=plan["eligible"],

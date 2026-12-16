@@ -78,6 +78,8 @@ class Lifecycle(unittest.TestCase):
         self.args.blank, self.args.take = True, None
         cloud.start(self.args, self.entries)
         self.assertEqual(self.pod["cmd"][-1], "yes")
+        with self.assertRaisesRegex(ValueError, "Snapshots"):
+            cloud.publish_take(self.entries[0], {})
 
     def test_deadline_and_cleanup(self):
         cloud.start(self.args, self.entries)
