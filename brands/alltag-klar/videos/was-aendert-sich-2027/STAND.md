@@ -33,3 +33,4 @@ Offen:
 - Riester-Teil abwechslungsreicher: Vertrag wird getauscht (Riester -> Neu 2027), Kurve ohne Garantie, Glas bis 540 €, Sprechblasen bei 'neutral beraten'. Sparschwein nur noch bei '50 Cent'.
 - Steuer: Wochenend-Kalender schneller (2. August kommt nach 1 s), Kreuz dünner, damit '31' lesbar bleibt; Karte 'Montag, 2. August' mit eigenem Kalender.
 - Steuer: '31. Juli 2027' nicht mehr zweimal hintereinander ('Aber Achtung: Das ist ein Samstag.'), doppelte Karte 'Montag, 2. August' entfernt. Neue Regel: Daten und Summen bekommen einen Stiftkreis (PenRing) mit Stift-Geräusch.
+- Klick-Geräusch bei jedem Bildwechsel entfernt (wurde als Knacken zwischen Sätzen gehört), Listen-Tick leiser. Sprachübergänge selbst geprüft: sauber.
