@@ -105,6 +105,10 @@ using the [review loop](docs/blender/performance-review.md). Stop at the first l
 Finish by recording evidence and failed attempts on the relevant Blender page or in docs/blender/discoveries/.
 Keep private decisions with the project. Promote repeatable lessons to tests, helpers and skill guidance.
 
+## Local studio storage
+
+For Unreal and Blender studio sessions, run `uv run tools/studio_storage.py audit` at handoff. Keep the latest verified archive ID in private continuity notes. Follow [local studio storage](docs/studio-storage.md) before retiring a worktree. Review duplicate plans with the user before deleting any files.
+
 ## Unreal Engine (experimental)
 
 Read [Unreal studio](docs/unreal-cloud-studio.md) and its discovery notes. Use the private example stage for local camera and light comparisons. Ask before engine installation or asset transfer. The local controller cannot rent GPUs. The [managed studio command](examples/unreal-studio/README.md#operate-a-saved-take-from-the-laptop) can. Run `uv run tools/unreal_cloud.py quote` first, explain the resource, expected cost and limits, and obtain an explicit budget from the user before using `start --authorize-spend`. Never start a lease unasked. Verify deletion and reconcile charges. Record findings with evidence and version before finishing.

@@ -1226,6 +1226,13 @@
         "dry-run": "Validate and print report without writing outputs"
       }
     },
+    "studio_storage": {
+      "path": "tools/studio_storage.py",
+      "description": "Audit local studio storage, create and verify private archives and review duplicate Unreal render frames",
+      "usage": "uv run tools/studio_storage.py audit",
+      "status": "experimental",
+      "env": ["STUDIO_STORAGE_AUDIT", "STUDIO_SCRATCH_GIB", "STUDIO_FREE_GIB"]
+    },
     "unreal": {
       "path": "tools/unreal_controller.py",
       "description": "Keep a private Unreal 5.9 product stage open, direct cameras and lights and render the fixed 150-frame Sequencer arc at 30 fps locally",
