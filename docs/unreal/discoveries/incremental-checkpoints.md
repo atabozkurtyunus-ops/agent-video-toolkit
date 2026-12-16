@@ -1,6 +1,6 @@
 # Recover successive sequences before shutdown
 
-The [cloud retake trial](cloud-retake.md) returned one edit after stopping Unreal. A subsequent Linux trial returned two edits before shutdown using the same restored editor session. After worker deletion, both sets of files reproduced their snapshot IDs in offline restores. Playback in a fresh editor remains untested.
+The [cloud retake trial](cloud-retake.md) returned one edit after stopping Unreal. A subsequent Linux trial returned two edits before shutdown using the same restored editor session. After worker deletion, both sets of files reproduced their snapshot IDs in offline restores. A [fresh editor](#replay-on-a-fresh-worker) subsequently rendered both sequences from the final snapshot.
 
 ## Rehearse locally
 
@@ -56,7 +56,30 @@ For editorial checks, validate presentation timestamps independently. In a separ
 [0:v]settb=1/30,setpts=N[src];[1:v]settb=1/30,setpts=N[film];[src][film]ssim=stats_file=scores.log:shortest=1
 ```
 
-The live trial used uninterrupted transfers. Failure injection remains offline. Readback covers key times and values, with no tangent comparison. A new editor has yet to render these two revisions from the final returned snapshot.
+The live trial used uninterrupted transfers. Failure injection remains offline. Readback covers key times and values, with no tangent comparison.
+
+## Replay on a fresh worker
+
+On 16 December 2026 we reopened both saved edits from the 76-file snapshot using [toolkit revision c0ba0f9](https://github.com/digitalsamba/agent-video-toolkit/commit/c0ba0f9f2ecfd8fb23eacba7cd10a944de7f7a42). Both new Secure RTX 4090 leases used the same Linux Unreal build as the original session. The original worker had already been deleted.
+
+1. Check the recovery ZIP digest. Extract it privately and copy only the final snapshot and its referenced objects to a fresh store. Restore and resave locally to check the ID before renting a worker.
+2. Follow the [managed restore procedure](../../../examples/unreal-studio/README.md#operate-a-saved-take-from-the-laptop) with the final snapshot and local store. Compare the saved scene and asset inventory. Use the two sequence names from the original return receipts. Do not recast or create sequences.
+3. For each sequence run `readback` and `render` with the original render bounds. Compare the key times, values and feature record. Verify the downloaded movie digest and presentation timestamps. Check the project files against the final index after rendering, then terminate the worker.
+
+The first replacement returned the scene and first key readback. A provider request failed during the first render command. No movie reached the laptop. The failure point within that command is unknown. We confirmed termination before another attempt. The second trial used a different region and a private wrapper that allowed bounded retries of read-only result polling and file reads. The standard CLI has no such retry guarantee. We cannot attribute success to either change.
+
+The second replacement found all 17 sequences. The 15 and 20 head keys, seven focus keys per edit and feature records matched. Both 1920 × 1080 renders had 100 frames with presentation timestamps from 0 to 99/30 seconds in steps of 1/30. All 76 files matched their SHA256 digests after rendering. Both replacement workers were terminated.
+
+### Picture comparison
+
+Decode each original and replay at 480 × 270 in RGB24. For each frame average absolute differences over all pixels and channels on a 0 to 255 scale. For the timing check compare original frames 2 through 97 inclusive with replay offsets from −2 to +2 frames, using the same 96 frames at each offset.
+
+| Sequence | Mean difference across 100 frames | Largest frame mean | Best offset |
+| --- | ---: | ---: | ---: |
+| First edit | 0.744 | 0.856 | 0 frames |
+| Refinement | 0.754 | 0.887 | 0 frames |
+
+The two edits differed from each other by 5.570 levels on the original worker and 5.553 on replay. The two 100-frame difference curves had Pearson correlation 0.99998 and both peaked at zero-based frame 59. Before replay, the comparison rejected swapped originals and a one-frame shift. The trial required zero best offset for both clips, a replay error below half the smaller between-edit difference, correlation above 0.97 and peak separation of at most two frames. These are checks for this shot. Pixel values still vary across renders.
 
 ## Failures and limits
 
