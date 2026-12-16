@@ -322,6 +322,27 @@ def command(args):
     if op == "status":
         session(root)
         return read(root / "session.json")
+    if op == "checkpoint-sequence":
+        from unreal_snapshot import _publish_stage
+
+        if not re.fullmatch("Arc_[0-9a-f]{10}", args.sequence):
+            raise ValueError("Choose a generated Arc sequence")
+        # execute owns experiment.lock. Confirm the editor sees the saved
+        # package, then hold the mailbox idle throughout the disk snapshot.
+        state = request(root, "inspect")
+        if f"/Game/{args.sequence}.{args.sequence}" not in state["assets"]:
+            raise ValueError("Missing new sequence")
+        box = session(root)
+        with lock(box / "client.lock"):
+            if (box / "request.json").exists() or (box / "stop").exists():
+                raise RuntimeError("Editor busy or stopping")
+            store = root.parent / "store"
+            if store.is_symlink() or store.resolve().is_relative_to(root):
+                raise ValueError("Expected separate worker store")
+            result = _publish_stage(root, store, args.sequence)
+            if session(root) != box or (box / "stop").exists():
+                raise RuntimeError("Session changed during checkpoint")
+            return result
     if op == "retake":
         if args.clip_start < 0:
             raise ValueError("Choose a nonnegative clip start")
@@ -498,6 +519,7 @@ def main():
     retake.add_argument("changes")
     retake.add_argument("--clip-start", type=int, required=True)
     retake.add_argument("--degrees", type=float, required=True)
+    sub.add_parser("checkpoint-sequence").add_argument("sequence")
     sub.add_parser("readback").add_argument("sequence")
     for op in ("doctor", "inspect", "save", "status", "import"):
         sub.add_parser(op)

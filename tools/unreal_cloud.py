@@ -761,13 +761,24 @@ def create_retake(entry, args):
     number(args.degrees, -45, 45)
     changes = json.loads(args.changes)
     retake_camera(camera(0), changes)
-    # A transport failure can hide a successful save. Do not silently add an
-    # unrecoverable second Arc, even when the previous reply was lost.
-    marker = HOME / (entry["name"] + ".retake.json")
-    if marker.exists():
-        raise ValueError("Retake already attempted. Inspect the saved Arc before returning")
-    write(marker, dict(parent=entry["take"], clip_start=args.clip_start,
-                       degrees=args.degrees, changes=changes))
+    # Never repeat an uncertain authoring request. A subsequent edit requires
+    # an explicit acknowledgement of the locally installed checkpoint.
+    marker = retake_marker(entry)
+    parent = getattr(args, "parent", None) or entry["take"]
+    previous = read(marker) if marker.exists() else None
+    if previous is not None:
+        if "installed" not in previous:
+            raise ValueError("Retake already attempted. Recover it before editing again")
+        if parent != previous["installed"]:
+            raise ValueError("Pass the latest checkpoint as --parent")
+    elif parent != entry["take"]:
+        raise ValueError("Expected the restored parent")
+    attempt = dict(parent=parent, clip_start=args.clip_start,
+                   degrees=args.degrees, changes=changes)
+    if previous is not None:
+        # Preserve the previous receipt before replacing the active attempt.
+        write(marker.with_name(f"{entry['name']}.{parent}.json"), previous)
+    write(marker, attempt)
     result = job_result(entry, [
         "retake", json.dumps(changes, separators=(",", ":")),
         "--clip-start", str(args.clip_start), "--degrees", str(args.degrees),
@@ -775,10 +786,32 @@ def create_retake(entry, args):
     if (result["clip_start"] != args.clip_start or result["degrees"] != args.degrees
             or any(result["first"].get(k) != v for k, v in changes.items())):
         raise RuntimeError("Unexpected retake")
+    match = re.fullmatch(r"/Game/(Arc_[0-9a-f]{10})[.]\1", result["sequence"])
+    if not match:
+        raise RuntimeError("Unexpected sequence path")
+    write(marker, dict(attempt, arc=match[1]))
     return result
 
 
-def accept_sequence(entry, store, parent, arc, take):
+def retake_marker(entry):
+    return HOME / (entry["name"] + ".retake.json")
+
+
+class RejectedDelta(ValueError):
+    """The verified index cannot represent this one-package edit."""
+
+
+def sequence_delta(parent, updated, key):
+    files = updated["files"]
+    if key not in files or updated != dict(parent, files={**parent["files"], key: files[key]}):
+        raise RejectedDelta(
+            "Expected only one new sequence and no other changes. "
+            "Inspect the stage and preserve the parent. Do not repeat the edit."
+        )
+    return files[key]
+
+
+def accept_sequence(entry, store, parent, arc, take, *, parent_id=None):
     """Reuse verified local assets and retrieve only one new package and its index."""
     key = "Content/" + arc + ".uasset"
     if not re.fullmatch("Arc_[0-9a-f]{10}", arc) or key in parent["files"]:
@@ -790,26 +823,68 @@ def accept_sequence(entry, store, parent, arc, take):
         index = download(entry, "/home/ue4/store/" + take, take)
         (folder / take).write_bytes(index)
         updated = snapshot.snapshot_record(folder, take)
-        files = updated["files"]
-        if key not in files or updated != dict(parent, files={**parent["files"], key: files[key]}):
-            raise ValueError("Expected only one new sequence and no other changes")
-        sha = files[key]
+        sha = sequence_delta(parent, updated, key)
         payload = download(entry, "/home/ue4/store/" + sha, sha)
         snapshot.publish(store, payload, sha)
-        for obj in set(files.values()):
+        for obj in set(updated["files"].values()):
             snapshot.check(store / obj, obj)
         snapshot.publish(store, index, take)
-    return dict(parent=entry["take"], snapshot=take, arc=arc, store=str(store))
+    return dict(parent=parent_id or entry["take"], snapshot=take, arc=arc, store=str(store))
 
 
-def return_sequence(entry, store, arc, expected):
-    if not entry.get("take") or entry["take"] != expected:
-        raise ValueError("Restore the expected parent first")
+def checked_parent(store, arc, expected):
     parent = snapshot.snapshot_record(store, expected)
     if not re.fullmatch("Arc_[0-9a-f]{10}", arc) or arc in snapshot.sequences(parent["files"]):
         raise ValueError("Return a new Arc only")
     for sha in set(parent["files"].values()):
         snapshot.check(store / sha, sha)
+    return parent
+
+
+def checkpoint_sequence(entry, store, arc, expected):
+    """Retry a transfer from its immutable worker snapshot without reauthoring."""
+    marker = retake_marker(entry)
+    if not entry.get("take") or not marker.exists():
+        raise ValueError("Attempt a retake on a restored worker first")
+    attempt = read(marker)
+    if attempt["parent"] != expected or attempt.get("arc", arc) != arc:
+        raise ValueError("Wrong checkpoint parent or sequence")
+    parent = checked_parent(store, arc, expected)
+    if "installed" in attempt:
+        take = attempt["installed"]
+        updated = snapshot.snapshot_record(store, take)
+        sha = sequence_delta(parent, updated, f"Content/{arc}.uasset")
+        snapshot.check(store / sha, sha)
+        return dict(parent=expected, snapshot=take, arc=arc, store=str(store))
+    if "candidate" not in attempt:
+        result = job_result(entry, ["checkpoint-sequence", arc])
+        take = result["snapshot"]
+        if not snapshot.HASH.fullmatch(take):
+            raise ValueError("Expected snapshot digest")
+        attempt.update(arc=arc, candidate=take)
+        write(marker, attempt)
+    try:
+        result = accept_sequence(
+            entry, store, parent, arc, attempt["candidate"], parent_id=expected
+        )
+    except RejectedDelta:
+        # Preserve evidence and allow a fresh scan only for a verified bad
+        # delta. Transport errors and interrupted installs keep their pin.
+        attempt.setdefault("rejected", []).append(attempt.pop("candidate"))
+        write(marker, attempt)
+        raise
+    write(marker, dict(attempt, installed=result["snapshot"]))
+    return result
+
+
+def return_sequence(entry, store, arc, expected):
+    if not entry.get("take"):
+        raise ValueError("Restore the expected parent first")
+    marker = retake_marker(entry) if "name" in entry else None
+    attempt = read(marker) if marker and marker.exists() else {"parent": entry["take"]}
+    if attempt["parent"] != expected or attempt.get("arc", arc) != arc or "installed" in attempt:
+        raise ValueError("Expected the pending sequence and its parent")
+    parent = checked_parent(store, arc, expected)
     requested = remote(entry, USER + ["bash", "-c",
         "if test -f /home/ue4/return-request; then cat /home/ue4/return-request; fi"])
     if requested and requested != arc:
@@ -825,7 +900,10 @@ def return_sequence(entry, store, arc, expected):
         remote(entry, USER + ["bash", "-c",
             'set -Ce; echo "$1" > /home/ue4/return-request; shift; exec "$@"',
             "-", arc, *STUDIO, "stop"])
-    return accept_sequence(entry, store, parent, arc, publication_result(entry))
+    take = publication_result(entry)
+    if attempt.get("candidate", take) != take:
+        raise ValueError("Stopped snapshot differs from pending checkpoint")
+    return accept_sequence(entry, store, parent, arc, take, parent_id=expected)
 
 
 def boot(entry, data):
@@ -1123,10 +1201,15 @@ def main():
     retake.add_argument("--degrees", type=float, required=True)
     retake.add_argument("--clip-start", type=int, required=True)
     retake.add_argument("--allow-upload", action="store_true", required=True)
-    recover_arc = sub.add_parser("return-sequence", help="Stop editor and recover one new Arc")
-    recover_arc.add_argument("sequence")
-    recover_arc.add_argument("--parent", required=True)
-    recover_arc.add_argument("--store", type=Path, required=True)
+    retake.add_argument("--parent", help="Latest installed checkpoint for subsequent edits")
+    for op, help_text in (
+        ("return-sequence", "Stop editor and recover one new Arc"),
+        ("checkpoint-sequence", "Recover one saved Arc while the editor stays open"),
+    ):
+        recover_arc = sub.add_parser(op, help=help_text)
+        recover_arc.add_argument("sequence")
+        recover_arc.add_argument("--parent", required=True)
+        recover_arc.add_argument("--store", type=Path, required=True)
     sub.add_parser("readback").add_argument("sequence")
     render = sub.add_parser("render")
     render.add_argument("sequence")
@@ -1233,6 +1316,8 @@ def main():
             return dict(verified=entry["take"], arc=decision["arc"])
         if args.op == "retake":
             return create_retake(entry, args)
+        if args.op == "checkpoint-sequence":
+            return checkpoint_sequence(entry, args.store, args.sequence, args.parent)
         if args.op == "return-sequence":
             return return_sequence(entry, args.store, args.sequence, args.parent)
         if args.op == "readback":
@@ -1258,6 +1343,7 @@ if __name__ == "__main__":
         if type(exc) in (
             RuntimeError,
             ValueError,
+            RejectedDelta,
             provider.ProviderError,
             InterruptedError,
             TimeoutError,

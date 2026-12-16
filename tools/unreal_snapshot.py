@@ -88,35 +88,40 @@ def save(root, store, expected_sequence=None):
     with lock(root / "session.lock"):
         if (root / "session.json").exists():
             raise ValueError("Stop the studio and verify editor exit first")
-        check_save(root)
-        inputs = manifest(root, {})["files"]
-        files = {k: v["sha256"] for k, v in inputs.items() if included(k)}
-        if not REQUIRED <= files.keys():
-            raise ValueError("Save the map and scene before backup")
-        if expected_sequence is not None and expected_sequence not in sequences(files):
-            raise ValueError("Expected Arc sequence missing. Check the source project")
-        validate(read(root / "stage-state.json"))
-        for key in inputs:
-            if (
-                key.startswith(("Content/", "checkpoints/"))
-                and not key.startswith("Content/Python/")
-                and key not in files
-            ):
-                raise ValueError("Unsupported stage content")
-        store.mkdir(mode=0o700, parents=True, exist_ok=True)
-        added = sum(publish(store, root / k, h) for k, h in files.items())
-        record = {"format": 1, "files": files}
-        if mesh_fields(root):
-            record.update(format=2, distance_fields=True)
-        data = json.dumps(record, sort_keys=True).encode()
-        snapshot = hashlib.sha256(data).hexdigest()
-        publish(store, data, snapshot)
-        return dict(
-            snapshot=snapshot,
-            files=len(files),
-            sequences=sequences(files),
-            new_asset_bytes=added,
-        )
+        return _publish_stage(root, store, expected_sequence)
+
+
+def _publish_stage(root, store, expected_sequence):
+    """Caller owns either the stopped stage or an idle editor's command locks."""
+    check_save(root)
+    inputs = manifest(root, {})["files"]
+    files = {k: v["sha256"] for k, v in inputs.items() if included(k)}
+    if not REQUIRED <= files.keys():
+        raise ValueError("Save the map and scene before backup")
+    if expected_sequence is not None and expected_sequence not in sequences(files):
+        raise ValueError("Expected Arc sequence missing. Check the source project")
+    validate(read(root / "stage-state.json"))
+    for key in inputs:
+        if (
+            key.startswith(("Content/", "checkpoints/"))
+            and not key.startswith("Content/Python/")
+            and key not in files
+        ):
+            raise ValueError("Unsupported stage content")
+    store.mkdir(mode=0o700, parents=True, exist_ok=True)
+    added = sum(publish(store, root / k, h) for k, h in files.items())
+    record = {"format": 1, "files": files}
+    if mesh_fields(root):
+        record.update(format=2, distance_fields=True)
+    data = json.dumps(record, sort_keys=True).encode()
+    snapshot = hashlib.sha256(data).hexdigest()
+    publish(store, data, snapshot)
+    return dict(
+        snapshot=snapshot,
+        files=len(files),
+        sequences=sequences(files),
+        new_asset_bytes=added,
+    )
 
 
 def snapshot_record(store, snapshot):
