@@ -28,6 +28,52 @@ class Finishes(unittest.TestCase):
             self.editor = load("editor")
             self.performer = load("performer")
 
+    def test_native_curve_bounds(self):
+        camera = stage.camera(30)
+        for key, bad in (
+            ("head_y", [[1, 0], [1, 0]]),
+            ("head_y", [[0, 0], [149, -26]]),
+            ("head_y", [[True, 1], [3, 0]]),
+            ("focus_cm", [[0, 4], [1, 300]]),
+            ("focus_cm", [[0, 9], [150, 500]]),
+            ("focus_cm", [[0, 9], [149, float("nan")]]),
+            ("lumen", 1),
+            ("push_percent", 31),
+        ):
+            with self.subTest(key=key, bad=bad), self.assertRaises(ValueError):
+                stage.validate({"Camera": dict(camera, **{key: bad})})
+
+    def test_native_move(self):
+        import math
+
+        camera = dict(stage.camera(30), push_percent=15, lumen=True,
+                      focus_cm=[[0, 400], [90, 200]], head_y=[[0, -5], [149, 0]])
+        stage.validate({"Camera": camera, "Rain": dict(type="spray", position=[0, 0, 0], size=1)})
+        self.assertEqual(stage.selected_view(camera, 0, 15), camera)
+        end = stage.selected_view(camera, 149, 15)
+        self.assertAlmostEqual(math.dist(end["position"], camera["target"]),
+                               0.85 * math.dist(camera["position"], camera["target"]))
+
+    def test_camera_reset_after_lumen(self):
+        cine, first, second = MagicMock(), MagicMock(), MagicMock()
+        self.ue.PostProcessSettings.side_effect = [first, second]
+        self.editor.reset_camera(cine, {"lumen": True})
+        first.set_editor_property.assert_any_call("override_reflection_method", True)
+        first.set_editor_property.assert_any_call("override_dynamic_global_illumination_method", True)
+        self.editor.reset_camera(cine, {})
+        second.set_editor_property.assert_not_called()
+        cine.set_editor_property.assert_called_with("post_process_settings", second)
+
+    def test_verify_channel_time_and_value(self):
+        channel, key = MagicMock(), MagicMock()
+        key.get_time.return_value.frame_number.value = 3
+        key.get_value.return_value = 221.999999
+        channel.get_keys.return_value = [key]
+        self.assertEqual(self.editor.verified_keys(channel, [[3, 222]]), [[3, 221.999999]])
+        for curve in ([[3, 221]], [[4, 222]], [[3, 222], [4, 223]]):
+            with self.assertRaises(RuntimeError):
+                self.editor.verified_keys(channel, curve)
+
     def test_feature_observations(self):
         seq = MagicMock()
         seq.get_bindings.return_value = [1, 2]

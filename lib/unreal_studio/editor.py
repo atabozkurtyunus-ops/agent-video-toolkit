@@ -79,6 +79,29 @@ def finish(label, rgb, emissive=False, *, surface=None):
     return mat
 
 
+def reset_camera(cine, spec):
+    settings = ue.PostProcessSettings()
+    if "exposure_bias" in spec:
+        for prop, value in {
+            "auto_exposure_method": ue.AutoExposureMethod.AEM_MANUAL,
+            "auto_exposure_apply_physical_camera_exposure": False,
+            "auto_exposure_bias": float(spec["exposure_bias"]),
+            "bloom_intensity": 0.0,
+            "vignette_intensity": 0.0,
+            "expand_gamut": 0.0,
+            "blue_correction": 0.0,
+            "tone_curve_amount": 0.0,
+        }.items():
+            settings.set_editor_property("override_" + prop, True)
+            settings.set_editor_property(prop, value)
+    if spec.get("lumen"):
+        settings.set_editor_property("override_dynamic_global_illumination_method", True)
+        settings.set_editor_property("dynamic_global_illumination_method", ue.DynamicGlobalIlluminationMethod.LUMEN)
+        settings.set_editor_property("override_reflection_method", True)
+        settings.set_editor_property("reflection_method", ue.ReflectionMethod.LUMEN)
+    cine.set_editor_property("post_process_settings", settings)
+
+
 def apply(scene):
     validate(scene)
     owned = {
@@ -100,6 +123,8 @@ def apply(scene):
         cls = {"light": ue.PointLight, "camera": ue.CineCameraActor}.get(
             kind, ue.StaticMeshActor
         )
+        if kind == "spray":
+            cls = ue.NiagaraActor
         obj = owned.get(label)
         if obj is None:
             obj = actors.spawn_actor_from_class(cls, pos)
@@ -107,7 +132,15 @@ def apply(scene):
             owned[label] = obj
         obj.root_component.set_mobility(ue.ComponentMobility.MOVABLE)
         obj.set_actor_location(pos, False, True)
-        if kind == "light":
+        if kind == "spray":
+            system = ue.load_asset("/Niagara/DefaultAssets/Templates/Systems/FountainLightweight")
+            if not system:
+                raise RuntimeError("Missing Niagara fountain template")
+            comp = obj.get_component_by_class(ue.NiagaraComponent)
+            comp.set_asset(system)
+            comp.set_auto_activate(True)
+            obj.set_actor_scale3d(ue.Vector(*([float(spec["size"])] * 3)))
+        elif kind == "light":
             light = obj.get_component_by_class(ue.PointLightComponent)
             # A previous apply can have changed the component before failing
             # on a later actor. Reset from the incoming scene alone.
@@ -121,23 +154,9 @@ def apply(scene):
             )
             cine = obj.get_cine_camera_component()
             cine.set_editor_property("current_focal_length", float(spec["lens"]))
-            if "exposure_bias" in spec or "exposure_bias" in current.get(label, {}):
-                settings = ue.PostProcessSettings()
-                if "exposure_bias" in spec:
-                    for prop, value in {
-                        "auto_exposure_method": ue.AutoExposureMethod.AEM_MANUAL,
-                        "auto_exposure_apply_physical_camera_exposure": False,
-                        "auto_exposure_bias": float(spec["exposure_bias"]),
-                        "bloom_intensity": 0.0,
-                        "vignette_intensity": 0.0,
-                        "expand_gamut": 0.0,
-                        "blue_correction": 0.0,
-                        "tone_curve_amount": 0.0,
-                    }.items():
-                        settings.set_editor_property("override_" + prop, True)
-                        settings.set_editor_property(prop, value)
-                cine.set_editor_property("post_process_settings", settings)
+            reset_camera(cine, spec)
             focus = ue.CameraFocusSettings()
+            focus.set_editor_property("focus_method", ue.CameraFocusMethod.MANUAL)
             focus.set_editor_property(
                 "manual_focus_distance", math.dist(spec["position"], spec["target"])
             )
@@ -253,6 +272,53 @@ def sequence_features(seq):
     }
 
 
+def verified_keys(channel, curve):
+    keys = [[k.get_time().frame_number.value, k.get_value()] for k in channel.get_keys()]
+    if len(keys) != len(curve) or any(
+        f != frame or not math.isclose(v, value, rel_tol=1e-6, abs_tol=1e-6)
+        for (f, v), (frame, value) in zip(keys, curve)
+    ):
+        raise RuntimeError("Sequencer key readback differs from requested curve")
+    return keys
+
+
+def key_focus(seq, binding, cine, curve):
+    component = seq.add_possessable(cine)
+    component.set_parent(binding)
+    track = component.add_track(ue.MovieSceneFloatTrack)
+    track.set_property_name_and_path("ManualFocusDistance", "FocusSettings.ManualFocusDistance")
+    section = track.add_section()
+    section.set_range(0, ARC_FRAMES)
+    channel, = section.get_all_channels()
+    for frame, value in curve:
+        channel.add_key(ue.FrameNumber(frame), float(value))
+    return verified_keys(channel, curve)
+
+
+def key_head(seq, curve):
+    lib = ue.ControlRigSequencerLibrary
+    binding, = [
+        b for b in seq.get_bindings()
+        if any(isinstance(t, ue.MovieSceneSkeletalAnimationTrack) for t in b.get_tracks())
+    ]
+    ref = lib.make_control_rig_reference("/Script/ControlRig.FKControlRig")
+    editor_world = ue.get_editor_subsystem(ue.UnrealEditorSubsystem).get_editor_world()
+    track = lib.find_or_create_control_rig_track_from_reference(
+        editor_world, seq, ref, binding, True
+    )
+    ue.LevelSequenceEditorBlueprintLibrary.refresh_current_level_sequence()
+    channels = [
+        channel for section in track.get_sections()
+        for channel in section.get_all_channels()
+        if re.fullmatch(r"head_control\.rotation\.y(?:_\d+)?", str(channel.get_name()).lower())
+    ]
+    if len(channels) != 1:
+        raise RuntimeError("Expected one FK Head rotation Y channel")
+    for frame, value in curve:
+        channels[0].add_key(ue.FrameNumber(frame), float(value))
+    return verified_keys(channels[0], curve)
+
+
 def sequence(token, degrees=None, reading=None, clip_start=None):
     from stage import camera, selected_view
 
@@ -265,6 +331,10 @@ def sequence(token, degrees=None, reading=None, clip_start=None):
         _, clip = performer.action(actors, asset)
         clip_ticks(clip_start, clip.get_play_length(), ARC_FPS, 1)
     start = current["Camera"]
+    if "head_y" in start and clip_start is None:
+        raise ValueError("A layered head adjustment requires a clip offset")
+    if degrees is None and ("push_percent" in start or "focus_cm" in start):
+        raise ValueError("Use a selected camera orbit for push or focus")
     if degrees is not None:
         selected_view(start, 0, degrees)
 
@@ -307,12 +377,40 @@ def sequence(token, degrees=None, reading=None, clip_start=None):
         import performer
 
         performer.bind(seq, actors, asset, reading, clip_start)
-    if not asset.save_loaded_asset(seq):
+    focus = None
+    if "focus_cm" in start:
+        focus = key_focus(seq, binding, cam.get_cine_camera_component(), start["focus_cm"])
+    head = None
+    if "head_y" in start:
+        ed = ue.LevelSequenceEditorBlueprintLibrary
+        if not ed.open_level_sequence(seq):
+            raise RuntimeError("Could not open sequence for FK editing")
+        try:
+            head = key_head(seq, start["head_y"])
+            if not asset.save_loaded_asset(seq, False):
+                raise RuntimeError("FK sequence save failed")
+        finally:
+            ed.close_level_sequence()
+    elif not asset.save_loaded_asset(seq):
         raise RuntimeError("Sequence save failed")
     result = {"sequence": seq.get_path_name(), "frames": ARC_FRAMES}
+    if focus is not None:
+        result["focus_cm"] = focus
+    if head is not None:
+        result["head_y"] = head
     if clip_start is not None:
         result["clip_start"] = clip_start
         result["features"] = sequence_features(seq)
+        if start.get("lumen"):
+            settings = cam.get_cine_camera_component().get_editor_property("post_process_settings")
+            result["features"]["camera_lumen"] = all(
+                settings.get_editor_property("override_" + prop)
+                and settings.get_editor_property(prop) == method
+                for prop, method in (
+                    ("dynamic_global_illumination_method", ue.DynamicGlobalIlluminationMethod.LUMEN),
+                    ("reflection_method", ue.ReflectionMethod.LUMEN),
+                )
+            )
     if degrees is not None:
         result.update(first=start, last=view, degrees=degrees)
     return result

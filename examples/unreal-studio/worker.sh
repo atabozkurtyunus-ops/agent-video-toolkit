@@ -23,7 +23,7 @@ exec >studio.log 2>&1
 python3 /opt/toolkit/examples/unreal-studio/restore_engine.py --cache "/vault/epic-$1" --out "$HOME/UnrealEngine" --prefetch
 STUDIO
 wait "$packages"
-exec "${as_editor[@]}" /bin/bash -se -- "$2" "$4" "$5" <<'STUDIO'
+exec "${as_editor[@]}" /bin/bash -se -- "$2" "$4" "$5" "${6:-no}" <<'STUDIO'
 exec >>studio.log 2>&1
 vulkaninfo --summary >graphics.log 2>&1
 grep 'deviceName.*NVIDIA' graphics.log
@@ -34,7 +34,12 @@ else
     python3 "$t/unreal_snapshot.py" --store /vault/studio-takes restore "$1" --project film
 fi
 python3 "$t/unreal_smoke.py" --check
-python3 "$t/unreal_controller.py" --project film start --idle-timeout "$2" --max-seconds "$3"
+opts=()
+if [[ "$4" = yes ]]; then
+    test "$1" = blank
+    opts+=(--distance-fields)
+fi
+python3 "$t/unreal_controller.py" --project film start "${opts[@]}" --idle-timeout "$2" --max-seconds "$3"
 # Only an explicit publish on a new project keeps the worker for retrieval.
 if test "$1" = blank && test -f publish-request; then
     arc=$(cat publish-request)

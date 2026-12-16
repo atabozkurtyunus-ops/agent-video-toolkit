@@ -102,6 +102,7 @@ def body(args, entry, sha):
             SLIM_DIGEST,
             str(args.idle_timeout),
             str(args.max_seconds),
+            "yes" if getattr(args, "distance_fields", False) else "no",
         ],
     )
 
@@ -849,6 +850,8 @@ def start(args, entries):
 
 
 def allocate(args, entries):
+    if getattr(args, "distance_fields", False) and args.take is not None:
+        raise ValueError("Distance fields require a new blank project")
     if getattr(args, "blank", False) == (args.take is not None):
         raise ValueError("Supply exactly one of --blank and --take")
     if args.take is not None and not re.fullmatch("[a-f0-9]{64}", args.take):
@@ -943,6 +946,7 @@ def main():
     source = p.add_mutually_exclusive_group(required=True)
     source.add_argument("--take")
     source.add_argument("--blank", action="store_true")
+    p.add_argument("--distance-fields", action="store_true")
     p.add_argument("--idle-timeout", type=int, default=600)
     for field in ("budget-usd", "project-budget-usd", "max-hourly-usd"):
         p.add_argument("--" + field, type=float, required=True)
