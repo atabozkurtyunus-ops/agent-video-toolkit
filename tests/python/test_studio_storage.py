@@ -61,6 +61,12 @@ class Storage(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.save()
 
+    def test_archive_respects_supervisor_lock(self):
+        import blender_session
+
+        with blender_session.lock(self.stage / "session.lock"), self.assertRaises(OSError):
+            self.save()
+
     def test_tamper_fails_verification_and_restore(self):
         (self.archive / "tree/projects/unreal-studio/pick.png").write_bytes(b"tamper")
         dest = self.work / "restore"

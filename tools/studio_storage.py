@@ -104,6 +104,7 @@ def archive(root, base, project, full_copy=False):
                     warnings.append(f"No existing lock for {stage}. Confirm writers are stopped")
                 if os.path.lexists(stage / ".save-pending"):
                     warnings.append(f"Interrupted save at {stage}. Forensic copy only")
+            warnings.append("Excludes stage Saved folders. Preserve unique renders separately")
         result = _archive(root, base, project, full_copy)
         return dict(result, warnings=warnings)
 
@@ -273,17 +274,30 @@ def notice(root):
 @contextlib.contextmanager
 def stage_lock(stage):
     """Use the existing lock without creating a studio or modifying its files."""
+    path = regular(stage / "session.lock")
+    if os.name == "nt":
+        import msvcrt
+
+        with path.open("r+b") as stream:
+            msvcrt.locking(stream.fileno(), msvcrt.LK_NBLCK, 1)
+            try:
+                yield
+            finally:
+                msvcrt.locking(stream.fileno(), msvcrt.LK_UNLCK, 1)
+        return
     if os.name != "posix":
-        raise RuntimeError("Stage lock checks require POSIX")
+        raise RuntimeError("Unsupported stage lock platform")
     import fcntl
 
-    with regular(stage / "session.lock").open("rb") as stream:
+    with path.open("rb") as stream:
         fcntl.flock(stream, fcntl.LOCK_EX | fcntl.LOCK_NB)
         yield
 
 
 @contextlib.contextmanager
 def idle(stage):
+    if os.name != "posix":
+        raise RuntimeError("Frame retention requires POSIX")
     with stage_lock(stage):
         if blockers(stage):
             raise RuntimeError(f"Blocked stage: {stage}")
