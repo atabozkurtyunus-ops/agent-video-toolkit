@@ -12,7 +12,7 @@ uv run tools/unreal_cloud.py readback "${ARC:?new sequence}"
 uv run tools/unreal_cloud.py render "$ARC" --bounds 6 106
 ```
 
-This creates a new sequence using the saved actor and action. The only allowed overrides are head rotation, manual focus and push. It does not duplicate arbitrary tracks from another sequence. Check key times, values and output before returning. This stopped return covers one new sequence. Use [incremental checkpoints](incremental-checkpoints.md) to return successive revisions from the same running editor. If a command loses its response, inspect the assets before doing anything else. Never submit the edit twice.
+This creates a new sequence using the saved actor and action. The only allowed overrides are head rotation, manual focus and push. It does not duplicate arbitrary tracks from another sequence. Check key times, values and output before returning. The `return-sequence` command below stops the editor and returns one new sequence. Use [incremental checkpoints](incremental-checkpoints.md) to return successive revisions from the same running editor. If a command loses its response, inspect the assets before doing anything else. Never submit the edit twice.
 
 ```sh
 uv run tools/unreal_cloud.py return-sequence "$ARC" --parent "$TAKE" --store "$STORE"

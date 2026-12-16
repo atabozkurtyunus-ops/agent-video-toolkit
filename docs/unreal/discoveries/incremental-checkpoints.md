@@ -1,6 +1,6 @@
 # Recover successive sequences before shutdown
 
-The [cloud retake trial](cloud-retake.md) returned one edit after stopping Unreal. A subsequent Linux trial returned two edits before shutdown using the same restored editor session. Both versions survived worker deletion and an offline restore.
+The [cloud retake trial](cloud-retake.md) returned one edit after stopping Unreal. A subsequent Linux trial returned two edits before shutdown using the same restored editor session. After worker deletion, both sets of files reproduced their snapshot IDs in offline restores. Playback in a fresh editor remains untested.
 
 ## Rehearse locally
 
@@ -35,7 +35,9 @@ The worker inspects the asset, holds the command locks and snapshots saved files
 
 ## Two live checkpoints
 
-On 16 December 2026 a single Secure RTX 4090 worker restored a 74-file project with 15 sequences in Unreal 5.9.0 build 61469031. Toolkit revision 305bd63. The worker became ready in 696 seconds. We changed only head rotation over an existing action and retained seven manual focus keys, the same orbit and the same push.
+On 16 December 2026 a single Secure RTX 4090 worker restored a 74-file project with 15 sequences in Unreal 5.9.0 build 61469031. The trial used [toolkit revision 305bd63](https://github.com/digitalsamba/agent-video-toolkit/commit/305bd636c09ac91aa3b92c3444982e44ce16a995). The worker became ready in 696 seconds. The baseline sequence was the revised performance from the previous [cloud retake trial](cloud-retake.md). The earlier sequence from that trial remained in the project.
+
+We changed only head rotation over an existing action and retained seven manual focus keys, a four degree orbit and a seven percent push. Both edits used `--clip-start 423 --degrees 4` and all three renders used `--bounds 6 106`, ending before frame 106. The source assets and exact acting curves remain private.
 
 | Check | First edit | Refinement |
 | --- | ---: | ---: |
@@ -44,11 +46,15 @@ On 16 December 2026 a single Secure RTX 4090 worker restored a 74-file project w
 | New sequence bytes | 158,930 | 159,090 |
 | Index bytes | 7,685 | 7,786 |
 
-Each edit returned to the laptop before its render. A fresh local restore and save reproduced each digest. After the second edit, the inventory contained exactly the two additions. We read the first edit again and its keys still matched. Both edits and the incoming control rendered 100 HD frames apiece at 30 fps. After termination we restored the earlier control, incoming take and both new versions from a single private archive and reproduced all four snapshot IDs.
+Each edit returned to the laptop before its render. A fresh local restore and save reproduced each digest. After the second edit, the inventory contained exactly the two additions. We read the first edit again and its keys still matched. Both edits and the baseline sequence rendered 100 HD frames apiece at 30 fps. After termination we restored four snapshots covering the earlier sequence, the baseline and both new edits from a single private archive and reproduced all four snapshot IDs.
 
-At 480 by 270, mean absolute RGB differences from the incoming control on a 0 to 255 scale were 10.53 and 12.62. The two edits differed by 5.57. Replaying the incoming control against its previous worker render differed by 0.72. This comparison checks visible change. It cannot establish acting quality or exact frame equality.
+At 480 by 270, mean absolute RGB differences from the baseline sequence on a 0 to 255 scale were 10.53 and 12.62. The two edits differed by 5.57. Comparing this baseline with its render on the previous replacement worker differed by 0.72. This comparison checks visible change. It cannot establish acting quality or exact frame equality.
 
-For editorial checks, validate presentation timestamps independently. In a separate comparison of the grade and encoded movie, FFmpeg counted the last frame twice when the input time bases differed. After checking cadence and frame counts, set both time bases to 1/30 and both timestamps to the frame index before computing SSIM. Use the shorter input as the comparison limit and require one score per expected frame.
+For editorial checks, validate presentation timestamps independently. In a separate comparison of the grade and encoded movie, FFmpeg counted the last frame twice when the input time bases differed. After checking cadence and frame counts, set both time bases to 1/30 and both timestamps to the frame index before computing SSIM. Use the shorter input as the comparison limit and require one score per expected frame. For two inputs at 30 fps use this FFmpeg filter graph.
+
+```text
+[0:v]settb=1/30,setpts=N[src];[1:v]settb=1/30,setpts=N[film];[src][film]ssim=stats_file=scores.log:shortest=1
+```
 
 The live trial used uninterrupted transfers. Failure injection remains offline. Readback covers key times and values, with no tangent comparison. A new editor has yet to render these two revisions from the final returned snapshot.
 
