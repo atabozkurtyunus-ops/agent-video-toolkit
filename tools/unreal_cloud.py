@@ -757,26 +757,37 @@ def publish_take(entry, decision):
 def boot(entry, data):
     limit = entry["expires"] - 120
     sent = False
+    unavailable = 0
     while time.time() < limit:
         if (HOME / entry["name"]).exists():
             raise InterruptedError("Cancelled")
         try:
             if not sent:
                 remote(entry, ["true"])
+                try:
+                    upload(entry, data)
+                except provider.HostNotReady as exc:
+                    raise RuntimeError("Interrupted upload. Do not append again") from exc
                 sent = True
-                upload(entry, data)
             state = remote(
                 entry,
                 [
                     "/bin/bash",
                     "-c",
-                    "if test -f /home/ue4/film/session.json; then echo ready; elif test -f /home/ue4/studio.log; then echo restoring; else echo setup; fi",
+                    "if test -s /home/ue4/startup-failed; then echo failed-$(cat /home/ue4/startup-failed); elif test -f /home/ue4/film/session.json; then echo ready; elif test -d /home/ue4/film; then echo editor; elif test -f /home/ue4/studio.log; then echo restoring; else echo setup; fi",
                 ],
             )
+            unavailable = 0
         except provider.HostNotReady:
-            if sent:
+            unavailable += 1
+            if sent and unavailable >= 3:
                 raise
-            state = "starting"
+            state = "reconnecting" if sent else "starting"
+        if state.startswith("failed-"):
+            if state in {"failed-engine", "failed-graphics", "failed-snapshot",
+                         "failed-preflight", "failed-editor"}:
+                print(json.dumps({"phase": state}), file=sys.stderr, flush=True)
+            raise RuntimeError("Worker startup failed")
         if state == "ready":
             status = json.loads(remote(entry, USER + STUDIO + ["status"]))
             if status["build"] != 61469031:
@@ -883,6 +894,8 @@ def add_take(target, store, take):
 
 def allocate(args, entries):
     store = getattr(args, "local_store", None)
+    if store is None and getattr(args, "allow_upload", False):
+        raise ValueError("Supply --local-store when allowing a startup upload")
     if store is not None and (not args.take or not getattr(args, "allow_upload", False)):
         raise ValueError("Local restore requires --take and --allow-upload")
     if getattr(args, "distance_fields", False) and args.take is not None:

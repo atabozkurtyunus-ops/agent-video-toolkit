@@ -43,6 +43,43 @@ class Finishes(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.editor.readback("../Bad")
 
+    def test_saved_readback_channels_and_ambiguous_cleanup(self):
+        class Rig(MagicMock):
+            pass
+
+        class Focus(MagicMock):
+            pass
+
+        self.ue.MovieSceneControlRigParameterTrack = Rig
+        self.ue.MovieSceneFloatTrack = Focus
+        ed = self.ue.LevelSequenceEditorBlueprintLibrary
+        seq = self.ue.load_asset.return_value
+        label = "Arc_0123456789"
+        seq.get_name.return_value = label
+        ed.get_current_level_sequence.side_effect = [None, seq, None, seq]
+        binding, rig, focus = MagicMock(), Rig(), Focus()
+        focus.get_property_path.return_value = "FocusSettings.ManualFocusDistance"
+        seq.get_bindings.return_value = [binding]
+        binding.get_tracks.return_value = [rig, focus]
+        for track, value in [(rig, -12), (focus, 225)]:
+            section, channel, key = MagicMock(), MagicMock(), MagicMock()
+            track.get_sections.return_value = [section]
+            section.get_all_channels.return_value = [channel]
+            channel.get_name.return_value = "head_CONTROL.Rotation.Y_0"
+            channel.get_keys.return_value = [key]
+            key.get_time.return_value.frame_number.value = 38
+            key.get_value.return_value = value
+        self.assertIsNone(self.editor.readback(label))
+        result = self.editor.readback(label)
+        self.assertEqual(result["head_y"], [[38, -12]])
+        self.assertEqual(result["focus_cm"], [[38, 225]])
+        binding.get_tracks.return_value = [rig, rig]
+        self.assertIsNone(self.editor.readback(label))
+        with self.assertRaisesRegex(RuntimeError, "Ambiguous"):
+            self.editor.readback(label)
+        self.assertIsNone(self.editor.reading_asset)
+        self.assertEqual(ed.close_level_sequence.call_count, 2)
+
     def test_native_curve_bounds(self):
         camera = stage.camera(30)
         for key, bad in (
