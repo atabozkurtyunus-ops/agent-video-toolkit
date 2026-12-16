@@ -38,6 +38,7 @@ its own page, so read the one the job needs.
 | Checking a small feature in a saved orthographic shot | [Render a detail](blender/discoveries/ortho-detail.md) |
 | A swept mesh disappears at a flat rim | [Repeated ring centres](blender/discoveries/sweep-endpoints.md) |
 | Paint that follows a deforming surface | [A small painted mark](blender/discoveries/painted-mark.md) |
+| Check a paint change across material slots | [Which faces receive the layer](blender/discoveries/used-paint-slots.md) |
 | One shadow across the iris and the white of an eye | [Lid shade](blender/discoveries/lid-shade.md) |
 | Check a costume edge from the camera | [Visible skin below a collar](blender/discoveries/visible-collar.md) |
 | Checking a generated texture after reopening a scene | [Packed paint](blender/discoveries/packed-paint.md) |
