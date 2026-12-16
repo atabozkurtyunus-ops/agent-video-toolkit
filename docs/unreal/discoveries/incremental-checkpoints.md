@@ -1,6 +1,6 @@
 # Recover successive sequences before shutdown
 
-The [cloud retake trial](cloud-retake.md) returned one edit after stopping Unreal. This offline rehearsal tests the return path for two edits while keeping the same session. A live editor and the provider transport still need qualification.
+The [cloud retake trial](cloud-retake.md) returned one edit after stopping Unreal. A subsequent Linux trial returned two edits before shutdown using the same restored editor session. Both versions survived worker deletion and an offline restore.
 
 ## Rehearse locally
 
@@ -14,7 +14,7 @@ The test substitutes the authoring reply, editor inventory and network transport
 
 A separate private rehearsal replayed two previously saved packages from a reduced 72-file fixture. Each return transferred a new package and its index. The resulting 73-file and 74-file snapshots matched the two recorded IDs after fresh restores and saves. The rehearsal measures file recovery only. It cannot show whether a running editor has flushed every change or whether the keys play correctly.
 
-## Procedure for a future approved worker trial
+## Procedure for an approved worker trial
 
 Use one writer and a separate writable copy of the complete parent store. Follow the [managed restore and first edit](cloud-retake.md). Before stopping, use the saved Arc name and the original snapshot ID. Return each edit promptly, before idle expiry or creative review.
 
@@ -32,6 +32,25 @@ uv run tools/unreal_cloud.py checkpoint-sequence "${SECOND_ARC:?new Arc}" --pare
 ```
 
 The worker inspects the asset, holds the command locks and snapshots saved files to temporary disk. It scans the entire stage. Only the return transfer is incremental. The laptop requires an unchanged parent and exactly one named package addition, verifies the objects and installs the index last. Keep both IDs and back up the store separately. For the last pending edit, the stopped return command also accepts the latest installed parent. Stop the worker promptly and reconcile billing.
+
+## Two live checkpoints
+
+On 16 December 2026 a single Secure RTX 4090 worker restored a 74-file project with 15 sequences in Unreal 5.9.0 build 61469031. Toolkit revision 305bd63. The worker became ready in 696 seconds. We changed only head rotation over an existing action and retained seven manual focus keys, the same orbit and the same push.
+
+| Check | First edit | Refinement |
+| --- | ---: | ---: |
+| Head keys read back | 15 | 20 |
+| Files in the returned snapshot | 75 | 76 |
+| New sequence bytes | 158,930 | 159,090 |
+| Index bytes | 7,685 | 7,786 |
+
+Each edit returned to the laptop before its render. A fresh local restore and save reproduced each digest. After the second edit, the inventory contained exactly the two additions. We read the first edit again and its keys still matched. Both edits and the incoming control rendered 100 HD frames apiece at 30 fps. After termination we restored the earlier control, incoming take and both new versions from a single private archive and reproduced all four snapshot IDs.
+
+At 480 by 270, mean absolute RGB differences from the incoming control on a 0 to 255 scale were 10.53 and 12.62. The two edits differed by 5.57. Replaying the incoming control against its previous worker render differed by 0.72. This comparison checks visible change. It cannot establish acting quality or exact frame equality.
+
+For editorial checks, validate presentation timestamps independently. In a separate comparison of the grade and encoded movie, FFmpeg counted the last frame twice when the input time bases differed. After checking cadence and frame counts, set both time bases to 1/30 and both timestamps to the frame index before computing SSIM. Use the shorter input as the comparison limit and require one score per expected frame.
+
+The live trial used uninterrupted transfers. Failure injection remains offline. Readback covers key times and values, with no tangent comparison. A new editor has yet to render these two revisions from the final returned snapshot.
 
 ## Failures and limits
 
