@@ -62,9 +62,9 @@ The live trial used uninterrupted transfers. Failure injection remains offline. 
 
 On 16 December 2026 we reopened both saved edits from the 76-file snapshot using [toolkit revision c0ba0f9](https://github.com/digitalsamba/agent-video-toolkit/commit/c0ba0f9f2ecfd8fb23eacba7cd10a944de7f7a42). Both new Secure RTX 4090 leases used the same Linux Unreal build as the original session. The original worker had already been deleted.
 
-1. Check the recovery ZIP digest. Extract it privately and copy only the final snapshot and its referenced objects to a fresh store. Restore and resave locally to check the ID before renting a worker.
+1. Check the recovery ZIP digest. Extract it privately. Use the `replicate` command in `tools/unreal_snapshot.py` to copy only the final snapshot and its referenced objects into an existing empty private directory. Restore and resave locally to check the ID before renting a worker.
 2. Follow the [managed restore procedure](../../../examples/unreal-studio/README.md#operate-a-saved-take-from-the-laptop) with the final snapshot and local store. Compare the saved scene and asset inventory. Use the two sequence names from the original return receipts. Do not recast or create sequences.
-3. For each sequence run `readback` and `render` with the original render bounds. Compare the key times, values and feature record. Verify the downloaded movie digest and presentation timestamps. Check the project files against the final index after rendering, then terminate the worker.
+3. For each sequence run `readback` and `render` with the original render bounds. Compare `head_y` and `focus_cm` key times and values, the sequence path and the `features` record covering bindings, rig count, indexed Niagara systems and rendering settings. Verify the downloaded movie digest and presentation timestamps. After rendering we used private tooling to run `sha256sum` on each indexed path relative to the worker project root and compared the resulting path and digest pairs with the final index. Terminate the worker promptly.
 
 The first replacement returned the scene and first key readback. A provider request failed during the first render command. No movie reached the laptop. The failure point within that command is unknown. We confirmed termination before another attempt. The second trial used a different region and a private wrapper that allowed bounded retries of read-only result polling and file reads. The standard CLI has no such retry guarantee. We cannot attribute success to either change.
 
@@ -72,7 +72,7 @@ The second replacement found all 17 sequences. The 15 and 20 head keys, seven fo
 
 ### Picture comparison
 
-Decode each original and replay at 480 × 270 in RGB24. For each frame average absolute differences over all pixels and channels on a 0 to 255 scale. For the timing check compare original frames 2 through 97 inclusive with replay offsets from −2 to +2 frames, using the same 96 frames at each offset.
+Decode each original and replay with FFmpeg using `-vf scale=480:270 -pix_fmt rgb24 -f rawvideo` and the default scaler flags. For each frame average absolute differences over all pixels and channels on a 0 to 255 scale. For the timing check compare original frames 2 through 97 inclusive with replay offsets from −2 to +2 frames, using the same 96 original frames at each offset. The lowest mean absolute difference over those frames determines the best offset.
 
 | Sequence | Mean difference across 100 frames | Largest frame mean | Best offset |
 | --- | ---: | ---: | ---: |
