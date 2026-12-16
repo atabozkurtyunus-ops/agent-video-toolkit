@@ -261,6 +261,77 @@ class Lifecycle(unittest.TestCase):
         self.terminate.assert_called_once()
 
 
+class Retake(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.store = Path(tmp.name)
+        self.enterContext(patch.object(cloud, "HOME", self.store))
+        self.arc = "Arc_a012345678"
+        self.key = f"Content/{self.arc}.uasset"
+        self.payload = b"new sequence"
+        self.sha = cloud.hashlib.sha256(self.payload).hexdigest()
+        self.parent = dict(format=2, distance_fields=True, files={})
+        for name in cloud.snapshot.REQUIRED | {"Content/Beacon/mesh.uasset"}:
+            data = name.encode()
+            sha = cloud.hashlib.sha256(data).hexdigest()
+            (self.store / sha).write_bytes(data)
+            self.parent["files"][name] = sha
+
+    def receive(self, changes=None, **fields):
+        record = dict(self.parent, files={**self.parent["files"], self.key: self.sha})
+        record["files"].update(changes or {})
+        record.update(fields)
+        index = cloud.json.dumps(record, sort_keys=True).encode()
+        take = cloud.hashlib.sha256(index).hexdigest()
+        self.index = self.store / take
+        with patch.object(cloud, "download", side_effect=[index, self.payload]) as get:
+            result = cloud.accept_sequence(
+                {"take": "a" * 64}, self.store, self.parent, self.arc, take
+            )
+            self.assertEqual(get.call_count, 2)
+        return result
+
+    def test_lost_reply_cannot_append_second_take(self):
+        args = argparse.Namespace(changes='{"push_percent":5}', clip_start=0, degrees=4)
+        entry = dict(take="a" * 64, name="studio-ue-0123456789abcdef")
+        with patch.object(cloud, "job_result", side_effect=TimeoutError) as job:
+            with self.assertRaises(TimeoutError):
+                cloud.create_retake(entry, args)
+            with self.assertRaisesRegex(ValueError, "already attempted"):
+                cloud.create_retake(entry, args)
+            job.assert_called_once()
+
+    def test_only_one_new_package(self):
+        result = self.receive()
+        files = cloud.snapshot.inventory(self.store, result["snapshot"])
+        self.assertEqual(files, {**self.parent["files"], self.key: self.sha})
+        self.assertEqual((self.store / self.sha).read_bytes(), self.payload)
+
+    def test_reject_other_changes_before_index_publication(self):
+        for changes in ({"Content/StudioStage.umap": self.sha},
+                        {"Content/Arc_b012345678.uasset": self.sha}):
+            with self.assertRaisesRegex(ValueError, "only one"):
+                self.receive(changes)
+            self.assertFalse(self.index.exists())
+        with self.assertRaisesRegex(ValueError, "only one"):
+            self.receive(format=1)
+        self.assertFalse(self.index.exists())
+        (self.store / next(iter(self.parent["files"].values()))).unlink()
+        with self.assertRaises(ValueError):
+            self.receive()
+        self.assertFalse(self.index.exists())
+
+    def test_changes_do_not_mutate_saved_camera(self):
+        start = cloud.camera(0)
+        changed = cloud.retake_camera(start, {"head_y": [[0, 0], [25, 4]]})
+        self.assertNotIn("head_y", start)
+        self.assertIn("head_y", changed)
+        for changes in ({}, {"lens": 35}, {"head_y": [[0, 50], [24, 0]]}):
+            with self.assertRaises(ValueError):
+                cloud.retake_camera(start, changes)
+
+
 class Quote(unittest.TestCase):
     def test_location_filter(self):
         args = argparse.Namespace(max_seconds=1800, data_center=["EUR-IS-1"])
