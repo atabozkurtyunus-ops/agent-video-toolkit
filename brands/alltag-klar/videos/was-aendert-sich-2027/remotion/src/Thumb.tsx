@@ -9,10 +9,9 @@ const F = 'Fira Sans, system-ui, sans-serif';
 // 1280x720. Text left, one object right, bottom-right corner kept free for the duration badge.
 export const Thumb: React.FC = () => (
   <AbsoluteFill style={{ background: C.navy, fontFamily: F }}>
-    <div style={{ position: 'absolute', left: 70, top: 120 }}>
+    <div style={{ position: 'absolute', left: 70, top: 150 }}>
       <div style={{ color: C.white, fontWeight: 900, fontSize: 190, lineHeight: 0.92, letterSpacing: '-0.04em' }}>AB<br />JANUAR</div>
-      <div style={{ display: 'inline-block', marginTop: 34, background: C.yellow, color: C.navy, fontWeight: 900, fontSize: 58, padding: '10px 28px', borderRadius: 18 }}>6 Änderungen</div>
-      <div style={{ marginTop: 22, color: '#8a9bbd', fontWeight: 700, fontSize: 34 }}>für dein Geld</div>
+      <div style={{ display: 'inline-block', marginTop: 34, background: C.yellow, color: C.navy, fontWeight: 900, fontSize: 72, padding: '10px 28px', borderRadius: 18 }}>6 Änderungen</div>
     </div>
     <svg style={{ position: 'absolute', left: 760, top: 70 }} width="470" height="520" viewBox="0 0 460 520">
       <rect x="30" y="60" width="400" height="400" rx="44" fill={C.white} stroke="#0b1d3d" strokeWidth="16" transform="rotate(5 230 260)" />

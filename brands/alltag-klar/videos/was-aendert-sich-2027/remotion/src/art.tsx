@@ -204,7 +204,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
               </g>
             )}
           </svg>
-          <div style={{ position: 'absolute', left: 0, right: 0, top: 40, textAlign: 'center', font: `900 64px ${F}`, color: C.navy }}>{art.coin}</div>
+          <div style={{ position: 'absolute', left: 405, top: 95, whiteSpace: 'nowrap', font: `900 56px ${F}`, color: C.navy }}>{art.coin}</div>
         </Stage>
       );
     }
