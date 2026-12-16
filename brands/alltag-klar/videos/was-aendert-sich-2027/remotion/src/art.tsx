@@ -23,8 +23,11 @@ export type Art =
   | { a: 'mailbox' }
   | { a: 'list'; dates: string[] }
   | { a: 'smile' }
-  | { a: 'jar'; to: number; label?: string }
-  | { a: 'grow'; from: number; to: number };
+  | { a: 'jar'; to: number; label?: string; frames?: number }
+  | { a: 'grow'; from: number; to: number }
+  | { a: 'swap'; old: string; now: string }
+  | { a: 'wave'; label: string }
+  | { a: 'talk' };
 
 const lines2 = (t: string) => t.split('\n').map((l, i) => <React.Fragment key={i}>{i > 0 && <br />}{l}</React.Fragment>);
 
@@ -184,7 +187,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
     }
     case 'jar': {
       // Coins drop month by month into a jar; the level and the sum count up to `to`.
-      const p = interpolate(f, [8, 110], [0, 1], cl);
+      const p = interpolate(f, [8, art.frames ?? 110], [0, 1], cl);
       const sum = Math.round(p * art.to / 10) * 10;
       const level = 330 * p;
       const drop = interpolate(f % 12, [0, 10], [0, 1], cl);
@@ -221,6 +224,68 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
             </g>
             <rect x="380" y="30" width="200" height="110" rx="24" fill={C.navy} />
             <text x="480" y="108" textAnchor="middle" fill={C.yellow} style={{ font: `900 70px ${F}` }}>{age} J.</text>
+          </svg>
+        </Stage>
+      );
+    }
+    case 'swap': {
+      // The old contract slides away and is crossed out, the new one comes in.
+      const out = interpolate(f, [14, 40], [0, 1], cl);
+      const inn = sp(f - 34, 13);
+      const doc = (x: number, y: number, label: string, tone: string) => (
+        <g transform={`translate(${x} ${y})`}>
+          <rect x="0" y="0" width="230" height="300" rx="20" fill={C.white} stroke={C.navy} strokeWidth="12" />
+          <rect x="0" y="0" width="230" height="64" rx="20" fill={tone} /><rect x="0" y="40" width="230" height="24" fill={tone} />
+          <text x="115" y="44" textAnchor="middle" fill={C.navy} style={{ font: `900 30px ${F}` }}>{label}</text>
+          {[100, 140, 180, 220].map((yy, i) => <rect key={i} x="28" y={yy} width={[170, 130, 160, 100][i]} height="14" rx="7" fill={C.line} />)}
+        </g>
+      );
+      return (
+        <Stage f={f}>
+          <svg width="640" height="560" viewBox="0 0 640 560">
+            <g opacity={1 - out * 0.55} transform={`translate(${-out * 40} ${out * 30}) rotate(${-out * 8} 160 280)`}>
+              {doc(40, 120, art.old, C.light)}
+              <line x1="50" y1="140" x2="260" y2="410" stroke={C.red} strokeWidth="16" strokeLinecap="round" strokeDasharray="360" strokeDashoffset={360 * (1 - out)} />
+            </g>
+            <path d="M300 270 h50 M330 248 l24 22 l-24 22" stroke={C.navy} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={inn} />
+            <g transform={`translate(${380 + (1 - inn) * 80} 90) scale(${0.85 + 0.15 * inn})`} opacity={inn}>{doc(0, 0, art.now, C.green)}</g>
+          </svg>
+        </Stage>
+      );
+    }
+    case 'wave': {
+      // A depot without guarantee: the line goes up and down while it draws.
+      const p = interpolate(f, [6, 80], [0, 1], cl);
+      const pts = [[40, 380], [110, 330], [170, 360], [230, 280], [290, 320], [350, 230], [410, 290], [470, 190], [530, 240], [580, 150]];
+      const n = Math.max(2, Math.ceil(pts.length * p));
+      const d = pts.slice(0, n).map((q, i) => `${i ? 'L' : 'M'}${q[0]} ${q[1]}`).join(' ');
+      const last = pts[n - 1];
+      return (
+        <Stage f={f}>
+          <svg width="620" height="520" viewBox="0 0 620 520">
+            <line x1="40" y1="440" x2="590" y2="440" stroke={C.navy} strokeWidth="8" strokeLinecap="round" />
+            <line x1="40" y1="440" x2="40" y2="90" stroke={C.navy} strokeWidth="8" strokeLinecap="round" />
+            <path d={d} stroke={C.green} strokeWidth="14" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx={last[0]} cy={last[1]} r="16" fill={C.yellow} stroke={C.navy} strokeWidth="6" />
+            <text x="320" y="500" textAnchor="middle" fill={C.mid} style={{ font: `700 34px ${F}` }}>{art.label}</text>
+          </svg>
+        </Stage>
+      );
+    }
+    case 'talk': {
+      // Two speech bubbles: a question, then advice.
+      const a1 = sp(f - 4, 12), a2 = sp(f - 26, 12);
+      return (
+        <Stage f={f}>
+          <svg width="600" height="520" viewBox="0 0 600 520">
+            <g transform={`translate(40 60) scale(${a1})`} opacity={a1}>
+              <path d="M0 30 a30 30 0 0 1 30 -30 h240 a30 30 0 0 1 30 30 v120 a30 30 0 0 1 -30 30 h-180 l-50 50 v-50 h-10 a30 30 0 0 1 -30 -30 z" fill={C.white} stroke={C.navy} strokeWidth="12" />
+              <text x="150" y="125" textAnchor="middle" fill={C.navy} style={{ font: `900 110px ${F}` }}>?</text>
+            </g>
+            <g transform={`translate(260 250) scale(${a2})`} opacity={a2}>
+              <path d="M0 30 a30 30 0 0 1 30 -30 h240 a30 30 0 0 1 30 30 v120 a30 30 0 0 1 -30 30 h-10 v50 l-50 -50 h-180 a30 30 0 0 1 -30 -30 z" fill={C.green} stroke={C.navy} strokeWidth="12" />
+              <path d="M95 95 l35 35 l75 -75" stroke={C.navy} strokeWidth="18" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            </g>
           </svg>
         </Stage>
       );
