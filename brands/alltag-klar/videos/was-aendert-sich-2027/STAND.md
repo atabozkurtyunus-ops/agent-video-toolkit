@@ -28,3 +28,4 @@ Offen:
 - Satzenden mit 70 ms Ausblendung, Anfang 15 ms Einblendung (Klick zwischen Sätzen behoben).
 - Kapak: B2 (31.12. Bahn-Abo weg? + 5 weitere Änderungen) gewählt. Nach dem 31.12. auf kapak_A oder kapak_alt_ab_januar wechseln.
 - Untertitel 46 px (vorher 34), Quellenschild 34 px (vorher 28) mit Hintergrund, Bilder etwas kleiner und höher, damit nichts überlappt (Handy: 82 % der Aufrufe).
+- Frühstart-Teil bewegter: Glas, das sich mit Münzen füllt (10 € bis 120 € bzw. 1.440 €), Kind wächst von 6 auf 18 Jahre, Antrag mit Stempel 'Nicht nötig'.

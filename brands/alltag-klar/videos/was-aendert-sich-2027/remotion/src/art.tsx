@@ -22,7 +22,9 @@ export type Art =
   | { a: 'weekend' }
   | { a: 'mailbox' }
   | { a: 'list'; dates: string[] }
-  | { a: 'smile' };
+  | { a: 'smile' }
+  | { a: 'jar'; to: number; label?: string }
+  | { a: 'grow'; from: number; to: number };
 
 const lines2 = (t: string) => t.split('\n').map((l, i) => <React.Fragment key={i}>{i > 0 && <br />}{l}</React.Fragment>);
 
@@ -177,6 +179,49 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
             {[92, 80, 86, 60, 75, 88, 50].map((w, i) => <div key={i} style={{ height: 16, borderRadius: 8, background: C.line, marginTop: 30, width: `${w}%` }} />)}
             {art.stamp && <div style={{ position: 'absolute', right: 40, bottom: 50, width: 200, height: 200, borderRadius: 100, border: `10px solid ${C.red}`, color: C.red, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', font: `900 34px ${F}`, transform: `rotate(-14deg) scale(${1.6 - 0.6 * st})`, opacity: st }}>{lines2(art.stamp)}</div>}
           </div>
+        </Stage>
+      );
+    }
+    case 'jar': {
+      // Coins drop month by month into a jar; the level and the sum count up to `to`.
+      const p = interpolate(f, [8, 110], [0, 1], cl);
+      const sum = Math.round(p * art.to / 10) * 10;
+      const level = 330 * p;
+      const drop = interpolate(f % 12, [0, 10], [0, 1], cl);
+      return (
+        <Stage f={f}>
+          <svg width="650" height="700" viewBox="0 0 560 600">
+            {p < 1 && <g transform={`translate(0 ${-120 + drop * 200})`} opacity={1 - drop * 0.7}><circle cx="280" cy="60" r="34" fill={C.yellow} stroke={C.navy} strokeWidth="8" /><text x="280" y="72" textAnchor="middle" fill={C.navy} style={{ font: `900 30px ${F}` }}>€</text></g>}
+            <rect x="140" y="150" width="280" height="40" rx="12" fill={C.navy} />
+            <path d="M150 190 h260 v330 a30 30 0 0 1 -30 30 h-200 a30 30 0 0 1 -30 -30 z" fill={C.white} stroke={C.navy} strokeWidth="14" />
+            <clipPath id="jarclip"><path d="M157 197 h246 v323 a23 23 0 0 1 -23 23 h-200 a23 23 0 0 1 -23 -23 z" /></clipPath>
+            <g clipPath="url(#jarclip)">
+              <rect x="150" y={543 - level} width="260" height={level} fill={C.yellow} />
+              {Array.from({ length: Math.floor(level / 26) }).map((_, i) => <line key={i} x1="160" x2="400" y1={540 - i * 26} y2={540 - i * 26} stroke="#e0b43a" strokeWidth="4" />)}
+            </g>
+            <text x="280" y="420" textAnchor="middle" fill={C.navy} style={{ font: `900 64px ${F}` }}>{sum.toLocaleString('de-DE')} €</text>
+            {art.label && <text x="280" y="590" textAnchor="middle" fill={C.mid} style={{ font: `700 32px ${F}` }}>{art.label}</text>}
+          </svg>
+        </Stage>
+      );
+    }
+    case 'grow': {
+      // The child grows while the age counts from `from` to `to`.
+      const p = interpolate(f, [10, 90], [0, 1], cl);
+      const age = Math.round(art.from + (art.to - art.from) * p);
+      const k = 0.6 + 0.4 * p;
+      return (
+        <Stage f={f}>
+          <svg width="600" height="600" viewBox="0 0 600 600">
+            <line x1="40" y1="560" x2="560" y2="560" stroke={C.navy} strokeWidth="10" strokeLinecap="round" />
+            {[0, 1, 2, 3, 4].map((i) => <line key={i} x1={470} x2={500} y1={560 - i * 110} y2={560 - i * 110} stroke={C.mid} strokeWidth="6" />)}
+            <g transform={`translate(260 560) scale(${k}) translate(-260 -560)`}>
+              <circle cx="260" cy="190" r="80" fill={C.yellow} stroke={C.navy} strokeWidth="14" />
+              <path d="M140 560 v-170 a120 120 0 0 1 240 0 v170 z" fill={C.green} stroke={C.navy} strokeWidth="14" />
+            </g>
+            <rect x="380" y="30" width="200" height="110" rx="24" fill={C.navy} />
+            <text x="480" y="108" textAnchor="middle" fill={C.yellow} style={{ font: `900 70px ${F}` }}>{age} J.</text>
+          </svg>
         </Stage>
       );
     }

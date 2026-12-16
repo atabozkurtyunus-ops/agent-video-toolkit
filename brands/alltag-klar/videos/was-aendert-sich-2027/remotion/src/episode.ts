@@ -77,9 +77,10 @@ export const CHAPTERS: Chapter[] = [
   {
     n: 3, title: 'Rente', chip: 'Rente', date: '1.1.', frist: 'Frühstart-Rente und neue Förderung', beats: [
       { s: 1, k: 'statement', text: 'Zuerst die Kinder:\ndie Frühstart-Rente.', art: { a: 'child', coin: '10 €' }, src: 'Bundesregierung, Frühstartrente' },
-      { s: 3, k: 'figure', value: '10 €', unit: 'im Monat vom Staat ins Depot', note: 'Für Kinder von 6 bis 18, ab Jahrgang 2020', art: { a: 'child', coin: '10 €' }, src: 'Bundesregierung, Frühstartrente' },
-      { s: 5, k: 'rows', rows: [{ s: 5, text: '10 € × 12 Monate × 12 Jahre' }, { s: 5, text: '= bis zu 1.440 €', strong: true },
-        { s: 6, text: 'Kein Antrag nötig' }, { s: 7, text: 'Ohne Depot legt der Staat es an' }], art: { a: 'child', coin: '1.440 €' } },
+      { s: 3, k: 'figure', value: '10 €', unit: 'im Monat vom Staat ins Depot', note: 'Für Kinder von 6 bis 18, ab Jahrgang 2020', art: { a: 'jar', to: 120, label: '1 Jahr' }, src: 'Bundesregierung, Frühstartrente' },
+      { s: 4, k: 'statement', text: 'Von 6 bis 18 Jahre.', sub: 'Für Kinder ab dem Jahrgang 2020.', art: { a: 'grow', from: 6, to: 18 }, src: 'Bundesregierung, Frühstartrente' },
+      { s: 5, k: 'rows', rows: [{ s: 5, text: '10 € × 12 Monate × 12 Jahre' }, { s: 5, text: '= bis zu 1.440 €', strong: true }], art: { a: 'jar', to: 1440, label: '12 Jahre' } },
+      { s: 6, k: 'card', kind: 'tipp', text: 'Kein Antrag nötig.', sub: 'Ohne eigenes Depot legt der Staat das Geld trotzdem an.', art: { a: 'letter', label: 'Antrag', stamp: 'Nicht\nnötig' } },
       { s: 8, k: 'card', kind: 'vergiss', text: 'Für die 10 € musst du\nnichts tun.', art: { a: 'child', coin: '10 €' } },
       { s: 9, k: 'statement', text: 'Und für dich?\nRiester wird abgelöst.', sub: 'Ab 1. Januar 2027: neue Förderung für die private Altersvorsorge.', art: { a: 'piggy', coin: '' }, src: 'Deutsche Rentenversicherung' },
       { s: 12, k: 'statement', text: 'Neu: Depot\nohne Garantie.', sub: 'Das Altersvorsorgedepot.', art: { a: 'piggy', coin: '' }, src: 'Deutsche Rentenversicherung' },
