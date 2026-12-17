@@ -1,0 +1,37 @@
+# Cloud rendering status
+
+Updated 2026-12-17. Phase 0 complete. Phase 1 offline foundation complete. Phase 2 recovery tested locally. Phase 3 pilots partially complete.
+
+| DONE | IN_PROGRESS | READY | TODO | BLOCKED | DEFERRED | REVIEW |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 22 | 1 | 2 | 6 | 0 | 1 | 2 |
+
+Next is CR-STOR-001 for extended package policy. [Batch operations](OPERATIONS.md) run offline. No paid dispatch CLI is enabled.
+
+The owner confirmed Vast.ai and SaladCloud accounts. CR-DISC-003 verified read access on both services. D12 approves optional provider evaluation. CR-SAL-001 and CR-VAST-001 require bounded shutdown and public transfer checks. No decision blocks offline work. New external issues, private uploads and larger budgets require permission.
+
+## Spend
+
+Approved 2026-12-17 in USD. Smoke ceiling $2, finalist ceiling $6, total $8. Provisional $0.117921 including failures. Retain $0.206488 in RunPod reservations plus $0.062709 reported by Modal. No live pilot resources. No finalist use. Keep each stage separate. Requote and record commitments before rental.
+
+## Evidence
+
+* 92 focused Blender tests passed. [Setup](research/setup.md) covers local-only use and all four optional vendors. Both marketplace preflight commands passed live without provisioning.
+
+* 87 focused Blender tests passed after freeing the studio lock. Ten simulated workers completed 30 frames despite two failures. Six real local frames recovered a missing output and assembled with audio. Two live GPUs each passed three frames in separate trials. No live fleet tested.
+
+* 69 focused tests passed including SQLite crash recovery, real Blender CPU frames and mocked rental. The planner suite then passed four tests including function cancellation. The documented CLI rejected an expired synthetic offer.
+
+* The job contract passed 13 tests. Combined focused Blender run passed 60 tests. Modal passed 17. Verified numeric bounds against Blender 5.3.0 RNA.
+
+### Discovery baseline
+
+* Historical CSV replay reproduced $0.282000 for 14 portrait images. See [benchmark plan](benchmarks/README.md). See [matched pilot](benchmarks/PILOT.md) for subsequent results.
+* 47 focused Blender tests and 17 Modal tests passed. The sandbox lacked Metal and an add-on could not bind a local port. A clean local configuration with Metal resolved the product-shot failure.
+* A separate broad Blender run was stopped during the lengthy lecture fixture after 114 passes, including the Christmas scene. The focused set overlaps that run. Full regression status is unknown.
+* Copy lint, local links, the 31-task dependency graph, Git visibility and both 30-frame selections passed checks. Historical JSON totals matched the CSVs.
+* [Handoff](HANDOFF.md) contains reproduction commands. [Risks](RISKS.md) lists outstanding validations.
+
+* CR-DISC-003 on 2026-12-17. [Vast](research/vast-ai.md) search succeeded. After correcting [private setup](research/setup.md), [Salad](research/saladcloud.md) organisation and project checks passed. Desktop 4090 low priority showed 387 at $0.253/hour. Requote before use. No new spend.
+
+* CR-TEST-003 passed 97 focused tests after PR 399 review. The live preflight and review fixes incurred no GPU charges.

@@ -1,0 +1,20 @@
+# Project changes
+
+## 2026-12-17
+
+* CR-DISC-001 and CR-DISC-002 traced the compiler, assembly, provider clients, worker, receipts and transfer paths. Checked public provider documentation. Account capacity remains unknown.
+* CR-ARCH-001 recorded D01 through D08. Keep the studio workflow intact and prepare final settings separately.
+* CR-BENCH-001 replayed historical costs and selected Christmas and kitchen frame sets. Owner approved separate $2 and $6 limits. No infrastructure started.
+* CR-DOC-001 established the backlog, status and handoff, linked the toolkit roadmap and documented private setup. Focused regression results were 47 Blender and 17 Modal tests passing.
+
+* CR-CORE-001 added immutable JSON jobs and picture identity under D09. All 13 new tests, 47 focused existing Blender tests and 17 Modal tests passed. No provider calls or paid resources.
+* CR-CORE-002, CR-ARCH-002, CR-WORK-001 and CR-RUN-001 added the restartable journal, offline CLI, final compiler mode and a Secure rental wrapper. A real CPU reference caught a duplicate camera field in the response. Separated requested and reported names and verified shuffled playback. Mocked rental cleanup and the existing studio tests passed. NVIDIA evidence remains pending.
+
+* CR-CORE-003, CR-SCHED-001 and CR-TEST-001 added validated storage, local recovery and assembly. CR-COST-001 and CR-RUN-002 exercised reservations and reconciliation. 87 focused tests passed.
+* CR-BENCH-002, CR-RUN-003, CR-RUN-004 and CR-MOD-001 recorded the [public comparison](benchmarks/PILOT.md). D10 and D11 cover location and output transport. Both Pods and both functions stopped. No deployment.
+
+* CR-DISC-003 on 2026-12-17. [Vast](research/vast-ai.md) search succeeded. After correcting [private setup](research/setup.md), [Salad](research/saladcloud.md) organisation and project checks passed. Desktop 4090 low priority showed 387 at $0.253/hour. Requote before use. No new spend.
+
+* CR-DOC-003 and D12 added [independent setup](research/setup.md), read-only marketplace checks and a zero-budget local mode. 92 focused Blender tests passed. Both live preflights succeeded with no deployment.
+
+* CR-TEST-003 fixed five Opus review findings on PR 399. Reconcile absent workers conservatively, release unsubmitted reservations, enforce absolute deadlines, block invalid terminal sequences and retry private object deletion. 97 focused Blender tests passed.

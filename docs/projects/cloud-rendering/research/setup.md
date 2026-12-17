@@ -1,0 +1,80 @@
+# Optional Blender cloud providers
+
+Local rendering needs no cloud account. Skip every section below to work locally. For a CPU reference, use the [local batch example](../OPERATIONS.md). Listing provider capabilities is offline and reads no credentials.
+
+```sh
+uv run tools/blender_render.py batch providers
+```
+
+Choose only the service you want. Setup never authorises spending or sharing assets. Keep credentials on the controller. Never paste keys into chat, pass them as command arguments, or include them in a scene, screenshot or PR.
+
+## RunPod
+
+Create a [restricted key](https://docs.runpod.io/get-started/credentials) with catalog read access. Set RUNPOD_API_KEY in the root .env or the process environment. Keep Pod write access disabled for discovery. Check the current Secure quote without creating a Pod.
+
+```sh
+uv run tools/blender_session.py quote --gpu 4090 --max-seconds 600
+```
+
+The [studio guide](../../../blender-cloud-studio.md) covers SSH, image pinning, spend approval, cleanup and delayed receipts. Community is a separate opt-in public trial.
+
+## Modal
+
+For CLI access use the optional Modal extra. Authenticate in your browser and check the active profile locally. The profile list may contain account names.
+
+```sh
+uv run --extra modal modal setup
+uv run --extra modal modal profile list
+```
+
+The [Modal guide](../../../modal-setup.md) also covers deployed web endpoints. Skip deployment and proxy tokens for this profile check. The Blender function is experimental.
+
+## Vast.ai and SaladCloud
+
+Each provider works independently. Use process environment variables or a private .env.cloud.local file in the repository root. Process variables take precedence, even when empty. These marketplace checks leave the ordinary .env alone. The following macOS and Linux commands create or secure the ignored file without overwriting existing entries.
+
+```sh
+(umask 077 && touch .env.cloud.local)
+chmod 600 .env.cloud.local
+git check-ignore .env.cloud.local
+```
+
+Check that Git prints the filename before editing. Add only the fields you need using a local editor. Do not source the file as shell code.
+
+### Vast.ai
+
+Create a [scoped API key](https://docs.vast.ai/guides/reference/api-keys) for offer search. Keep billing, key management and instance writes disabled. Set VAST_API_KEY to the raw key. Run the first command to check local settings. The second explicitly requests a read-only [offer search](https://docs.vast.ai/api-reference/search/search-offers).
+
+```sh
+uv run tools/blender_render.py batch preflight vast
+uv run tools/blender_render.py batch preflight vast --live
+```
+
+The sample covers up to 50 verified on-demand offers for one RTX 4090, reliability at least 0.99 and 30 GB storage. An empty sample has null prices. Check bandwidth and disk terms before comparing offers.
+
+### SaladCloud
+
+1. In the [portal](https://portal.salad.com/) click your profile at top right, then **API Access**. Copy the user key alone into SALAD_API_KEY. The [Container Engine key](https://docs.salad.com/general/tutorials/build-with-ai-agents) can access every organisation available to its user. Prefer a dedicated member. AI Gateway tokens do not work here.
+2. Select your organisation and project. Copy the short URL names. For a path containing `/organizations/my-studio/projects/default/`, the entries would be as follows. Check the actual project name even when the display label reads Default.
+
+```dotenv
+SALAD_ORGANIZATION=my-studio
+SALAD_PROJECT=default
+```
+
+3. Check settings locally, then optionally verify access and pricing.
+
+```sh
+uv run tools/blender_render.py batch preflight salad
+uv run tools/blender_render.py batch preflight salad --live
+```
+
+Live mode reads organisation quotas, checks project container-list access and queries the desktop 24 GB RTX 4090 class with 2 vCPU, 8192 MiB RAM and 30 GB storage across locations. [GPU availability](https://docs.salad.com/reference/saladcloud-api/organizations/get-gpu-availability) uses a read-only POST. Counts can overlap across tiers. Zero stock is a valid result.
+
+## Troubleshooting
+
+Both preflight commands print JSON and exit with 2 on failure. Offline success only confirms the expected fields and slug format. Live success confirms read access at that time. Neither checks the balance, grants deployment permission or reserves capacity. No image or project assets are sent.
+
+* Missing field names indicate what to add. Check for empty environment variables overriding the file.
+* HTTP 401 on Salad quotas happens before project lookup. Check the user key and remove any Bearer prefix. For project access errors check membership and URL names against the [API quickstart](https://docs.salad.com/container-engine/tutorials/quickstart-api).
+* For HTTP 403 check the selected key's permissions. For HTTP 429 wait before trying again. Redirects are rejected. The checks use direct HTTPS without environment proxy settings.
