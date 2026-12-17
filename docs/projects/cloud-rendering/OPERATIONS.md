@@ -271,3 +271,51 @@ Ten-worker dispatch performs the full Blender preflight once per call, before re
 For large jobs PrivateStore.sweep_revoked accepts concurrency from 1 to 8. Use a thread-safe client for parallel deletion and confirmation. The default is serial. Each sweep selects only this job and bucket, checks eligibility before dispatch, verifies each deletion, reports failures and leaves revocations in the journal. Run again for pending or failed keys.
 
 For a sweep concurrent with a different job, take a short SQLite backup into a separate in-memory Journal and close the read transaction before network operations. Use a fresh snapshot after all workers close. Assembly releases its source read lock after the backup. The staggered scheduler stops claiming when estimated per-frame render plus transfer time no longer fits. This is a forecast. Inspect pending frames after every wave.
+
+## Audit marketplace resources
+
+Use a trusted single-provider journal with at least one worker record. Verify the configured account and Salad organisation and project first. A valid key for the wrong account can return an empty list. The audit never creates, stops, adopts or deletes workers. It cannot change a reservation or prove settlement.
+
+```sh
+uv run tools/blender_render.py batch audit --provider vast --journal "$VAST_JOURNAL" --live
+uv run tools/blender_render.py batch audit --provider salad --journal "$SALAD_JOURNAL" --live
+uv run tools/blender_render.py batch audit --provider vast --journal "$VAST_JOURNAL" --inventory "$PRIVATE_SNAPSHOT"
+```
+
+Choose one source explicitly. Live reads use [Vast instance pagination](https://docs.vast.ai/api-reference/instances/show-instances) up to 50 pages or the configured [Salad project collection](https://docs.salad.com/reference/saladcloud-api/container-groups/list-container-groups). Inconsistent totals, repeated IDs, incomplete results and unexpected Salad collection fields fail closed. Keep live requests separate from rendering. If workers change during a scan, repeat the check.
+
+For offline replay supply a private JSON file like this synthetic example. Use the actual observation time, all pages, string IDs and exact names. Use exactly id and name for each resource. Vast name means label and can be null. Never include credentials or full provider responses. A snapshot only describes the capture period. The controller rejects captures older than the journal's worker updates.
+
+```json
+{"provider":"vast","captured":"2026-12-17T22:33:26Z","complete":true,"total":1,
+ "resources":[{"id":"123","name":"studio-0123456789abcdef"}]}
+```
+
+Exit zero requires no findings and no untracked resources. Exit two means review the findings or the error. A failed read never counts as absence. ACTIVE is a visible exact match still within limits. DUE is an exact match requiring cleanup review. CLOSED_VISIBLE means a closed row matched a visible resource. MISSING is an open row without a visible match. UNCONFIRMED means ownership lacks a receipt, including closed holds. AMBIGUOUS and MISMATCH require manual comparison of IDs and labels. worker_row is the current local SQLite rowid, useful for private lookup in the same journal only. untracked counts other resources and untracked_studio counts the subset with toolkit-style names. They can belong to unrelated jobs. Never infer ownership from a name alone.
+
+On 17 December 2026 at 22:33 and 22:41 UTC, both inventories were empty. Salad checked 34 rows with zero findings and exit code 0. Vast checked nine rows with one UNCONFIRMED finding and exit code 2 for an older submission without a receipt. Both journal hashes were unchanged. Keep that hold. Follow the recovery procedure before authorising another start.
+
+## Compare a private billing statement offline
+
+```sh
+uv run tools/blender_render.py batch billing --provider vast --journal "$VAST_JOURNAL" --statement "$STATEMENT"
+```
+
+This command reads a private, normalised statement for one provider and the matching controller journal. It does not retrieve invoices or change the journal. Keep the statement outside Git. Only use verified evidence for the original account, project and period. The following example is synthetic.
+
+```json
+{
+  "provider": "vast",
+  "currency": "USD",
+  "captured": "2026-12-17T22:33:26Z",
+  "charges": [
+    {"id": "123", "name": "studio-0123456789abcdef", "amount_usd": "0.051234", "final": false}
+  ]
+}
+```
+
+Use one cumulative nonnegative USD cost string per rental, up to six decimal places, with its exact receipt ID and worker name. Verify the source, sign convention, currency and attribution privately. Include startup, failed work, storage, requests and transfer charges once where attributable. Do not mix earlier cumulative snapshots with newer ones. Do not round a more precise bill or silently discard credits. Unsupported amounts require separate review. Keep final false until every attributable charge is confirmed. Leave unidentifiable rentals out of the input and retain their holds. An aggregate usage graph or estimated price cannot establish a final charge.
+
+Exit zero means all applicable workers have consistent, operator-marked final matches within their holds. This checks the supplied evidence only. Exit two indicates an error or review item. Repeated receipt IDs invalidate the statement. MISSING, UNCONFIRMED, MISMATCH and AMBIGUOUS require identity review. OPEN means the worker is still open locally. STALE predates closure. CONFLICT contradicts recorded charges. PARTIAL and OVER_HOLD require updated evidence or investigation. Findings show one reason per worker. Recheck after resolving it.
+
+matched_statement_usd sums exact identity matches including provisional and disputed amounts. unmatched_charges counts entries that could not be assigned. final_matches counts only consistent final entries. over_hold_usd sums positive excess per matching rental. committed_usd comes from the existing journal and does not include any new statement adjustments. Never add those totals together or use the result to authorise more spending. No receipt is settled and no reservation is released. Missing final Salad charges, the unconfirmed Vast creation and the partial Vast launch remain open.
