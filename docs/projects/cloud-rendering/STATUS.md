@@ -4,23 +4,25 @@ Updated 2026-12-17. Phase 0 complete. Phase 1 offline foundation complete. Phase
 
 | DONE | IN_PROGRESS | READY | TODO | BLOCKED | DEFERRED | REVIEW |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 36 | 0 | 0 | 2 | 2 | 1 | 4 |
+| 39 | 0 | 0 | 2 | 2 | 1 | 6 |
 
-CR-ARCH-003 and CR-SCHED-002 passed catalogue and offline controller checks. CR-COST-002 and CR-SCHED-003 passed. CR-TEST-004 is in review pending settlement. CR-SCHED-004 verified a [live Salad pair](benchmarks/PAIR.md). Block further Vast starts on CR-VAST-002. No account receipt for the unmatched request. [Batch operations](OPERATIONS.md) run offline. No paid dispatch CLI is enabled.
+CR-ARCH-003 and CR-SCHED-002 passed catalogue and offline controller checks. CR-COST-002 and CR-SCHED-003 passed. CR-TEST-004 is in review pending settlement. CR-SCHED-004 verified a [live Salad pair](benchmarks/PAIR.md). D28 verified no active Vast rental for the unmatched request. No historical receipt or release of funds. [Batch operations](OPERATIONS.md) run offline. No paid dispatch CLI is enabled.
 
 The owner confirmed Vast.ai and SaladCloud accounts. CR-DISC-003 verified read access on both services. D12 approves optional provider evaluation. The [marketplace pilot](benchmarks/MARKETPLACE.md) passed both three-frame quality gates. CR-BENCH-003 delivered 140 passing frames across six attempts. Animated exposure and offline queue interruption checks passed. Live redelivery is unverified. No decision blocks offline work. New external issues, private uploads and larger budgets require permission.
 
-CR-SCHED-005 and CR-COST-003 passed the [offline fleet rehearsal](benchmarks/FLEET.md) and read-only reservation check. CR-TEST-005 passed a simulated host outage. Real failover remains unverified. Two workers remain the largest live test.
+CR-SCHED-005 and CR-COST-003 passed the [offline fleet rehearsal](benchmarks/FLEET.md) and read-only reservation check. CR-TEST-005 passed a simulated host outage. Real failover remains unverified. Four Salad workers completed 30 reference frames. Vast stopped during startup. See [intermediate trials](benchmarks/FOUR.md). Controller assembly passed an offline six-frame drill.
 
 ## Spend
 
-Current cumulative holds including the pair stage are USD 4.498795 on Salad and USD 2.25 on Vast. Keep the two USD 5 caps separate. No trial worker visible. Vast has one unresolved submission. Do not start another trial until reviewed.
+Retain USD 4.975171 on Salad and USD 3.35 on Vast under separate USD 5 caps. No active trial worker found. No ten-worker trial fits. CR-VAST-003 awaits capacity. No settled totals.
 
 Earlier [channel drill](benchmarks/CHANNEL.md) approval on 2026-12-17. USD 5 each on Vast and Salad. Prior holds of USD 1.50 and USD 2.25 respectively are included above. Five rentals verified absent. Final bills pending. No new starts planned.
 
 Approved 2026-12-17 in USD. Smoke ceiling $2, finalist ceiling $6, total $8. Provisional $0.131356 including marketplace and earlier failures. Retain $0.206488 in RunPod reservations plus $0.062709 reported by Modal. No live pilot resources. Six [finalist attempts](benchmarks/FINALISTS.md) used all planned starts. Retain $5.40 in separate holds pending settlement. Model $0.142559, updated mixed estimate $0.154818. No active trial resources. Keep each stage separate. Requote and record commitments before rental.
 
 ## Evidence
+
+* PR 408 follow-up passed 174 focused Blender and 17 Modal tests. Both expiry sweeps verified 60 keys. Storage audit showed no warnings.
 
 * 92 focused Blender tests passed. [Setup](research/setup.md) covers local-only use and all four optional vendors. Both marketplace preflight commands passed live without provisioning.
 
