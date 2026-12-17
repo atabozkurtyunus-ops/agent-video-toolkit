@@ -1462,3 +1462,118 @@ assert api.destroy.call_args.args == (sys.argv[2], "42")
         with patch.object(self.storage, "delete_object") as delete, self.assertRaisesRegex(ValueError, "open workers"):
             recover_transfers(self.channel)
         delete.assert_not_called()
+
+    def test_scoped_cleanup_of_mixed_buckets_before_dispatch(self):
+        from datetime import timedelta
+
+        from blender_channel import recover_transfers
+
+        self.execute(self.salad)
+        self.now += timedelta(seconds=661)
+        # A previous controller used another bucket for a second attempt.
+        row = self.db.db.execute("SELECT token FROM revoked_outputs LIMIT 1").fetchone()
+        other = MemoryStore()
+        store = PrivateStore(other, "second", self.job, journal=self.db, clock=self.db.clock)
+        self.db.db.execute("UPDATE revoked_outputs SET bucket_hash=? WHERE token=?", (store.bucket_hash, row[0]))
+        other_key = store._attempt_key(row[0])
+        other.items[other_key] = b"late"
+        self.storage.items[other_key] = b"unrelated"
+        with self.assertRaisesRegex(ValueError, "bucket"):
+            self.execute(self.salad)
+        unknown = Channel(self.job, self.root, self.root, PrivateStore(
+            other, "unknown", self.job, journal=self.db, clock=self.db.clock,
+        ))
+        with self.assertRaisesRegex(ValueError, "bucket"):
+            recover_transfers(unknown, bucket_only=True)
+        result = recover_transfers(self.channel, bucket_only=True)
+        self.assertEqual(result["other_buckets_pending"], 1)
+        self.assertEqual(result["sweep"]["verified"], 3)
+        self.assertIn(other_key, other.items)
+        with self.assertRaisesRegex(ValueError, "bucket"):
+            self.execute(self.salad)
+        second = Channel(self.job, self.root, self.root, store)
+        result = recover_transfers(second, bucket_only=True)
+        self.assertEqual(result["other_buckets_pending"], 0)
+        self.assertNotIn(other_key, other.items)
+        self.assertEqual(self.storage.items[other_key], b"unrelated")
+        self.restart_channel()
+        with patch.object(self.storage, "delete_object") as delete:
+            self.assertEqual(self.execute(self.salad)["state"], "COMPLETED")
+            delete.assert_not_called()
+        self.assertEqual(len(self.created), 1)
+
+    def test_failed_repeat_audit_invalidates_only_unconfirmed_keys(self):
+        from datetime import timedelta
+
+        from blender_channel import recover_transfers
+
+        self.execute(self.vast)
+        self.now += timedelta(seconds=660)
+        self.assertEqual(recover_transfers(self.channel)["sweep"]["verified"], 4)
+        head = self.storage.head_object
+        failed = []
+
+        def error_once(Key, **kwargs):
+            if not failed:
+                failed.append(Key)
+                raise OSError("private")
+            return head(Key, **kwargs)
+
+        with patch.object(self.storage, "head_object", error_once), self.assertRaisesRegex(OSError, "errors=1"):
+            recover_transfers(self.channel)
+        self.restart_channel()
+        with patch.object(self.storage, "delete_object", wraps=self.storage.delete_object) as delete:
+            self.execute(self.vast)
+            self.execute(self.vast)
+            delete.assert_called_once_with(Bucket="private", Key=failed[0])
+        self.assertEqual(self.db.db.execute("SELECT COUNT(*) FROM revoked_outputs").fetchone()[0], 4)
+        self.assertEqual(recover_transfers(self.channel)["sweep"]["verified"], 4)
+
+    def test_scoped_cleanup_isolates_pending_uploads_and_staged_files(self):
+        from datetime import timedelta
+
+        from blender_channel import recover_transfers
+
+        other = MemoryStore()
+        second = Channel(self.job, self.root, self.root, PrivateStore(
+            other, "second", self.job, journal=self.db, clock=self.db.clock,
+        ))
+        channels = (self.channel, second)
+        leases = self.db.claim(self.key, "interrupted")
+        groups = []
+        for i, (channel, lease) in enumerate(zip(channels, leases, strict=True)):
+            name = f"studio-{i:016x}"
+            store = channel.store
+            data = self.storage.png
+            channel.queue.issue(lease, hashlib.sha256(data).hexdigest(), len(data))
+            self.db.db.execute(
+                "INSERT INTO workers(id,job,state,reserved) VALUES(?,?,'CLOSED',1)", (name, self.key)
+            )
+            self.db.db.execute("INSERT INTO channel_cleanup VALUES(?,?)", (name, store.bucket_hash))
+            keys = [store._attempt_key(lease.token)]
+            keys.extend(f"{store.prefix}/workers/{name}/{kind}" for kind in ("task", "inputs", "code"))
+            groups.append(keys)
+            for key in keys:
+                channel.client.items[key] = data
+                channels[1 - i].client.items[key] = b"unrelated"
+        with patch.object(other, "delete_object") as delete, patch.object(other, "get_object") as fetch:
+            first = recover_transfers(self.channel, bucket_only=True)
+            self.assertEqual(first["transfers"]["accepted"], 1)
+            self.assertEqual(first["channels"], 1)
+            self.assertEqual(first["other_buckets_pending"], 1)
+            self.assertEqual(self.db.db.execute("SELECT COUNT(*) FROM queue_outputs WHERE cleaned=0").fetchone()[0], 1)
+            self.assertTrue(all(k in other.items for k in groups[1]))
+            delete.assert_not_called()
+            fetch.assert_not_called()
+        result = recover_transfers(second, bucket_only=True)
+        self.assertEqual(result["transfers"]["accepted"], 1)
+        self.assertEqual(result["channels"], 1)
+        self.assertEqual(self.db.status(self.key)["outstanding"], 0)
+        self.now += timedelta(seconds=660)
+        for i, channel in enumerate(channels):
+            result = recover_transfers(channel, bucket_only=True)
+            self.assertEqual(result["other_buckets_pending"], 1 - i)
+            self.assertTrue(all(k not in channel.client.items for k in groups[i]))
+            self.assertTrue(all(channel.client.items[k] == b"unrelated" for k in groups[1 - i]))
+        self.assertEqual(self.execute(self.salad)["state"], "COMPLETED")
+        self.assertFalse(self.created)
