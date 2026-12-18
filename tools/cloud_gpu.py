@@ -511,6 +511,16 @@ def _call_modal(
     headers = {"Content-Type": "application/json"}
     if token_id and token_secret:
         headers["Authorization"] = f"Bearer {token_id}:{token_secret}"
+    # An endpoint deployed with TOOLKIT_PROXY_AUTH=1 needs a Modal proxy auth
+    # token (Modal dashboard: Settings, Proxy Auth Tokens).
+    proxy_key, proxy_secret = os.getenv("MODAL_PROXY_KEY"), os.getenv("MODAL_PROXY_SECRET")
+    if proxy_key and proxy_secret:
+        headers["Modal-Key"] = proxy_key
+        headers["Modal-Secret"] = proxy_secret
+    # An endpoint deployed with TOOLKIT_KEY_SHA256 needs its key in X-Toolkit-Key.
+    toolkit_key = os.getenv("MODAL_ENDPOINT_KEY")
+    if toolkit_key:
+        headers["X-Toolkit-Key"] = toolkit_key
 
     # Modal expects the payload directly (not wrapped in {"input": ...}).
     # Unwrap if the caller used RunPod's format for compatibility.
