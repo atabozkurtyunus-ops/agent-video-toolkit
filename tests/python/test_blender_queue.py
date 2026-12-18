@@ -347,3 +347,114 @@ class HostedProbeTests(unittest.TestCase):
         with self.assertRaises(CatalogError):
             self.probe.cancel()
         self.assertEqual(self.methods(), ["GET", "POST", "GET"])
+
+
+class LocalDeliveryTests(unittest.TestCase):
+    def setUp(self):
+        import threading
+        from salad_delivery import DeliveryServer
+
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        db = Journal(Path(tmp.name) / "probe.db")
+        self.addCleanup(db.close)
+        session = Mock()
+        probe = SaladQueueProbe(session, ("private", "org", "project"), db, "probe", HostedProbeTests.queue_id)
+        self.now = 10
+        self.server = DeliveryServer(probe.delivery_digest(), 30, port=0, clock=lambda: self.now)
+        self.addCleanup(self.server.server_close)
+        thread = threading.Thread(target=self.server.serve_forever, kwargs={"poll_interval": 0.01}, daemon=True)
+        thread.start()
+        self.addCleanup(thread.join, 2)
+        self.addCleanup(self.server.shutdown)
+
+        def respond(method, url, **kwargs):
+            result = Mock(status_code=200)
+            if method == "GET":
+                result.json.return_value = {"id": probe.queue_id, "name": probe.name}
+            else:
+                self.payload = kwargs["json"]["input"]
+                result.json.return_value = {"id": HostedProbeTests.receipt, "input": self.payload}
+            return result
+
+        session.request.side_effect = respond
+        probe.submit_once()
+        self.db = db
+
+    def send(self, body=None, path="/render", method="POST", job=HostedProbeTests.receipt):
+        import http.client
+        import json
+
+        if body is None:
+            body = json.dumps(self.payload)
+        conn = http.client.HTTPConnection(*self.server.server_address, timeout=5)
+        try:
+            headers = {"Content-Type": "application/json"}
+            if job:
+                headers["Salad-Job-Id"] = job
+            conn.request(method, path, body=body, headers=headers)
+            response = conn.getresponse()
+            self.assertEqual(json.loads(response.read()), {"ok": response.status == 200})
+            return response.status
+        finally:
+            conn.close()
+
+    @patch("market_worker.run")
+    def test_delivery_is_bound_and_success_is_cached(self, render):
+        self.assertEqual(self.send("", "/ready", "GET"), 200)
+        for body in ('{"toolkit_probe":"wrong"}', '{"toolkit_probe":"x","toolkit_probe":"y"}',
+                     '{"toolkit_probe":"x","request":{}}', "x" * 1000, "null", "[]"):
+            self.assertEqual(self.send(body), 503)
+        self.assertEqual(self.send(path="/other"), 503)
+        self.assertEqual(self.send(job=None), 503)
+        self.assertEqual(self.send(job="invalid"), 503)
+        render.assert_not_called()
+        for _ in range(4):
+            self.assertEqual(self.send(), 200)
+        self.assertEqual(self.send(job=HostedProbeTests.queue_id), 503)
+        render.assert_called_once_with(single_deadline=40)
+        self.assertEqual(self.db.db.execute("SELECT COUNT(*) FROM frames").fetchone()[0], 0)
+        self.now = 40
+        self.assertEqual(self.send(), 503)
+        self.assertEqual(self.send("", "/ready", "GET"), 503)
+
+    @patch("market_worker.run", side_effect=TimeoutError("private"))
+    def test_ambiguous_upload_never_restarts_blender(self, render):
+        for _ in range(4):
+            self.assertEqual(self.send(), 500)
+        render.assert_called_once()
+
+    @patch("market_worker.run")
+    def test_expired_delivery_cannot_acknowledge(self, render):
+        render.side_effect = lambda **kwargs: setattr(self, "now", 41)
+        self.assertEqual(self.send(), 500)
+        self.assertEqual(self.send(), 503)
+        render.assert_called_once()
+
+    @patch("market_worker.run")
+    def test_lost_http_response_replays_ack_without_another_upload(self, render):
+        import http.client
+        from salad_delivery import _Handler
+
+        with patch.object(_Handler, "_reply", side_effect=BrokenPipeError()):
+            with self.assertRaises(http.client.RemoteDisconnected):
+                self.send()
+        self.assertEqual(self.send(), 200)
+        render.assert_called_once()
+
+    def test_delivery_entrypoint_exits_at_deadline(self):
+        import os
+        import salad_delivery
+
+        real_server = salad_delivery.DeliveryServer
+
+        def create(expected, seconds):
+            self.assertEqual(expected, "a" * 64)
+            self.assertEqual(seconds, 10)
+            return real_server(expected, seconds, port=0, clock=Mock(side_effect=[0, 10]))
+
+        with patch.dict(os.environ, {"CR_SECONDS": "10", "CR_DELIVERY_SHA": "a" * 64}), patch.object(
+            salad_delivery, "DeliveryServer", side_effect=create
+        ) as constructor:
+            salad_delivery.run()
+        constructor.assert_called_once()
