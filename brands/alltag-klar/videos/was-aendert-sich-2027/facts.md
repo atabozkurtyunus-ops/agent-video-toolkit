@@ -112,3 +112,9 @@ Bundesregierung meldet den Beschluss im Bundesrat am 20.11.2026. Im Video die Bu
 Hochrechnungen der Bundesregierung (2.200 €, 53.000 €, 300.000 €) beruhen auf angenommenen 7 % pro Jahr:
 nicht im Video verwenden.
 Notiz der anderen Sitzung "Frühstart-Rente ab 1.1.2027" ist ungenau: rückwirkend ab 2026, Auszahlung ab 2027.
+
+## Kindergeld und Grundfreibetrag 2027 (geprüft 18.12.2026, 01:30, bundesrat.de)
+- Quelle der Zahlen: Entwurf eines Einkommensteuerreformgesetzes 2027. Bundesrat kompakt, 1069. Sitzung (16.10.2026): Kindergeld 259 -> 267 Euro (2027), Grundfreibetrag 12.348 -> 12.564 Euro (2027), Kinderfreibetrag 9.756 -> 10.056 Euro. Das war nur die Stellungnahme zum Entwurf (erster Durchgang).
+- Tagesordnung 1071. Sitzung am 18.12.2026 (bundesrat.de/SharedDocs/TO/1071): das Einkommensteuerreformgesetz steht NICHT darauf. TOP 6 Jahressteuergesetz 2026 (Drs. 693/26) enthält laut Erläuterung keine Anhebung von Kindergeld oder Grundfreibetrag.
+- Folge nach Regel: nicht abschließend beschlossen, also im Video nicht erwähnen. Nach der Sitzung (Reminder 14:00) noch einmal prüfen, ob etwas nachträglich aufgesetzt wurde.
+- Am Rande, nicht im Video: antragsloses Kindergeld kommt 2027 (Bundesrat 25.09.2026, 1068. Sitzung), schrittweise Einführung.
