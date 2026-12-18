@@ -2,6 +2,7 @@
 
 from contextlib import contextmanager
 import json
+import shutil
 from pathlib import Path
 import tempfile
 import time
@@ -236,6 +237,74 @@ class DistributedTests(unittest.TestCase):
             result = dispatch(db, self.job, self.outputs, [SimpleNamespace(render=self.frame)])
             self.assertEqual(result["outstanding"], 0)
             self.assertEqual(self.calls.count(1), 1)
+
+
+@unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "FFmpeg required")
+class ControllerPlaybackTests(unittest.TestCase):
+    def test_controller_hold_playback(self):
+        import argparse
+        from contextlib import closing, redirect_stdout
+        import io
+        import subprocess
+
+        from blender_batch import add_parser, main
+        from blender_dispatch import dispatch
+        from blender_state import Journal
+        from blender_storage import Outputs
+
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Path(tmp) / "controller"
+            store.mkdir()
+            journal = store / "state.db"
+            root = Path(tmp) / "job"
+            root.mkdir()
+            data = fixture()
+            checks = data["checks"]
+            checks.update(resolution=[96, 64], frames=6, alpha=False)
+            checks["shots"][0]["frames"] = [1, 3]
+            checks["shots"][1]["frames"] = [4, 6]
+            data["settings"]["depth"] = 8
+            job = RenderJob.resolve(**data, frames=[1, 3, 4, 6])
+            score = [{"from": 0, "to": 0.25, "mood": "calm"}]
+            (root / "job.json").write_text(json.dumps(job.to_dict()))
+            (root / "checks.json").write_text(json.dumps(checks))
+            (root / "events.json").write_text(json.dumps(dict(events=[], score=score, duration=0.25)))
+            (root / "still_points.json").write_text(json.dumps(dict(objects=[], shots={})))
+
+            # Distinct grey levels make one misplaced frame visible even after lossy encoding.
+            def swatch(msg):
+                n = msg["frame"]
+                path = store / f"{n}.png"
+                Image.new("RGB", (96, 64), (36 * n,) * 3).save(path)
+                return dict(path=str(path), frame=n)
+
+            with closing(Journal(journal)) as db:
+                key = db.submit(job)
+                status = dispatch(db, job, Outputs(store, job), [SimpleNamespace(render=swatch)])
+                self.assertEqual(status["state"], "FINALISING")
+                db.complete(key)
+
+            parser = argparse.ArgumentParser()
+            add_parser(parser.add_subparsers())
+            args = parser.parse_args(["batch", "assemble", str(root / "job.json"),
+                                      "--journal", str(journal), "--hold", "2"])
+            with redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(main(args), 0)
+            film = Path(json.loads(output.getvalue())["output"])
+            raw = subprocess.check_output([
+                "ffmpeg", "-nostdin", "-v", "error", "-xerror", "-i", film, "-pix_fmt", "gray", "-f", "rawvideo", "-"
+            ])
+            size = 96 * 64
+            self.assertEqual(len(raw), 6 * size)
+            for i, pose in enumerate([1, 1, 3, 4, 4, 6]):
+                frame = raw[i * size:(i + 1) * size]
+                self.assertAlmostEqual(sum(frame) / size, 36 * pose, delta=4, msg=f"frame {i + 1}")
+            streams = json.loads(subprocess.check_output([
+                "ffprobe", "-v", "error", "-show_streams", "-of", "json", film
+            ]))["streams"]
+            self.assertCountEqual([s["codec_type"] for s in streams], ["video", "audio"])
+            for stream in streams:
+                self.assertAlmostEqual(float(stream["duration"]), 0.25, delta=0.02)
 
 
 @unittest.skipUnless(
