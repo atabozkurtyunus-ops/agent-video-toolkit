@@ -76,3 +76,11 @@ Supervised HD reference qualified on two RunPod Secure hosts. [U5 measurements](
 - [x] Verified the private archive and matched 261 U15 files outside Python caches against the inventory.
 - [ ] Obtain an independent visual assessment. Fable contributed the treatment. The separate visual review could not be completed.
 - [ ] Reconcile both posted bills. Keep USD 1.82762 reserved against USD 10. Verify the native map reopens before reuse.
+
+## U16 The Living Coast
+
+- [x] [Production evidence](../../unreal/discoveries/living-coast.md) records the source licences, optical treatment, flight tests, timing and failed attempts.
+- [ ] Independent visual assessment remains open. Use the share copies for owner feedback. Fable was unavailable for a paired comparison.
+- [x] Confirmed transfer of all ten production sequences and ten proofs. Confirmed deletion and zero Pods.
+- [ ] Reconcile the posted charge. Estimated USD 0.573845. Hold USD 0.91381. Verify native reopen before reuse.
+- [x] Verified the private archive and matched all 173 production and share files outside Python caches. UHD and share copies decoded. Both one minute edits fit the upload limit in their respective share versions.
