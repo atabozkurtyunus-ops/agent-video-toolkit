@@ -26,7 +26,7 @@ export type Chapter = {
   beats: Beat[];
 };
 
-export const CHECKED = 'Stand 16.12.2026';
+export const CHECKED = 'Stand 19.12.2026';
 
 export const CHAPTERS: Chapter[] = [
   {
@@ -51,7 +51,8 @@ export const CHAPTERS: Chapter[] = [
       { s: 14, k: 'rows', head: 'So geht es:', rows: [
         { s: 14, text: 'DB Navigator oder Aboportal öffnen' }, { s: 15, text: 'Steht da „Kündigung eingeleitet“?' },
         { s: 16, text: 'Auf „Abo reaktivieren“ tippen', strong: true }], art: { a: 'phone', status: 'Kündigung eingeleitet', button: 'Abo reaktivieren', tapAt: 80 }, src: 'Deutsche Bahn, Deutschland-Ticket' },
-      { s: 18, k: 'card', kind: 'hinweis', text: 'Bestellt ab 15. Oktober?\nDann musst du nichts tun.', sub: 'Anderes Verkehrsunternehmen? Es meldet sich bei dir.', art: { a: 'mailbox' } },
+      { s: 18, k: 'card', kind: 'hinweis', text: 'Bestellt ab 15. Oktober?\nDann musst du nichts tun.', art: { a: 'calendar', day: '15', month: 'OKTOBER', tone: 'navy' } },
+      { s: 20, k: 'card', kind: 'hinweis', text: 'Anderes Verkehrsunternehmen?\nEs meldet sich bei dir.', art: { a: 'letter', label: 'Dein Ticket-Abo' } },
       { s: 22, k: 'card', kind: 'vergiss', text: 'Lies Post und E-Mails\nvon deinem Verkehrsunternehmen.', art: { a: 'mailbox' } },
       { s: 23, k: 'statement', text: 'Zu teuer?\nMonatlich kündbar.', sub: 'Bei der Bahn bis zum 10. eines Monats.', art: { a: 'calendar', day: '10', month: 'JEDEN MONAT', tone: 'navy' } },
       { s: 26, k: 'card', kind: 'frist', text: '31. Dezember', sub: 'Merk dir: Bis dahin kannst du dein Bahn-Abo retten.', art: { a: 'calendar', day: '31', month: 'DEZEMBER' } },

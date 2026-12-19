@@ -122,3 +122,6 @@ Notiz der anderen Sitzung "Frühstart-Rente ab 1.1.2027" ist ungenau: rückwirke
 ## Verjährung (geprüft 19.12.2026, gesetze-im-internet.de)
 - § 195 BGB: Die regelmäßige Verjährungsfrist beträgt drei Jahre.
 - § 199 Abs. 1 BGB: Sie beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger davon Kenntnis erlangt hat. Ansprüche aus 2023: Frist endet mit Ablauf des 31.12.2026. Im Video: "Viele Ansprüche", weil es Ausnahmen gibt.
+
+## Zweite Prüfung aller Quellen (19.12.2026)
+Bundesregierung DT (63 -> 66,80 €), bahn.de (30.11., Reaktivieren bis 31.12.2026), Bundesregierung Mindestlohn (14,60 €), MiLoV5 § 1, Mindestlohn-FAQ (633 €), Frühstartrente (monatlich zehn Euro, 6. bis 18. Lebensjahr, ab Jahrgang 2020), DRV (50 Cent / 25 Cent), § 175 SGB V, §§ 108, 149, 169, 355 AO, § 28 GrStG, § 8 SGB IV: alle unverändert. Quellenschild im Video jetzt "Stand 19.12.2026".
