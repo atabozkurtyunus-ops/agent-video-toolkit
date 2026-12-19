@@ -6,6 +6,7 @@ Ab Januar 2027 ändert sich viel bei deinem Geld. Hier sind sechs Änderungen. B
 
 Die Fristen:
 31.12.2026 Deutschlandticket bei der Bahn: Abo reaktivieren, wenn du nicht zugestimmt hast
+31.12.2026 Viele Ansprüche aus 2023 verjähren (regelmäßige Verjährung, 3 Jahre)
 31.01.2027 Krankenkasse wechseln, wenn sie im Januar teurer wird
 15.02.2027 Grundsteuer: erste Rate
 02.08.2027 Steuererklärung für 2026, wenn du abgeben musst (ohne Steuerberatung)
@@ -50,6 +51,10 @@ Vier Jahre für die freiwillige Erklärung (§ 169 AO): https://www.gesetze-im-i
 Grundsteuer
 Fälligkeit der Raten (§ 28 GrStG): https://www.gesetze-im-internet.de/grstg_1973/__28.html
 Einspruch innerhalb eines Monats (§ 355 AO): https://www.gesetze-im-internet.de/ao_1977/__355.html
+
+Verjährung
+Regelmäßige Verjährungsfrist 3 Jahre (§ 195 BGB): https://www.gesetze-im-internet.de/bgb/__195.html
+Beginn am Jahresende (§ 199 BGB): https://www.gesetze-im-internet.de/bgb/__199.html
 
 Allgemeine Infos, keine Beratung im Einzelfall.
 

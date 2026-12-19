@@ -35,7 +35,7 @@ Und das letzte Thema: die Grundsteuer. Die zahlt normalerweise, wem die Wohnung 
 
 ## 7. Schluss
 
-Mach jetzt einen Screenshot. Hier sind alle Fristen auf einen Blick. 31. Dezember: das Deutschlandticket bei der Bahn. 31. Januar: Krankenkasse wechseln, wenn sie teurer wird. 15. Februar: die erste Rate Grundsteuer. 2. August: die Steuererklärung für 2026. Alle Quellen stehen in der Beschreibung. Welche Änderung betrifft dich am meisten? Schreib einfach die Nummer in die Kommentare, von 1 bis 6. Rechts findest du kurze Videos zu jedem Thema. Und wenn du keine Frist verpassen willst, abonniere Alltag Klar. Schönen vierten Advent und frohe Weihnachten!
+Mach jetzt einen Screenshot. Hier sind alle Fristen auf einen Blick. 31. Dezember: das Deutschlandticket bei der Bahn. 31. Dezember: Viele Ansprüche aus 2023 verjähren. 31. Januar: Krankenkasse wechseln, wenn sie teurer wird. 15. Februar: die erste Rate Grundsteuer. 2. August: die Steuererklärung für 2026. Alle Quellen stehen in der Beschreibung. Welche Änderung betrifft dich am meisten? Schreib einfach die Nummer in die Kommentare, von 1 bis 6. Rechts findest du kurze Videos zu jedem Thema. Und wenn du keine Frist verpassen willst, abonniere Alltag Klar. Schönen vierten Advent und frohe Weihnachten!
 
 <!-- Kindergeld und Grundfreibetrag: erst nach dem Bundesrat am 18.12.2026. Beschlossen: Kapitel nach der Rente,
      amtliche Quelle in facts.md. Nicht beschlossen: kein Wort dazu. -->

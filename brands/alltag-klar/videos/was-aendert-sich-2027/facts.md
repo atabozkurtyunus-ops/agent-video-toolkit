@@ -118,3 +118,7 @@ Notiz der anderen Sitzung "Frühstart-Rente ab 1.1.2027" ist ungenau: rückwirke
 - Tagesordnung 1071. Sitzung am 18.12.2026 (bundesrat.de/SharedDocs/TO/1071): das Einkommensteuerreformgesetz steht NICHT darauf. TOP 6 Jahressteuergesetz 2026 (Drs. 693/26) enthält laut Erläuterung keine Anhebung von Kindergeld oder Grundfreibetrag.
 - Folge nach Regel: nicht abschließend beschlossen, also im Video nicht erwähnen. Nach der Sitzung (Reminder 14:00) noch einmal prüfen, ob etwas nachträglich aufgesetzt wurde.
 - Am Rande, nicht im Video: antragsloses Kindergeld kommt 2027 (Bundesrat 25.09.2026, 1068. Sitzung), schrittweise Einführung.
+
+## Verjährung (geprüft 19.12.2026, gesetze-im-internet.de)
+- § 195 BGB: Die regelmäßige Verjährungsfrist beträgt drei Jahre.
+- § 199 Abs. 1 BGB: Sie beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger davon Kenntnis erlangt hat. Ansprüche aus 2023: Frist endet mit Ablauf des 31.12.2026. Im Video: "Viele Ansprüche", weil es Ausnahmen gibt.

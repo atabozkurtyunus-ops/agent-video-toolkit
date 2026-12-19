@@ -35,3 +35,4 @@ Offen:
 - Steuer: '31. Juli 2027' nicht mehr zweimal hintereinander ('Aber Achtung: Das ist ein Samstag.'), doppelte Karte 'Montag, 2. August' entfernt. Neue Regel: Daten und Summen bekommen einen Stiftkreis (PenRing) mit Stift-Geräusch.
 - Klick-Geräusch bei jedem Bildwechsel entfernt (wurde als Knacken zwischen Sätzen gehört), Listen-Tick leiser. Sprachübergänge selbst geprüft: sauber.
 - 7 Sätze neu gesprochen, deren Stimme von den Nachbarsätzen abwich (Bisher waren es 603 Euro; Die Rente.; Und jetzt geht es weiter; Das ist Montag, der 2. August; Das sind 70 Cent mehr; Schreib einfach die Nummer...; Dann hast du bis zum 31. Januar Zeit). Auswahl: Abstand zu Nachbarn (F0, Klangschwerpunkt), fallendes Satzende, Whisper 1.00.
+- 19.12.: Kapitel-7-Liste um '31.12. Ansprüche aus 2023 verjähren' ergänzt (Nutzer: 'Tüm düzeltmeleri yap'). Finale 8:49, -14,2 LUFS.
