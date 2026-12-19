@@ -62,6 +62,24 @@ def _erode(m, times=1):
     return m
 
 
+def link_thin_paint(mask):
+    """Expand ink by one sample for 8-connected labelling of fine strokes.
+
+    This joins gaps of one or two samples, even if the ends are on different
+    rows. It can also join nearby distinct lines. Intersect each labelled part
+    with the original mask before measuring its area, position or colour.
+    """
+    ink = np.asarray(mask)
+    if ink.ndim != 2 or ink.dtype.kind != "b":
+        raise ValueError("Supply a two-dimensional boolean ink mask")
+    if not ink.size:
+        return ink.copy()
+    line = ink
+    for dz, dx in ((0, 1), (1, 0)):
+        line = line | _shift(line, dz, dx) | _shift(line, -dz, -dx)
+    return line
+
+
 def _grow(seed, mask):
     """Everything in `mask` joined to `seed`."""
     seed = seed & mask
