@@ -66,3 +66,23 @@ Vergleich zum Selbstöffnen: https://trends.google.com/trends/explore?date=today
 | PC | 525 | 6,0 % | 123 | 15,8 % | 14,1 |
 | TV | 259 | 3,0 % | 91 | 11,7 % | 21,1 |
 Folgerung: Cover und Bildtexte zuerst fürs Handy. PC und TV schauen je Aufruf drei- bis fünfmal länger.
+
+## Kanal am 19.12.2026, 02:00 (youtube.com/@AlltagKlarDE/shorts, öffentliche Aufrufe; 10 Abonnenten)
+| Short | 16.12. | 19.12. |
+|---|---|---|
+| 3 Dinge bis 31. Dezember | 1.039 | 1.040 |
+| Vermieter will in deine Wohnung? | 1.006 | 1.009 |
+| Frühstart-Rente | 947 | 948 |
+| Vertrag verlängert? | 901 | 901 |
+| Heizung kalt? Deine Miete kann sinken (neu) | – | 555 |
+| Ansprüche aus 2023 prüfen, Verjährung (neu, jüngstes) | – | 491 |
+| Finanzamt 4 Jahre | 455 | 458 |
+| Wohnung kündigen | 425 | 427 |
+| DT-Frist | 378 | 380 |
+| Mindestlohn | 344 | 344 |
+| Zweitschlüssel Vermieter (neu) | – | 310 |
+| Krankenkasse | 181 | 181 |
+| Riester | 139 | 138 |
+Folgerung: Ältere Shorts wachsen kaum noch (+0 bis +3 in drei Tagen). Miete/Vermieter ist das stärkste Thema des
+Kanals, Fristen zum Jahresende das zweite. Reihenfolge des langen Videos bleibt (DT zuerst wegen 31.12, Frühstart
+vor Riester bestätigt). Bundesrat 18.12.: Bundesrat-kompakt 1071 (Stand 18.12.2026) ohne Kindergeld/Grundfreibetrag.
