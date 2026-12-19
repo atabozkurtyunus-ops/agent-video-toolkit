@@ -175,3 +175,66 @@ distance to the revised target.
 - When growing clothes from a body shell, smooth before cutting and restore sleeve length afterwards.
   Remove buried inner cloth away from exposed edges. Inspect cuffs, collars and hems after bending.
   A solid sheet from wrist to wrist in the source model may need a new model.
+
+## Read a generated face
+
+Start with the sentence and an unlit model. Record which details the sentence gives and keep the
+generator's choices for the rest. A request for round glasses says nothing about eye shape.
+Record an age range such as 50 to 59 as a range. A midpoint can set the strength of a painted
+fold, but it does not measure age. Keep the whole sentence with the source model in private.
+
+The small English vocabulary in [face_brief.py](../../../lib/blender/face_brief.py) recognises
+age words, several skin tones and common details of the face. Check the returned traits when a
+sentence uses different wording. After three misses on mixed clauses we limited exclusions to a single
+phrase or a short list of familiar accessories joined by "or", such as "no hat, beard or glasses".
+Write separate phrases for everything else. A later choice between two colours once erased an
+explicit request for a skin tone. The reader cannot interpret relationships or complex negation. Its
+height is a measuring convention. Explicit ages below 13 use a 1.25 m frame. All other
+faces use a 1.70 m frame. Three attempts to infer stature from prose confused the length
+of hair, a beard or a garment with a person's height. Keep stature in the source description
+and choose a world scale separately when staging a scene. The model maker supplies the geometry. The reader
+expects one subject. For age use "aged 42", "in their forties", "aged 40 to 49" or "about 42".
+Use "or" between several excluded accessories. Mention each trait once, separated by commas.
+Use a single explicit age phrase and avoid descriptions of the age of possessions or other
+people. A bare "about" followed by a number can be ambiguous. Check longer clauses and words
+with several meanings in the returned request.
+
+```python
+from lib.blender.face_brief import model_prompt, request
+
+brief = request("A painter in her fifties with a narrow nose and wire glasses", "feature")
+print(brief["traits"], brief["from_model"])
+print(model_prompt(brief))
+```
+
+[face_profile.py](../../../lib/blender/face_profile.py) reads geometry back from the model with
+NumPy. Supply the original fit's face dictionary, vertex positions in metres, one unlit sRGB
+triple per vertex in the range 0 to 1 and a sample of skin in the same units. The body stands
+upright facing negative Y. The eye centres in the fit must run in order of increasing X.
+The sample can come from an exposed cheek or the hand. Inspect both where a glove, coloured
+light or a frame could contaminate it.
+
+```python
+import numpy as np
+from lib.blender.face_profile import measure
+
+profile = measure(fit["face"], points, colours, skin, mouth_source="landmarks")
+tip_metres = profile["origin"] + profile["spacing"] * np.asarray(profile["nose"]["tip"])
+```
+
+- The midpoint between the eyes fixes X and Z. Nearby cheeks set depth. Express the other
+  lengths in units of eye spacing so that a change in the model's height leaves them comparable.
+- On three toy heads the centre between the eyes missed the actual nose. Sample the front of
+  the skin below the eyes. Report width at half the projection from the cheeks. Place the cheek
+  strips by face width for both the origin and the width. Fixed distances from close-set eyes
+  sampled the sides of a broad nose and understated its projection. Measure both cheeks on
+  their near surface. A patch of hair at the back can match the face in colour. Missing support
+  leaves width or projection unknown.
+- A painted mask can end at white whiskers. Look below that break for the chin. Taking the
+  lowest point of the right colour picked up a coat button on one toy. The lowest continuous
+  band that spans both sides of the face kept the button out on all three. Where a beard
+  covers the entire chin, leave the measurement unknown. A collar can sit close to a chin
+  that has already curved away from the camera.
+- Mark a mouth as `paint`, `landmarks`, `estimate` or `covered`. An estimated centre can guide a
+  rig while the real mouth stays hidden. An exposed width under a beard measures the visible
+  patch alone. Compare both profiles and the front before trusting the measurements.
