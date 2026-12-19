@@ -1,6 +1,8 @@
 # Unreal offline rendering, 19 December 2026
 
-U14 DONE. [Súil](../../unreal/discoveries/atlantic.md) delivered the 30 second Atlantic coast film in HD and native UHD. One Secure worker deleted. Estimated USD 0.822843. Keep USD 0.91381 against USD 10 until billing posts. Photographic realism remains unproven.
+U15 DELIVERED. [The Borrowed Wind](../../unreal/discoveries/borrowed-wind.md) follows a shearwater for 45 seconds. UHD, HD and share copies passed QC. Both workers deleted. Estimated USD 1.155094. Hold USD 1.82762 against USD 10 while billing posts. Independent visual review remains open.
+
+U14 DONE. [Súil](../../unreal/discoveries/atlantic.md) delivered the 30 second Atlantic coast film in HD and native UHD. One Secure worker deleted. Posted USD 0.821399 for 3240.117 seconds. Photographic realism remains unproven.
 
 U13b refinement DONE. [Shelter](../../unreal/discoveries/shelter.md) delivered a matched HD short, native UHD lantern move and synchronised comparison. The live action target remains open. All three workers gone. Final posted GPU and disk charges total USD 1.448773.
 

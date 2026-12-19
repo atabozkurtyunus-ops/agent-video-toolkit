@@ -81,3 +81,9 @@ DONE. [Súil](../../unreal/discoveries/atlantic.md) delivered the fictional head
 Accept delivery when the HD film decodes to six 150 frame moves at 30 fps with continuous sound, the paired native UHD reveal matches the timing, the private archive verifies and the worker is gone. The additional full UHD master also matched the HD audio. Track photographic realism separately.
 
 Follow up on the simulated second creation failure test. Give it a temporary lock and isolated state so it cannot collide with real provisioning. Check that the real ledger and lock are unchanged during the test.
+
+## U15  The Borrowed Wind
+
+DELIVERED. Follow a shearwater through a continuous 45 second coastal flight. Check the changing height of the bird against the waves, the scale of the cliffs and continuity at render boundaries. Deliver a native UHD master with continuous sound and a Discord copy. Record cost, limits and a review without briefing the reviewer on how the images were made.
+
+[Delivery evidence](../../unreal/discoveries/borrowed-wind.md). The separate visual review remains blocked. Only send private frames to an external reviewer with explicit sharing permission. Reconcile both receipts before releasing the reservations.
