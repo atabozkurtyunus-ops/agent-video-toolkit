@@ -34,3 +34,4 @@
 21. **Review full frames before acting on thumbnail feedback.** [Shelter](../../unreal/discoveries/shelter.md) used a second reviewer to identify visible weaknesses. Check proposed changes at delivery size. Save local native content before long renders and after accepted takes. Separate failed status reads from confirmed render failures.
 
 22. **Check the shoreline from water level.** [Súil](../../unreal/discoveries/atlantic.md) exposed gaps and distorted open scans that the crane view hid. Build a solid core, inspect the base in a second view, then spend time on surface detail. Judge the strength of the same ripple at both camera distances.
+23. **Inspect motion inside each range.** In [The Borrowed Wind](../../unreal/discoveries/borrowed-wind.md) adjacent frames matched at the joins while the moving view exposed holes between ocean patches. Keep the overlap check and inspect low, grazing views and the climb separately.

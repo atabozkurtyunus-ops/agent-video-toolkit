@@ -66,5 +66,13 @@ Supervised HD reference qualified on two RunPod Secure hosts. [U5 measurements](
 - [x] [Súil](../../unreal/discoveries/atlantic.md) records the source licences, Fable review, failure cases and limitations of the water and lighting.
 - [x] Six HD moves and six separately rendered native UHD moves. Paired fifth move and synchronised detail crop. Original score and ambient sound.
 - [x] Verified transfer of the native map and all 38 sequences. Confirmed worker deletion and zero Pods.
-- [ ] Reconcile the posted charge. USD 0.822843 estimated for GPU and temporary storage. Keep USD 0.91381 reserved.
+- [x] U14 posted USD 0.821399 for 3240.117 seconds of GPU and temporary storage.
 - [ ] Confirm the final map reopens in the licensed editor when the set is used again. The live action threshold remains open.
+
+## U15 Continuous flight
+
+- [x] [Production and review](../../unreal/discoveries/borrowed-wind.md) record licences, crest clearance, camera timing, failed attempts, water replacement and limits.
+- [x] UHD, HD and 720p each decoded to 1350 frames with identical audio. All nine joins checked. Both workers deleted, zero Pods remaining.
+- [x] Verified the private archive and matched 261 U15 files outside Python caches against the inventory.
+- [ ] Obtain an independent visual assessment. Fable contributed the treatment. The separate visual review could not be completed.
+- [ ] Reconcile both posted bills. Keep USD 1.82762 reserved against USD 10. Verify the native map reopens before reuse.
