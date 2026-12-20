@@ -3,6 +3,7 @@ import { Composition } from 'remotion';
 import { FPS, LAYOUT, Lang2027 } from './Lang2027';
 import { Thumb } from './Thumb';
 import { KindergeldShort, KG_TOTAL } from './KindergeldShort';
+import { ShareSquare, ShareStory } from './Share';
 import { ThumbA, ThumbB, ThumbB2, ThumbC } from './ThumbVariants';
 export const Root: React.FC = () => (
   <>
@@ -13,5 +14,7 @@ export const Root: React.FC = () => (
     <Composition id="ThumbC" component={ThumbC} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="ThumbB2" component={ThumbB2} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="KindergeldShort" component={KindergeldShort} durationInFrames={KG_TOTAL} fps={FPS} width={1080} height={1920} />
+    <Composition id="ShareSquare" component={ShareSquare} durationInFrames={1} fps={FPS} width={1080} height={1080} />
+    <Composition id="ShareStory" component={ShareStory} durationInFrames={1} fps={FPS} width={1080} height={1920} />
   </>
 );
