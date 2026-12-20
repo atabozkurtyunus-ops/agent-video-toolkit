@@ -39,3 +39,4 @@ Offen:
 - 19.12.: Quellenschild 'Stand 19.12.2026' (alle Quellen neu geprüft); DT: Briefkasten-Szene geteilt (15. Oktober Kalender, Brief vom Verkehrsunternehmen, Briefkasten nur bei 'Lies deine Post').
 - 20.12.: Intro-Ende 'Los geht's.' statt 'Wir starten direkt mit Thema eins: dem Deutschlandticket.' (doppelte Nennung mit der Kapitelkarte). Kapitelzeiten neu.
 - 20.12.: Bilder neben großen Zahlen wiederholen die Zahl nicht mehr (Ticket '2027', Lohnzettel Pfeil, Geldbörse 'Minijob', Karte 'Ø', Kalender '+7 Monate').
+- 20.12.2026: Der Nutzer hat das Video selbst hochgeladen und für 20.12. 12:00 geplant (Datei md5 77775bde27d8…, 8:46). Upload-Auftrag an die PC-Session zurückgezogen.
