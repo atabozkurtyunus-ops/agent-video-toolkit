@@ -37,3 +37,4 @@ Offen:
 - 7 Sätze neu gesprochen, deren Stimme von den Nachbarsätzen abwich (Bisher waren es 603 Euro; Die Rente.; Und jetzt geht es weiter; Das ist Montag, der 2. August; Das sind 70 Cent mehr; Schreib einfach die Nummer...; Dann hast du bis zum 31. Januar Zeit). Auswahl: Abstand zu Nachbarn (F0, Klangschwerpunkt), fallendes Satzende, Whisper 1.00.
 - 19.12.: Kapitel-7-Liste um '31.12. Ansprüche aus 2023 verjähren' ergänzt (Nutzer: 'Tüm düzeltmeleri yap'). Finale 8:49, -14,2 LUFS.
 - 19.12.: Quellenschild 'Stand 19.12.2026' (alle Quellen neu geprüft); DT: Briefkasten-Szene geteilt (15. Oktober Kalender, Brief vom Verkehrsunternehmen, Briefkasten nur bei 'Lies deine Post').
+- 20.12.: Intro-Ende 'Los geht's.' statt 'Wir starten direkt mit Thema eins: dem Deutschlandticket.' (doppelte Nennung mit der Kapitelkarte). Kapitelzeiten neu.
