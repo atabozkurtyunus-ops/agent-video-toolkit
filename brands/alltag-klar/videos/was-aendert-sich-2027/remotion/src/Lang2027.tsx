@@ -121,12 +121,12 @@ const Statement: React.FC<{ b: Extract<Beat, { k: 'statement' }>; f: number; dar
 };
 
 // A hand-drawn pen ring around a date or a total, drawn from frame `from` over `len` frames.
-const PenRing: React.FC<{ f: number; from: number; len?: number; color?: string; children: React.ReactNode }> = ({ f, from, len = 16, color = C.red, children }) => {
+const PenRing: React.FC<{ f: number; from: number; len?: number; color?: string; big?: boolean; children: React.ReactNode }> = ({ f, from, len = 16, color = C.red, big, children }) => {
   const p = interpolate(f, [from, from + len], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   return (
     <span style={{ position: 'relative', display: 'inline-block' }}>
       {children}
-      {p > 0 && <span style={{ position: 'absolute', left: '-5%', top: '-38%', width: '110%', height: '176%', border: `6px solid ${color}`, borderRadius: '50%', transform: 'rotate(-1deg)', boxSizing: 'border-box', pointerEvents: 'none',
+      {p > 0 && <span style={{ position: 'absolute', left: big ? '-6%' : '-5%', top: big ? '-6%' : '-38%', width: big ? '112%' : '110%', height: big ? '112%' : '176%', border: `6px solid ${color}`, borderRadius: '50%', transform: 'rotate(-1deg)', boxSizing: 'border-box', pointerEvents: 'none',
         WebkitMaskImage: `conic-gradient(from -60deg, #000 ${p * 360}deg, transparent ${p * 360}deg)`, maskImage: `conic-gradient(from -60deg, #000 ${p * 360}deg, transparent ${p * 360}deg)` }} />}
     </span>
   );
@@ -140,7 +140,7 @@ const Change: React.FC<{ b: Extract<Beat, { k: 'change' }>; f: number }> = ({ b,
         {b.old}
         <div style={{ position: 'absolute', left: -6, top: '52%', height: 7, background: C.red, width: `${interpolate(f, [10, 22], [0, 106], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}%` }} />
       </div>
-      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, opacity: e2, transform: `translateY(${(1 - e2) * 30}px)`, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={36}>{b.now}</PenRing></div>
+      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, opacity: e2, transform: `translateY(${(1 - e2) * 30}px)`, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={36} big>{b.now}</PenRing></div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 28, marginTop: 24 }}>
         <div style={{ fontSize: 40, fontWeight: 700, color: C.mid, opacity: e2 }}>{b.unit}</div>
         <div style={{ transform: `scale(${e3})`, background: b.tone === 'red' ? C.red : C.green, color: b.tone === 'red' ? C.white : C.navy, fontWeight: 900, fontSize: 44, padding: '10px 30px', borderRadius: 999, whiteSpace: 'nowrap', flex: 'none' }}>{b.pill}</div>
@@ -153,7 +153,7 @@ const Figure: React.FC<{ b: Extract<Beat, { k: 'figure' }>; f: number }> = ({ b,
   const e = ease(f, 16); const n = useN();
   return (
     <div style={{ position: 'absolute', left: X, right: X, top: 300 }}>
-      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, transform: `scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: e, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={16}>{b.value}</PenRing></div>
+      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, transform: `scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: e, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={16} big>{b.value}</PenRing></div>
       <div style={{ marginTop: 26, fontSize: 52, fontWeight: 900, color: C.navy, opacity: ease(f - 8) }}>{b.unit}</div>
       {b.note && <div style={{ marginTop: 14, fontSize: 40, fontWeight: 700, color: C.mid, opacity: ease(f - 16) }}>{b.note}</div>}
     </div>
