@@ -20,6 +20,12 @@ Başlangıç: 20.12.2026. Her pazartesi bu dosyadaki sayıları güncelle.
 - Sonuç: **„X Dinge, die dein Vermieter nicht darf"** gibi liste formatları ve **Nebenkostenabrechnung**
   yıl boyu aranıyor. Bizim kanalda da en iyi giden tema bu.
 
+## Görev dağılımı
+- Uzun videolar: oturum „Alltag Klar – Uzun video". Bu dosyadaki uzun video maddeleri (2, uzun videoların
+  sırası, playlist bağlantıları) bu oturumun işi.
+- Shorts, seri, paketleme, Reels/TikTok, yorumlar: oturum „Alltag Klar Youtube". Buradaki Shorts maddeleri
+  o oturum için sadece öneri.
+
 ## Kararlar
 1. **Ana konu kira.** Shorts'ların en az yarısı kira ve ev sahibi konusunda, geri kalanı para ve son tarih.
 2. **Ayda 2 uzun video, yıl boyu aranan konular.** Her biri 8–12 dakika, sırayla:
