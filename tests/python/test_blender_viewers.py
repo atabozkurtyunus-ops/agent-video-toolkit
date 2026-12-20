@@ -35,6 +35,32 @@ class Viewers(unittest.TestCase):
         script = ROOT / "playwright/scripts/check-blender-viewers.cjs"
         subprocess.run(["node", str(script), BROWSER, mode, str(target)], check=True, timeout=90)
 
+    def orbit_page(self, meta, payload):
+        template = Path(portrait_orbit.__file__).with_suffix(".html").read_text(encoding="utf-8")
+        page = self.root / "turn.html"
+        page.write_text(
+            template.replace("{{MESH}}", payload).replace("{{SETTINGS}}", json.dumps(meta)),
+            encoding="utf-8",
+        )
+        return page
+
+    def test_still_retry_keeps_the_selected_piece(self):
+        # A tall base and a wide detail make an incorrect draw range visible.
+        def quad(x, z):
+            p = np.array([[-x, 0, -z], [x, 0, -z], [x, 0, z], [-x, 0, z]])
+            n = np.tile([0, -1, 0], (4, 1))
+            return p, n, np.array([[0, 1, 2], [0, 2, 3]])
+
+        meta, payload, _ = portrait_orbit._pack([quad(1, 5), quad(5, 1)], 1)
+        self.visit(self.orbit_page(meta, payload), "still")
+        for piece in ("base", "detail"):
+            with Image.open(self.root / f"{piece}.png") as image:
+                self.assertEqual((image.format, image.mode), ("PNG", "RGBA"))
+                y, x = np.where(np.asarray(image)[:, :, 3] == 255)
+                self.assertGreater(len(y), 500)
+                long, short = (y, x) if piece == "base" else (x, y)
+                self.assertGreater(np.ptp(long), 2 * np.ptp(short))
+
     def test_seek_and_replay_changed_triangles(self):
         # The first jump wraps both signed coordinate and normal differences.
         # Alternate diagonals, then seek to a frame with no index changes.
@@ -47,14 +73,29 @@ class Viewers(unittest.TestCase):
             expected.append([a.ravel().tolist() for a in (p * 32767, n * 127, t)])
         meta, payload, _ = portrait_orbit._sequence(poses, 1)
         meta.update(first=47, fps=12)
-        template = Path(portrait_orbit.__file__).with_suffix(".html").read_text(encoding="utf-8")
-        page = self.root / "turn.html"
-        page.write_text(
-            template.replace("{{MESH}}", payload).replace("{{SETTINGS}}", json.dumps(meta)),
-            encoding="utf-8",
-        )
+        page = self.orbit_page(meta, payload)
         (self.root / "buffers.json").write_text(json.dumps(expected), encoding="utf-8")
         self.visit(page, "orbit")
+
+        with Image.open(self.root / "pose.png") as image, Image.open(self.root / "live.png") as screen:
+            self.assertEqual((image.format, image.mode), ("PNG", "RGBA"))
+            rgba = np.asarray(image).astype(float)
+            live = np.asarray(screen.convert("RGB")).astype(float)
+        # A CSS edge between pixels can add a row to the screenshot.
+        h, w = rgba.shape[:2]
+        self.assertIn(live.shape[:2], [(h, w), (h + 1, w)])
+        rgb, alpha = rgba[:, :, :3], rgba[:, :, 3]
+        opaque = alpha == 255
+        edge = (alpha > 0) & (alpha < 255)
+        self.assertGreater((alpha == 0).sum(), 500)
+        self.assertGreater(opaque.sum(), 500)
+        self.assertGreater(edge.sum(), 20)
+        # This flat quad has one colour. Edge pixels need the straight colour
+        # too or they form a dark line when placed over a pale background.
+        self.assertLess(float(np.abs(rgb[edge] - rgb[opaque].mean(axis=0)).mean()), 6)
+        self.assertLess(
+            min(np.abs(rgb - live[j : j + h])[opaque].mean() for j in range(len(live) - h + 1)), 4
+        )
 
     def test_both_halves_show_the_selected_frame(self):
         left, right = self.root / "first", self.root / "second"

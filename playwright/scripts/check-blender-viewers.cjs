@@ -50,6 +50,29 @@ async function orbit(page) {
     assert.equal(await page.locator('#counter').innerText(), (47 + index) + ' / 51');
     assert.deepEqual(await buffers(page), expected[index]);
   }
+  // Save on the same tick as Play. The selected frame must stay put.
+  await setValue(page, '#frame', 3);
+  const download = page.waitForEvent('download');
+  const angle = await page.evaluate(() => {
+    document.querySelector('#play').click();
+    document.querySelector('#still').click();
+    return document.querySelector('output').value;
+  });
+  const image = await download;
+  assert.equal(image.suggestedFilename(), 'pose-50.png');
+  await image.saveAs(path.join(folder, 'pose.png'));
+  assert.equal(await page.locator('#play').innerText(), 'Play');
+  assert.equal(await page.locator('#counter').innerText(), '50 / 51');
+  assert.equal(await page.locator('output').innerText(), angle);
+  assert.deepEqual(await buffers(page), expected[3]);
+  await page.locator('canvas').screenshot({path: path.join(folder, 'live.png')});
+  await page.locator('#still').focus();
+  const again = page.waitForEvent('download');
+  await page.keyboard.press('Enter');
+  const copy = await again;
+  assert.equal(copy.suggestedFilename(), 'pose-50.png');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'still');
+  await setValue(page, '#frame', 0);
   await page.click('#slow');
   assert.equal(await page.locator('#slow').getAttribute('aria-pressed'), 'true');
   // Simulate a callback timestamp earlier than the click that started playback.
@@ -65,6 +88,41 @@ async function orbit(page) {
     assert.deepEqual(start, ['Pause', '0']);
     await page.waitForFunction(() => document.querySelector('#play').textContent === 'Replay');
     assert.deepEqual(await buffers(page), expected[4]);
+  }
+  // Even a queued or synthetic click after context loss must preserve the error.
+  const failed = await page.evaluate(() => {
+    document.querySelector('canvas').dispatchEvent(new Event('webglcontextlost'));
+    document.querySelector('#still').click();
+    return !document.querySelector('#message').hidden && document.querySelector('canvas').hidden;
+  });
+  assert(failed);
+}
+
+async function still(page) {
+  await page.waitForSelector('#parts:visible');
+  assert(await page.locator('#time').isHidden());
+  await page.getByRole('button', {name: 'Detail', exact: true}).click();
+  // One failed encoding must leave the pose and the save button usable.
+  await page.evaluate(() => {
+    const proto = HTMLCanvasElement.prototype;
+    const original = proto.toBlob;
+    proto.toBlob = callback => {
+      proto.toBlob = original;
+      setTimeout(() => callback(null), 0);
+    };
+  });
+  await page.click('#still');
+  await page.waitForSelector('#message:visible');
+  assert.match(await page.locator('#message').innerText(), /Could not save/);
+  assert(await page.locator('canvas').isVisible());
+  for (const name of ['detail', 'base']) {
+    if (name === 'base') await page.getByRole('button', {name: 'Base', exact: true}).click();
+    const download = page.waitForEvent('download');
+    await page.click('#still');
+    const image = await download;
+    assert.equal(image.suggestedFilename(), name + '.png');
+    await image.saveAs(path.join(folder, name + '.png'));
+    assert(await page.locator('#message').isHidden());
   }
 }
 
@@ -87,9 +145,9 @@ async function split(page) {
 
 async function run() {
   assert(['chromium', 'firefox', 'webkit'].includes(engine));
-  assert(['orbit', 'split'].includes(mode));
+  assert(['orbit', 'still', 'split'].includes(mode));
   // Some headless Chromium builds cannot create WebGL 2 with the default backend.
-  const args = engine === 'chromium' && mode === 'orbit'
+  const args = engine === 'chromium' && mode !== 'split'
     ? ['--use-gl=angle', '--use-angle=swiftshader', '--enable-webgl'] : [];
   const browser = await playwright[engine].launch({headless: true, args});
   try {
@@ -99,6 +157,7 @@ async function run() {
     page.on('pageerror', err => errors.push(err.message));
     await page.goto(pathToFileURL(target).href);
     if (mode === 'orbit') await orbit(page);
+    else if (mode === 'still') await still(page);
     else await split(page);
     assert.deepEqual(errors, []);
   } finally {
