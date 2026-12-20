@@ -38,3 +38,4 @@ Offen:
 - 19.12.: Kapitel-7-Liste um '31.12. Ansprüche aus 2023 verjähren' ergänzt (Nutzer: 'Tüm düzeltmeleri yap'). Finale 8:49, -14,2 LUFS.
 - 19.12.: Quellenschild 'Stand 19.12.2026' (alle Quellen neu geprüft); DT: Briefkasten-Szene geteilt (15. Oktober Kalender, Brief vom Verkehrsunternehmen, Briefkasten nur bei 'Lies deine Post').
 - 20.12.: Intro-Ende 'Los geht's.' statt 'Wir starten direkt mit Thema eins: dem Deutschlandticket.' (doppelte Nennung mit der Kapitelkarte). Kapitelzeiten neu.
+- 20.12.: Bilder neben großen Zahlen wiederholen die Zahl nicht mehr (Ticket '2027', Lohnzettel Pfeil, Geldbörse 'Minijob', Karte 'Ø', Kalender '+7 Monate').

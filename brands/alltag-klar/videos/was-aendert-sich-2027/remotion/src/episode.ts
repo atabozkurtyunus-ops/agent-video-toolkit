@@ -43,7 +43,7 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     n: 1, title: 'Deutschlandticket', chip: 'Ticket', date: '31.12.', frist: 'Letzter Tag fürs Bahn-Abo: 31.12.2026', beats: [
-      { s: 1, k: 'change', old: '63 €', now: '66,80 €', unit: 'im Monat, ab 1. Januar 2027', pill: '+3,80 €', tone: 'red', art: { a: 'ticket', old: '63 €', price: '66,80 €' }, src: 'Bundesregierung, Deutschlandticket' },
+      { s: 1, k: 'change', old: '63 €', now: '66,80 €', unit: 'im Monat, ab 1. Januar 2027', pill: '+3,80 €', tone: 'red', art: { a: 'ticket', old: '', price: '2027' }, src: 'Bundesregierung, Deutschlandticket' },
       { s: 4, k: 'rows', rows: [{ s: 4, text: '3,80 € × 12 Monate' }, { s: 4, text: '= 45,60 € mehr im Jahr', strong: true }, { s: 6, text: 'Viele Abos: automatisch angepasst' }], art: { a: 'wallet', amount: '45,60 €' } },
       { s: 8, k: 'card', kind: 'achtung', text: 'Abo bei der Bahn?\nZustimmung nötig.', sub: 'Frist war der 30. November. Ohne Zustimmung endet das Abo am 31. Dezember.', art: { a: 'phone', status: 'Kündigung eingeleitet', button: 'Zustimmen', tapAt: 9999 }, src: 'Deutsche Bahn, Deutschland-Ticket' },
       { s: 12, k: 'card', kind: 'frist', text: '31. Dezember 2026', sub: 'Bis dahin kannst du dein Bahn-Abo reaktivieren.', art: { a: 'calendar', day: '31', month: 'DEZEMBER' } },
@@ -60,11 +60,11 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     n: 2, title: 'Mindestlohn\nund Minijob', chip: 'Lohn', date: 'Feb.', frist: 'Im Februar die Lohnabrechnung prüfen', beats: [
-      { s: 1, k: 'change', old: '13,90 €', now: '14,60 €', unit: 'pro Stunde, brutto, ab 1. Januar 2027', pill: '+70 Cent', tone: 'green', art: { a: 'payslip', label: 'Stundenlohn', value: '14,60 €' }, src: 'Mindestlohnanpassungsverordnung § 1' },
+      { s: 1, k: 'change', old: '13,90 €', now: '14,60 €', unit: 'pro Stunde, brutto, ab 1. Januar 2027', pill: '+70 Cent', tone: 'green', art: { a: 'payslip', label: 'Stundenlohn', value: '↑' }, src: 'Mindestlohnanpassungsverordnung § 1' },
       { s: 6, k: 'rows', head: 'Was heißt das im Monat?', rows: [
         { s: 6, text: '0,70 € × 40 Stunden pro Woche' }, { s: 7, text: '× etwa 4,33 Wochen im Monat' },
         { s: 8, text: '≈ 121 € mehr im Monat', strong: true }, { s: 9, text: 'Brutto, also vor den Abzügen' }], art: { a: 'wallet', amount: '+121 €' } },
-      { s: 10, k: 'change', old: '603 €', now: '633 €', unit: 'Minijob-Grenze im Monat, ab 1. Januar 2027', pill: '+30 €', tone: 'green', art: { a: 'wallet', amount: '633 €' }, src: 'Bundesregierung, Mindestlohn' },
+      { s: 10, k: 'change', old: '603 €', now: '633 €', unit: 'Minijob-Grenze im Monat, ab 1. Januar 2027', pill: '+30 €', tone: 'green', art: { a: 'wallet', amount: 'Minijob' }, src: 'Bundesregierung, Mindestlohn' },
       { s: 13, k: 'rows', head: 'So rechnet das Gesetz:', rows: [
         { s: 14, text: 'Zehn Stunden pro Woche zum Mindestlohn' }, { s: 15, text: 'Mindestlohn × 130 ÷ 3' },
         { s: 16, text: '14,60 € × 130 ÷ 3 = 632,67 €' }, { s: 18, text: 'Aufgerundet: 633 €', strong: true }, { s: 19, text: 'Steigt der Mindestlohn, steigt die Grenze' }], art: { a: 'payslip', label: 'Minijob', value: '633 €' }, src: 'SGB IV § 8 Absatz 1a' },
@@ -102,7 +102,7 @@ export const CHAPTERS: Chapter[] = [
   {
     n: 4, title: 'Krankenkasse', chip: 'Kasse', date: '31.1.', frist: 'Wechseln bis 31.1.2027, wenn sie im Januar erhöht', beats: [
       { s: 1, k: 'statement', text: 'Den Zusatzbeitrag legt\njede Kasse selbst fest.', art: { a: 'card', value: '?' } },
-      { s: 3, k: 'figure', value: '2,9 %', unit: 'Durchschnitt 2027', note: 'Genau wie 2026', art: { a: 'card', value: '2,9 %' }, src: 'BMG, Bundesanzeiger 30.10.2026' },
+      { s: 3, k: 'figure', value: '2,9 %', unit: 'Durchschnitt 2027', note: 'Genau wie 2026', art: { a: 'card', value: 'Ø' }, src: 'BMG, Bundesanzeiger 30.10.2026' },
       { s: 7, k: 'statement', text: 'Der Durchschnitt ist\nnur ein Rechenwert.', sub: 'Deine Kasse kann trotzdem teurer werden.', art: { a: 'card', value: '?' } },
       { s: 9, k: 'card', kind: 'achtung', text: 'Kasse erhöht?\nDann darfst\ndu wechseln.', sub: 'Auch wenn du normalerweise 12 Monate gebunden bist.', art: { a: 'switch' }, src: 'SGB V § 175 Absatz 4' },
       { s: 14, k: 'card', kind: 'frist', text: '31. Januar 2027', sub: 'wenn deine Kasse im Januar erhöht', art: { a: 'calendar', day: '31', month: 'JANUAR' }, src: 'SGB V § 175 Absatz 4' },
@@ -118,7 +118,7 @@ export const CHAPTERS: Chapter[] = [
     n: 5, title: 'Steuererklärung\nfür 2026', chip: 'Steuer', date: '2.8.', frist: 'Geld zurück: 4 Jahre Zeit', beats: [
       { s: 1, k: 'statement', text: 'Geld vom\nFinanzamt zurück?', sub: 'Dann gibst du freiwillig ab.', art: { a: 'wallet', amount: 'Geld zurück' } },
       { s: 3, k: 'figure', value: '4 Jahre', unit: 'Zeit für die freiwillige Erklärung', note: 'Für 2026 also bis Ende 2030', art: { a: 'calendar', day: '2030', month: 'BIS ENDE', tone: 'navy' }, src: 'Abgabenordnung §§ 169, 170' },
-      { s: 5, k: 'figure', value: '31.7.2027', unit: 'wenn du abgeben musst', note: 'Sieben Monate nach Jahresende', art: { a: 'calendar', day: '31', month: 'JULI', tone: 'navy' }, src: 'Abgabenordnung § 149' },
+      { s: 5, k: 'figure', value: '31.7.2027', unit: 'wenn du abgeben musst', note: 'Sieben Monate nach Jahresende', art: { a: 'calendar', day: '+7', month: 'MONATE', tone: 'navy' }, src: 'Abgabenordnung § 149' },
       { s: 7, k: 'card', kind: 'achtung', text: '31. Juli 2027:\nein Samstag.', sub: 'Dann endet die Frist am Montag, 2. August 2027.', art: { a: 'weekend' }, src: 'Abgabenordnung § 108' },
       { s: 10, k: 'rows', rows: [
         { s: 10, text: 'Mit Steuerberater oder Lohnsteuerhilfeverein:' }, { s: 12, text: 'normalerweise bis Ende Februar 2028', strong: true }], art: { a: 'calendar', day: 'FEB', month: '2028', tone: 'navy' }, src: 'Abgabenordnung § 149' },
