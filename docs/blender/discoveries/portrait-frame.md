@@ -492,9 +492,10 @@ and filename.
 
 ### Repeat the browser checks
 
-The [inspection tests](../../../tests/python/test_blender_viewers.py)
-use a five frame action and two short sequences of flat colours. They
-run offline after setup. From the repository root, install the locked
+The four [inspection tests](../../../tests/python/test_blender_viewers.py)
+use synthetic meshes, a five frame action, two short sequences of flat
+colours and two stills with the coordinates encoded in their pixels.
+They run offline after setup. From the repository root, install the locked
 Playwright client and its browser together. These tests also use FFmpeg
 with H.264 support and ffprobe. They do not need Blender.
 
@@ -506,7 +507,9 @@ BLENDER_BROWSER=chromium uv run python -m unittest discover -s tests/python -p t
 
 For another browser, replace `chromium` in the install and test commands
 with `webkit` or `firefox`. The browser must support WebGL 2 and H.264.
-Without `BLENDER_BROWSER` the three tests are skipped.
+The [still loupe](matched-stills.md) also checks the position and contents
+of two crops after a drag, tap, keyboard move and resize.
+Without `BLENDER_BROWSER` the four tests are skipped.
 
 A mismatched Playwright client and WebKit build failed at
 `Console.enable` before the page opened. Check the browser that belongs
