@@ -1177,19 +1177,19 @@
       "cover_query": "card game",
       "slides": [
         {
-          "heading": "Neue Regeln",
-          "text": "Härtere Karten als beim Original",
-          "query": "playing cards"
-        },
-        {
-          "heading": "Für mutige Runden",
-          "text": "Wer gewinnt, hat es verdient",
+          "heading": "Was ist das?",
+          "text": "UNO mit härteren Regeln und Karten",
           "query": "card game table"
         },
         {
-          "heading": "Schnell erklärt",
-          "text": "Für Familie und Freunde",
-          "query": "game night"
+          "heading": "Der Haken",
+          "text": "Die Regeln sind härter, das ist nicht jedermanns Sache",
+          "query": "card game table"
+        },
+        {
+          "heading": "Fazit",
+          "text": "Lohnt sich für Runden, die das Original schon kennen",
+          "query": "candle table evening"
         }
       ],
       "end": {
@@ -1207,7 +1207,38 @@
       "pin_title": "UNO Show 'em No Mercy: UNO ohne Gnade",
       "pin_description": "Anzeige | UNO, nur gnadenloser: die Variante für alle, denen das Original zu harmlos ist. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu UNO Show 'em No Mercy",
-      "link": "https://www.amazon.de/dp/B0CBNR2ML6?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0CBNR2ML6?tag=lohntsichda04-21",
+      "hook": "Ist UNO zu harmlos?",
+      "needs_price": true,
+      "photos": {
+        "cover": 3048623,
+        "slide2": 961988,
+        "slide3": 4220879,
+        "slide1": 3794417
+      },
+      "credits": {
+        "cover": "EvgeniT on Pixabay (https://pixabay.com/photos/gamble-gambling-casino-game-3048623/)",
+        "slide2": "Samueles on Pixabay (https://pixabay.com/photos/ace-sleeve-magician-cards-poker-961988/)",
+        "slide3": "Kookay on Pixabay (https://pixabay.com/photos/candles-table-bistro-candlelight-4220879/)",
+        "slide1": "Ylloh on Pixabay (https://pixabay.com/photos/poker-poker-chip-to-play-gambling-3794417/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/gcefe8161f9f6d6f708e701ca28bc9379e33fd50bc4042659e9399fe000f7c210558382a45757c4928e529a21beba1762f99298a7613111066cf6b2b59514658b_1280.jpg",
+        "slide2": "https://pixabay.com/get/g4e8272e337b4840946d93f0bc25afb74af4843b25cfbdeffc1c4ffbd3d23ff929cb4b2a9ceeac4c1155caaec0ea7e6d9729819536d9b0737d327d3fd5c5504ed_1280.jpg",
+        "slide3": "https://pixabay.com/get/g6367dd55ef986829ab4a5afe673133c335f9400105ffea739f40837a13e1b7fc2ac807500bf971fd11ad9ffad21fc3e492689c0278752c07e68c6b410cfa116a_1280.jpg",
+        "slide1": "https://pixabay.com/get/gae3ca133777eac73e93c71ba0dbd4b775a2894ce68b5c17ab00c26c5047b0330288bab33ff41fe142b9f4f50ea490da4ce32d9b829b2c853fc4b06721797b899_1280.jpg"
+      },
+      "music": "synth:upbeat",
+      "rejected": [
+        4491449,
+        5024412,
+        5604590,
+        1518160,
+        6217978,
+        1510671,
+        2023401,
+        4461685
+      ]
     },
     {
       "date": "2026-12-21",
@@ -1217,18 +1248,18 @@
       "cover_query": "building blocks",
       "slides": [
         {
-          "heading": "Bauen",
-          "text": "Den Rennwagen Stein für Stein",
+          "heading": "Was ist das?",
+          "text": "Ein Ferrari SF-24 aus Steinen zum Bauen",
           "query": "toy race car"
         },
         {
-          "heading": "Sammeln",
-          "text": "Passt zu anderen Speed Champions",
-          "query": "building bricks"
+          "heading": "Der Haken",
+          "text": "Du musst selbst bauen, danach ist es ein Modell zum Hinstellen",
+          "query": "colorful toy bricks"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Für Fans von Formel 1",
+          "heading": "Fazit",
+          "text": "Lohnt sich für Formel 1 Fans, die gern bauen",
           "query": "shelf toys"
         }
       ],
@@ -1247,28 +1278,53 @@
       "pin_title": "LEGO Speed Champions Ferrari SF-24: Formel 1 zum Bauen",
       "pin_description": "Anzeige | Ein Formel 1 Rennwagen zum Bauen und Sammeln, für alle Fans von Ferrari. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu LEGO Speed Champions Ferrari SF-24",
-      "link": "https://www.amazon.de/dp/B0DHSBBV6R?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0DHSBBV6R?tag=lohntsichda04-21",
+      "hook": "Rennwagen zum Selberbauen?",
+      "needs_price": true,
+      "photos": {
+        "cover": 4563853,
+        "slide1": 6533885,
+        "slide3": 3987733,
+        "slide2": 2383129
+      },
+      "credits": {
+        "cover": "Alexandra_Koch on Pixabay (https://pixabay.com/photos/lego-pink-building-blocks-blocks-4563853/)",
+        "slide1": "nasiklababan on Pixabay (https://pixabay.com/photos/car-toy-transportation-automotive-6533885/)",
+        "slide3": "RaniRamli on Pixabay (https://pixabay.com/photos/frame-poster-mockup-wall-interior-3987733/)",
+        "slide2": "Bru-nO on Pixabay (https://pixabay.com/photos/lego-legoland-to-build-to-play-toy-2383129/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g28f0f6b7e5053acfd6238f36ee2a9509acea0e49a2f332b1e9ec476114db3b2fc8f51c95222d75b206efc72dcd2d7910375bd270cb8f66bb5b6d3a3382ba3941_1280.jpg",
+        "slide1": "https://pixabay.com/get/g834c77afd5fc12c9835a532e881d92cf571cc23dd8d99af0cb62708f9e10b8db8fedd3fc21d28cbebc9ecab0c3b1080e950d21e0a0bb70f9219d6b768a408409_1280.jpg",
+        "slide3": "https://pixabay.com/get/g5325faa03190276098060a5acb3e65733d26db8f228ecf2dbaf4826c42295e9e753c08b14fd5934571de357c33debb9c9ee035132238f8e883251a69c513390c_1280.jpg",
+        "slide2": "https://pixabay.com/get/gc76e5fda39981c4e0d24892e29f892df06a3a78a0647e65ce1ae1f36aa30cb9f81c3ba12c482765d8fc849175eedffd8033a120f870cc7a04df510990f68f3e5_1280.jpg"
+      },
+      "music": "synth:upbeat",
+      "rejected": [
+        8343789,
+        8899206
+      ]
     },
     {
       "date": "2026-12-22",
       "product": "LEGO Speed Champions Mercedes-AMG W15",
       "title": "LEGO Speed Champions Mercedes-AMG W15",
       "subtitle": "Formel 1 zum Bauen",
-      "cover_query": "building bricks",
+      "cover_query": "toy building blocks",
       "slides": [
         {
-          "heading": "Bauen",
-          "text": "Den Rennwagen Stein für Stein",
+          "heading": "Was ist das?",
+          "text": "Der Mercedes-AMG W15 aus Steinen zum Bauen",
           "query": "toy race car"
         },
         {
-          "heading": "Sammeln",
-          "text": "Passt zum Ferrari SF-24",
+          "heading": "Der Haken",
+          "text": "Das Bauen braucht Zeit, das Modell braucht Platz",
           "query": "building blocks"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Für Fans von Mercedes",
+          "heading": "Fazit",
+          "text": "Lohnt sich für Fans, die gern sammeln",
           "query": "shelf toys"
         }
       ],
@@ -1287,28 +1343,55 @@
       "pin_title": "LEGO Speed Champions Mercedes-AMG W15: Formel 1 zum Bauen",
       "pin_description": "Anzeige | Der Mercedes Rennwagen zum Bauen: zusammen mit dem Ferrari ein schönes Duo im Regal. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu LEGO Speed Champions Mercedes-AMG W15",
-      "link": "https://www.amazon.de/dp/B0DHS9Y433?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0DHS9Y433?tag=lohntsichda04-21",
+      "hook": "Noch ein Rennwagen fürs Regal?",
+      "needs_price": true,
+      "photos": {
+        "slide1": 8189188,
+        "slide2": 6902606,
+        "slide3": 5746974,
+        "cover": 5468953
+      },
+      "credits": {
+        "slide1": "emamulandalib on Pixabay (https://pixabay.com/photos/hot-wheels-car-toy-product-8189188/)",
+        "slide2": "VetVisst on Pixabay (https://pixabay.com/photos/bricks-building-blocks-tower-6902606/)",
+        "slide3": "Pat_Photographies on Pixabay (https://pixabay.com/photos/monkey-plush-lazy-toy-shelf-plant-5746974/)",
+        "cover": "Lukasz-Jasionowski on Pixabay (https://pixabay.com/photos/lego-mini-character-toy-lego-city-5468953/)"
+      },
+      "sources": {
+        "slide1": "https://pixabay.com/get/gce8fb7afbe1cd120d5ff3b3237fa1fe3e1e65e7feea17921953aa66b668b64152046c94043a517f92bd58f57e2607da55df66ec6ec14bc109b937ea657812f24_1280.jpg",
+        "slide2": "https://pixabay.com/get/g7bbd52ff00221845522b76797bb5857386968f5e8630478c439dd5548c9154860887dea66c846fa4b4b569b716c38726eee88ea97f7bfa9343dca8bf9add1ebd_1280.jpg",
+        "slide3": "https://pixabay.com/get/ga7936cc5902b67c41cf9c412636cf711a7af43e7775a0ba907d7356358f489e9cbf58f1384a17d1f28bbff2456e3b07ae8b5f9842f5673506f343620304edd23_1280.jpg",
+        "cover": "https://pixabay.com/get/gc5efedd2eb72e2ce6ac11e123bd0cc41c54e88d1912eb8df5e67b1e719881e4740f6afc2668caffb84b55095423c800ad348d03b57028a6b8ba95b343b772b1a_1280.jpg"
+      },
+      "music": "synth:upbeat",
+      "rejected": [
+        8316703,
+        8343789,
+        5468957,
+        5468952
+      ]
     },
     {
       "date": "2026-12-23",
       "product": "Red Bull Glacier Edition",
       "title": "Red Bull Glacier Edition",
       "subtitle": "24 Dosen",
-      "cover_query": "cans drink",
+      "cover_query": "ice snow winter",
       "slides": [
         {
-          "heading": "Wintersorte",
-          "text": "Die Glacier Edition",
+          "heading": "Was ist das?",
+          "text": "Die Glacier Edition im Karton mit 24 Dosen",
           "query": "ice cubes"
         },
         {
-          "heading": "Großer Vorrat",
-          "text": "Ein Karton mit 24 Dosen",
+          "heading": "Der Haken",
+          "text": "Ein großer Karton braucht Platz und nicht jeder mag die Sorte",
           "query": "fridge drinks"
         },
         {
-          "heading": "Kalt am besten",
-          "text": "Im Kühlschrank vorrätig",
+          "heading": "Fazit",
+          "text": "Lohnt sich nur, wenn du die Sorte wirklich magst",
           "query": "winter snow"
         }
       ],
@@ -1327,7 +1410,33 @@
       "pin_title": "Red Bull Glacier Edition: 24 Dosen",
       "pin_description": "Anzeige | Die Glacier Edition im 24er Karton. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Red Bull Glacier Edition",
-      "link": "https://www.amazon.de/dp/B0FTZSJPWZ?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0FTZSJPWZ?tag=lohntsichda04-21",
+      "hook": "24 Dosen auf einmal?",
+      "needs_price": true,
+      "photos": {
+        "slide1": 8236115,
+        "slide3": 9935921,
+        "slide2": 7660115,
+        "cover": 7758193
+      },
+      "credits": {
+        "slide1": "Storme22k on Pixabay (https://pixabay.com/photos/ice-ice-cubes-water-props-8236115/)",
+        "slide3": "Alef_photograph on Pixabay (https://pixabay.com/photos/winter-woods-tall-trees-snowy-ground-9935921/)",
+        "slide2": "tiemaoanh on Pixabay (https://pixabay.com/photos/drinking-cups-mugs-drinks-beverages-7660115/)",
+        "cover": "Angelotti_Creative on Pixabay (https://pixabay.com/photos/ice-winter-lake-erie-snow-sky-7758193/)"
+      },
+      "sources": {
+        "slide1": "https://pixabay.com/get/g39f4401e05b043edc31ba2f9d09cce199f4eed2958550b3f6ce38c5150b3d094b84d706631fba0af3b6efb127d0db3dd74ecdc91fae7601dd869a8c60300e3dc_1280.jpg",
+        "slide3": "https://pixabay.com/get/gc8608003433439cd06eac9ad836e2b1f556baef4f8ad72a0ec204978c49c9cc06cc567a8b861deed3c4cf9ce2784d302fca6152412b1f78e52f3c6ae097ba13e_1280.jpg",
+        "slide2": "https://pixabay.com/get/g52ce78b6958c9038a70f209dd0ec2c5ddc4fa790d61d86c0b9b03e8075665aa16fcdfbdc38bbba89f4ff26d0111213f19129a69f9b25dc4f7e062986003cc3fb_1280.jpg",
+        "cover": "https://pixabay.com/get/g06494c65749c7e4e205bfd46067e16a2a62768d85f2cb797e7d1b691c9987234dd227a54f01b90047f8fbc90b94faf2bfabcceb1d9687a69efd27df1cd85fd36_1280.jpg"
+      },
+      "music": "synth:calm",
+      "rejected": [
+        5196010,
+        2174580,
+        5196011
+      ]
     },
     {
       "date": "2026-12-24",
@@ -1337,18 +1446,18 @@
       "cover_query": "smartphone desk",
       "slides": [
         {
-          "heading": "Pro Modell",
-          "text": "Das iPhone 17 Pro",
-          "query": "smartphone hand"
+          "heading": "Was ist das?",
+          "text": "Das iPhone 17 Pro mit 256 GB Speicher",
+          "query": "smartphone on table"
         },
         {
-          "heading": "256 GB Speicher",
-          "text": "Platz für Fotos und Videos",
-          "query": "phone camera"
+          "heading": "Der Haken",
+          "text": "Das Pro kostet mehr als das normale iPhone",
+          "query": "phone camera lens"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Für alle, die aufrüsten wollen",
+          "heading": "Fazit",
+          "text": "Lohnt sich für alle, die viel fotografieren",
           "query": "desk technology"
         }
       ],
@@ -1368,7 +1477,32 @@
       "pin_description": "Anzeige | Das iPhone 17 Pro mit 256 GB. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Apple iPhone 17 Pro",
       "link": "https://www.amazon.de/dp/B0FQG15YVP?tag=lohntsichda04-21",
-      "mood": "festive"
+      "mood": "festive",
+      "hook": "Muss es das Pro sein?",
+      "needs_price": true,
+      "photos": {
+        "cover": 3165927,
+        "slide3": 568968,
+        "slide1": 2559702,
+        "slide2": 7682243
+      },
+      "credits": {
+        "cover": "BruSantos on Pixabay (https://pixabay.com/photos/no-person-love-crochet-business-3165927/)",
+        "slide3": "Edar on Pixabay (https://pixabay.com/photos/coffee-coffee-cup-pen-notebook-568968/)",
+        "slide1": "StockSnap on Pixabay (https://pixabay.com/photos/indoor-interior-plant-flower-vase-2559702/)",
+        "slide2": "PhotosSnap on Pixabay (https://pixabay.com/photos/oppo-smartphone-camera-photography-7682243/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g88bf2b2f772a7a00de595869b64e847c51035a4fda773f6f9f0646bdf1a67ca0cf0eeec7dd4954fc0e6d1991357beaf930127e25f1de6e3fbe94fd91682a0c1f_1280.jpg",
+        "slide3": "https://pixabay.com/get/gb74ae44553f451ead8133e85685c5cab86b7d8733f1789507d726ecb05d7aef77afdea1c647a9833e889dc3f1b05725c53ee3dec545968fac406fa61d8b6fb27_1280.jpg",
+        "slide1": "https://pixabay.com/get/gd8230427c7b45fffe480e09a3981ae61a3a05e0af7c27f56f849163c3c173782c22006770899f58757b05c5aa420227b81f4ed00c9e18c9ffd0ce88ad74e2707_1280.jpg",
+        "slide2": "https://pixabay.com/get/g7bc98087e90b196cd573d56e5cc3aba4aa98008b5dff36b76b0c1fcc361247ac0c05b286d26e2a92065353666949c57c7a512a5af2c98de8c917efdcaf080ca2_1280.jpg"
+      },
+      "music": "synth:festive",
+      "rejected": [
+        4307896,
+        5221737
+      ]
     },
     {
       "date": "2026-12-25",
@@ -1378,19 +1512,19 @@
       "cover_query": "earbuds",
       "slides": [
         {
-          "heading": "Kabellos",
-          "text": "Ohne Kabel unterwegs",
+          "heading": "Was ist das?",
+          "text": "Kabellose Kopfhörer von Apple mit Ladecase",
           "query": "earphones"
         },
         {
-          "heading": "Mit Ladecase",
-          "text": "Laden in der Tasche",
-          "query": "music headphones desk"
+          "heading": "Der Haken",
+          "text": "Sie brauchen Akku und passen am besten zu Apple Geräten",
+          "query": "wireless earbuds case"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Für Musik und Telefonate",
-          "query": "technology desk"
+          "heading": "Fazit",
+          "text": "Lohnt sich, wenn du schon ein iPhone hast",
+          "query": "headphones desk"
         }
       ],
       "end": {
@@ -1409,7 +1543,34 @@
       "pin_description": "Anzeige | Die AirPods Pro 3: kabellose Kopfhörer mit Ladecase. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Apple AirPods Pro 3",
       "link": "https://www.amazon.de/dp/B0FQF32239?tag=lohntsichda04-21",
-      "mood": "festive"
+      "mood": "festive",
+      "hook": "Kabellos hören, lohnt das?",
+      "needs_price": true,
+      "photos": {
+        "cover": 7559937,
+        "slide1": 7093444,
+        "slide2": 3435343,
+        "slide3": 791053
+      },
+      "credits": {
+        "cover": "dapictures_team on Pixabay (https://pixabay.com/photos/earphones-earbuds-wireless-earphones-7559937/)",
+        "slide1": "LUNEMax on Pixabay (https://pixabay.com/photos/smartphone-mobile-phone-earphones-7093444/)",
+        "slide2": "JessBaileyDesign on Pixabay (https://pixabay.com/photos/whitespace-desktop-business-office-3435343/)",
+        "slide3": "olkbp on Pixabay (https://pixabay.com/photos/plant-houseplants-indoor-decor-791053/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/gf00a2cfbb1c5a82722c32c6a984721477e8fbfde6dcbfa84e829fb73f74c77736fa3686e351dfa98eb2711d3b228dfe67d151b7573ffc69614e269523165015a_1280.jpg",
+        "slide1": "https://pixabay.com/get/gab4ec7f6ce8186163e25dc3dac03a5afd8bac66bba463440966b8707077f3d8f1e7e8f8b7293e7b7c8929be866bc85ce942824dfbd65f4bdc8bc200abe2b1c9a_1280.jpg",
+        "slide2": "https://pixabay.com/get/g86e239266711e571db6f3586ad590258af122a281e7b84811fd7755ada8186ba2a9189724c35ac6b4a57354707c09cea2be011e76db14f1ed9d633f672a31135_1280.jpg",
+        "slide3": "https://pixabay.com/get/g2c7dd6094d94ff2aa96c2cee0a6383e568270937b63e33244ceb448462069d8295ff2d34f2c3afeb413bfbca5a20119777865dca28ade06008ccba2184e94575_1280.jpg"
+      },
+      "music": "synth:festive",
+      "rejected": [
+        6906668,
+        787968,
+        4943139,
+        764507
+      ]
     },
     {
       "date": "2026-12-26",
@@ -1419,18 +1580,18 @@
       "cover_query": "smartphone",
       "slides": [
         {
-          "heading": "Einstieg",
-          "text": "Das iPhone 16e",
-          "query": "smartphone hand"
+          "heading": "Was ist das?",
+          "text": "Das Einsteiger iPhone mit 128 GB Speicher",
+          "query": "smartphone on table"
         },
         {
-          "heading": "128 GB Speicher",
-          "text": "Für Alltag, Fotos und Apps",
+          "heading": "Der Haken",
+          "text": "Weniger Speicher und weniger Funktionen als die Pro Modelle",
           "query": "phone desk"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Ein iPhone für die Familie",
+          "heading": "Fazit",
+          "text": "Lohnt sich für Alltag, Fotos und Apps",
           "query": "technology"
         }
       ],
@@ -1449,7 +1610,31 @@
       "pin_title": "Apple iPhone 16e: 128 GB",
       "pin_description": "Anzeige | Das iPhone 16e mit 128 GB. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Apple iPhone 16e",
-      "link": "https://www.amazon.de/dp/B0DXQHPY34?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0DXQHPY34?tag=lohntsichda04-21",
+      "hook": "Reicht das iPhone 16e?",
+      "needs_price": true,
+      "photos": {
+        "cover": 8057248,
+        "slide2": 2559704,
+        "slide3": 376926,
+        "slide1": 791184
+      },
+      "credits": {
+        "cover": "Mahavir-Shah on Pixabay (https://pixabay.com/photos/smartphone-screen-room-wall-sunset-8057248/)",
+        "slide2": "StockSnap on Pixabay (https://pixabay.com/photos/apple-computer-keyboard-monitor-2559704/)",
+        "slide3": "Josch13 on Pixabay (https://pixabay.com/photos/light-bulb-incandescent-bulb-376926/)",
+        "slide1": "olkbp on Pixabay (https://pixabay.com/photos/working-place-desk-work-laptop-791184/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g4ed215ae7b84aba793f4f0b55e682174665651f15754f59ff85daaffe5da1022e764b6b0ec1a545762e36d6918f7ca33a270de95c14e04f8c10de79a91a6232f_1280.jpg",
+        "slide2": "https://pixabay.com/get/g3de83295d31eb171f932539a42c0c589c7b5135b8f243b3ff33b3e1f5d1b56268964970c8f4c61992b7fc33db9b2493261580b8ba82f7e596367204cbefef72b_1280.jpg",
+        "slide3": "https://pixabay.com/get/g1a3f059b84ce35fa73f50da3f0abe7699914b582d629f3b45ccc39e2d9b2ee2c4c19609a26eb45203ce7caa6d817c2d036abf36a5d41a9d5c687ae33bf94abb2_1280.jpg",
+        "slide1": "https://pixabay.com/get/g58b5244562d73aa47cb1bd0776b8c13ea7480f93517a4c54bce1841e1f3f42ea5e316a18c93dd2282245b729464d4d9c6e4d1c74d70d499cd0da8044c91fb61a_1280.jpg"
+      },
+      "music": "synth:calm",
+      "rejected": [
+        6769019
+      ]
     },
     {
       "date": "2026-12-27",
