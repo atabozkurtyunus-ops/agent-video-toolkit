@@ -8,7 +8,7 @@ const sp = (f: number, d = 14) => spring({ frame: f, fps: 30, config: { damping:
 const cl = { extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const };
 
 export type Art =
-  | { a: 'ticket'; price: string; old?: string }
+  | { a: 'ticket'; price: string; old?: string; name?: string }
   | { a: 'phone'; button: string; status?: string; tapAt?: number }
   | { a: 'calendar'; day: string; month: string; tone?: 'red' | 'navy'; cross?: boolean }
   | { a: 'payslip'; label: string; value: string }
@@ -61,6 +61,8 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
             <div style={{ position: 'absolute', right: -36, top: 144, width: 72, height: 72, borderRadius: 36, background: C.bone }} />
             <div style={{ position: 'absolute', left: 70, top: 56, font: `900 44px ${F}`, color: C.navy, letterSpacing: 2 }}>MONATSTICKET</div>
             <div style={{ position: 'absolute', left: 70, top: 112, width: 470, borderTop: `8px dashed ${C.navy}` }} />
+            {art.name && <div style={{ position: 'absolute', left: 70, top: 136, font: `700 40px ${F}`, color: C.navy }}>{art.name}</div>}
+            {art.name && <div style={{ position: 'absolute', left: 70, top: 186, font: `700 28px ${F}`, color: C.mid }}>Gültig ab Januar</div>}
             {art.old && <div style={{ position: 'absolute', left: 70, top: 150, font: `700 56px ${F}`, color: C.mid, opacity: 1 - flip * 0.6, textDecoration: flip > 0.5 ? 'line-through' : 'none', textDecorationColor: C.red }}>{art.old}</div>}
             <div style={{ position: 'absolute', left: 70, top: 210, font: `900 110px ${F}`, color: C.navy, opacity: art.old ? flip : 1, transform: `translateY(${(1 - (art.old ? flip : 1)) * 20}px)` }}>{art.price}</div>
           </div>

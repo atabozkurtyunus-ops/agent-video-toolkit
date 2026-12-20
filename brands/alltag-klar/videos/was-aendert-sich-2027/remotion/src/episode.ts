@@ -43,7 +43,7 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     n: 1, title: 'Deutschlandticket', chip: 'Ticket', date: '31.12.', frist: 'Letzter Tag fürs Bahn-Abo: 31.12.2026', beats: [
-      { s: 1, k: 'change', old: '63 €', now: '66,80 €', unit: 'im Monat, ab 1. Januar 2027', pill: '+3,80 €', tone: 'red', art: { a: 'ticket', old: '', price: '2027' }, src: 'Bundesregierung, Deutschlandticket' },
+      { s: 1, k: 'change', old: '63 €', now: '66,80 €', unit: 'im Monat, ab 1. Januar 2027', pill: '+3,80 €', tone: 'red', art: { a: 'ticket', old: '', price: '2027', name: 'Max Mustermann' }, src: 'Bundesregierung, Deutschlandticket' },
       { s: 4, k: 'rows', rows: [{ s: 4, text: '3,80 € × 12 Monate' }, { s: 4, text: '= 45,60 € mehr im Jahr', strong: true }, { s: 6, text: 'Viele Abos: automatisch angepasst' }], art: { a: 'wallet', amount: '45,60 €' } },
       { s: 8, k: 'card', kind: 'achtung', text: 'Abo bei der Bahn?\nZustimmung nötig.', sub: 'Frist war der 30. November. Ohne Zustimmung endet das Abo am 31. Dezember.', art: { a: 'phone', status: 'Kündigung eingeleitet', button: 'Zustimmen', tapAt: 9999 }, src: 'Deutsche Bahn, Deutschland-Ticket' },
       { s: 12, k: 'card', kind: 'frist', text: '31. Dezember 2026', sub: 'Bis dahin kannst du dein Bahn-Abo reaktivieren.', art: { a: 'calendar', day: '31', month: 'DEZEMBER' } },
