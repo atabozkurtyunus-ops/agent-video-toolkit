@@ -86,3 +86,9 @@ Folgerung: Cover und Bildtexte zuerst fürs Handy. PC und TV schauen je Aufruf d
 Folgerung: Ältere Shorts wachsen kaum noch (+0 bis +3 in drei Tagen). Miete/Vermieter ist das stärkste Thema des
 Kanals, Fristen zum Jahresende das zweite. Reihenfolge des langen Videos bleibt (DT zuerst wegen 31.12, Frühstart
 vor Riester bestätigt). Bundesrat 18.12.: Bundesrat-kompakt 1071 (Stand 18.12.2026) ohne Kindergeld/Grundfreibetrag.
+
+## Studio nach 8 Stunden (20.12.2026, 20:46, Screenshots vom Nutzer, Handy-App)
+- Aufrufe 4, davon 75 % "Direkt oder unbekannt" (geteilte Links), 25 % "Suchen/Browse-Funktionen".
+- Thumbnail-Impressionen: 2. Klickrate 50 % (1 von 2).
+- Schluss: YouTube hat das Video in den ersten 8 Stunden fast niemandem gezeigt. Das Cover ist nicht das Problem;
+  es fehlt die Verteilung (kein Langform-Publikum, Suche besetzt). Shorts mit "Ähnliches Video" am 20.12. abends gesetzt.
