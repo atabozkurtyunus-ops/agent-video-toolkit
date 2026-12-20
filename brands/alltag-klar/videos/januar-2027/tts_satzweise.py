@@ -5,7 +5,7 @@ P = f'{ROOT}/projects/alltag-2027-januar/audio'
 OUT = f'{ROOT}/projects/alltag-2027-januar/remotion/public/audio'
 GAP = 0.35
 SPOKEN = {}
-NUM = {'2.500': 'zweitausendfünfhundert', '3.539': 'dreitausendfünfhundertneununddreißig', '6.375': 'sechstausenddreihundertfünfundsiebzig', '1.100': 'eintausendeinhundert', '3.000': 'dreitausend'}
+NUM = {'2.500': 'zweitausendfünfhundert', '3.539': 'dreitausendfünfhundertneununddreißig', '6.375': 'sechstausenddreihundertfünfundsiebzig', '1.100': 'eintausendeinhundert', '3.000': 'dreitausend', 'EUDI-Wallet': 'E-U-D-I-Wallet', 'Steuer-ID': 'Steuer-Identifikationsnummer'}
 def spoken(s):
     for k, v in NUM.items(): s = s.replace(k, v)
     return s
