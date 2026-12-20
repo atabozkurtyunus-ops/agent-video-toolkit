@@ -203,3 +203,8 @@ geliked. Gelesen vom Screenshot.
 - yt-dlp, Whisper, Remotion und FFmpeg nutzt das Toolkit schon (damit sind diese Lektionen und das
   Grundsicherung-Video entstanden). Auto-Editor (Stille schneiden) braucht Alltag Klar nicht, weil der
   Ton aus TTS kommt. Nichts Neues zu installieren.
+
+- Langes Video (Januar 2027, zweites Mal bemängelt): Eine Zahl, ein Betrag oder ein Datum steht nur einmal im Bild.
+  Steht sie links im Text (figure, change, card, rows), zeigt das Bild rechts keine Zahl: kein Preisschild, keine
+  Kalenderzahl, keine Stufenbeschriftung mit denselben Ziffern. Vor dem Rendern jede Beat-Zeile auf Text gegen Bild
+  prüfen, nicht erst im Kontaktbogen.
