@@ -13,7 +13,7 @@ Bild: Führerschein-Karte, Jahreszahl blinkt · Kalender "19. Januar 2027" mit S
 
 ## 1. Betrifft es dich?
 
-Thema eins: Betrifft es dich? Schau auf die Vorderseite von deinem Führerschein. Bei Punkt 4a steht das Ausstellungsdatum. Steht dort 2002, 2003 oder 2004? Dann gilt für dich der 19. Januar 2027. Hast du noch einen alten Führerschein aus Papier? Dann war deine Frist schon früher. Außer du bist vor 1953 geboren. Dann hast du bis 2033 Zeit. Und dein Kartenführerschein ist von 1999 bis 2001? Auch dann ist deine Frist schon vorbei. Was heißt das? Tausch ihn so schnell wie möglich um. Bei allen anderen Karten bis Januar 2013 kommt die Frist später. Merk dir: Schau bei Punkt 4a.
+Thema eins: Betrifft es dich? Schau auf die Vorderseite von deinem Führerschein. Bei Punkt 4a steht das Ausstellungsdatum. Steht dort 2002, 2003 oder 2004? Dann gilt für dich der 19. Januar 2027. Hast du noch einen alten Führerschein aus Papier? Dann war deine Frist schon früher. Außer du bist vor 1953 geboren. Dann hast du bis 2033 Zeit. Und dein Kartenführerschein ist von 1999 bis 2001? Auch dann ist deine Frist schon vorbei. Was heißt das? Tausch ihn so schnell wie möglich um. Bei allen anderen Karten bis Januar 2013 kommt die Frist später. Also: Schau immer bei Punkt 4a.
 
 Bild: Karte von vorne, Feld 4a wird gelb markiert · Jahreszahlen 2002, 2003, 2004 · Kalender · Papierführerschein
 (rosa, gefaltet) · Kalender 2033 · Karte 1999 bis 2001 mit rotem Haken "vorbei" · Uhr · Treppe mit späteren
