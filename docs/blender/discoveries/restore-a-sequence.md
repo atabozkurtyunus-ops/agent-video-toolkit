@@ -82,6 +82,49 @@ This checks the two copies. Also compare the original files to the
 recorded hashes. The same incorrect frame could be present in both.
 Verify the archive on independent storage before retiring the originals.
 
+## Recover frames missing from the working copy
+
+In one recovery, all 101 review movies decoded and all 915 files in the
+portable review matched their hashes. The original delivery inventory
+still showed 4,753 missing PNGs. The movies and the source sequences
+had separate acceptance checks.
+
+1. Protect the backup first. If a sync can propagate deletions, have the
+   backup owner pause it or protect a version outside its reach before
+   proceeding. Preserve the surviving project files and stop writers.
+   Keep the original inventory and verifier. Check their recorded hashes.
+   A new inventory of the current folder would omit the missing paths.
+2. Check when the backup finished. Look for a read-only snapshot that
+   predates the loss and record its identifier privately. A snapshot can
+   expire or capture a transfer in progress. Confirm it will remain
+   available during recovery. Verify the needed files, copy them promptly
+   to independent private storage and verify that copy.
+3. Match the exact path, byte length and SHA-256 of each missing frame.
+   If a review folder used links to select takes, check the recorded
+   mapping to the original source paths. Several takes may have the same
+   frame numbers. Keep conflicting copies separate.
+4. Restore to a new private directory. Reject unexpected paths, symbolic
+   links and files with a link count other than one. Compare each restored
+   file with its original digest. Reconstruct the project there using verified
+   copies of the surviving files. Recreate only known internal links after
+   checking their targets stay inside the restore directory.
+5. Confirm the original verifier resolves every inventory path inside the
+   restore directory. Stop if it reads from the working project, a backup
+   or another copy. Run the original delivery check on the reconstruction.
+   Keep gaps visible. Give a new render or a frame decoded from a movie
+   its own record if its bytes differ.
+6. Return only recorded files whose destination paths are still absent.
+   Check the physical parent directories. Recreate only missing directories
+   on recorded paths. Prepare and verify each file in private staging on
+   the same volume. Install it atomically without replacement. On POSIX,
+   `link()` can create the new name exclusively. Remove the staging name
+   after verifying the installed file. Stop and report any conflict or
+   failed check to the owner.
+7. Verify each returned file's hash in place and repeat the original delivery
+   check on the working project. Once it passes, the owner can resume
+   writers and sync. Confirm a fresh backup contains the restored files
+   before releasing the independent recovery copy.
+
 ## Check the remote copy
 
 A synced folder on a Mac can contain both a local download and a
