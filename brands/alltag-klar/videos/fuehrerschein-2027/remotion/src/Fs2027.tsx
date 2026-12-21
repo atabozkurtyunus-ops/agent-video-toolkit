@@ -15,17 +15,12 @@ const Sfx: React.FC<{ cues: Cue[] }> = ({ cues }) => (
   ))}</>
 );
 const sfxFor = (c: Chapter, at: (s: number) => number): Cue[] => {
+  // Only sounds that never sit on a sentence boundary: small ticks, pens and pops there were heard as clicks.
   const out: Cue[] = [];
-  c.beats.forEach((b, i) => {
+  c.beats.forEach((b) => {
     const t = at(b.s);
-    // no click on every beat change: viewers heard it as a glitch between sentences
-    if (b.k === 'card' && b.kind === 'achtung') { out.push({ frame: t, src: 'alert', vol: 0.6 }); out.push({ frame: t + 4, src: 'pop', vol: 0.5 }); }
-    if (b.k === 'card' && b.kind === 'frist') { out.push({ frame: t + 2, src: 'dink_chime', vol: 0.45 }); out.push({ frame: t + 12, src: 'pen', vol: 0.35 }); }
-    if (b.k === 'close') { [1, 2, 3].forEach((k) => out.push({ frame: at(k), src: 'dink_tick', vol: 0.4 })); out.push({ frame: at(5), src: 'dink_chime', vol: 0.45 }); }
-    if (b.k === 'hook') out.push({ frame: t + 2, src: 'pop', vol: 0.35 });
-    if (b.k === 'change') { out.push({ frame: t + 10, src: 'pen', vol: 0.4 }); out.push({ frame: t + 34, src: 'pop', vol: 0.4 }); out.push({ frame: t + 37, src: 'pen', vol: 0.35 }); }
-    if (b.k === 'figure') out.push({ frame: t + 17, src: 'pen', vol: 0.4 });
-    if (b.k === 'rows') b.rows.forEach((r, j) => { const rt = at(r.s) + b.rows.slice(0, j).filter((q) => q.s === r.s).length * 10; if (rt > t) out.push({ frame: rt, src: 'dink_tick', vol: 0.18 }); if (r.strong) out.push({ frame: rt + 6, src: 'pen', vol: 0.3 }); });
+    if (b.k === 'card' && b.kind === 'achtung') out.push({ frame: t + 8, src: 'alert', vol: 0.35 });
+    if (b.k === 'card' && b.kind === 'frist') out.push({ frame: t + 8, src: 'dink_chime', vol: 0.3 });
   });
   return out;
 };

@@ -208,3 +208,13 @@ geliked. Gelesen vom Screenshot.
   Steht sie links im Text (figure, change, card, rows), zeigt das Bild rechts keine Zahl: kein Preisschild, keine
   Kalenderzahl, keine Stufenbeschriftung mit denselben Ziffern. Vor dem Rendern jede Beat-Zeile auf Text gegen Bild
   prüfen, nicht erst im Kontaktbogen.
+
+- Ton und Klang (Führerschein-Video, 21.12.2026, vom Nutzer gehört):
+  1. "Tick" zwischen Sätzen kam nicht aus der Stimme (Pausen dort unter -100 dB), sondern aus kleinen Effekten
+     (dink_tick, pen, pop) genau am Satzanfang. Diese Effekte nicht mehr verwenden; nur Kapitel-Whoosh, Alarm bei
+     "Achtung" und Glocke bei Fristen, jeweils 8 Frames nach Satzbeginn. Prüfen: `tools/gapcheck.py`.
+  2. Lautheit pro Satz über den RMS des gesprochenen Teils angleichen (volumedetect nach silenceremove), nicht über
+     LUFS kurzer Sätze: Spanne von -1,5..+1,0 dB auf -0,9..+0,2 dB.
+  3. "Mal locker, mal plötzlich ernst": Satzweise TTS wählt pro Satz eine eigene Stimmung. Nach dem Vertonen
+     `tools/tone.py` (Tonhöhe, Spannweite, Tempo gegen den Median) und die Ausreißer mit `tools/redo_tone.py`
+     neu sprechen (4 Takes, der Take am nächsten an der Norm).

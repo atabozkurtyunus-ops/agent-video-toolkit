@@ -50,9 +50,9 @@ for scene in sorted(os.listdir(f'{P}/scenes')):
         for i, m in enumerate(mp3s):
             w = f'{d}/_{m[:-4]}.wav'
             subprocess.run(['ffmpeg','-y','-v','error','-i',f'{d}/{m}','-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse','-ar','44100','-ac','1','-c:a','pcm_s16le',w], check=True)
-            m = subprocess.run(['ffmpeg','-i',w,'-af','ebur128','-f','null','-'], capture_output=True, text=True).stderr
-            I = float([l for l in m.splitlines() if l.strip().startswith('I:')][-1].split()[1])
-            g = max(-6.0, min(12.0, -24.0 - I))  # every sentence at the same level, so no line drops away
+            m = subprocess.run(['ffmpeg','-i',w,'-af','silenceremove=stop_periods=-1:stop_threshold=-40dB:stop_duration=0.08,volumedetect','-f','null','-'], capture_output=True, text=True).stderr
+            I = float([l for l in m.splitlines() if 'mean_volume' in l][-1].split('mean_volume:')[1].split()[0])
+            g = max(-8.0, min(12.0, -22.0 - I))  # same RMS of the voiced part for every sentence, so no line jumps in level
             w2 = w[:-4] + '_n.wav'
             subprocess.run(['ffmpeg','-y','-v','error','-i',w,'-af',f'volume={g:.2f}dB,alimiter=limit=0.95:level=disabled','-c:a','pcm_s16le',w2], check=True)
             os.replace(w2, w)
