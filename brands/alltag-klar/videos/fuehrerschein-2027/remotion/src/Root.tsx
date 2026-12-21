@@ -1,0 +1,12 @@
+import React from 'react';
+import { Composition } from 'remotion';
+import { FPS, LAYOUT, Fs2027 } from './Fs2027';
+import { ThumbFsA, ThumbFsB, ThumbFsC } from './ThumbFs';
+export const Root: React.FC = () => (
+  <>
+    <Composition id="Fs2027" component={Fs2027} durationInFrames={LAYOUT.total} fps={FPS} width={1920} height={1080} />
+    <Composition id="ThumbFsA" component={ThumbFsA} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="ThumbFsB" component={ThumbFsB} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="ThumbFsC" component={ThumbFsC} durationInFrames={1} fps={FPS} width={1280} height={720} />
+  </>
+);
