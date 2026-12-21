@@ -1483,6 +1483,19 @@
       "created": "2026-12-04",
       "updated": "2026-12-04",
       "category": "publishing"
+    },
+    "commons_search": {
+      "path": "tools/commons_search.py",
+      "description": "Find and download Wikimedia Commons images (coins, paintings, maps) with licence and author, a credit file beside each download, rate-limit safe",
+      "usage": "uv run tools/commons_search.py --query \"Valens solidus\" --output art/valens.jpg",
+      "options": {
+        "query": "Search words (English works best)",
+        "title": "Exact Commons file title",
+        "output": "Download the top usable match here, plus <name>.attribution.txt",
+        "width": "Download width in px (default 1200)",
+        "any-licence": "Accept files with an unclear licence"
+      },
+      "status": "experimental"
     }
   },
   "optionalComponents": {
