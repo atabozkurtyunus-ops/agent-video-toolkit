@@ -403,7 +403,7 @@ const ChapterCard: React.FC<{ c: Chapter }> = ({ c }) => {
   return (
     <AbsoluteFill style={{ background: C.yellow, fontFamily: F, color: C.navy }}>
       <TopBar active={c.n} dark={false} doneUpTo={c.n - 1} />
-      <div style={{ position: 'absolute', left: X, top: 330, transform: `translateY(${(1 - e) * 30}px)`, opacity: e }}>
+      <div style={{ position: 'absolute', left: X, top: 330, transform: `translateY(${(1 - e) * 30}px) scale(${1 + f * 0.0012})`, transformOrigin: 'left center', opacity: e }}>
         <div style={{ fontSize: 68, fontWeight: 900 }}>{num(c.n)}</div>
         <div style={{ fontSize: 200, fontWeight: 900, lineHeight: 0.95, letterSpacing: '-0.04em' }}>{lines(c.title)}</div>
         <div style={{ marginTop: 36, fontSize: 40, fontWeight: 700 }}>{c.frist}</div>
