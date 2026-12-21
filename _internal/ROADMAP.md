@@ -1,10 +1,10 @@
 # Video Toolkit Roadmap
 
-What we're building next for claude-code-video-toolkit, and what shipped recently. Unscheduled ideas live in
+What we're building next for agent-video-toolkit, and what shipped recently. Unscheduled ideas live in
 [`BACKLOG.md`](BACKLOG.md), every change in [`CHANGELOG.md`](CHANGELOG.md), and the full inventory (skills, tools,
 templates, components, their status) in [`toolkit-registry.json`](toolkit-registry.json).
 
-**Repository:** https://github.com/digitalsamba/claude-code-video-toolkit
+**Repository:** https://github.com/digitalsamba/agent-video-toolkit
 
 ---
 
@@ -22,6 +22,7 @@ templates, components, their status) in [`toolkit-registry.json`](toolkit-regist
 
 | What | Where | State |
 |------|-------|-------|
+| Distributed Blender rendering | [Project handoff](../docs/projects/cloud-rendering/HANDOFF.md) | Offline planning, journal and worker checks passed. Recovery work follows. |
 | Tutorials for a product: a `screen` scene kind in the `howto` template, `Stage` changes, a brand's house style | `feat/howto-screens` | Built on a sample tutorial series, with an example screen and the series' scripts brought in; waiting on review |
 | Thai explainers: a script skill and a `font` and caption language for `concept-explainer-short` | #253 | Split requested |
 | Kit design layer (fonts, layouts, motif, logo) | #188 | Parked draft |
@@ -129,6 +130,22 @@ templates for two people. Not yet: motion capture clips as verbs.
   every phrase in `public/audio/scenes/` (or `<id>/` in a series) has its captions and a place in `timing.json`,
   that each scene in the episode has narration, the assets the episode names, and then run `--layout` on the
   episode's compositions. Found on a sample tutorial series, which had only layout and render QC.
+- [ ] **`qc.py --render` reports stopped motion a region at a time.** Holds in different regions that overlap in
+  time are joined into one warning, so a slide that changes every second can read as "13.8s" of stopped motion.
+  Report each region's own longest hold, or only warn when one region holds past the limit. Found on a three
+  minute film with slides beside a talking circle.
+- [ ] **A thumbnail judged among its search neighbours.** `docs/thumbnails.md` says to look at a candidate at 320
+  pixels beside the thumbnails that rank for the search it is after; today that is done by hand. A
+  `tools/thumb_sheet.py` would take one or more candidates and a title, fetch the neighbours for a query (or
+  read a folder of them), and draw the mock search page, light and dark, with lightness contrast measured as
+  `mark_sheet.py` does for a logo. `/thumbnail` would then propose the result on the sheet, not alone.
+- [ ] **`/thumbnail` builds on a frame of the render.** The command now proposes the result as the picture; the
+  path from a chosen frame to the finished thumbnail (the phrase set over it, the real tool logo laid on from a
+  file) is still by hand. Also `youtube_stats.py --studio-export file.csv`, to read impressions and
+  click-through by traffic source from a Studio export, since the API refuses them.
+- [ ] **`release_short.py` reads reporters.** People who reported a bug or proposed an idea are not in the
+  commits; today they are added to the credits by hand. Read `Fixes #N` and `reported by @name` from commit
+  bodies and pull requests.
 - [ ] Qwen3-TTS as the default voiceover provider instead of ElevenLabs.
 - [ ] Publish destinations beyond YouTube (LinkedIn, X, an R2 CDN).
 - [ ] Multi-format output (WebM, GIF).

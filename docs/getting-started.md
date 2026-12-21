@@ -1,6 +1,6 @@
 # Getting Started
 
-This guide will help you create your first video using the claude-code-video-toolkit.
+This guide will help you create your first video using the agent-video-toolkit.
 
 ## Prerequisites
 
@@ -39,8 +39,8 @@ No API keys needed. Edit `src/config/sprint-config.ts` to customize content.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/digitalsamba/claude-code-video-toolkit.git
-   cd claude-code-video-toolkit
+   git clone https://github.com/digitalsamba/agent-video-toolkit.git
+   cd agent-video-toolkit
    ```
 
 2. **Install Python dependencies with [uv](https://docs.astral.sh/uv/)**
@@ -68,6 +68,23 @@ No API keys needed. Edit `src/config/sprint-config.ts` to customize content.
    - **Qwen3-TTS**: Free AI voiceovers (runs on your Modal compute)
 
    Or configure manually: `cp .env.example .env` and edit with your API keys.
+
+## Optional: Agent Setup (Codex, Kiro, OpenCode, MCP)
+
+If you use a coding agent other than Claude Code, `scripts/setup_agent.py` checks local prerequisites, detects installed agent CLIs, and configures Codex, Kiro, OpenCode or a generic stdio MCP client from one command:
+
+```bash
+uv run scripts/setup_agent.py --detect
+uv run scripts/setup_agent.py --agent codex --force
+uv run scripts/setup_agent.py --agent kiro --force
+uv run scripts/setup_agent.py --agent opencode --target /path/to/workdir
+uv run scripts/setup_agent.py --agent mcp
+uv run scripts/setup_agent.py --agent mcp --target /path/to/mcp.json --force
+```
+
+Nothing that already exists is overwritten or deleted without first showing the planned changes and receiving `--force` (both for installs and for `--reset`). A reset removes only the skills that still match what this checkout installs. Your own skills, edited ones and those from another toolkit version are kept and listed. For OpenCode, merging into a file you already have adds only the toolkit's server and its own tool permissions, with submit, cancel and resume denied unless you pass `--allow-submit`. Use `--dry-run` to preview and `--json` for machine-readable output. Prerequisite checks only report what is installed; installing Node, `uv` or FFmpeg stays with you.
+
+The standalone Codex and Kiro migration scripts (`scripts/migrate_to_codex.py` and `scripts/migrate_to_kiro.py`) keep working as documented below.
 
 ## Optional: Codex Setup
 

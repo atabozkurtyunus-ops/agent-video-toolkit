@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This is the [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) — an AI-native video production workspace. It's built around [Claude Code](https://claude.ai/code) and `CLAUDE.md`, with experimental bridges to other agent runtimes.
+This is the [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit), an AI-native video production workspace. It started in [Claude Code](https://claude.ai/code), was called claude-code-video-toolkit until v0.31.0, and keeps its guidance in `CLAUDE.md`. Codex and OpenCode have each made a whole video with it unaided (`examples/agent-comparison-manim`).
 
 For full toolkit guidance — workflow, conventions, timing rules, design patterns, tool catalog — read **[CLAUDE.md](./CLAUDE.md)**. Everything in there applies equally to a Codex (or other-agent) session.
 
@@ -9,6 +9,11 @@ opens with a routes table (a short explainer as a one-prompt `job`; a product wa
 source, a data chart, a sprint review or a marketing demo as a working `session` with the skill each names), and
 `uv run tools/video_job.py catalog` lists every template, example build, brand and design source from the registry
 with demo links.
+
+For every maintainer project, return reusable findings to the toolkit with the owner’s permission. Follow the
+[project review and merge workflow](CLAUDE.md#bring-project-lessons-back-to-the-toolkit).
+
+For Unreal work start with [the studio specification](docs/unreal-cloud-studio.md). Record reusable observations and failed attempts in docs/unreal/discoveries/ in the same change. Keep private assets and logs out of Git.
 
 ## Codex setup
 

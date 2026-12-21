@@ -3,11 +3,19 @@
 This toolkit is built around Claude Code assets in `.claude/` and `CLAUDE.md`, but it
 also ships an experimental migration script for [Codex](https://openai.com/codex/) —
 contributed by [@kimhoontae-gogo](https://github.com/kimhoontae-gogo) in
-[#16](https://github.com/digitalsamba/claude-code-video-toolkit/pull/16).
+[#16](https://github.com/digitalsamba/agent-video-toolkit/pull/16).
+
+```bash
+uv run scripts/setup_agent.py --agent codex --force
+```
+
+The standalone migration script also keeps working directly:
 
 ```bash
 uv run scripts/migrate_to_codex.py --force
 ```
+
+Without `--force`, `setup_agent.py` shows the planned changes (including `AGENTS.md` and any existing skills that would be overwritten) and changes nothing until you pass `--force`. To preview, add `--dry-run`; to remove installed toolkit skills and the generated `AGENTS.md` block, run `uv run scripts/setup_agent.py --agent codex --reset --force` (or `uv run scripts/migrate_to_codex.py --reset`).
 
 This does two things:
 

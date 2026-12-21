@@ -1,10 +1,10 @@
-# claude-code-video-toolkit
+# agent-video-toolkit
 
 This file provides guidance to Claude Code (claude.ai/code) when working with this video production toolkit.
 
 ## Overview
 
-**claude-code-video-toolkit** is an AI-native video production workspace. It provides Claude Code with the skills, commands, and tools to create professional videos from concept to final render.
+**agent-video-toolkit** is an AI-native video production workspace. It provides Claude Code with the skills, commands, and tools to create professional videos from concept to final render.
 
 **Key capabilities:**
 - Programmatic video creation with Remotion (React-based)
@@ -12,6 +12,30 @@ This file provides guidance to Claude Code (claude.ai/code) when working with th
 - AI music generation with ACE-Step 1.5 (text-to-music, vocals, covers, stems)
 - Browser demo recording with Playwright
 - Asset processing with FFmpeg
+
+## Bring project lessons back to the toolkit
+
+This workflow applies to every project maintainers build in the toolkit workspace. Other users can
+opt in with the owner's permission.
+
+Bring all reusable lessons and useful discoveries back to the shared toolkit. Include failed
+approaches that another project could repeat. Write down what you tried, what you measured and where
+the result stops working. Put the finding beside the relevant tool or in its discovery notes and
+link it from the guide people use to start. When a fix applies across projects, include the change
+and a regression check. Generalise the example before committing or sharing it for review. Remove
+personal and client names, unreleased product details, credentials, voice and likeness data and
+identifying details from text, examples, media and metadata. Check branch names, commit messages, PR
+titles and descriptions too. Keep private assets, briefs, logs and session links out of Git.
+
+Use focused pull requests. Start from current upstream, separate unrelated changes and test each
+one. Maintainers get an Opus review of each PR, address the findings and have Opus review any
+revisions. Other contributors can request independent review and leave merging to the maintainers.
+Maintainers merge only when review findings are resolved and the checks pass on the final revision.
+Confirm the merge and record the PR in the project handoff. If blocked, record what remains open.
+
+Follow the owner's permissions for pushing, sharing changes with a reviewer and merging. If
+permission is missing, prepare the change locally and ask. Keep private project deliverables local
+unless the owner authorises their release separately.
 
 ## Registry
 
@@ -64,14 +88,14 @@ segment, standing at a board Remotion draws, with chalk written on the narration
 into. A lecture is its script, `lecture.json` and the timeline `tools/lecture.py timeline` writes; the code is
 `lib/lecture` and `tools/lecture.py`, so a new lecture copies none. `"opening": {}` starts it on the whole hall, a
 segment's `"closes"` cut to a closer second camera on the presenter, and `"shorts"` cut vertical Shorts from
-segments. The README is the walkthrough; `docs/blender.md` "A lecture" is the method.
+segments. The README is the walkthrough; `docs/blender/lecture.md` is the method.
 
 ### howto
 Tutorial episodes about a tool, in chapters, with a 9:16 Short cut from each. One mark carries the series: a
 terminal prompt whose chevron fills into a play triangle and whose caret becomes the playhead on a track with a
 stop per chapter (the opening draws it, chapter cards move the playhead, the close rolls it back into a blinking
 prompt). Scenes are `ledger`, `figure`, `bars`, `statement`, `session` (`TerminalSession` filling the frame),
-`command` and `split` (who does what, with a count under each column), and every prop is a function of `cue`, so nothing is timed by hand. Numbers live in `facts.json` with
+`command`, `split` (who does what, with a count under each column), `watch` (a clip or a screenshot, large, in step with its own sound) and `credits` (people, each with a picture and what they made), and every prop is a function of `cue`, so nothing is timed by hand. Numbers live in `facts.json` with
 their source and the day they were checked. A `session` shows only what a real run printed: capture the
 commands first, and mark in `facts.json` what is captured and what is quoted. `scripts/chapters.py` writes YouTube
 chapters from the timeline (not `publish_kit.py`, which makes one per narration file). Ships as the toolkit's own
@@ -94,7 +118,24 @@ from a JSON shot spec. It needs Blender 4.2 or later and nothing else in the too
   machine and out of the repo.
 
 Format, verbs and shot grammar are in the `blender` skill. Setup, timings and a summary of every use are in
-`docs/blender.md`.
+`docs/blender.md`, which lists the pages in `docs/blender/` that hold the method for each kind of work (fitted
+characters, cloth, the painted look, the lecture, sets, idents, a film over several sessions). Read the page for
+the job before starting it, and write what a session learns into that page.
+
+For a run of pose, camera or light alternatives read [Blender studio](docs/blender-cloud-studio.md) first.
+Use a checked blend locally unless the director explicitly approves a quoted cloud budget and asset upload.
+For delegated refinement agree on a visible goal and limits, reserve each take, inspect it and record a decision
+using the [review loop](docs/blender/performance-review.md). Stop at the first limit or acceptance.
+Finish by recording evidence and failed attempts on the relevant Blender page or in docs/blender/discoveries/.
+Keep private decisions with the project. Promote repeatable lessons to tests, helpers and skill guidance.
+
+## Local studio storage
+
+For Unreal and Blender studio sessions, run `uv run tools/studio_storage.py audit` at handoff. Run `uv run tools/studio_storage.py worktrees` to locate large project and scratch folders in other checkouts. Keep the latest verified archive ID in private continuity notes. At project sign-off, [test a fresh restore against the live project](docs/studio-storage.md#retire-a-project). Report counts only. Review ignored work and shared dependencies before retiring a worktree. Review duplicate plans with the user before deleting any files.
+
+## Unreal Engine (experimental)
+
+Read [Unreal studio](docs/unreal-cloud-studio.md) and its discovery notes. Use the private example stage for local camera and light comparisons. Ask before engine installation or asset transfer. The local controller cannot rent GPUs. The [managed studio command](examples/unreal-studio/README.md#operate-a-saved-take-from-the-laptop) can. Run `uv run tools/unreal_cloud.py quote` first, explain the resource, expected cost and limits, and obtain an explicit budget from the user before using `start --authorize-spend`. Never start a lease unasked. Verify deletion and reconcile charges. Record findings with evidence and version before finishing.
 
 ## Manim (optional, experimental)
 
@@ -141,7 +182,7 @@ Run every Python tool through the project environment with `uv run` — it auto-
 
 **Important: always invoke tools from the toolkit root directory.** When working inside a project (`projects/my-video/`), tool paths like `uv run tools/upscale.py` will fail because `tools/` is relative. Always use:
 ```bash
-cd /path/to/claude-code-video-toolkit && uv run tools/upscale.py ...
+cd /path/to/agent-video-toolkit && uv run tools/upscale.py ...
 ```
 This is especially critical for background commands where the working directory may not be obvious.
 
@@ -161,7 +202,9 @@ Read the file before using a tool in its row. Each holds the commands, the choic
 | Talking heads (SoulX is the default, SadTalker when Modal is unavailable) | `docs/soulx.md`, `docs/sadtalker.md` |
 | Agent video jobs (`tools/video_job.py`, brief in, MP4 out) | `docs/agent-video-jobs.md` |
 | YouTube upload, publish kit, stats | `docs/youtube-upload.md`, the `youtube-stats` skill |
+| Thumbnails: what is known to work, how sure anybody is, testing on little traffic | `docs/thumbnails.md` |
 | Channel art (banner, avatar, watermark) and what a real channel set taught | `docs/youtube-channel-art.md` |
+| Cutting a release, and the Short that goes out with it (`tools/release_short.py`) | `docs/releasing.md` |
 | Running a series across sessions (a hub with state and approvals, a bible, a shared library) | `docs/series.md` |
 | Diagrams, code changes, 2D idents and looping backgrounds drawn by Manim (optional) | `docs/manim.md` |
 | Transitions | `lib/transitions/README.md` |
@@ -211,7 +254,7 @@ subjects. Old text is fixed when it's next touched. Web pages also go through ta
 9. **Iterate** - Adjust timing, content, styling with Claude Code
 10. **QC** - `uv run tools/qc.py --project projects/my-video` before rendering
 11. **Render** - `npm run render`, then `qc.py --render out/video.mp4 [--fix]` for loudness
-12. **Thumbnail** - Run `/thumbnail` for a 1280×720 Ideogram 4 thumbnail (hook phrase + brand colours)
+12. **Thumbnail** - Run `/thumbnail` for a 1280×720 thumbnail (compare real frames with the title, optional text; `docs/thumbnails.md`)
 13. **Publish** - Run `/publish` to upload the render to YouTube (metadata and thumbnail auto-filled from `project.json`)
 
 ## Project Lifecycle

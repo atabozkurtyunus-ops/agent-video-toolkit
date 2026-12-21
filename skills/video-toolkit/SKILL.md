@@ -1,6 +1,6 @@
 ---
 name: video_toolkit
-description: Make short explainer videos from a brief with claude-code-video-toolkit — submit a scene spec, poll a job, get a QC-checked MP4. Also covers the individual tools (AI voiceover, images, clips, music, talking heads) for custom work.
+description: Make short explainer videos from a brief with agent-video-toolkit: submit a scene spec, poll a job, get a QC-checked MP4. Also covers the individual tools (AI voiceover, images, clips, music, talking heads) for custom work.
 metadata:
   openclaw:
     emoji: "🎬"
@@ -12,7 +12,7 @@ metadata:
 
 # Video Toolkit
 
-Turn a brief into a finished MP4 with [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit).
+Turn a brief into a finished MP4 with [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit).
 This skill is written for **any agent runtime**: Claude Code, OpenClaw, Codex, Hermes, a bare API loop with a
 `run_tool` call, or an MCP client. Nothing here depends on how your runtime backgrounds work, because the long
 work runs in a detached job you poll.
@@ -51,7 +51,12 @@ written, QC can judge the result, and there's a cost cap. Offer a `job` when one
 | A sprint or monthly review | `templates/sprint-review`, `templates/sprint-review-v2` | session | the template's README | `examples/hello-world` |
 | A data story: a number or a trend drawn as the narration talks | `DataChart` (`LineChart`, `BarChart`, `Counter`, `SplitBar`) in Remotion; without Node, `tools/data_video.py` renders a line or bar chart video from a CSV or JSON spec in a brand's colours | session | `lib/components/DataChart.tsx`, `.claude/skills/moviepy/` | `examples/data-chart-stars`, `examples/data-viz-chart` |
 | A fun or holiday video about the user's own group (a release night as an action-show intro, a Christmas ad) starring their photos, or a spoof of a shared topic with an invented cast | Remotion shots + `LivingPhoto`, cast from `image_edit` then `ltx2.py --input` (`ltx_extend.py` for long shots), in-jokes from the group's own chat and docs | session | `.claude/skills/parody-short/SKILL.md` | |
-| A 3D character acting out a gag as a film of its own, or a 3D reveal or character inside another video (the scene turns out to be on a laptop; a character reacts beside the content) | Blender shot spec: `tools/blender_render.py` (`check`, then `render`, or `render --clips --alpha` for `BlenderClip` in Remotion). The cast is described in JSON (build, face, hair, clothes, a seed) and can be kept in a kit's `cast/` folder. Needs Blender on the host: `blender_render.py doctor`. Experimental: a character fitted from a generated 3D model (`blender_render.py fit`), on its feet in a kitchen or a lecture hall, walking, sitting, carrying a mug. A lecture at a chalkboard (a presenter in front of a board, chalk on the narration's words) is `templates/lecture`: write the script and `lecture.json`, then `tools/lecture.py timeline`, `specs`, `check`, `render`; `"opening": {}` in lecture.json starts it on the whole hall in the dark, the presenter switching the lights on as they come in and the camera landing on the board (`"lights": "on"` for a hall lit from the start). For a character of a real person, `tools/reference_capture.py` takes the reference photos at a webcam (the person runs it in a browser; it is not a job step) | session | `.claude/skills/blender/`, `docs/blender.md` | `examples/blender-disk-panic`, `examples/blender-in-remotion`, `examples/blender-kitchen`, `templates/lecture` |
+| Refine a character performance within agreed limits | Use `tools/blender_review.py` to reserve a take and preserve the best result. For close dialogue use `tools/blender_speech.py` to align short English recordings locally. | session | `docs/blender/performance-review.md` | `examples/blender-studio` |
+| Inspect one detail in two matched stills | Use `tools/blender_loupe.py` to find the largest local change and compare the same square in both pictures. | session | `docs/blender/discoveries/matched-stills.md` | |
+| Compare two renders of the same motion | Use `tools/blender_compare.py` for a local split view of two numbered PNG sequences. | session | `docs/blender/discoveries/matched-frames.md` | |
+| Plan a Cycles animation | Use `tools/blender_render.py batch prepare`, `batch plan` for offline estimates and `batch reference` for resumable CPU checks. Paid marketplace dispatch remains disabled. | session | `docs/projects/cloud-rendering/QUICKSTART.md` and `docs/projects/cloud-rendering/OPERATIONS.md` | `examples/blender-disk-panic` |
+| Compare poses, lenses and light in a live Blender scene | Run `tools/blender_session.py` on a checked scene and `tools/blender_experiment.py` for labelled candidates and timings. Local by default. Runpod trials need an approved quote. | session | `docs/blender-cloud-studio.md` | `examples/blender-studio` |
+| A 3D character acting out a gag as a film of its own, or a 3D reveal or character inside another video (the scene turns out to be on a laptop; a character reacts beside the content) | Blender shot spec: `tools/blender_render.py` (`check`, then `render`, or `render --clips --alpha` for `BlenderClip` in Remotion). The cast is described in JSON (build, face, hair, clothes, a seed) and can be kept in a kit's `cast/` folder. Needs Blender on the host: `blender_render.py doctor`. Experimental: a character fitted from a generated 3D model (`blender_render.py fit`), on its feet in a kitchen or a lecture hall, walking, sitting, carrying a mug. A lecture at a chalkboard (a presenter in front of a board, chalk on the narration's words) is `templates/lecture`: write the script and `lecture.json`, then `tools/lecture.py timeline`, `specs`, `check`, `render`; `"opening": {}` in lecture.json starts it on the whole hall in the dark, the presenter switching the lights on as they come in and the camera landing on the board (`"lights": "on"` for a hall lit from the start). `"set": {"kind": "fireside", "dress": "christmas"}` puts the lecture in a small room by a fire instead (experimental), and `"opening": {"entry": "seated"}` opens it on black with the presenter in an armchair switching on the tree; `"accessories": ["santa_hat"]` puts a hat on any character. For a character of a real person, `tools/reference_capture.py` takes the reference photos at a webcam (the person runs it in a browser; it is not a job step) | session | `.claude/skills/blender/`, `docs/blender.md` | `examples/blender-disk-panic`, `examples/blender-in-remotion`, `examples/blender-kitchen`, `templates/lecture` |
 | An app, a UI or a product shown as a 3D object: a screenshot or a render on a phone or a floating card, or a 3D model (glTF, OBJ, FBX, STL) on a studio stage, with the camera orbiting or pulling back from the screen | Blender shot spec with set kind `studio` and `product`, `orbit`, `reveal` shots; `render` is a film of its own, `--clips` a clip for any build, `--clips --alpha` a transparent clip for a Remotion scene | session | `.claude/skills/blender/`, `docs/blender.md` | `examples/blender-product-shot` |
 | An opening and closing ident from a logo: the SVG built in 3D, its parts moved on beats (a bar that snaps, a shape that grows, a key that is pressed), a sound on the hit, in 16:9 and 9:16; or a check that a logo holds up at small sizes | Blender shot spec with a `logo` prop and an `ident` shot (`render --clips --with-sound`, `--alpha` for a transparent clip); `check` compares the last frame with the flat SVG. `tools/mark_sheet.py --svg mark.svg --brand NAME` needs no Blender: the mark at 512 to 16 px, on each ground, in a circle, as a watermark, with warnings | session | `.claude/skills/blender/`, `.claude/skills/video-design/idents.md`, `docs/blender.md` | `examples/blender-ident` |
 | A diagram that builds as the narration explains it (an architecture, a request path, a code change), a 2D ident from a logo's SVG, or a looping background | Manim scene file: `tools/manim_render.py` (`doctor`, then `render scene.py Scene --out clip.mp4`, `--alpha` for a transparent clip in Remotion). Scenes import `toolkit_manim` for narration cues, a brand's colours and sound events. Experimental. Needs Manim on the host | session | `docs/manim.md` | `examples/manim-diagram`, `examples/manim-ident` |
@@ -59,13 +64,15 @@ written, QC can judge the result, and there's a cost cap. Offer a `job` when one
 | A presenter talking to camera | `soulx.py` (below), placed in a template with `NarratorPiP` | tool, or session | Talking heads, below | |
 | Change an existing video: new voice, music, vertical cut, highlight reel, subtitles, watermark | `redub.py`, `addmusic.py`, `cutdown.py`, `highlights.py`, `captions.py --srt`, `dewatermark.py` | tool | QC, captions, cut-downs, below | |
 
+**Unreal Engine 5.9** is experimental. For product staging and Sequencer on an installed editor, read [Unreal studio](../../docs/unreal-cloud-studio.md). Run `uv run tools/unreal_controller.py doctor` first. Use the [setup guide](../../examples/unreal-studio/README.md) for a disposable editor, snapshot replication and private staging. Check the [image delivery log](../../docs/unreal/discoveries/epic-images.md) before a cloud trial. Use `tools/unreal_experiment.py` for alternative views, `tools/unreal_remote.py` for a prearranged private host and `tools/unreal_benchmark.py` for host and storage checks. Use Blender for asset construction or established character shots, Remotion for graphics and the edit. For a jointed character use the [Beacon comparison](../../examples/unreal-studio/README.md#compare-two-beacon-performances). Obtain explicit approval before transferring the export. For a new product shot use the [managed radio example](../../examples/unreal-studio/README.md#direct-a-new-radio-shot). For a staged private Unreal take follow the [Runpod lifecycle guide](../../examples/unreal-studio/README.md#operate-a-saved-take-from-the-laptop). Quote with `tools/unreal_cloud.py quote`, get budget approval and always verify deletion. Never rent a GPU from a doctor result.
+
 **Blender is optional, so check before offering it.** `uv run tools/blender_render.py doctor --no-bench` exits 0
 when the host has it. If it does, suggest a 3D shot wherever one fits while planning any video, not only when the
 user says "3D": its clips are ordinary video files, so one can sit in a Remotion scene, in a moviepy build, or as a
 `file` scene in a `video_job.py` spec. If it doesn't, leave the Blender routes out of what you offer (`mark_sheet.py` still works).
 Say how long it takes before starting: a few seconds of the clay cast is minutes, but a film with a fitted
 character in a room is about 2.2 s a frame with a GPU, two to three hours a session, over a few sessions with the
-person's notes between them (`docs/blender.md`, "A film over several sessions").
+person's notes between them (`docs/blender/film-over-sessions.md`).
 
 `ds-release-notes` is built for one product's screens, but the method isn't: keep its `Stage` and `Cursor`
 wiring and rebuild your own app's screens the way `.claude/skills/synthetic-ui-demo/` describes.
@@ -103,10 +110,12 @@ Every command below runs **from the toolkit root**. Find it, in this order:
 
 1. `$VIDEO_TOOLKIT_ROOT` if set (also honoured by the toolkit's own scripts);
 2. `$VIDEO_TOOLKIT_DIR` (an alias some runtimes set);
-3. a `claude-code-video-toolkit/` directory under your workspace or home.
+3. an `agent-video-toolkit/` directory under your workspace or home (`claude-code-video-toolkit/` on a clone made before the rename).
 
 ```bash
-cd "${VIDEO_TOOLKIT_ROOT:-${VIDEO_TOOLKIT_DIR:-$HOME/claude-code-video-toolkit}}"
+root="${VIDEO_TOOLKIT_ROOT:-${VIDEO_TOOLKIT_DIR:-$HOME/agent-video-toolkit}}"
+[ -d "$root" ] || root="$HOME/claude-code-video-toolkit"   # a clone from before the rename
+cd "$root"
 uv run tools/verify_setup.py --json     # prerequisites, keys and endpoints; [x] means ready
 ```
 
@@ -247,7 +256,7 @@ entry marked `"soft": true` (a music bed with no music provider) isn't refused: 
 With no GPU provider at all, a job still runs: `text` scenes and scenes with no visual get local backgrounds,
 `file` scenes use the person's own photos, and `ideogram` cards need only an Ideogram key. A voice needs ElevenLabs
 or 60db (a key), or qwen3 on Modal or RunPod. `ltx` needs Modal; a scene that names `flux` needs FLUX. Music is
-optional: without a provider the job runs without a bed and says so. Setting a host up: `uv run tools/verify_setup.py`, then `modal_setup.py --all`.
+optional: without a provider the job runs without a bed and says so. Setting a host up: `uv run tools/verify_setup.py`, then `modal_setup.py --all`; the Modal endpoints refuse a call without the proxy token in `MODAL_PROXY_TOKEN_ID` and `MODAL_PROXY_TOKEN_SECRET` (`docs/modal-setup.md`).
 
 ### 2. Estimate, then submit under a cap
 
@@ -337,18 +346,20 @@ to use.
 
 | Need | Use | Not |
 |---|---|---|
-| Legible text in an image (title card, thumbnail, quote card) | `ideogram4.py --json caption.json` | FLUX or LTX (both garble text) |
+| Legible text in an image (title card, thumbnail, quote card) | `ideogram4.py --json caption.json` (`--model 4.6` for small or fiddly text, sizes up to 4K, and `--speed FLASH` drafts at under a cent; `--edit image.png --prompt "..."` changes one thing in an existing image, text included) | FLUX or LTX (both garble text) |
 | Text-free background for an overlay | `flux2.py --preset title-bg` | |
 | Motion b-roll, animate a still | `ltx2.py` (`--input` for image-to-video) | |
-| Voiceover | `voiceover.py --provider qwen3 --cloud modal --max-wpm 165` (free, self-hosted), `--provider elevenlabs`, or `--provider 60db` (`sixtydb_tts.py` standalone) | |
+| Voiceover | `voiceover.py --provider qwen3 --cloud modal --max-wpm 165`, `--provider elevenlabs`, or `--provider 60db` (`sixtydb_tts.py` standalone). For a local clone on Apple silicon use `--provider mlx --mlx-model PATH` (isolated setup in `docs/voiceover.md`) | |
 | Talking head anyone will watch | `soulx.py` (SoulX-FlashHead Pro, Modal only) | `sadtalker.py` is drafts, or when Modal is down |
 | Music | `music_gen.py --variations 3`, then `pick_music.py` to rule takes out and `audition.py` to choose by watching | picking a take by ear alone |
 | Sound effects | `sfx.py` (ElevenLabs, generated) or `sfx_search.py` (real recordings from Freesound via Openverse, free, no key) | |
 | Before delivering any render | `qc.py --render out.mp4 --fix` (on a vertical short it also measures the opening: first movement, first cut, first sound) | shipping unchecked |
-| Captions for a Remotion template | `captions.py public/audio/scenes` (`--srt`/`--vtt` for subtitle files too) | burning the recogniser's own transcript |
-| Social cut-downs of a 16:9 render | `cutdown.py --input out.mp4 --platform shorts` (`--mode track` keeps a talking head in frame; `--segment 4-11@0.6,0.4` moves a crop across the frame by hand) | |
+| Captions for a Remotion template | `captions.py public/audio/scenes` (`--srt`/`--vtt` for subtitle files too, `--cue-style reading` to cut them for a player rather than a karaoke component) | burning the recogniser's own transcript |
+| Social cut-downs of a 16:9 render | `cutdown.py --input out.mp4 --platform shorts` (`--mode track` keeps a talking head in frame; `--segment 4-11@0.6,0.4` moves a crop across the frame by hand; `--logo mark.png --logo-window 0-48` sets a channel mark in a corner for part of the cut; `--subtitles video.srt` burns the source's subtitle file in as plates, its times following the cuts, and `--brand` gives the plates the brand's colours) | |
 | A highlight reel from a long recording | `highlights.py` (picks final takes from a word-timed transcript), then `cutdown.py --segment` | cutting by eye |
 | Upload to YouTube | `youtube_upload.py` (OAuth, private by default; `--check` first) | |
+| A Short for a release of your project (what is new, shown working, who made it) | `release_short.py --from vPREV --out DIR` drafts the script, credits and captures to make; then `templates/howto` with one chapter (`docs/releasing.md`) | describing features over a title card |
+| A thumbnail | Start with real frames. Compare title and image at 160 and 320 px beside neighbouring videos with `tools/thumbnail_review.py` (see `docs/thumbnails.md` and `.claude/commands/thumbnail.md`) | Repeating the title on a card |
 | Subtitles and chapters for the upload | `publish_kit.py --project DIR` (one transcription of the render, ~$0.01 a 90 s video) | adding scene caption offsets by hand |
 
 ### Voiceover
@@ -439,6 +450,8 @@ uv run tools/qc.py --project projects/my-video --layout         # Remotion: text
 uv run tools/contact_sheet.py out/video.mp4                      # one frame per scene, to look at before delivering
 uv run tools/captions.py projects/my-video/public/audio/scenes  # word captions aligned to the script .txt
 uv run tools/captions.py public/audio/scenes --srt --vtt        # also subtitle files, timed per scene audio
+uv run tools/captions.py talk.captions.json --srt --cue-style reading --language en  # wrapped cues, none gone before it can be read
+uv run tools/captions.py --help                                 # --joined: exact word times when one narration file is sentence clips joined with a gap
 uv run tools/cutdown.py --input out/video.mp4 --platform shorts  # 16:9 -> 9:16, blur-fit
 uv run tools/cutdown.py --input talk.mp4 --platform shorts --mode track   # follow one face (uv sync --extra vision)
 uv run tools/highlights.py --video talk.mp4 --transcript words.json --seconds 45 --output reel.mp4 --save-plan edit.json

@@ -218,6 +218,14 @@ def generate_audio(
                 ref_audio_b64 = base64.b64encode(Path(ref_audio).read_bytes()).decode()
             if ref_r2_key:
                 r2_keys_to_cleanup.append(ref_r2_key)
+            else:
+                # no bucket of your own: the recording went to a public temporary file host
+                print(
+                    "Warning: the voice recording was uploaded to a public temporary file host, because no R2\n"
+                    "  bucket is set up. Anyone with the link can fetch it until it expires (a day or more).\n"
+                    "  For a voice you would not post in public, set up R2 first (/setup).",
+                    file=sys.stderr,
+                )
 
         if verbose:
             print(f"Cloud provider: {cloud}", file=sys.stderr)
