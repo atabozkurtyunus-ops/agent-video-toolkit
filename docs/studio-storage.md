@@ -51,6 +51,96 @@ other repositories, application caches or archives outside these folders.
 
 Default warnings are 10 GiB of extra scratch and less than 50 GiB free. Set `STUDIO_SCRATCH_GIB` and `STUDIO_FREE_GIB` to change them. Set `STUDIO_STORAGE_AUDIT=0` to silence the session hooks. Audit counts each inode once across projects and scratch, assigning shared files to projects first. Stage rows are standalone estimates. Copy-on-write sharing, sparse files and filesystem snapshots affect actual free space. Warnings do not stop work. The hooks do not hash, archive or remove files.
 
+## Check shared Remotion dependencies
+
+A finished project can supply another project's `node_modules` through a symbolic
+link. Removing the shared folder leaves the link in place. We found five projects
+with missing targets. One project and its sibling pinned different Remotion
+versions. A sixth project had a working link, but the installed version differed
+from the one in the lockfile.
+
+### Record dependencies before cleanup
+
+From the toolkit root on macOS or Linux, list direct links in `projects/*/node_modules`.
+Run this in each relevant checkout. Keep paths and command output private.
+
+```sh
+test -d projects && test ! -L projects &&
+  find projects -mindepth 2 -maxdepth 2 -name node_modules -type l -exec ls -ld {} +
+```
+
+Check the exit status. Stop on failure, including a linked `projects` directory.
+This lists broken links too. Resolve relative targets from the directory containing
+the link. **An empty list cannot rule out other consumers.** Check linked project
+roots, nested projects, workspaces, individual package links, `file:` dependencies
+and lockfile entries with `"link": true`. Node can load a package from a parent
+directory or through `NODE_PATH`.
+
+Record these results from each consumer's project directory before changing anything.
+The two Node commands show the resolved entry point and the local package version.
+
+```sh
+node -v
+npm -v
+node -p "require.resolve('remotion')"
+node -p "require('./node_modules/remotion/package.json').version"
+npm ls --all
+```
+
+Check the resolved path against the folder under review. Use `pwd -P` inside that
+folder to see its physical path. If resolution fails or the local copy is missing,
+keep the project for investigation. Record missing or invalid packages. Keep any
+installation needed to reproduce a build.
+
+### Test a lockfile separately
+
+For a standalone project with trusted registry packages, prefer the project's own
+`package-lock.json`. If only a sibling has one, first compare dependencies, development
+packages and exact version pins. Match Node and npm versions. Review relevant
+`.npmrc` keys privately and reproduce registry and dependency settings, including
+peer dependency flags. Keep tokens out of copies, commands and reports.
+
+Run this whole block from the consumer directory. Set `lock` to the candidate file.
+Use this only for registry dependencies with a lockfile that lists `packages`.
+Stop if either file names a local dependency or a workspace. The block creates
+a private directory under `/tmp` and prints its physical path. Never run the install
+line alone in a working project. It can remove an installation used by others.
+
+```sh
+(
+  set -e
+  unset NODE_PATH
+  lock=package-lock.json
+  trial=$(mktemp -d /tmp/remotion-check.XXXXXXXX)
+  printf 'Private test directory %s\n' "$(cd "$trial" && pwd -P)"
+  cp package.json "$trial/package.json"
+  cp "$lock" "$trial/package-lock.json"
+  cd "$trial"
+  test ! -e node_modules && test ! -L node_modules || exit 1
+  node -e '
+    const project = require("./package.json")
+    const lock = require("./package-lock.json")
+    const data = JSON.stringify([project, lock])
+    if (project.workspaces || !lock.packages ||
+        /"link":true|"(file|link|workspace):/i.test(data)) process.exit(1)
+  '
+  npm ci --ignore-scripts --include=dev --include=optional --no-audit --no-fund
+  npm ls --all
+  node -p "require.resolve('remotion')"
+  node -p "require('./node_modules/remotion/package.json').version"
+)
+```
+
+Stop on any error. Confirm resolution stays in the test directory. Inspect
+`remotion` and every `@remotion/*` package throughout the tree. Investigate duplicate
+installations and version differences. Compare with the exact pins in `package.json`
+and with the original installation. Keep the tested lockfile with the project and
+record its source. Remove only your own temporary copy after the check.
+
+This test skips install scripts and checks package resolution only. Verify a real
+build separately. Review the affected projects and get approval before removing
+any shared folder.
+
 ## Check a Remotion bundle before clearing it
 
 A bundle can hold an earlier take after the project has moved on. We checked ten bundles.
@@ -107,10 +197,12 @@ Restore creates a new production folder. Review the archived scratch records sep
 ## Retire a project
 
 At sign-off, keep the approved films, editable sources, original media, permissions,
-receipts and decisions. Check dependencies outside the project. Another film may still
-load a rig or voice from this folder. Give each finished version one verified archive
-and record its ID privately. Use a documented supplement for additional paths. When
-a file changes at an existing path, save a new version to avoid conflicting restores.
+receipts and decisions. Check dependencies outside the project, including
+[shared Remotion installations](#check-shared-remotion-dependencies) and other
+projects that load a rig or voice from this folder. Give each finished version one
+verified archive and record its ID privately. Use a documented supplement for
+additional paths. When a file changes at an existing path, save a new version to
+avoid conflicting restores.
 
 **Test recovery against the live files.** Archive verification checks what was saved.
 It can succeed even when a newer film is missing. In one test over 9,000 files matched
