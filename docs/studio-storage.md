@@ -14,6 +14,40 @@ Run `uv run tools/studio_storage.py audit` at handoff and before retiring a work
 
 Default warnings are 10 GiB of extra scratch and less than 50 GiB free. Set `STUDIO_SCRATCH_GIB` and `STUDIO_FREE_GIB` to change them. Set `STUDIO_STORAGE_AUDIT=0` to silence the session hooks. Audit counts each inode once across projects and scratch, assigning shared files to projects first. Stage rows are standalone estimates. Copy-on-write sharing, sparse files and filesystem snapshots affect actual free space. Warnings do not stop work. The hooks do not hash, archive or remove files.
 
+## Check a Remotion bundle before clearing it
+
+A bundle can hold an earlier take after the project has moved on. We checked ten bundles.
+In nine, every file under `out/bundle/public/` matched the current file at the same path
+under `public/`. In the tenth, three files were missing from those paths under `public/`
+and four had different contents. We kept that bundle.
+
+If your project copies `public/` to `out/bundle/public/`, stop any processes writing to
+these trees. From the project directory on macOS or Linux, check that `out`, `out/bundle`,
+`out/bundle/public` and `public` are directories. Stop if any is a symbolic link.
+Check both trees for links and other special files.
+
+```sh
+find out/bundle/public public ! -type f ! -type d -print
+```
+
+If this prints any paths or reports an error, keep the bundle for review. Otherwise
+compare the two trees.
+
+```sh
+diff -qr out/bundle/public public
+```
+
+Look for **both an exit status of 0 and no output** before calling the trees a match.
+In a macOS test, `diff` printed a difference but returned 0 when a file on one side
+was a directory on the other. We saw this in both directions.
+
+Read every difference, including when `diff` exits with 1. Keep the bundle for review
+unless every difference is an extra entry on the current project side (`public/`).
+An exit status above 1 or any error means the comparison failed. Keep the bundle.
+
+This checks the copied assets alone. Check the rest of the bundle for work you still need,
+including the exact build used for a render. Get approval before removing anything.
+
 ## Save a private version
 
 Stop writers first. Choose a trusted checkout. The default destination is `~/VideoStudio/archives`. Keep that directory private. The contents can include local configuration, scripts and billing records. Never commit or upload the whole archive.
