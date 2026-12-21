@@ -67,6 +67,63 @@ The default project is `projects/unreal-studio`. Its archive also covers the man
 
 Restore creates a new production folder. Review the archived scratch records separately. Never revive stale sessions or blindly replace a newer ledger. Before any new spending, reconcile live provider state and restore the correct private budget history. For editable takes use the [Unreal snapshot procedure](unreal/discoveries/portable-replay.md).
 
+## Retire a project
+
+At sign-off, keep the approved films, editable sources, original media, permissions,
+receipts and decisions. Check dependencies outside the project. Another film may still
+load a rig or voice from this folder. Give each finished version one verified archive
+and record its ID privately. Use a documented supplement for additional paths. When
+a file changes at an existing path, save a new version to avoid conflicting restores.
+
+**Test recovery against the live files.** Archive verification checks what was saved.
+It can succeed even when a newer film is missing. In one test over 9,000 files matched
+but a later movie was missing. Restoring a saved supplement closed the gap.
+
+Stop writers. Verify each archive you plan to retain against its recorded ID. Restore
+each into a separate fresh directory outside the checkout. Use the root of the restored
+project, where the film and source paths begin. An Unreal restore leaves scratch records
+in the archive. For a supplement stored separately, verify its recorded checksums and
+restore it with the original project-relative paths. Never fill gaps from the live tree.
+If anything is missing, save and verify the missing work, then repeat the restore.
+
+Run the first command for a single restore or the second for a base and a supplement.
+
+```sh
+uv run tools/studio_storage.py retirement-check "$LIVE_PROJECT" "$RESTORED_PROJECT"
+uv run tools/studio_storage.py retirement-check "$LIVE_PROJECT" "$RESTORED_PROJECT" "$EXTRA"
+```
+
+The check is read-only. Use distinct real directories, including their parent paths.
+Use the exact physical paths. On macOS, `pwd -P` resolves a linked parent. Compare
+before browsing in Finder, which can add a `.DS_Store` file to the restore.
+Keep linked projects for separate review. The command refuses links and files shared
+by hard links across the inputs.
+
+A match requires exit 0 and `project_files_match` set to true. Exit 3 means the comparison
+found missing, extra or changed files, or two restores disagreed on a path. Treat any
+other failure as incomplete. The command prints counts. Add `--details` only for private
+inspection of relative paths. Share counts alone.
+
+A match covers file paths and bytes. It skips empty directories and does not check
+permissions, timestamps, external dependencies or scratch space. Play the restored
+films, reopen the edit and check the independent backup before releasing a working copy.
+
+**Review working files separately.** Run the audit in the checkout you intend to retire.
+Keep unique renders, unfinished saves and any material needed to rebuild a scene. Review
+old drafts, generated bundles and caches with the owner. Stop the editor and check the
+stage locks before touching generated data. Use the [frame review](#review-retention)
+for numbered renders and [check shared disk space](blender/discoveries/shared-storage.md)
+before estimating savings on macOS. A match in a history inventory alone does not put a
+frame in the cleanup plan. Use the verified archive of that production version.
+
+**Retire the checkout last.** Confirm the commits are preserved and check
+`git status --short --ignored` in the old worktree. Inspect ignored directories, including
+scratch, and check for other users of those paths. Save the exact cleanup plan and
+recovery instructions privately. Get approval for the specific removals. Use
+`git worktree remove` from another checkout only when the old worktree is idle and
+everything needed has a verified recovery path. Stop if Git refuses. Recheck the
+retained files and record the space recovered.
+
 ## Review retention
 
 ```sh
