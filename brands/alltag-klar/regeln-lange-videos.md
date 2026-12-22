@@ -1,0 +1,37 @@
+# Regeln für lange Videos (16:9), ab 22.12.2026
+
+Der Nutzer will, dass die langen Videos die neuen Kriterien der Session "Alltag Klar Youtube" (Shorts) nutzen.
+Übernommen am 22.12.2026 aus deren Nachricht, angepasst an 16:9. Dateien dazu liegen nur auf dem PC des Nutzers
+(projects/alltag-shorts/src/episodes/klassik).
+
+## Einstieg
+- Der erste Satz ist eine Aussage mit Datum, Pflicht oder Folge, keine Frage. Grund laut Shorts-Session: Aussagen
+  mit Datum 39 bis 43 % aktive Aufrufe, die meisten anderen 10 bis 30 % (kleine Stichprobe, nur ein Hinweis).
+- Das erste Bild zeigt sofort Motiv und große Wörter in Bewegung. In den ersten 3 Sekunden kommt ein neues Bild
+  oder ein neuer Text.
+
+## Bild
+- Jeder Satz hat ein eigenes animiertes Bild. Keine Strecken nur mit Text, keine leeren Momente am Szenenanfang.
+  Das gilt auch für Kapitelkarten.
+- Zoom auf das gesprochene Schlüsselwort.
+- Hintergrund nach Erzählung: Navy #0e2750 normal, #5c1a2b Gefahr, #0d4a4c Lösung. Auf Rot die zweite Zeile gelb.
+  Akzente: Gelb #f2c94c, Türkis #66d2bf, Rot #e5484d, Hell #8a9bbd. Schrift Fira Sans 700/900.
+- Eine Zahl steht nur einmal im Bild (Text oder Zeichnung).
+- Stil "Klassik" (flache Zeichnungen). 3D-Szenen erst, wenn der Nutzer sie freigibt.
+
+## Text und Quellen
+- A2 bis B1, kurze Sätze, du. Rechtliches nur nach geöffneter Quelle, sonst "meist", "oft", "kann".
+- Quellen mit Abrufdatum in der Beschreibung, Hinweis "keine Beratung im Einzelfall", 3 Hashtags, copy_lint sauber.
+
+## Ton
+- Stimme Lena (assets/voice-design-ref.wav). Aussagen fallen am Satzende.
+- Stimmung mit tools/tone.py, Lautheit pro Satz über RMS, Endmix -14 LUFS.
+- Keine kleinen Effekte am Satzanfang (vom Nutzer als Tick gehört). Die Shorts nutzen dort Effekte: gilt hier nicht.
+
+## Schluss
+- Das nächste Thema nennen und damit einen Grund zum Abonnieren geben.
+- Die letzten 20 Sekunden rechts frei für den Endbildschirm.
+- Bis 31.12.2026 ein Gruß zu den Feiertagen. Wortlaut ab 27.12. noch vom Nutzer zu bestätigen.
+
+## Nur für Shorts
+Länge um 25 s, 70 bis 80 Wörter, Überraschung bei Sekunde 5, Safe Zones, Cover 9:16.
