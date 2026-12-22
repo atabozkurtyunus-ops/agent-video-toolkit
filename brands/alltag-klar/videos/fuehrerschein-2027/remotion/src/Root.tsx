@@ -1,6 +1,7 @@
 import React from 'react';
 import { Composition } from 'remotion';
 import { FPS, LAYOUT, Fs2027 } from './Fs2027';
+import { ShortFs, ShortFsCover, SHORT_TOTAL } from './ShortFs';
 import { ThumbFsA, ThumbFsB, ThumbFsC } from './ThumbFs';
 export const Root: React.FC = () => (
   <>
@@ -8,5 +9,7 @@ export const Root: React.FC = () => (
     <Composition id="ThumbFsA" component={ThumbFsA} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="ThumbFsB" component={ThumbFsB} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="ThumbFsC" component={ThumbFsC} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="ShortFs" component={ShortFs} durationInFrames={SHORT_TOTAL} fps={FPS} width={1080} height={1920} />
+    <Composition id="ShortFsCover" component={ShortFsCover} durationInFrames={1} fps={FPS} width={1080} height={1920} />
   </>
 );
