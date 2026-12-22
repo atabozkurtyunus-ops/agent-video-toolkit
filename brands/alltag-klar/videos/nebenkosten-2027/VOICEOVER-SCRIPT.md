@@ -5,10 +5,10 @@ Premiere). Stimme: Lena, Qwen3. Quellen und offene Punkte: `facts.md`. Der Einst
 
 ## 0. Einstieg
 
-Deine Abrechnung für das Jahr 2025 musste bis zum 31. Dezember 2026 da sein. Kommt sie erst jetzt? Dann musst du meistens nichts nachzahlen. Willkommen bei Alltag Klar. Hol deine Nebenkostenabrechnung. Wir prüfen sie zusammen, in fünf Schritten. Los geht's.
+Kommt deine Nebenkostenabrechnung für 2025 erst jetzt, musst du meistens nichts nachzahlen. Denn die Frist war der 31. Dezember 2026. Willkommen bei Alltag Klar. Hol deine Nebenkostenabrechnung. Wir prüfen sie zusammen, in fünf Schritten. Und am Ende zeigen wir dir, wie du damit Steuern sparen kannst. Los geht's.
 
-Bild: Briefkasten, Kalender springt auf "31. Dezember 2026" · Brief kommt zu spät, Stempel "zu spät" · Betrag wird
-durchgestrichen · Logo · Papier auf dem Tisch · fünf Schritte bauen sich auf.
+Bild: Brief fällt in den Briefkasten, Stempel "zu spät" · Betrag wird durchgestrichen · Kalender springt auf
+"31. Dezember 2026" · Logo · Papier auf dem Tisch · fünf Schritte bauen sich auf.
 
 ## 1. Kam der Brief rechtzeitig?
 
@@ -26,7 +26,7 @@ Mietvertrag daneben · Umzugswagen und Zeitstrahl · Haus mit einem dunklen Fens
 
 ## 3. Was darf nicht drinstehen?
 
-Schritt drei: Kosten, die dort nicht hingehören. Erstens: Reparaturen. Ist die Heizung kaputt? Dann zahlt der Vermieter die Reparatur. Die Wartung darf er aber auf dich umlegen. Zweitens: die Verwaltung. Die Hausverwaltung bezahlt dein Vermieter selbst. Drittens: Kabelfernsehen. Seit Juli 2024 darf die Kabelgebühr nicht mehr in deinen Nebenkosten stehen. Findest du so einen Posten? Dann streich ihn mit einem Stift an.
+Schritt drei: Kosten, die dort nicht hingehören. Erstens: Reparaturen. Ist die Heizung kaputt? Dann zahlt der Vermieter die Reparatur. Die Wartung darf er aber auf dich umlegen. Zweitens: die Verwaltung. Die Hausverwaltung bezahlt dein Vermieter selbst. Auch die Gebühren für sein Bankkonto. Drittens: Kabelfernsehen. Seit Juli 2024 darf die Kabelgebühr nicht mehr in deinen Nebenkosten stehen. Findest du so einen Posten? Dann streich ihn mit einem Stift an.
 
 Bild: Abrechnung mit Zeilen, eine Zeile wird rot · Heizung mit Schraubenschlüssel · Haken bei "Wartung" · Büro mit
 Ordnern "Hausverwaltung" · Fernseher mit Kabel, Stecker wird gezogen, "Juli 2024" · Stift markiert die Zeile.
@@ -47,7 +47,14 @@ Schritt fünf: Du hast einen Fehler gefunden. Du darfst die Rechnungen und Beleg
 Bild: Ordner mit Belegen · Kalender mit Termin · Brief "Widerspruch" · Sanduhr 12 Monate · Kalender "1 Monat" auf
 Rot · Schlüssel fällt · Überweisung mit Verwendungszweck · Beratungstisch · Musterbrief.
 
-## 6. Schluss (letzte 20 Sekunden, Endbildschirm)
+## 6. Bonus: Steuern sparen
+
+Noch ein Tipp: Deine Abrechnung ist richtig? Dann wirf sie nicht weg. Für manche Kosten bekommst du Steuern zurück. Zum Beispiel für die Treppenreinigung, den Hausmeister oder die Gartenpflege. Aber es zählt nur die Arbeit, nicht das Material. Bitte deinen Vermieter um eine Bescheinigung für die Steuer. Diese Kosten trägst du dann in deine Steuererklärung ein.
+
+Bild: Abrechnung landet fast im Papierkorb, Hand hält sie fest · Münze kommt zurück · Eimer mit Besen,
+Hausmeister, Gartenschere · Arbeit mit Haken, Materialkiste ohne · Bescheinigung · Steuerformular.
+
+## 7. Schluss (letzte 20 Sekunden, Endbildschirm)
 
 Noch einmal kurz: Prüf das Datum. Prüf deine Zahlen. Such verbotene Posten. Schau auf die Heizkosten. Und wenn etwas nicht stimmt, schreib einen Widerspruch. Alle Quellen stehen in der Beschreibung. Im nächsten Video geht es um deinen Strompreis 2027. Abonniere Alltag Klar, dann verpasst du es nicht. Musst du dieses Jahr nachzahlen, oder bekommst du Geld zurück? Schreib es in die Kommentare.
 

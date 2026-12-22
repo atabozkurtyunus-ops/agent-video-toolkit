@@ -20,6 +20,11 @@ Geprüft am 22.12.2026. VZ = verbraucherzentrale.de. **Offen** = Gesetzestext no
 | Belege einsehen; Widerspruch 12 Monate nach Erhalt | VZ 29217 und 83065 | belegt |
 | Zahlung oft binnen eines Monats; "Unter Vorbehalt der Rückforderung" | VZ 29217 | belegt |
 | Nicht gezahlte Nachzahlung kann zur Kündigung führen | VZ 83065, Stand 18.3.2025 | belegt |
+| Kontogebühren des Vermieters gehören zur Verwaltung, nicht umlegbar | § 1 Abs. 2 BetrKV, Auslegung prüfen | **offen** |
+| Steuerbonus für Treppenreinigung, Hausmeister, Garten; nur Arbeitskosten; Bescheinigung des Vermieters | § 35a EStG; BMF-Schreiben vom 9.11.2016 (bundesfinanzministerium.de verlangt ein Captcha) | **offen** |
+
+Aus dem Vorschlag von "Ask Studio" (22.12.2026) übernommen: Steuerbonus, Kontogebühren. Nicht übernommen: "nicht sofort
+zahlen" als Einstieg (Kündigungsrisiko, VZ 83065) und "die meisten Mieter zahlen illegale Posten" (ohne Quelle).
 
 Nicht verwendet: "Die Hälfte aller Abrechnungen ist fehlerhaft" (VZ zitiert den Mieterbund, ohne Jahr und Studie).
 Bewusst weggelassen: Kürzung um 15 % ohne Verbrauchsabrechnung und Nachrüstung der Fernablesung bis Ende 2026,
