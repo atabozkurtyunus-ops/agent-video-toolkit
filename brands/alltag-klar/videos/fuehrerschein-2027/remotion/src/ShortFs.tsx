@@ -16,7 +16,7 @@ const HOLD = 24;
 export const SHORT_TOTAL = Math.ceil(T[T.length - 1].end * FPS) + HOLD;
 
 // on: start on this spoken word instead of the sentence. pop: the word on which the yellow line jumps.
-type Beat = { s: number; on?: string; pop?: string; l1: string; l2?: string; bg: keyof typeof BG; art?: Art; end?: boolean };
+type Beat = { s: number; on?: string; pop?: string; l1: string; l2?: string; bg: keyof typeof BG; art?: Art; end?: boolean; gruss?: boolean };
 const BEATS: Beat[] = [
   { s: 0, pop: '19', l1: 'Nach dem', l2: '19. Januar 2027', bg: 'normal', art: { a: 'licence', mode: 'front' } },
   { s: 0, on: 'ist', pop: 'ungültig', l1: 'Führerschein', l2: 'ungültig?', bg: 'danger', art: { a: 'licence', mode: 'invalid' } },
@@ -30,6 +30,7 @@ const BEATS: Beat[] = [
   { s: 6, on: 'alten', pop: 'Führerschein', l1: 'Mitnehmen:', l2: 'alte Karte', bg: 'solution', art: { a: 'docs', n: 3 } },
   { s: 7, pop: '26', l1: 'Das kostet', l2: '26,50 €', bg: 'solution', art: { a: 'wallet', amount: 'Amt' } },
   { s: 8, pop: 'ausführlichen', l1: 'Mehr im', l2: 'ganzen Video', bg: 'normal', end: true },
+  { s: 10, pop: 'gutes', l1: 'Guten Rutsch', l2: '& ein gutes Jahr 2027!', bg: 'normal', gruss: true },
 ];
 
 const norm = (x: string) => x.toLowerCase().replace(/[^a-zäöüß0-9]/g, '');
@@ -71,6 +72,28 @@ const EndCard: React.FC<{ f: number; tap: number }> = ({ f, tap }) => {
   );
 };
 
+// New Year's wish: channel logo in a white ring, snow, fireworks on the word "gutes".
+const Gruss: React.FC<{ f: number; boom: number }> = ({ f, boom }) => {
+  const e = sp(f, 11);
+  const rnd = (n: number) => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
+  const bursts = [[230, 700, C.yellow, 0], [860, 640, C.red, 6], [540, 1660, '#66d2bf', 11], [190, 1570, C.white, 17], [900, 1560, C.yellow, 22]] as const;
+  return (
+    <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: 'absolute', left: 0, top: 0 }}>
+      {Array.from({ length: 60 }).map((_, i) => <circle key={i} cx={(rnd(i) * 1080 + Math.sin((f + i * 20) / 25) * 24)} cy={(rnd(i + 99) * 1960 + f * (2 + rnd(i + 7) * 3)) % 1960 - 20} r={3 + rnd(i + 31) * 6} fill={C.white} opacity={0.25 + rnd(i + 5) * 0.4} />)}
+      {bursts.map(([x, y, col, d], k) => {
+        const g = f - boom - d; if (g < 0) return null;
+        const p = Math.min(1, g / 26), out = 1 - Math.pow(1 - p, 3), o = Math.max(0, 1 - Math.max(0, g - 22) / 34);
+        return <g key={k} opacity={o}>{Array.from({ length: 14 }).map((_, i) => { const a = i / 14 * Math.PI * 2; const r1 = 170 * out, r0 = r1 * 0.62; return <line key={i} x1={x + Math.cos(a) * r0} y1={y + Math.sin(a) * r0 + g * 0.5} x2={x + Math.cos(a) * r1} y2={y + Math.sin(a) * r1 + g * 0.5} stroke={col} strokeWidth="11" strokeLinecap="round" />; })}</g>;
+      })}
+      <g transform={`translate(540 900) scale(${e * (1 + Math.sin(f / 14) * 0.015)})`}>
+        <circle r="262" fill={C.white} />
+        <clipPath id="logo"><circle r="238" /></clipPath>
+        <image href={staticFile('avatar.png')} x="-238" y="-238" width="476" height="476" clipPath="url(#logo)" />
+      </g>
+    </svg>
+  );
+};
+
 export const ShortFs: React.FC = () => {
   const f = useCurrentFrame();
   let i = 0; BEATS.forEach((b, k) => { if (f >= startOf(b)) i = k; });
@@ -86,6 +109,7 @@ export const ShortFs: React.FC = () => {
           <ArtView key={i} art={b.art} f={i === 0 ? bf + 20 : bf} />
         </div>
       )}
+      {b.gruss && <Gruss f={bf} boom={pop} />}
       {b.end && <EndCard f={bf} tap={Math.round((T[9].start - T[8].start) * FPS)} />}
       {b.s === 7 && <div style={{ position: 'absolute', left: 0, right: 0, top: 1318, textAlign: 'center', fontSize: 30, fontWeight: 700, color: C.light, opacity: interpolate(bf, [8, 18], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>Quelle: Bundesverkehrsministerium, Stand 21.12.2026</div>}
       {sent >= 0 && <div style={{ position: 'absolute', left: b.end ? 70 : 90, right: b.end ? 70 : 90, top: 1240, textAlign: 'center', fontSize: 50, fontWeight: 700, lineHeight: 1.18, color: C.white }}>{show(T[sent].text)}</div>}
