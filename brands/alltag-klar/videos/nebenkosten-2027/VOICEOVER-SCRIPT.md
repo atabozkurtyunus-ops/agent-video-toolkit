@@ -1,7 +1,7 @@
 # Nebenkostenabrechnung prüfen: 5 Fehler, die dich Geld kosten
 
 Sprechertext, Entwurf vom 22.12.2026. Veröffentlichung geplant Anfang Januar 2027, 12:00, normal geplant (keine
-Premiere). Stimme: Lena, Qwen3. Quellen und offene Punkte: `facts.md`. Der Einstieg gilt erst ab 1.1.2027.
+Premiere). Stimme: Lena, Qwen3. Quellen: `facts.md`. Der Einstieg gilt erst ab 1.1.2027.
 
 ## 0. Einstieg
 
@@ -26,14 +26,14 @@ Mietvertrag daneben · Umzugswagen und Zeitstrahl · Haus mit einem dunklen Fens
 
 ## 3. Was darf nicht drinstehen?
 
-Schritt drei: Kosten, die dort nicht hingehören. Erstens: Reparaturen. Ist die Heizung kaputt? Dann zahlt der Vermieter die Reparatur. Die Wartung darf er aber auf dich umlegen. Zweitens: die Verwaltung. Die Hausverwaltung bezahlt dein Vermieter selbst. Auch die Gebühren für sein Bankkonto. Drittens: Kabelfernsehen. Seit Juli 2024 darf die Kabelgebühr nicht mehr in deinen Nebenkosten stehen. Findest du so einen Posten? Dann streich ihn mit einem Stift an.
+Schritt drei: Kosten, die dort nicht hingehören. Erstens: Reparaturen. Ist die Heizung kaputt? Dann zahlt der Vermieter die Reparatur. Die Wartung darf er aber auf dich umlegen. Zweitens: die Verwaltung. Die Hausverwaltung bezahlt dein Vermieter selbst. Drittens: Kabelfernsehen. Seit Juli 2024 darf die Kabelgebühr nicht mehr in deinen Nebenkosten stehen. Findest du so einen Posten? Dann streich ihn mit einem Stift an.
 
 Bild: Abrechnung mit Zeilen, eine Zeile wird rot · Heizung mit Schraubenschlüssel · Haken bei "Wartung" · Büro mit
 Ordnern "Hausverwaltung" · Fernseher mit Kabel, Stecker wird gezogen, "Juli 2024" · Stift markiert die Zeile.
 
 ## 4. Die Heizkosten
 
-Schritt vier: die Heizung. Hier geht es oft um das meiste Geld. Mindestens die Hälfte der Heizkosten muss nach deinem Verbrauch berechnet werden. Der Rest geht nach der Größe der Wohnung. Heizt dein Haus mit Öl oder Gas? Dann such das Wort CO2-Kosten. Einen Teil davon muss oft dein Vermieter zahlen. Je schlechter das Haus gedämmt ist, desto mehr. Fehlt diese Aufteilung ganz? Dann darfst du deine Heizkosten um 3 Prozent kürzen.
+Schritt vier: die Heizung. Hier geht es oft um das meiste Geld. In den meisten Häusern gilt: Mindestens die Hälfte der Heizkosten wird nach deinem Verbrauch berechnet. Der Rest geht nach der Größe der Wohnung. Heizt dein Haus mit Öl oder Gas? Dann such das Wort CO2-Kosten. Einen Teil davon muss oft dein Vermieter zahlen. Je schlechter das Haus gedämmt ist, desto mehr. Fehlt diese Aufteilung ganz? Dann darfst du deinen Anteil an den Heizkosten um 3 Prozent kürzen.
 
 Bild: Heizkörper mit Verteiler · Torte: Hälfte "Verbrauch" · Grundriss · Öltank und Gasflamme · Lupe auf
 "CO2-Kosten" · Waage Mieter und Vermieter, altes Haus kippt zum Vermieter · leere Zeile · "3 %".
@@ -49,7 +49,7 @@ Rot · Schlüssel fällt · Überweisung mit Verwendungszweck · Beratungstisch 
 
 ## 6. Bonus: Steuern sparen
 
-Noch ein Tipp: Deine Abrechnung ist richtig? Dann wirf sie nicht weg. Für manche Kosten bekommst du Steuern zurück. Zum Beispiel für die Treppenreinigung, den Hausmeister oder die Gartenpflege. Aber es zählt nur die Arbeit, nicht das Material. Bitte deinen Vermieter um eine Bescheinigung für die Steuer. Diese Kosten trägst du dann in deine Steuererklärung ein.
+Noch ein Tipp: Deine Abrechnung ist richtig? Dann wirf sie nicht weg. Mit manchen Kosten kannst du Steuern sparen. Zum Beispiel für die Treppenreinigung, den Hausmeister oder die Gartenpflege. Meistens zählt nur die Arbeit, nicht das Material. Bitte deinen Vermieter um eine Bescheinigung für die Steuer. Diese Kosten trägst du dann in deine Steuererklärung ein.
 
 Bild: Abrechnung landet fast im Papierkorb, Hand hält sie fest · Münze kommt zurück · Eimer mit Besen,
 Hausmeister, Gartenschere · Arbeit mit Haken, Materialkiste ohne · Bescheinigung · Steuerformular.

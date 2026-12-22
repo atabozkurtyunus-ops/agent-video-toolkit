@@ -1,29 +1,29 @@
 # Fakten und Quellen: Nebenkostenabrechnung prüfen
 
-Geprüft am 22.12.2026. VZ = verbraucherzentrale.de. **Offen** = Gesetzestext noch lesen; gesetze-im-internet.de hat am
-22.12.2026 nicht geantwortet. Vor dem Vertonen müssen alle offenen Punkte erledigt sein.
+Geprüft am 22.12.2026. VZ = verbraucherzentrale.de. **Suche** = Wortlaut von
+gesetze-im-internet.de über die Websuche gelesen, weil die Seite am 22.12.2026 nicht geantwortet hat. Seite vor der
+Veröffentlichung noch einmal direkt öffnen.
 
 | Satz im Video | Quelle | Status |
 |---|---|---|
 | Abrechnung innerhalb von 12 Monaten nach dem Ende des Zeitraums, sonst Nachforderung ausgeschlossen | VZ, Musterbriefe 91863 und 91862 (nennen § 556 Abs. 3 S. 2 und 3 BGB) | belegt |
 | 2025 (Kalenderjahr) bis 31.12.2026 | eigene Ableitung aus der 12-Monats-Frist | belegt |
-| Ausnahme: Vermieter kann nichts für die Verspätung | § 556 Abs. 3 BGB | **offen** |
-| Guthaben gibt es trotz Verspätung | VZ, Musterbrief 91862 (fordert Guthaben nach Fristablauf); § 556 BGB | **offen** |
+| Ausnahme: Vermieter kann nichts für die Verspätung | § 556 Abs. 3 S. 3 BGB, "es sei denn, der Vermieter hat die verspätete Geltendmachung nicht zu vertreten" | belegt über Suche |
+| Guthaben gibt es trotz Verspätung | VZ, Musterbrief 91862 (fordert Guthaben nach Fristablauf); § 556 Abs. 3 S. 3 BGB schließt nur Nachforderungen des Vermieters aus | belegt |
 | Vorauszahlungen, Zeitraum, Umzug prüfen | VZ 29217 | belegt |
 | Quadratmeter dürfen sich zum Vorjahr nicht ändern; Leerstand nicht auf andere Mieter | VZ 29217 | belegt |
-| Reparaturen zahlt der Vermieter, Wartung ist umlegbar | VZ 29217 (Heizung); § 1 und 2 BetrKV | belegt, Gesetz **offen** |
-| Verwaltungskosten nicht umlegbar | § 1 Abs. 2 BetrKV | **offen** |
+| Reparaturen zahlt der Vermieter, Wartung ist umlegbar | VZ 29217 (Heizung); § 1 und 2 BetrKV | belegt, Gesetz über Suche |
+| Verwaltungskosten nicht umlegbar | § 1 Abs. 2 Nr. 1 BetrKV | belegt über Suche |
 | Kabelgebühr seit 1.7.2024 nicht mehr in den Nebenkosten | VZ 53330, Stand 16.7.2026 | belegt |
-| 50 bis 70 % der Heizkosten nach Verbrauch, 30 bis 50 % nach Fläche | VZ 29217; § 7 HeizkostenV (Ausnahmen prüfen) | belegt, Gesetz **offen** |
+| 50 bis 70 % der Heizkosten nach Verbrauch, 30 bis 50 % nach Fläche | VZ 29217; § 7 HeizkostenV Abs. 1; Ausnahmen für einzelne Gebäude, deshalb "in den meisten Häusern" | belegt, Gesetz über Suche |
 | CO2-Kosten: Vermieter trägt 0 bis 95 %, je nach Gebäude | VZ 43806 | belegt |
-| Aufteilung fehlt: Kürzung um 3 % | VZ 29217; § 7 CO2KostAufG (worauf genau?) | belegt, Gesetz **offen** |
+| Aufteilung fehlt: Kürzung um 3 % | VZ 29217; § 7 Abs. 4 CO2KostAufG: Kürzung des Heizkostenanteils des Mieters; falsche, aber vorhandene Angaben reichen nicht (Haufe) | belegt, Gesetz über Suche |
 | Belege einsehen; Widerspruch 12 Monate nach Erhalt | VZ 29217 und 83065 | belegt |
 | Zahlung oft binnen eines Monats; "Unter Vorbehalt der Rückforderung" | VZ 29217 | belegt |
 | Nicht gezahlte Nachzahlung kann zur Kündigung führen | VZ 83065, Stand 18.3.2025 | belegt |
-| Kontogebühren des Vermieters gehören zur Verwaltung, nicht umlegbar | § 1 Abs. 2 BetrKV, Auslegung prüfen | **offen** |
-| Steuerbonus für Treppenreinigung, Hausmeister, Garten; nur Arbeitskosten; Bescheinigung des Vermieters | § 35a EStG; BMF-Schreiben vom 9.11.2016 (bundesfinanzministerium.de verlangt ein Captcha) | **offen** |
+| Steuerbonus für Treppenreinigung, Hausmeister, Garten; nur Arbeitskosten; Bescheinigung des Vermieters | § 35a EStG; BMF-Schreiben vom 9.11.2016, Anlage 2 (Muster: finanzen.hessen.de); Finanzministerium Baden-Württemberg, Steuertipp; auch wenn der Vermieter Auftraggeber ist (Bundesfinanzhof, laut steuertipps.de) | belegt über Suche |
 
-Aus dem Vorschlag von "Ask Studio" (22.12.2026) übernommen: Steuerbonus, Kontogebühren. Nicht übernommen: "nicht sofort
+Aus dem Vorschlag von "Ask Studio" (22.12.2026) übernommen: Steuerbonus. Nicht übernommen: Kontogebühren (keine Quelle gefunden), "nicht sofort
 zahlen" als Einstieg (Kündigungsrisiko, VZ 83065) und "die meisten Mieter zahlen illegale Posten" (ohne Quelle).
 
 Nicht verwendet: "Die Hälfte aller Abrechnungen ist fehlerhaft" (VZ zitiert den Mieterbund, ohne Jahr und Studie).
