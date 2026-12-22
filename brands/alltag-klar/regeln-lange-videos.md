@@ -35,3 +35,9 @@ Der Nutzer will, dass die langen Videos die neuen Kriterien der Session "Alltag 
 
 ## Nur für Shorts
 Länge um 25 s, 70 bis 80 Wörter, Überraschung bei Sekunde 5, Safe Zones, Cover 9:16.
+
+## Umsetzung in 16:9 (seit dem Führerschein-Video)
+- Beats kennen `bg` (normal, danger, solution), `on` (startet auf einem gesprochenen Wort) und `key` (Wort springt
+  gelb beim Sprechen, Zoom im selben Moment). Wortzeiten: `was-aendert-sich-2027/tools/words.py`.
+- Zeichnungen liegen auf einer hellen Tafel, damit die dunklen Umrisse auf Navy, Bordeaux und Petrol lesbar bleiben.
+- Farbe nur in zusammenhängenden Strecken wechseln, nicht bei jedem Satz.

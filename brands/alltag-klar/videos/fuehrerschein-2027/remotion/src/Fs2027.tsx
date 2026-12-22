@@ -26,6 +26,13 @@ const sfxFor = (c: Chapter, at: (s: number) => number): Cue[] => {
 };
 const Narrow = React.createContext(false);
 const useN = () => React.useContext(Narrow);
+import w0 from '../public/audio/00-words.json';
+import w1 from '../public/audio/01-words.json';
+import w2 from '../public/audio/02-words.json';
+import w3 from '../public/audio/03-words.json';
+import w4 from '../public/audio/04-words.json';
+import w5 from '../public/audio/05-words.json';
+import w6 from '../public/audio/06-words.json';
 import t0 from '../public/audio/00-timing.json';
 import t1 from '../public/audio/01-timing.json';
 import t2 from '../public/audio/02-timing.json';
@@ -43,10 +50,20 @@ const TIMING: T[] = [t0, t1, t2, t3, t4, t5, t6];
 const LAST = 6;
 
 export const FPS = 30;
+// Ground by story: normal, danger, solution.
+const BG = { normal: '#0e2750', danger: '#5c1a2b', solution: '#0d4a4c' };
+// When each word is spoken (whisper), so pictures and zooms land on the word.
+type W = { w: string; t: number }[];
+const WORDS: W[] = [w0, w1, w2, w3, w4, w5, w6];
+const norm = (x: string) => x.toLowerCase().replace(/[^a-zäöüß0-9]/g, '');
+const wordFrame = (n: number, s: number, word: string) => {
+  const x = TIMING[n][s]; const hit = WORDS[n].find((q) => q.t >= x.start - 0.08 && q.t <= x.end && norm(q.w).startsWith(norm(word)));
+  return Math.round((hit ? hit.t : x.start + 0.4) * FPS);
+};
 const TAIL = 12;          // hold after a chapter's last sentence
 // The chapter card sits over the chapter's first sentence ("Erstens: das Deutschlandticket."), so the title is spoken.
 const cardFrames = (n: number) => Math.max(60, Math.round(TIMING[n][0].end * FPS) + 8);
-const C = { navy: '#0e2750', mid: '#334a73', light: '#8a9bbd', bone: '#f4efe6', yellow: '#f2c94c', red: '#e5484d', green: '#66d2bf', white: '#ffffff', rule: '#d9d2c4' };
+const C = { navy: '#0e2750', mid: '#334a73', light: '#b9c5dc', bone: '#f4efe6', yellow: '#f2c94c', red: '#e5484d', green: '#66d2bf', white: '#ffffff', rule: '#d9d2c4' };
 const F = 'Fira Sans, system-ui, sans-serif';
 // five sizes: display 200, figure 120, title 68, label 34, note 28
 const X = 120;            // one left edge for every title
@@ -97,11 +114,19 @@ const num = (n: number) => (n <= 4 ? `${n}/4` : 'Tipp');
 const lines = (s: string) => s.split('\n').map((l, i) => <React.Fragment key={i}>{i > 0 && <br />}{l}</React.Fragment>);
 
 // ---------- beats ----------
-const Statement: React.FC<{ b: Extract<Beat, { k: 'statement' }>; f: number; dark: boolean }> = ({ b, f, dark }) => {
+// The spoken key word turns yellow and jumps on its frame; on the danger ground the second line is yellow anyway.
+const KeyText: React.FC<{ t: string; k?: string; f: number; kf: number; second?: boolean }> = ({ t, k, f, kf, second }) => (
+  <>{t.split('\n').map((l, i) => {
+    const p = k ? l.indexOf(k) : -1; const on = f >= kf;
+    const j = on ? Math.sin(Math.min(f - kf, 14) / 14 * Math.PI) * 0.1 : 0;
+    return <div key={i} style={{ color: second && i > 0 ? C.yellow : undefined }}>{p < 0 ? l : <>{l.slice(0, p)}<span style={{ display: 'inline-block', color: on ? C.yellow : undefined, transform: `scale(${1 + j})`, transformOrigin: 'left bottom', whiteSpace: 'pre' }}>{k}</span>{l.slice(p + k!.length)}</>}</div>;
+  })}</>
+);
+const Statement: React.FC<{ b: Extract<Beat, { k: 'statement' }>; f: number; dark: boolean; kf: number }> = ({ b, f, dark, kf }) => {
   const e = ease(f); const n = useN();
   return (
     <div style={{ position: 'absolute', left: X, right: X, top: 330, opacity: e, transform: `translateY(${(1 - e) * 24}px)` }}>
-      <div style={{ fontWeight: 900, fontSize: n ? 84 : 104, lineHeight: 1.04, letterSpacing: '-0.03em', color: b.tone === 'red' ? C.red : dark ? C.white : C.navy }}>{lines(b.text)}</div>
+      <div style={{ fontWeight: 900, fontSize: n ? 84 : 104, lineHeight: 1.04, letterSpacing: '-0.03em', color: C.white }}><KeyText t={b.text} k={b.key} f={f} kf={kf} second={b.bg === 'danger'} /></div>
       {b.sub && <div style={{ marginTop: 36, fontSize: 40, fontWeight: 700, color: dark ? C.light : C.mid }}>{b.sub}</div>}
     </div>
   );
@@ -140,9 +165,9 @@ const Figure: React.FC<{ b: Extract<Beat, { k: 'figure' }>; f: number }> = ({ b,
   const e = ease(f, 16); const n = useN();
   return (
     <div style={{ position: 'absolute', left: X, right: X, top: 300 }}>
-      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.navy, transform: `scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: e, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={16} big>{b.value}</PenRing></div>
-      <div style={{ marginTop: 26, fontSize: 52, fontWeight: 900, color: C.navy, opacity: ease(f - 8) }}>{b.unit}</div>
-      {b.note && <div style={{ marginTop: 14, fontSize: 40, fontWeight: 700, color: C.mid, opacity: ease(f - 16) }}>{b.note}</div>}
+      <div style={{ fontSize: n ? 170 : 220, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1, color: C.white, transform: `scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: e, fontVariantNumeric: 'tabular-nums' }}><PenRing f={f} from={16} big>{b.value}</PenRing></div>
+      <div style={{ marginTop: 26, fontSize: 52, fontWeight: 900, color: C.white, opacity: ease(f - 8) }}>{b.unit}</div>
+      {b.note && <div style={{ marginTop: 14, fontSize: 40, fontWeight: 700, color: C.light, opacity: ease(f - 16) }}>{b.note}</div>}
     </div>
   );
 };
@@ -200,9 +225,9 @@ const Card: React.FC<{ b: Extract<Beat, { k: 'card' }>; f: number }> = ({ b, f }
               strokeDasharray="120" strokeDashoffset={interpolate(f, [12, 30], [120, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} />
           </svg>
         )}
-        <div style={{ fontWeight: 900, fontSize: frist ? (n ? 104 : 120) : (n ? 68 : 84), lineHeight: 1.05, letterSpacing: '-0.03em', color: frist ? C.red : C.navy }}>{frist ? <PenRing f={f} from={14} color={C.navy}>{lines(b.text)}</PenRing> : lines(b.text)}</div>
+        <div style={{ fontWeight: 900, fontSize: frist ? (n ? 104 : 120) : (n ? 68 : 84), lineHeight: 1.05, letterSpacing: '-0.03em', color: frist ? C.yellow : C.white }}>{frist ? <PenRing f={f} from={14} color={C.red}>{lines(b.text)}</PenRing> : <KeyText t={b.text} f={f} kf={9999} second={b.bg === 'danger'} />}</div>
       </div>
-      {b.sub && <div style={{ marginTop: 36, fontSize: n ? 36 : 40, fontWeight: 700, color: C.mid, maxWidth: 1500 }}>{b.sub}</div>}
+      {b.sub && <div style={{ marginTop: 36, fontSize: n ? 36 : 40, fontWeight: 700, color: C.light, maxWidth: 1500 }}>{b.sub}</div>}
     </div>
   );
 };
@@ -252,8 +277,8 @@ const Source: React.FC<{ b: Extract<Beat, { k: 'source' }>; f: number }> = ({ b,
           <Img src={staticFile(`src/${b.id}/source.png`)} style={{ position: 'absolute', left: 0, top: 0, width: s.card.w * scale, height: s.card.h * scale, mixBlendMode: 'multiply' }} />
         </div>
       </div>
-      <div style={{ marginTop: 20, fontSize: 30, fontWeight: 700, color: C.navy }}>{b.name}</div>
-      <div style={{ fontSize: 28, color: C.mid }}>Quelle, {CHECKED}</div>
+      <div style={{ marginTop: 20, fontSize: 30, fontWeight: 700, color: C.white }}>{b.name}</div>
+      <div style={{ fontSize: 28, color: C.light }}>Quelle, {CHECKED}</div>
     </div>
   );
 };
@@ -287,12 +312,14 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
     { s: 2, t: 'Ausweis, Foto, alter Führerschein', i: 'docs' },
     { s: 3, t: '26,50 €', i: 'euro' },
   ];
-  const ask = f >= at(5);
-  const q = ask ? spring({ frame: f - at(5), fps: FPS, config: { damping: 14 } }) : 0;
-  const arrow = f >= at(6) ? spring({ frame: f - at(6), fps: FPS, config: { damping: 12 } }) : 0;
+  const ask = f >= at(7);
+  const next = f >= at(5) && !ask; const ne = next ? spring({ frame: f - at(5), fps: FPS, config: { damping: 14 } }) : 0;
+  const sub = f >= at(6) && !ask ? spring({ frame: f - at(6), fps: FPS, config: { damping: 11 } }) : 0;
+  const q = ask ? spring({ frame: f - at(7), fps: FPS, config: { damping: 14 } }) : 0;
+  const arrow = f >= at(8) ? spring({ frame: f - at(8), fps: FPS, config: { damping: 12 } }) : 0;
   return (
     <>
-      <div style={{ position: 'absolute', left: X, top: 190, width: 980, opacity: ask ? Math.max(0, 1 - (f - at(5)) / 10) : 1 }}>
+      <div style={{ position: 'absolute', left: X, top: 190, width: 980, opacity: f >= at(5) ? Math.max(0, 1 - (f - at(5)) / 8) : 1 }}>
         <div style={{ fontSize: 40, fontWeight: 700, color: C.light, marginBottom: 22 }}>Noch einmal kurz</div>
         {rows.map((r, i) => {
           const e = f >= at(r.s) ? ease(f - at(r.s)) : 0;
@@ -305,10 +332,20 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
         })}
         <div style={{ marginTop: 22, fontSize: 34, fontWeight: 700, color: C.light, opacity: f >= at(4) ? 1 : 0 }}>Alle Quellen stehen in der Beschreibung.</div>
       </div>
+      {next && (
+        <div style={{ position: 'absolute', left: X, top: 230, width: 980, transform: `translateY(${(1 - ne) * 40}px)`, opacity: ne }}>
+          <div style={{ display: 'flex', gap: 40, marginBottom: 34 }}>
+            <svg width="210" height="210" viewBox="0 0 210 210"><rect width="210" height="210" rx="40" fill={C.bone} /><path d="M118 24 L58 118 H98 L88 186 L152 92 H110 Z" fill={C.yellow} stroke={C.navy} strokeWidth="8" strokeLinejoin="round" transform={`rotate(${Math.sin(f / 7) * 4} 105 105)`} /></svg>
+            <svg width="210" height="210" viewBox="0 0 210 210"><rect width="210" height="210" rx="40" fill={C.bone} /><g transform={`translate(105 110) scale(${1 + 0.05 * Math.sin(f / 6)})`}><path d="M0 62 C-76 14 -72 -48 -34 -54 C-14 -57 -4 -44 0 -32 C4 -44 14 -57 34 -54 C72 -48 76 14 0 62 Z" fill={C.red} stroke={C.navy} strokeWidth="8" /></g></svg>
+          </div>
+          <div style={{ fontSize: 84, fontWeight: 900, lineHeight: 1.04, letterSpacing: '-0.03em', color: C.white }}>Bald:<br /><span style={{ color: C.yellow }}>Strom und Pflege</span></div>
+          {sub > 0 && <div style={{ marginTop: 34, display: 'inline-block', transform: `scale(${sub})`, transformOrigin: 'left center', background: C.yellow, color: C.navy, fontSize: 52, fontWeight: 900, padding: '16px 40px', borderRadius: 999 }}>Abonnieren</div>}
+        </div>
+      )}
       {ask && (
         <div style={{ position: 'absolute', left: X, top: 360, width: 980, transform: `scale(${q})`, transformOrigin: 'left center' }}>
           <div style={{ display: 'inline-block', background: C.yellow, color: C.navy, fontWeight: 900, fontSize: 80, lineHeight: 1.05, padding: '28px 44px', borderRadius: 28 }}>Von welchem Jahr<br />ist dein Führerschein?</div>
-          <div style={{ marginTop: 30, fontSize: 50, fontWeight: 900, color: C.white, opacity: f >= at(6) ? 1 : 0 }}>Schreib es in die Kommentare.</div>
+          <div style={{ marginTop: 30, fontSize: 50, fontWeight: 900, color: C.white, opacity: f >= at(8) ? 1 : 0 }}>Schreib es in die Kommentare.</div>
         </div>
       )}
       <div style={{ position: 'absolute', left: 1140, top: 470, opacity: arrow, transform: `translateX(${(1 - arrow) * -40 + Math.sin(f / 8) * 6}px)` }}>
@@ -319,24 +356,22 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
 };
 
 // Zoom on what matters: a date, a number, a rule. A quick push in, then it settles a little closer.
-const keyZoom = (b: Beat, bf: number) => {
+const keyZoom = (b: Beat, bf: number, kf: number) => {
   const key = b.k === 'change' || b.k === 'figure' || (b.k === 'card' && (b.kind === 'frist' || b.kind === 'achtung'));
-  if (!key) return 1;
-  const at = b.k === 'change' ? 18 : 4; // change: when the new number lands
+  if (!key && !b.key) return 1;
+  const at = b.key ? kf : b.k === 'change' ? 18 : 4; // change: when the new number lands
   const p = spring({ frame: bf - at, fps: FPS, config: { damping: 12, stiffness: 120 } });
   const s = spring({ frame: bf - at - 22, fps: FPS, config: { damping: 20 } });
   return 1 + 0.14 * p - 0.08 * s;
 };
 
 // First frame: one big picture and 2-4 big words, moving from frame 0, no brand bar.
-const Hook: React.FC<{ b: Extract<Beat, { k: 'hook' }>; f: number; light?: boolean }> = ({ b, f, light }) => {
+const Hook: React.FC<{ b: Extract<Beat, { k: 'hook' }>; f: number; kf: number }> = ({ b, f, kf }) => {
   const e = spring({ frame: f, fps: FPS, config: { damping: 13, stiffness: 160 } });
-  // On the light chapter ground yellow and white words would vanish: they sit in a pill there instead.
-  const pill = light && b.tone !== 'red' ? (b.tone === 'yellow' ? { background: C.yellow, color: C.navy } : { background: C.navy, color: C.white }) : null;
-  const ink = b.tone === 'red' ? C.red : b.tone === 'yellow' ? C.yellow : C.white;
+  const ink = b.bg === 'danger' ? C.white : b.tone === 'yellow' ? C.yellow : C.white;
   return (
     <div style={{ position: 'absolute', left: X, right: 800, top: 300, transform: `translateX(${(1 - e) * -60}px) scale(${0.9 + 0.1 * e})`, transformOrigin: 'left center', opacity: Math.min(1, 0.4 + e) }}>
-      <div style={{ display: 'inline-block', fontWeight: 900, fontSize: 112, lineHeight: 1.0, letterSpacing: '-0.035em', color: ink, whiteSpace: 'nowrap', ...(pill ? { ...pill, padding: '28px 44px', borderRadius: 28 } : {}) }}>{lines(b.words)}</div>
+      <div style={{ display: 'inline-block', fontWeight: 900, fontSize: 112, lineHeight: 1.0, letterSpacing: '-0.035em', color: ink, whiteSpace: 'nowrap' }}><KeyText t={b.words} k={b.key} f={f} kf={kf} second={b.bg === 'danger' || b.tone === 'white'} /></div>
     </div>
   );
 };
@@ -347,13 +382,16 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
   const f = useCurrentFrame();
   const tm = TIMING[c.n];
   const at = (s: number) => Math.round(tm[s].start * FPS);
-  const dark = c.n === 0 || c.n === LAST;
-  const idx = (() => { let a = 0; c.beats.forEach((b, i) => { if (f >= at(b.s)) a = i; }); return a; })();
-  const b = c.beats[idx]; const bf = f - at(b.s);
+  const dark = true;
+  const beatAt = (q: Beat) => (q.on ? wordFrame(c.n, q.s, q.on) : at(q.s));
+  const idx = (() => { let a = 0; c.beats.forEach((b, i) => { if (f >= beatAt(b)) a = i; }); return a; })();
+  const b = c.beats[idx]; const bf = f - beatAt(b);
+  const kf = b.key ? wordFrame(c.n, b.s, (b.say ?? b.key).split(' ')[0]) - beatAt(b) : 0;
+  const bg = BG[b.bg ?? c.bg ?? 'normal'];
   const sent = tm.findIndex((x, i) => f >= x.start * FPS && (i === tm.length - 1 || f < tm[i + 1].start * FPS));
   const closeHi = c.n === LAST ? [[1, 1], [2, 3], [3, 4]].filter(([s]) => f >= at(s)).map(([, n]) => n) : [];
   return (
-    <AbsoluteFill style={{ background: dark ? C.navy : C.bone, fontFamily: F }}>
+    <AbsoluteFill style={{ background: bg, fontFamily: F }}>
       <Audio src={staticFile(`audio/0${c.n}.mp3`)} />
       <Sfx cues={sfxFor(c, at)} />
       {b.k === 'card' && b.kind === 'achtung' && bf < 24 && (
@@ -361,16 +399,16 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
       )}
       {b.k !== 'hook' && b.k !== 'end' && <TopBar active={c.n >= 1 && c.n < LAST ? c.n : -1} dark={dark} doneUpTo={c.n === LAST ? LAST - 1 : c.n - 1} hi={closeHi} />}
       {c.n >= 1 && c.n < LAST && (
-        <div style={{ position: 'absolute', left: X, top: 140, fontSize: 34, fontWeight: 700, color: C.mid }}>
-          <b style={{ color: C.navy, fontWeight: 900 }}>{num(c.n)}</b>&nbsp;&nbsp;{c.title.replace('\n', ' ')}
+        <div style={{ position: 'absolute', left: X, top: 140, fontSize: 34, fontWeight: 700, color: C.light }}>
+          <b style={{ color: C.white, fontWeight: 900 }}>{num(c.n)}</b>&nbsp;&nbsp;{c.title.replace('\n', ' ')}
         </div>
       )}
       <Narrow.Provider value={!!b.art}>
-      <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, right: b.art ? 780 : 0, transform: `scale(${(1 + Math.min(bf, 450) * 0.00008) * keyZoom(b, bf)})`, transformOrigin: '120px 420px' }}>
+      <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, right: b.art ? 780 : 0, transform: `scale(${(1 + Math.min(bf, 450) * 0.00008) * keyZoom(b, bf, kf)})`, transformOrigin: '120px 420px' }}>
       {b.k === 'title' && <Title0 f={bf} />}
-      {b.k === 'hook' && <Hook b={b} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} light={c.n !== 0} />}
+      {b.k === 'hook' && <Hook b={b} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} kf={kf} />}
       
-      {b.k === 'statement' && <Statement b={b} f={bf} dark={dark} />}
+      {b.k === 'statement' && <Statement b={b} f={bf} dark={dark} kf={kf} />}
       {b.k === 'change' && <Change b={b} f={bf} />}
       {b.k === 'figure' && <Figure b={b} f={bf} />}
       {b.k === 'rows' && <Rows b={b} f={bf} at={at} start={at(b.s)} dark={dark} />}
@@ -382,7 +420,7 @@ const ChapterBody: React.FC<{ c: Chapter }> = ({ c }) => {
       </Narrow.Provider>
       {b.art && <ArtView key={`${c.n}-${idx}`} art={b.art} f={bf + (idx === 0 && c.n === 0 ? 10 : 0)} />}
       {b.src && (
-        <div style={{ position: 'absolute', right: X, bottom: 178, fontSize: 34, fontWeight: 700, color: dark ? C.light : C.mid, background: dark ? C.navy : C.bone, padding: '4px 0 4px 12px', borderRadius: 12, zIndex: 3, display: 'flex', gap: 10, alignItems: 'center', opacity: ease(bf - 20) }}>
+        <div style={{ position: 'absolute', right: X, bottom: 178, fontSize: 34, fontWeight: 700, color: dark ? C.light : C.mid, background: bg, padding: '4px 0 4px 12px', borderRadius: 12, zIndex: 3, display: 'flex', gap: 10, alignItems: 'center', opacity: ease(bf - 20) }}>
           <span style={{ width: 14, height: 14, borderRadius: 7, background: C.yellow }} />Quelle: {b.src} · {CHECKED}
         </div>
       )}
@@ -400,9 +438,10 @@ const ChapterCard: React.FC<{ c: Chapter }> = ({ c }) => {
       <TopBar active={c.n} dark={false} doneUpTo={c.n - 1} />
       <div style={{ position: 'absolute', left: X, top: 330, transform: `translateY(${(1 - e) * 30}px) scale(${1 + f * 0.0012})`, transformOrigin: 'left center', opacity: e }}>
         <div style={{ fontSize: 68, fontWeight: 900 }}>{num(c.n)}</div>
-        <div style={{ fontSize: 200, fontWeight: 900, lineHeight: 0.95, letterSpacing: '-0.04em' }}>{lines(c.title)}</div>
+        <div style={{ fontSize: c.cardArt ? 124 : 200, fontWeight: 900, lineHeight: 0.98, letterSpacing: '-0.04em' }}>{lines(c.title)}</div>
         <div style={{ marginTop: 36, fontSize: 40, fontWeight: 700 }}>{c.frist}</div>
       </div>
+      {c.cardArt && <ArtView art={c.cardArt} f={f + 6} />}
     </AbsoluteFill>
   );
 };

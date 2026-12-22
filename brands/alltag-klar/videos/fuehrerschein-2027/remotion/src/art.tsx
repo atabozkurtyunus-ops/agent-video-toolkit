@@ -48,14 +48,15 @@ export type Art =
   | { a: 'car' }
   | { a: 'nogo'; what: 'exam' | 'doctor' }
   | { a: 'office'; label: string }
-  | { a: 'post' };
+  | { a: 'post' }
+  | { a: 'docs'; n: 1 | 2 | 3 };
 
 const lines2 = (t: string) => t.split('\n').map((l, i) => <React.Fragment key={i}>{i > 0 && <br />}{l}</React.Fragment>);
 
 const Stage: React.FC<{ f: number; children: React.ReactNode }> = ({ f, children }) => {
   const e = sp(f, 16);
   const bob = Math.sin(f / 22) * 10, tilt = Math.sin(f / 37) * 1.5; // a slow idle float, so a held picture still breathes
-  return <div style={{ position: 'absolute', right: 120, top: 150, width: 700, height: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `translateY(${(1 - e) * 40 + bob}px) rotate(${tilt}deg) scale(${0.84 + 0.06 * e})`, opacity: e }}>{children}</div>;
+  return <div style={{ position: 'absolute', right: 120, top: 150, width: 700, height: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `translateY(${(1 - e) * 40 + bob}px) rotate(${tilt}deg) scale(${0.84 + 0.06 * e})`, opacity: e }}><div style={{ position: 'absolute', inset: 0, borderRadius: 64, background: C.bone }} /><div style={{ position: 'relative', width: 700, height: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: 'scale(0.92)' }}>{children}</div></div>;
 };
 
 const Calendar: React.FC<{ day: string; month: string; tone?: 'red' | 'navy'; cross?: boolean; f: number; size?: number }> = ({ day, month, tone = 'red', cross, f, size = 460 }) => (
@@ -838,8 +839,8 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
         const out = interpolate(f, [10, 34], [0, 1], cl), inn = sp(f - 28, 13);
         return (
           <Stage f={f}>
-            <svg width="660" height="560" viewBox="0 0 660 560">
-              <g opacity={1 - out * 0.6} transform={`translate(${-out * 30} ${out * 30}) rotate(${-out * 8} 160 280)`}>{card(0, 40, 0.82)}</g>
+            <svg width="660" height="560" viewBox="0 0 660 560" style={{ overflow: 'visible' }}>
+              <g opacity={1 - out * 0.6} transform={`translate(${-out * 6} ${out * 24}) rotate(${-out * 6} 170 170)`}>{card(0, 40, 0.82)}</g>
               <path d="M300 300 h60 M340 276 l26 24 l-26 24" stroke={C.navy} strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={inn} />
               <g opacity={inn} transform={`translate(${(1 - inn) * 60} 0)`}>{card(310, 270, 0.82, { fresh: true })}</g>
             </svg>
@@ -847,7 +848,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
         );
       }
       const st = sp(f - 18, 9);
-      const z = art.mode === 'field' ? 1 + 0.25 * sp(f - 6, 16) : 1;
+      const z = art.mode === 'field' ? 1 + 0.08 * sp(f - 6, 16) : 1;
       return (
         <Stage f={f}>
           <svg width="640" height="520" viewBox="0 0 640 520">
@@ -911,7 +912,7 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
                 <circle cx="300" cy="170" r="80" fill={C.yellow} stroke={C.navy} strokeWidth="12" />
                 <path d="M160 500 v-120 a140 140 0 0 1 280 0 v120 z" fill={C.white} stroke={C.navy} strokeWidth="12" />
                 <path d="M240 300 c0 80 120 80 120 0" stroke={C.navy} strokeWidth="10" fill="none" /><circle cx="300" cy="400" r="24" fill={C.light} stroke={C.navy} strokeWidth="8" />
-                <path d="M280 440 h40 M300 420 v40" stroke={C.red} strokeWidth="10" strokeLinecap="round" />
+                
               </g>
             )}
             <path d="M110 70 L490 490 M490 70 L110 490" stroke={C.red} strokeWidth="22" strokeLinecap="round" strokeDasharray="570" strokeDashoffset={570 * (1 - cr)} opacity="0.9" />
@@ -933,11 +934,28 @@ export const ArtView: React.FC<{ art: Art; f: number }> = ({ art, f }) => {
         </Stage>
       );
     }
+    case 'docs': {
+      // What to bring: each spoken item lands on the pile, the newest one is in front.
+      const item = (i: number, x: number, y: number, rot: number, body: React.ReactNode) => {
+        if (i > art.n) return null;
+        const e = i === art.n ? sp(f - 2, 11) : 1;
+        return <g key={i} transform={`translate(${x} ${y + (1 - e) * -140}) rotate(${rot}) scale(${i === art.n ? (art.n === 1 ? 1.05 : 0.8) + 0.25 * e : 0.86})`} opacity={i === art.n ? e : 0.6}>{body}</g>;
+      };
+      return (
+        <Stage f={f}>
+          <svg width="640" height="600" viewBox="0 0 640 600">
+            {item(1, art.n === 1 ? 95 : 40, art.n === 1 ? 160 : 40, -5, <g><rect width="340" height="214" rx="22" fill="#dfe8f5" stroke={C.navy} strokeWidth="10" /><rect width="340" height="54" rx="22" fill={C.navy} /><text x="22" y="38" fill={C.white} style={{ font: `900 24px ${F}`, letterSpacing: 2 }}>AUSWEIS</text><circle cx="76" cy="120" r="28" fill={C.yellow} /><path d="M34 196 a42 42 0 0 1 84 0 z" fill={C.yellow} />{[96, 130, 164].map((y, i) => <rect key={i} x="150" y={y} width={[160, 130, 100][i]} height="14" rx="7" fill={C.mid} opacity="0.5" />)}</g>)}
+            {item(2, 360, 130, 6, <g><rect width="190" height="244" rx="10" fill={C.white} stroke={C.navy} strokeWidth="10" /><rect x="18" y="18" width="154" height="208" fill="#dfe8f5" /><circle cx="95" cy="98" r="42" fill={C.yellow} stroke={C.navy} strokeWidth="6" /><path d="M28 226 a67 67 0 0 1 134 0 z" fill={C.green} stroke={C.navy} strokeWidth="6" /></g>)}
+            {item(3, 110, 310, -3, <g><rect width="360" height="226" rx="20" fill="#f6d3dc" stroke={C.navy} strokeWidth="10" /><text x="92" y="44" fill={C.navy} style={{ font: `900 24px ${F}`, letterSpacing: 1 }}>FÜHRERSCHEIN</text><rect x="20" y="18" width="54" height="36" rx="6" fill={C.navy} /><rect x="20" y="70" width="88" height="116" rx="10" fill="#e9a9ba" />{[84, 112, 140, 168].map((y, i) => <rect key={i} x="130" y={y} width={[180, 150, 170, 120][i]} height="12" rx="6" fill={C.navy} opacity="0.35" />)}</g>)}
+          </svg>
+        </Stage>
+      );
+    }
     case 'post': {
       const fly = interpolate(f, [8, 50], [0, 1], cl);
       return (
         <Stage f={f}>
-          <svg width="640" height="520" viewBox="0 0 640 520">
+          <svg width="640" height="520" viewBox="165 60 460 390" style={{ overflow: 'visible' }}>
             <path d="M380 420 V300 L480 220 L580 300 V420 Z" fill={C.yellow} stroke={C.navy} strokeWidth="12" strokeLinejoin="round" />
             <rect x="460" y="340" width="40" height="80" fill={C.navy} />
             <g transform={`translate(${40 + fly * 330} ${220 - Math.sin(fly * Math.PI) * 120}) rotate(${-10 + fly * 10})`} opacity={1}>

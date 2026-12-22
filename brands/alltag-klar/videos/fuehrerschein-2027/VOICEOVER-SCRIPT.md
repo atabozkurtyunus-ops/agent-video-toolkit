@@ -6,7 +6,7 @@ offizielle Quelle für den Fall "abgelaufener Führerschein").
 
 ## 0. Einstieg
 
-Hast du einen Kartenführerschein aus dem Jahr 2002, 2003 oder 2004? Dann musst du ihn bis zum 19. Januar 2027 umtauschen. Danach ist er nicht mehr gültig. Willkommen bei Alltag Klar. In diesem Video erfährst du: Betrifft es dich? Was musst du mitbringen? Und was kostet es? Los geht's.
+Nach dem 19. Januar 2027 ist dein Führerschein vielleicht ungültig. Das betrifft Karten aus den Jahren 2002, 2003 und 2004. Du musst sie vorher umtauschen. Willkommen bei Alltag Klar. In diesem Video erfährst du: Betrifft es dich? Was musst du mitbringen? Und was kostet es? Los geht's.
 
 Bild: Führerschein-Karte, Jahreszahl blinkt · Kalender "19. Januar 2027" mit Stift-Kreis · Karte mit rotem Stempel
 "ungültig" · Logo · drei Fragen als Liste.
@@ -51,6 +51,6 @@ Stempel "ungültig", Handy wird grau.
 
 ## 6. Schluss (letzte 20 Sekunden, Endbildschirm)
 
-Noch einmal kurz: Führerschein von 2002 bis 2004? Umtausch bis zum 19. Januar 2027. Mitbringen: Ausweis, Foto und alten Führerschein. Kosten: 26 Euro 50. Alle Quellen stehen in der Beschreibung. Von welchem Jahr ist dein Führerschein? Schreib es in die Kommentare.
+Noch einmal kurz: Führerschein von 2002 bis 2004? Umtausch bis zum 19. Januar 2027. Mitbringen: Ausweis, Foto und alten Führerschein. Kosten: 26 Euro 50. Alle Quellen stehen in der Beschreibung. Bald zeigen wir dir, was sich 2027 bei Strom und Pflege ändert. Abonniere Alltag Klar, dann verpasst du es nicht. Von welchem Jahr ist dein Führerschein? Schreib es in die Kommentare.
 
 Bild: links drei Zeilen (Frist, Mitbringen, Kosten), rechts frei für Endbildschirm · Frage groß.
