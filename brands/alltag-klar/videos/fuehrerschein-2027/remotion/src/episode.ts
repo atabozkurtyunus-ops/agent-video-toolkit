@@ -38,8 +38,8 @@ const BMVD = 'Bundesverkehrsministerium, Digitaler Führerschein';
 export const CHAPTERS: Chapter[] = [
   {
     n: 0, title: 'Führerschein umtauschen', beats: [
-      { s: 0, k: 'hook', words: 'Nach dem\n19. Januar 2027', tone: 'white', art: { a: 'licence', mode: 'front' } },
-      { s: 0, on: 'führerschein', k: 'hook', words: 'Führerschein\nungültig?', bg: 'danger', art: { a: 'licence', mode: 'invalid' } },
+      { s: 0, k: 'hook', words: 'Nach dem\n19. Januar 2027', key: '19. Januar 2027', say: '19', art: { a: 'licence', mode: 'front' } },
+      { s: 0, on: 'ist', k: 'hook', words: 'Führerschein\nungültig?', bg: 'danger', art: { a: 'licence', mode: 'invalid' } },
       { s: 1, k: 'hook', words: 'Karten von\n2002 bis 2004', tone: 'white', art: { a: 'licence', mode: 'field' } },
       { s: 2, k: 'hook', words: 'Vorher\numtauschen', tone: 'white', bg: 'solution', art: { a: 'licence', mode: 'swap' } },
       { s: 3, k: 'statement', text: 'Willkommen bei\nAlltag Klar', sub: 'Allgemeine Infos, keine Beratung im Einzelfall.', art: { a: 'smile' } },
