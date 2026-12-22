@@ -5,7 +5,8 @@
 - Geplant: So 27.12.2026, langes Video 12:00, Short 20:00 (Shorts bleiben auf Wunsch des Nutzers
   bei 20:00), beide ohne Premiere.
 - Danach: Short mit "Ähnliches Video" verknüpfen, Endbildschirm beider langen Videos gegenseitig setzen.
-- Im Schluss angekündigt: Strom und Pflege 2027 (Januar-Video).
+- 22.12.2026 abends: Schluss geändert, angekündigt ist jetzt "Nebenkosten prüfen" (nebenkosten-2027). Neue Datei:
+  fuehrerschein-neu-2.mp4. Die alte fuehrerschein-neu.mp4 (kündigt Strom und Pflege an) nicht hochladen.
 - 22.12.2026 abends: Short mit gesprochenem Neujahrsgruß am Ende (33 s), Wunsch des Nutzers über die Shorts-Session.
   Am selben Abend vom Nutzer freigegeben. Fassung ohne Gruß zusätzlich aufbewahrt: fuehrerschein-short-ohne-gruss.mp4.
 - Der Short (short/fuehrerschein-short.mp4, mit Gruß) wird laut Shorts-Session von dort hochgeladen, Termin

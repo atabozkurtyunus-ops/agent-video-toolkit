@@ -51,6 +51,6 @@ Stempel "ungültig", Handy wird grau.
 
 ## 6. Schluss (letzte 20 Sekunden, Endbildschirm)
 
-Noch einmal kurz: Führerschein von 2002 bis 2004? Umtausch bis zum 19. Januar 2027. Mitbringen: Ausweis, Foto und alten Führerschein. Kosten: 26 Euro 50. Alle Quellen stehen in der Beschreibung. Bald zeigen wir dir, was sich 2027 bei Strom und Pflege ändert. Abonniere Alltag Klar, dann verpasst du es nicht. Von welchem Jahr ist dein Führerschein? Schreib es in die Kommentare.
+Noch einmal kurz: Führerschein von 2002 bis 2004? Umtausch bis zum 19. Januar 2027. Mitbringen: Ausweis, Foto und alten Führerschein. Kosten: 26 Euro 50. Alle Quellen stehen in der Beschreibung. Bald prüfen wir zusammen deine Nebenkostenabrechnung. Abonniere Alltag Klar, dann verpasst du es nicht. Von welchem Jahr ist dein Führerschein? Schreib es in die Kommentare.
 
 Bild: links drei Zeilen (Frist, Mitbringen, Kosten), rechts frei für Endbildschirm · Frage groß.

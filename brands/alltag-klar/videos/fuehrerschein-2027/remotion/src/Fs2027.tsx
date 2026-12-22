@@ -335,10 +335,15 @@ const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) =>
       {next && (
         <div style={{ position: 'absolute', left: X, top: 230, width: 980, transform: `translateY(${(1 - ne) * 40}px)`, opacity: ne }}>
           <div style={{ display: 'flex', gap: 40, marginBottom: 34 }}>
-            <svg width="210" height="210" viewBox="0 0 210 210"><rect width="210" height="210" rx="40" fill={C.bone} /><path d="M118 24 L58 118 H98 L88 186 L152 92 H110 Z" fill={C.yellow} stroke={C.navy} strokeWidth="8" strokeLinejoin="round" transform={`rotate(${Math.sin(f / 7) * 4} 105 105)`} /></svg>
-            <svg width="210" height="210" viewBox="0 0 210 210"><rect width="210" height="210" rx="40" fill={C.bone} /><g transform={`translate(105 110) scale(${1 + 0.05 * Math.sin(f / 6)})`}><path d="M0 62 C-76 14 -72 -48 -34 -54 C-14 -57 -4 -44 0 -32 C4 -44 14 -57 34 -54 C72 -48 76 14 0 62 Z" fill={C.red} stroke={C.navy} strokeWidth="8" /></g></svg>
+            <svg width="210" height="210" viewBox="0 0 210 210"><rect width="210" height="210" rx="40" fill={C.bone} />
+              <rect x="44" y="28" width="104" height="150" rx="10" fill={C.white} stroke={C.navy} strokeWidth="8" />
+              {[56, 82, 108, 134].map((y, i) => <rect key={y} x="60" y={y} width={[70, 52, 66, 44][i]} height="10" rx="5" fill={i === 2 ? C.red : C.light} />)}
+              <g transform={`translate(${134 + Math.sin(f / 9) * 14} ${112 + Math.cos(f / 9) * 8})`}><path d="M22 22 L50 50" stroke={C.navy} strokeWidth="16" strokeLinecap="round" /><circle r="30" fill="rgba(242,201,76,0.45)" stroke={C.navy} strokeWidth="9" /></g></svg>
+            <svg width="210" height="210" viewBox="0 0 210 210"><rect width="210" height="210" rx="40" fill={C.bone} />
+              <path d="M105 32 L180 96 H160 V174 H50 V96 H30 Z" fill={C.green} stroke={C.navy} strokeWidth="8" strokeLinejoin="round" />
+              <rect x="88" y="126" width="34" height="48" fill={C.navy} /><rect x="64" y="100" width="24" height="22" fill={C.yellow} stroke={C.navy} strokeWidth="5" opacity={0.7 + 0.3 * Math.sin(f / 6)} /><rect x="122" y="100" width="24" height="22" fill={C.yellow} stroke={C.navy} strokeWidth="5" /></svg>
           </div>
-          <div style={{ fontSize: 84, fontWeight: 900, lineHeight: 1.04, letterSpacing: '-0.03em', color: C.white }}>Bald:<br /><span style={{ color: C.yellow }}>Strom und Pflege</span></div>
+          <div style={{ fontSize: 84, fontWeight: 900, lineHeight: 1.04, letterSpacing: '-0.03em', color: C.white }}>Bald:<br /><span style={{ color: C.yellow }}>Nebenkosten prüfen</span></div>
           {sub > 0 && <div style={{ marginTop: 34, display: 'inline-block', transform: `scale(${sub})`, transformOrigin: 'left center', background: C.yellow, color: C.navy, fontSize: 52, fontWeight: 900, padding: '16px 40px', borderRadius: 999 }}>Abonnieren</div>}
         </div>
       )}
