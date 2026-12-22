@@ -8,3 +8,5 @@
 - Im Schluss angekündigt: Strom und Pflege 2027 (Januar-Video).
 - 22.12.2026 abends: Short mit gesprochenem Neujahrsgruß am Ende (33 s), Wunsch des Nutzers über die Shorts-Session.
   Am selben Abend vom Nutzer freigegeben. Fassung ohne Gruß zusätzlich aufbewahrt: fuehrerschein-short-ohne-gruss.mp4.
+- Der Short (short/fuehrerschein-short.mp4, mit Gruß) wird laut Shorts-Session von dort hochgeladen, Termin
+  27.12.2026 20:00 Berlin. Link zum langen Video: noch nicht online, hier eintragen, sobald bekannt.
