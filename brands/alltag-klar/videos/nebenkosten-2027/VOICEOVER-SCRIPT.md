@@ -26,7 +26,7 @@ Mietvertrag daneben · Umzugswagen und Zeitstrahl · Haus mit einem dunklen Fens
 
 ## 3. Was darf nicht drinstehen?
 
-Schritt drei: Kosten, die dort nicht hingehören. Erstens: Reparaturen. Ist die Heizung kaputt? Dann zahlt der Vermieter die Reparatur. Die Wartung darf er aber auf dich umlegen. Zweitens: die Verwaltung. Die Hausverwaltung bezahlt dein Vermieter selbst. Drittens: Kabelfernsehen. Seit Juli 2024 darf die Kabelgebühr nicht mehr in deinen Nebenkosten stehen. Findest du so einen Posten? Dann streich ihn mit einem Stift an.
+Schritt drei: Kosten, die dort nicht hingehören. Erstens: Reparaturen. Ist die Heizung kaputt? Dann zahlt der Vermieter die Reparatur. Die Wartung darf er aber auf dich umlegen. Zweitens: die Verwaltung. Dein Vermieter bezahlt die Hausverwaltung selbst. Drittens: Kabelfernsehen. Seit Juli 2024 darf die Kabelgebühr nicht mehr in deinen Nebenkosten stehen. Findest du so einen Posten? Dann streich ihn mit einem Stift an.
 
 Bild: Abrechnung mit Zeilen, eine Zeile wird rot · Heizung mit Schraubenschlüssel · Haken bei "Wartung" · Büro mit
 Ordnern "Hausverwaltung" · Fernseher mit Kabel, Stecker wird gezogen, "Juli 2024" · Stift markiert die Zeile.
