@@ -1,0 +1,44 @@
+TITEL
+Nebenkostenabrechnung prüfen: 5 Fehler, die dich Geld kosten
+
+BESCHREIBUNG
+Kommt deine Nebenkostenabrechnung für 2025 erst jetzt? Dann musst du meistens nichts nachzahlen. Wir prüfen deine Abrechnung zusammen, in fünf Schritten. Am Ende zeigen wir dir, wie du damit Steuern sparen kannst.
+
+Das Wichtigste:
+Datum: Die Abrechnung muss 12 Monate nach dem Ende des Zeitraums bei dir sein
+Zahlen: Vorauszahlungen, Wohnungsgröße und Umzug prüfen
+Verboten: Reparaturen, Verwaltung und Kabelgebühr
+Heizung: Fehlt die Aufteilung der CO2-Kosten, darfst du deinen Anteil an den Heizkosten um 3 % kürzen
+Widerspruch: 12 Monate Zeit, aber achte auf die Zahlungsfrist
+
+KAPITEL
+<Kapitel>
+
+Musterbriefe der Verbraucherzentrale:
+Abrechnung zu spät: https://www.verbraucherzentrale.de/musterbriefe-und-tools/energie/musterbrief-verspaetete-betriebskostenabrechnung-nicht-bezahlen-91863
+Keine Abrechnung bekommen: https://www.verbraucherzentrale.de/musterbriefe-und-tools/energie/musterbrief-keine-betriebskostenabrechnung-erhalten-91862
+Widerspruch Heizkosten: https://www.verbraucherzentrale.de/musterbriefe-und-tools/energie/musterbrief-widerspruch-heizkostenabrechnung-preisfreier-wohnraum-86256
+
+Quellen (geprüft am 22.12.2026):
+Heizkostenabrechnung prüfen: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabrechnungen-pruefen-so-erkennen-sie-teure-fehler-29217
+Hohe Nachzahlung: https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/nachzahlungsschock-hilfe-bei-hoher-betriebs-und-heizkostenabrechnung-83065
+CO2-Kosten: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/so-viel-teurer-macht-der-co2preis-ihre-heizkosten-43806
+Kabelfernsehen: https://www.verbraucherzentrale.de/wissen/digitale-welt/fernsehen/nebenkostenprivileg-das-bedeutet-die-abschaffung-fuer-ihr-kabeltv-53330
+Frist, BGB § 556: https://www.gesetze-im-internet.de/bgb/__556.html
+Betriebskosten, BetrKV § 1: https://www.gesetze-im-internet.de/betrkv/__1.html
+Heizkosten, HeizkostenV § 7: https://www.gesetze-im-internet.de/heizkostenv/__7.html
+Kürzung, CO2KostAufG § 7: https://www.gesetze-im-internet.de/co2kostaufg/__7.html
+Steuern, EStG § 35a: https://www.gesetze-im-internet.de/estg/__35a.html
+
+Allgemeine Infos, keine Beratung im Einzelfall.
+
+#AlltagKlar #Nebenkosten #Mieter
+
+TAGS
+Nebenkostenabrechnung prüfen, Nebenkostenabrechnung, Nebenkostenabrechnung 2025, Betriebskostenabrechnung, Nebenkosten zu spät, Nebenkosten Widerspruch, Heizkostenabrechnung prüfen, CO2-Kosten Mieter, Nachzahlung Nebenkosten, Mieter Rechte, Alltag Klar
+
+ANGEPINNTER KOMMENTAR
+Musst du dieses Jahr nachzahlen, oder bekommst du Geld zurück? Schreib es hier.
+
+KAPAK
+kapak/kapak_A.png, kapak_B.png, kapak_C.png (alle drei in "Testen und vergleichen")

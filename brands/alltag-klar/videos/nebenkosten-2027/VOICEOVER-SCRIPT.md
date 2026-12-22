@@ -56,6 +56,6 @@ Hausmeister, Gartenschere · Arbeit mit Haken, Materialkiste ohne · Bescheinigu
 
 ## 7. Schluss (letzte 20 Sekunden, Endbildschirm)
 
-Noch einmal kurz: Prüf das Datum. Prüf deine Zahlen. Such verbotene Posten. Schau auf die Heizkosten. Und wenn etwas nicht stimmt, schreib einen Widerspruch. Alle Quellen stehen in der Beschreibung. Im nächsten Video geht es um deinen Strompreis 2027. Abonniere Alltag Klar, dann verpasst du es nicht. Musst du dieses Jahr nachzahlen, oder bekommst du Geld zurück? Schreib es in die Kommentare.
+Noch einmal kurz: Prüf das Datum. Rechne deine Zahlen nach. Such verbotene Posten. Schau auf die Heizkosten. Und wenn etwas nicht stimmt, schreib einen Widerspruch. Alle Quellen stehen in der Beschreibung. Im nächsten Video geht es um deinen Strompreis 2027. Abonniere Alltag Klar, dann verpasst du es nicht. Musst du dieses Jahr nachzahlen, oder bekommst du Geld zurück? Schreib es in die Kommentare.
 
 Bild: links fünf kurze Zeilen mit Haken, rechts frei für den Endbildschirm · nächstes Thema · Frage groß.
