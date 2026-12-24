@@ -1,5 +1,8 @@
 # Stand: Nebenkostenabrechnung prüfen
 
+- 24.12.2026 abends: **Film-Fassung fertig** (4:07, out/nebenkosten-film.mp4, -14,0 LUFS, 0 Fehler, 0 Hinweise). Drehbuch:
+  DREHBUCH-FILM.md. Wartet auf die Freigabe des Nutzers. Alle früheren Fassungen (nebenkosten.mp4, nebenkosten-lena.mp4)
+  nicht hochladen. Beim Upload "Veränderte oder synthetische Inhalte" auf Ja.
 - 24.12.2026: Umbau auf den Fotostil (Komposition NkFoto). Nutzer hat 14 neue Clips freigegeben (etwa 2 bis 3 USD),
   erstellt von der Shorts-Session, Ablage R2 alltag-klar/lena-foto/. nebenkosten.mp4 (Zeichnungen) nicht hochladen.
 - 22.12.2026: Video gerendert (4:14, projects/nebenkosten-2027/remotion/out/nebenkosten.mp4), -14,1 LUFS, 0 Fehler,
