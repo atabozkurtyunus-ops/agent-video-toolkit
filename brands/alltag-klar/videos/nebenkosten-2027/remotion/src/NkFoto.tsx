@@ -33,7 +33,7 @@ const Clip: React.FC<{ src: string; len: number; w?: number }> = ({ src, len, w 
 const words = (t: string) => t.toLowerCase().replace(/[^a-zäöüß0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 4);
 const cardText = (b: Beat) => (b.k === 'card' ? `${LABEL[b.kind][0]} ` : '') + ('text' in b ? `${b.text} ${('sub' in b && b.sub) || ''}` : 'words' in b ? b.words : 'value' in b ? `${b.value} ${b.unit}` : '').replace(/\n/g, ' ');
 // The card says it already when most of the sentence's words stand on it.
-const said = (b: Beat, sentence: string) => { if (b.k === 'figure' || (b.k === 'card' && b.kind === 'frist')) return true; // a number stands once const s = words(sentence), c = new Set(words(cardText(b))); return s.length > 0 && s.filter((w) => c.has(w)).length / s.length >= 0.5; };
+const said = (b: Beat, sentence: string) => { if (b.k === 'figure' || (b.k === 'card' && b.kind === 'frist')) return true; /* a number stands once */ const s = words(sentence), c = new Set(words(cardText(b))); return s.length > 0 && s.filter((w) => c.has(w)).length / s.length >= 0.5; };
 
 const Keyed: React.FC<{ t: string; k?: string; on: boolean; color: string; pop: number }> = ({ t, k, on, color, pop }) => (
   <>{t.split('\n').map((l, i) => { const p = k ? l.indexOf(k) : -1; return <div key={i}>{p < 0 ? l : <>{l.slice(0, p)}<span style={{ display: 'inline-block', whiteSpace: 'pre', color: on ? color : undefined, transform: `scale(${1 + 0.06 * pop})`, transformOrigin: 'left bottom' }}>{k}</span>{l.slice(p + k!.length)}</>}</div>; })}</>
