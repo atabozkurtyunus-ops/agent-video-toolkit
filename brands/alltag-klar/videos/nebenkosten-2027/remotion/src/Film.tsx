@@ -3,7 +3,7 @@ import { AbsoluteFill, Audio, Easing, OffthreadVideo, Sequence, getStaticFiles, 
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import TM from '../public/audio/film/timing.json';
-import { CROP, SHOTS, SKIP, SOURCES, STAND_IN } from './filmShots';
+import { CROP, SHOTS, SKIP, SOURCES, STAND_IN, WIDTH } from './filmShots';
 
 // Film look (chosen 24.12.2026): the scene fills the frame, no cards. One soft caption, coloured by who speaks.
 const FPS = 30, F = 'Fira Sans, system-ui, sans-serif';
@@ -22,13 +22,14 @@ const Vid: React.FC<{ c: string; w: number; y: number; len: number; style?: Reac
 };
 const Back: React.FC<{ c: string; len: number }> = ({ c, len }) => <Vid c={c} w={2300} y={0.3} len={len} style={{ left: -190, filter: 'blur(60px) brightness(.8)' }} />;
 const FADE = 'linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%)';
+const FADE2 = 'linear-gradient(90deg, transparent 0%, #000 11%, #000 89%, transparent 100%)';
 const Full: React.FC<{ c: string; close?: boolean; len: number; side: number }> = ({ c, close, len, side }) => {
-  const f = useCurrentFrame(); const w = close ? 1960 : 1240; const [n, k] = CROP[c] ?? [0.4, 0.32];
+  const f = useCurrentFrame(); const w = close ? 1480 : WIDTH[c] ?? 1140; const [n, k] = CROP[c] ?? [0.34, 0.26]; const m = close ? FADE2 : FADE;
   return (
     <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}>
-      {!close && <Back c={c} len={len} />}
-      <AbsoluteFill style={{ transform: `scale(${1 + f * (close ? 0.0010 : 0.0006)})`, transformOrigin: '50% 40%' }}>
-        <div style={{ position: 'absolute', left: (1920 - w) * (close ? 0.5 : side), top: 0, width: w, height: 1080, overflow: 'hidden', WebkitMaskImage: close ? undefined : FADE, maskImage: close ? undefined : FADE }}><Vid c={c} w={w} y={close ? k : n} len={len} /></div>
+      <Back c={c} len={len} />
+      <AbsoluteFill style={{ transform: `scale(${1 + f * (close ? 0.0009 : 0.0006)})`, transformOrigin: '50% 40%' }}>
+        <div style={{ position: 'absolute', left: (1920 - w) * (close ? 0.5 : side), top: 0, width: w, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}><Vid c={c} w={w} y={close ? k : n} len={len} /></div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -69,7 +70,7 @@ const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
       <Audio src={staticFile(`audio/film/${n}.mp3`)} />
       {shots.map(([a, c, k], i) => { const from = at(a), to = i + 1 < shots.length ? at(shots[i + 1][0]) : len, L = to - from; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k !== 'c' ? <Split a={c} b={k} len={L} /> : <Full c={c} close={k === 'c'} len={L} side={[0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 60%, rgba(0,0,0,.64) 100%)' }} />
-      {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 30px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
+      {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 36px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
       {end && f >= at(7) && f < at(9) && <div style={{ position: 'absolute', left: 60, top: 60 }}><div style={{ font: `900 64px/1.1 ${F}`, color: '#fff', textShadow: '0 3px 14px rgba(0,0,0,.8)' }}>Nächstes Mal: Strompreis</div>{f >= at(8) && <div style={{ marginTop: 22, display: 'inline-block', background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}</div>}
       {cur && !titleOn && <div style={{ position: 'absolute', left: end ? 60 : 180, width: end ? 900 : 1560, bottom: 66, textAlign: end ? 'left' : 'center', font: `700 ${end ? 56 : 64}px/1.2 ${F}`, color: VOICE[cur.w], textShadow: '0 3px 14px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.8)', textWrap: 'balance' }}>{cur.text}</div>}
     </AbsoluteFill>

@@ -2,7 +2,7 @@
 # usage: film_tts.py gen <L|N|V|B> | film_tts.py join
 import json,os,re,subprocess,sys,shutil
 ROOT='/home/user/agent-video-toolkit'; P=f'{ROOT}/projects/nebenkosten-2027'; O=f'{P}/audio/film'; SRC=f'{ROOT}/brands/alltag-klar/videos/nebenkosten-2027/DREHBUCH-FILM.md'
-REF={'N':("Meiner kam erst im Januar, viel zu spät! Danach darf er meistens nichts mehr nachfordern.",f'{O}/voices/N.wav'),
+REF={'N':("Meiner kam erst im Januar, viel zu spät! Danach darf er meistens nichts mehr nachfordern.",f'{O}/voices/N2.wav'),
      'B':("Zeigen Sie mir mal die Heizkosten. Das ist hier richtig, aber die Aufteilung fehlt ganz.",f'{O}/voices/B.wav'),
      'V':("Das stimmt alles so, bitte zahlen Sie! Irgendjemand muss das ja bezahlen, die kostet eben Geld.",f'{O}/voices/V2.wav')}
 M='Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
