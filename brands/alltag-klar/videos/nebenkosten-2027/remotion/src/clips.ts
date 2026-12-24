@@ -8,6 +8,8 @@ export const CLIPS: Record<number, string[]> = {
   4: ['nk_c_heizung', 'nk_c_heizung', 'nk_b_rechner', 'frage', 'nk_i_oeltank', 'ordner', 'vermieter', 'nk_j_altbau', 'ueber', 'froh', 'kaffee', 'teilt', 'klick'],
   5: ['zeigt', 'ordner', 'tippt', 'nk_k_brief', 'zeigt', 'kaffee', 'arme', 'ueber', 'nk_n_schluessel', 'klick', 'frage', 'nk_l_beratung', 'ordner'],
   6: ['froh', 'ordner', 'teilt', 'nk_m_hausmeister', 'nk_m_hausmeister', 'tippt', 'nk_k_brief'],
+  8: ['nk_a_briefkasten', 'nk_a_briefkasten', 'ueber', 'nk_n_schluessel', 'ordner', 'zeigt', 'froh', 'kaffee'],
+  9: ['vermieter', 'nk_a_briefkasten', 'frage', 'nein', 'nk_c_heizung', 'nk_d_handwerker', 'arme', 'zeigt'],
 };
 // Seconds to skip at the start (the box in nk_h bends in its first two seconds).
 export const SKIP: Record<string, number> = { nk_h_umzug: 2.4 };

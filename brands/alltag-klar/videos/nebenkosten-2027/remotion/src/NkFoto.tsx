@@ -5,7 +5,8 @@ import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import { Beat, CHAPTERS, Chapter } from './episode';
 import { CLIPS, CLOSE, SKIP, TOP } from './clips';
-import { FPS, LAYOUT, TIMING, WORDS, wordFrame } from './timing';
+import { TESTS } from './tests';
+import { FPS, LAYOUT, testLen, TIMING, WORDS, wordFrame } from './timing';
 
 // Photo look (Lena, 24.12.2026): a portrait clip on the right, ONE card and the subtitle on the left.
 // The card never repeats the subtitle: when it says the sentence, the subtitle stays away.
@@ -83,7 +84,7 @@ const Sub: React.FC<{ n: number; s: number; f: number; w?: number }> = ({ n, s, 
 
 const Head: React.FC<{ c: Chapter }> = ({ c }) => { const look = useLook(); const lt = look === 3; const C2 = lt ? { light: C.grey, white: C.navy, off: '#ddd3bf', done: C.navy } : { light: C.light, white: C.white, off: 'rgba(255,255,255,.2)', done: C.light }; return (
   <div style={{ position: 'absolute', left: LEFT[look], top: 70, width: W, fontFamily: F, color: C2.white }}>
-    <div style={{ display: 'flex', gap: 12 }}>{[1, 2, 3, 4, 5, 6].map((i) => <div key={i} style={{ height: 12, flex: 1, borderRadius: 6, background: c.n === LAST || i < c.n ? C2.done : i === c.n ? C.yellow : C2.off }} />)}</div>
+    <div style={{ display: 'flex', gap: 12 }}>{[1, 2, 3, 4, 5, 6].map((i) => <div key={i} style={{ height: 12, flex: 1, borderRadius: 6, background: c.n === LAST || (c.n < 8 && i < c.n) ? C2.done : i === c.n ? C.yellow : C2.off }} />)}</div>
     <div style={{ marginTop: 22, font: `700 38px/1 ${F}`, color: C2.light }}>{c.n >= 1 && c.n < LAST ? <><b style={{ fontWeight: 900, color: C2.white }}>{c.n <= 5 ? `Schritt ${c.n}` : 'Bonus'}</b>&nbsp;&nbsp;{c.title.replace('\n', ' ')}</> : 'Alltag Klar'}</div>
   </div>
 ); };
@@ -114,7 +115,7 @@ const Body: React.FC<{ c: Chapter; len: number }> = ({ c, len }) => {
   const sent = Math.max(0, tm.findIndex((x, i) => f >= x.start * FPS && (i === tm.length - 1 || f < tm[i + 1].start * FPS)));
   if (c.n === LAST) return <AbsoluteFill style={{ background: BG.normal, fontFamily: F }}><Audio src={staticFile('audio/07.mp3')} /><Close f={f} at={at} /></AbsoluteFill>;
   const tone = (b?.bg ?? c.bg ?? 'normal') as keyof typeof BG;
-  const starts = [...(c.n ? [0] : []), ...c.beats.map(start)];
+  const starts = [...(c.n && c.n < 8 ? [0] : []), ...c.beats.map(start)];
   const segs: { src: string; a: number; b: number }[] = [];
   CLIPS[c.n].forEach((src, i) => { const e = i + 1 < starts.length ? starts[i + 1] : len; const l = segs[segs.length - 1]; if (l && l.src === src) l.b = e; else segs.push({ src, a: starts[i], b: e }); });
   const bf = b ? f - start(b) : f;
@@ -131,7 +132,7 @@ const Body: React.FC<{ c: Chapter; len: number }> = ({ c, len }) => {
       {look === 3 && <><div style={{ position: 'absolute', left: 48, top: 48, width: 724, height: 1008, borderRadius: 44, background: KEY[tone] }} /><div style={{ position: 'absolute', left: 68, top: 36, width: 724, height: 988, borderRadius: 44, overflow: 'hidden' }}>{segs.map((q, i) => <Sequence key={i} from={q.a} durationInFrames={Math.max(1, q.b - q.a)} layout="none"><Clip src={q.src} len={q.b - q.a} w={724} h={988} /></Sequence>)}</div></>}
       <Head c={c} />
       {!b && <Panel f={f} fill={C.yellow}><div style={{ font: `700 46px/1 ${F}`, marginBottom: 18 }}>{c.n <= 5 ? `Schritt ${c.n} von 5` : 'Bonus'}</div><div style={{ font: `900 ${fit(c.title, 124)}px/1.02 ${F}`, letterSpacing: '-0.03em' }}>{c.title.split('\n').map((l, i) => <div key={i}>{l}</div>)}</div></Panel>}
-      {b && <BeatCard key={idx} b={b} f={bf + (idx === 0 && c.n === 0 ? 8 : 0)} kf={kf} tone={tone} big={c.n === 0} />}
+      {b && <BeatCard key={idx} b={b} f={bf + (idx === 0 && c.n === 0 ? 8 : 0)} kf={kf} tone={tone} big={c.n === 0 || c.n > 7} />}
       {b?.src && <div style={{ position: 'absolute', left: LEFT[look], bottom: 24, font: `700 28px/1 ${F}`, color: look === 3 ? C.grey : C.light }}>Quelle: {b.src}, Stand 22.12.2026</div>}
       {b && !(c.n === 0 && b.s === 0) && !said(b, tm[sent].text) && <Sub n={c.n} s={sent} f={f} />}
     </AbsoluteFill>
@@ -145,3 +146,5 @@ export const NkFoto: React.FC<{ look?: Look }> = ({ look = 1 }) => (
   </AbsoluteFill>
   </LookCtx.Provider>
 );
+
+export const NkTest: React.FC<{ n: 8 | 9; look: Look }> = ({ n, look }) => <LookCtx.Provider value={look}><Body c={TESTS.find((x) => x.n === n)!} len={testLen(n)} /></LookCtx.Provider>;

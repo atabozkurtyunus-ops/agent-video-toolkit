@@ -14,10 +14,14 @@ import w6 from '../public/audio/06-words.json';
 import t6 from '../public/audio/06-timing.json';
 import w7 from '../public/audio/07-words.json';
 import t7 from '../public/audio/07-timing.json';
+import w8 from '../public/audio/08-words.json';
+import t8 from '../public/audio/08-timing.json';
+import w9 from '../public/audio/09-words.json';
+import t9 from '../public/audio/09-timing.json';
 
 export const FPS = 30;
-export const TIMING: { text: string; start: number; end: number }[][] = [t0, t1, t2, t3, t4, t5, t6, t7];
-export const WORDS: { w: string; t: number }[][] = [w0, w1, w2, w3, w4, w5, w6, w7];
+export const TIMING: { text: string; start: number; end: number }[][] = [t0, t1, t2, t3, t4, t5, t6, t7, t8, t9];
+export const WORDS: { w: string; t: number }[][] = [w0, w1, w2, w3, w4, w5, w6, w7, w8, w9];
 const norm = (x: string) => x.toLowerCase().replace(/[^a-zäöüß0-9]/g, '');
 export const wordFrame = (n: number, s: number, word: string) => {
   const x = TIMING[n][s]; const hit = WORDS[n].find((q) => q.t >= x.start - 0.08 && q.t <= x.end && norm(q.w).startsWith(norm(word)));
@@ -25,6 +29,8 @@ export const wordFrame = (n: number, s: number, word: string) => {
 };
 const LAST = 7, TAIL = 12, END_HOLD = 165;
 export const LAYOUT = (() => {
-  let f = 0; const chapters = TIMING.map((t, n) => { const len = Math.ceil(t[t.length - 1].end * FPS) + (n === LAST ? END_HOLD : TAIL); const from = f; f += len; return { n, from, len }; });
+  let f = 0; const chapters = TIMING.slice(0, 8).map((t, n) => { const len = Math.ceil(t[t.length - 1].end * FPS) + (n === LAST ? END_HOLD : TAIL); const from = f; f += len; return { n, from, len }; });
   return { chapters, total: f };
 })();
+// 8 and 9 are test openings for the choice of style, not part of the video.
+export const testLen = (n: 8 | 9) => Math.ceil(TIMING[n][TIMING[n].length - 1].end * FPS) + 45;
