@@ -1,54 +1,84 @@
 import React from 'react';
-import { AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Audio, Easing, OffthreadVideo, Sequence, getStaticFiles, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import '@fontsource/fira-sans/700.css';
-import t10 from '../public/audio/10-timing.json';
+import '@fontsource/fira-sans/900.css';
+import TM from '../public/audio/film/timing.json';
+import { CROP, SHOTS, SKIP, SOURCES, STAND_IN } from './filmShots';
 
-// Film look (24.12.2026): the scene fills the frame, no cards, no bars. Only a soft caption; a second voice speaks.
+// Film look (chosen 24.12.2026): the scene fills the frame, no cards. One soft caption, coloured by who speaks.
 const FPS = 30, F = 'Fira Sans, system-ui, sans-serif';
-type Shot = { s: number; clip: string; w?: number; x?: number; y?: number; from?: number; split?: string; push?: number };
-const SHOTS: Shot[] = [
-  { s: 0, clip: 'nk_a_briefkasten', w: 1240, x: 0.6, y: 0.42 },
-  { s: 2, clip: 'nk_a_briefkasten', w: 1960, x: 0.5, y: 0.76, from: 1.2 },
-  { s: 3, clip: 'ueber', w: 1240, x: 0.4, y: 0.4, push: 0.0012 },
-  { s: 4, clip: 'klick', w: 1240, x: 0.62, y: 0.45 },
-  { s: 5, clip: 'droht', split: 'vermieter' },
-  { s: 6, clip: 'frage', w: 1240, x: 0.4, y: 0.4 },
-  { s: 7, clip: 'ordner', w: 1240, x: 0.6, y: 0.45 },
-  { s: 8, clip: 'ueber', w: 1960, x: 0.5, y: 0.3, from: 2, push: 0.002 },
-  { s: 9, clip: 'froh', w: 1240, x: 0.45, y: 0.42 },
-  { s: 10, clip: 'kaffee', w: 1240, x: 0.6, y: 0.4 },
-];
-export const FILM_LEN = Math.ceil(t10[t10.length - 1].end * FPS) + 40;
-const Full: React.FC<{ q: Shot }> = ({ q }) => {
-  const f = useCurrentFrame(); const w = q.w ?? 1240, h = w * 16 / 9; const src = staticFile(`lena/${q.clip}.mp4`); const st = Math.round((q.from ?? 0) * FPS);
-  const m = 'linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%)';
+type Line = { w: string; text: string; start: number; end: number };
+const T = TM as unknown as Record<string, Line[]>;
+const VOICE: Record<string, string> = { L: '#ffffff', N: '#a9d4ff', V: '#ffcf8a', B: '#b6ecc4' };
+const HOLD: Record<number, number> = { 0: 24, 7: 165 }, PAUSE = 14, LAST = 7;
+export const FILM = (() => { let f = 0; const s = Object.keys(T).map(Number).map((n) => { const len = Math.ceil(T[n][T[n].length - 1].end * FPS) + (HOLD[n] ?? PAUSE); const from = f; f += len; return { n, from, len }; }); return { s, total: f }; })();
+const have = new Set(getStaticFiles().map((x) => x.name));
+const file = (c: string) => `lena/${have.has(`lena/${c}.mp4`) ? c : STAND_IN[c] ?? c}.mp4`;
+const CLIP = 5 * FPS - 3;
+
+const Vid: React.FC<{ c: string; w: number; y: number; len: number; style?: React.CSSProperties }> = ({ c, w, y, len, style }) => {
+  const h = w * 16 / 9, sk = Math.round((SKIP[c] ?? 0) * FPS);
+  return <OffthreadVideo muted startFrom={sk} playbackRate={Math.min(1, (CLIP - sk) / len)} src={staticFile(file(c))} style={{ position: 'absolute', width: w, height: h, top: (1080 - h) * y, ...style }} />;
+};
+const Back: React.FC<{ c: string; len: number }> = ({ c, len }) => <Vid c={c} w={2300} y={0.3} len={len} style={{ left: -190, filter: 'blur(60px) brightness(.8)' }} />;
+const FADE = 'linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%)';
+const Full: React.FC<{ c: string; close?: boolean; len: number; side: number }> = ({ c, close, len, side }) => {
+  const f = useCurrentFrame(); const w = close ? 1960 : 1240; const [n, k] = CROP[c] ?? [0.4, 0.32];
   return (
     <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}>
-      <OffthreadVideo muted startFrom={st} src={src} style={{ position: 'absolute', width: 2300, height: 2300 * 16 / 9, left: -190, top: (1080 - 2300 * 16 / 9) * 0.3, filter: 'blur(60px) brightness(.8)' }} />
-      <AbsoluteFill style={{ transform: `scale(${1 + f * (q.push ?? 0.0006)})`, transformOrigin: '50% 40%' }}>
-        <div style={{ position: 'absolute', left: (1920 - w) * (q.x ?? 0.5), top: 0, width: w, height: 1080, overflow: 'hidden', WebkitMaskImage: w < 1900 ? m : undefined, maskImage: w < 1900 ? m : undefined }}>
-          <OffthreadVideo muted startFrom={st} src={src} style={{ position: 'absolute', width: w, height: h, top: (1080 - h) * (q.y ?? 0.4) }} />
-        </div>
+      {!close && <Back c={c} len={len} />}
+      <AbsoluteFill style={{ transform: `scale(${1 + f * (close ? 0.0010 : 0.0006)})`, transformOrigin: '50% 40%' }}>
+        <div style={{ position: 'absolute', left: (1920 - w) * (close ? 0.5 : side), top: 0, width: w, height: 1080, overflow: 'hidden', WebkitMaskImage: close ? undefined : FADE, maskImage: close ? undefined : FADE }}><Vid c={c} w={w} y={close ? k : n} len={len} /></div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
 };
-const Split: React.FC<{ q: Shot }> = ({ q }) => {
-  const f = useCurrentFrame(); const p = interpolate(f, [0, 9], [0, 1], { extrapolateRight: 'clamp' });
-  const half = (clip: string, left: number, dx: number) => <div style={{ position: 'absolute', left, top: 0, width: 955, height: 1080, overflow: 'hidden', transform: `translateX(${dx * (1 - p)}px)` }}><OffthreadVideo muted src={staticFile(`lena/${clip}.mp4`)} style={{ position: 'absolute', width: 955, height: 1698, top: -618 * 0.38, transform: `scale(${1.02 + f * 0.0006})` }} /></div>;
-  return <AbsoluteFill style={{ background: '#000' }}>{half(q.clip, 0, 0)}{half(q.split!, 965, 0)}</AbsoluteFill>;
+const Split: React.FC<{ a: string; b: string; len: number }> = ({ a, b, len }) => {
+  const f = useCurrentFrame();
+  const half = (c: string, left: number) => <div style={{ position: 'absolute', left, top: 0, width: 955, height: 1080, overflow: 'hidden' }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1.02 + f * 0.0006})` }}><Vid c={c} w={955} y={CROP[c]?.[0] ?? 0.4} len={len} /></div></div>;
+  return <AbsoluteFill style={{ background: '#000' }}>{half(a, 0)}{half(b, 965)}</AbsoluteFill>;
 };
-export const Film: React.FC = () => {
-  const f = useCurrentFrame(); const at = (s: number) => Math.round(t10[s].start * FPS);
-  const s = t10.findIndex((x) => f >= x.start * FPS && f < (x.end + 0.2) * FPS);
-  const voice = s === 5 ? '#ffd9a0' : '#ffffff';
+// The opening title: the picture falls out of focus and the channel's name stands on it.
+const TitleShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
+  const f = useCurrentFrame(); const p = interpolate(f, [0, 14], [0, 1], { extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic) });
   return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <Audio src={staticFile('audio/10.mp3')} />
-      <Audio src={staticFile('music/bed.mp3')} volume={(q) => interpolate(q, [0, 20, FILM_LEN - 30, FILM_LEN], [0, 0.045, 0.045, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} />
-      {SHOTS.map((q, i) => { const a = at(q.s), b = i + 1 < SHOTS.length ? at(SHOTS[i + 1].s) : FILM_LEN; return <Sequence key={i} from={a} durationInFrames={b - a}>{q.split ? <Split q={q} /> : <Full q={q} />}</Sequence>; })}
-      <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 62%, rgba(0,0,0,.62) 100%)' }} />
-      {s >= 0 && <div style={{ position: 'absolute', left: 120, right: 120, bottom: 74, textAlign: 'center', font: `700 66px/1.2 ${F}`, color: voice, textShadow: '0 3px 14px rgba(0,0,0,.85)' }}>{t10[s].text}</div>}
+    <AbsoluteFill style={{ background: '#17120e' }}>
+      <Back c={c} len={len} /><AbsoluteFill style={{ background: 'rgba(10,18,36,.55)' }} />
+      <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', textAlign: 'center', opacity: p, transform: `scale(${1.08 - 0.08 * p + f * 0.0005})` }}>
+        <div style={{ font: `900 210px/1 ${F}`, letterSpacing: '-0.04em', color: '#fff' }}>Alltag <span style={{ color: '#f2c94c' }}>Klar</span></div>
+        <div style={{ marginTop: 40, font: `700 54px/1.2 ${F}`, color: '#fff' }}>Erfundene Geschichte, echte Regeln</div>
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };
+// The close: Lena on the left, the right side is out of focus and free for YouTube's end screen.
+const EndShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
+  const f = useCurrentFrame(); const m = 'linear-gradient(90deg, #000 78%, transparent 100%)';
+  return <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}><Back c={c} len={len} /><AbsoluteFill style={{ background: 'linear-gradient(90deg, transparent 40%, rgba(10,18,36,.55) 62%)' }} />
+    <div style={{ position: 'absolute', left: 0, top: 0, width: 900, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1 + f * 0.0005})` }}><Vid c={c} w={900} y={CROP[c]?.[0] ?? 0.4} len={len} /></div></div></AbsoluteFill>;
+};
+
+const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
+  const f = useCurrentFrame(); const t = T[n]; const at = (s: number) => (s === 0 ? 0 : Math.round(t[s].start * FPS));
+  const s = t.findIndex((x, i) => f >= at(i) && f < Math.min(x.end * FPS + 9, i + 1 < t.length ? at(i + 1) : 1e9));
+  const shots = SHOTS[n]; const cur = s >= 0 ? t[s] : undefined; const src = s >= 0 ? SOURCES[`${n}-${s}`] : undefined;
+  const titleOn = n === 0 && f >= at(shots[shots.length - 1][0]);
+  const end = n === LAST;
+  return (
+    <AbsoluteFill style={{ background: '#000', fontFamily: F }}>
+      <Audio src={staticFile(`audio/film/${n}.mp3`)} />
+      {shots.map(([a, c, k], i) => { const from = at(a), to = i + 1 < shots.length ? at(shots[i + 1][0]) : len, L = to - from; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k !== 'c' ? <Split a={c} b={k} len={L} /> : <Full c={c} close={k === 'c'} len={L} side={[0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
+      <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 60%, rgba(0,0,0,.64) 100%)' }} />
+      {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 30px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
+      {end && f >= at(7) && f < at(9) && <div style={{ position: 'absolute', left: 60, top: 60 }}><div style={{ font: `900 64px/1.1 ${F}`, color: '#fff', textShadow: '0 3px 14px rgba(0,0,0,.8)' }}>Nächstes Mal: Strompreis</div>{f >= at(8) && <div style={{ marginTop: 22, display: 'inline-block', background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}</div>}
+      {cur && !titleOn && <div style={{ position: 'absolute', left: end ? 60 : 180, width: end ? 900 : 1560, bottom: 66, textAlign: end ? 'left' : 'center', font: `700 ${end ? 56 : 64}px/1.2 ${F}`, color: VOICE[cur.w], textShadow: '0 3px 14px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.8)', textWrap: 'balance' }}>{cur.text}</div>}
+    </AbsoluteFill>
+  );
+};
+const BED = 150 * FPS;
+export const Film: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    {FILM.s.map((q) => <Sequence key={q.n} from={q.from} durationInFrames={q.len} name={`Szene ${q.n}`}><Scene n={q.n} len={q.len} /></Sequence>)}
+    {Array.from({ length: Math.ceil(FILM.total / (BED - 30)) }).map((_, i) => <Sequence key={i} from={i * (BED - 30)} durationInFrames={BED} layout="none"><Audio src={staticFile('music/bed.mp3')} volume={(q) => 0.04 * interpolate(q, [0, 30, BED - 30, BED], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} /></Sequence>)}
+  </AbsoluteFill>
+);
