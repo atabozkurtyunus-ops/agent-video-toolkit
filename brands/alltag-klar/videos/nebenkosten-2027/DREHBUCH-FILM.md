@@ -1,7 +1,7 @@
 # Drehbuch: Mein Nachbar muss nichts nachzahlen
 
 Film-Fassung vom 24.12.2026. Der Nutzer hat die Beispielszene freigegeben (Vollbild, keine Karten, zweite Stimme).
-Die Geschichte ist erfunden, das steht am Anfang im Bild und wird am Ende gesagt. Fakten: `facts.md`.
+Jede Szene endet mit einem Satz, der neugierig auf die nächste macht (Wunsch des Nutzers). Die Geschichte ist erfunden, das steht am Anfang im Bild und wird am Ende gesagt. Fakten: `facts.md`.
 L = Lena (Ich-Erzählerin), N = Nachbar, V = Vermieter, B = Beraterin.
 
 ## 0. Einstieg
@@ -9,6 +9,7 @@ L = Lena (Ich-Erzählerin), N = Nachbar, V = Vermieter, B = Beraterin.
 L: Mein Nachbar muss nichts nachzahlen. Ich schon.
 L: Wir wohnen im selben Haus. Wir haben den gleichen Vermieter.
 L: Der Unterschied? Ein paar Tage.
+L: Aber am Ende bekomme ich Geld zurück.
 L: Willkommen bei Alltag Klar.
 
 Text im Bild: Erfundene Geschichte, echte Regeln.
@@ -20,10 +21,11 @@ L: Nebenkosten für 2025. Ich soll nachzahlen.
 L: Eine Woche später treffe ich meinen Nachbarn im Treppenhaus. Er hat den gleichen Brief. Aber er lacht.
 N: Meiner kam erst im Januar. Zu spät!
 L: Zu spät? Wieso?
-N: Für 2025 hatte er nur bis zum 31. Dezember 2026 Zeit. Danach darf er meistens nichts mehr nachfordern.
+N: Für 2025 hatte der Vermieter nur bis zum 31. Dezember 2026 Zeit. Danach darf er meistens nichts mehr nachfordern.
 L: Meistens?
 N: Außer, er kann nichts für die Verspätung. Und wenn ich Geld zurückbekomme? Das bekomme ich trotzdem.
 L: Mein Brief kam am 29. Dezember. Also pünktlich. Schade.
+L: Dann schaue ich genauer hin. Und da stimmt etwas nicht.
 
 ## 2. Am Küchentisch
 
@@ -33,6 +35,7 @@ L: Aber Moment. Die Wohnung über mir steht seit Monaten leer. Zahle ich die etw
 L: Am nächsten Tag rufe ich den Vermieter an.
 V: Irgendjemand muss das ja bezahlen!
 L: Aber nicht ich. Diese Kosten darf er nicht einfach auf uns verteilen.
+L: Und das ist noch nicht alles.
 
 ## 3. Drei Zeilen
 
@@ -45,6 +48,7 @@ L: Auch die bezahlt er selbst.
 L: Dann finde ich noch etwas: Kabelfernsehen. Seit Juli 2024 darf das nicht mehr in den Nebenkosten stehen.
 V: Das stimmt alles so, bitte zahlen Sie!
 L: Hm, wirklich?
+L: Einen Fehler habe ich fast übersehen.
 
 ## 4. Die Beraterin
 
@@ -57,6 +61,7 @@ B: Einen Teil davon muss oft der Vermieter zahlen. Je schlechter das Haus gedäm
 B: Hier fehlt die Aufteilung ganz. Dann dürfen Sie Ihren Anteil an den Heizkosten um 3 Prozent kürzen.
 L: Das wusste ich nicht.
 L: Kennst du jemanden, der zur Miete wohnt? Dann schick das Video weiter. Und abonniere Alltag Klar.
+L: Denn jetzt mache ich fast einen teuren Fehler.
 
 ## 5. Der Widerspruch
 
@@ -66,6 +71,7 @@ L: Also zahle ich erst mal nicht?
 B: Vorsicht! Die Nachzahlung ist oft schon nach einem Monat fällig. Wer nicht zahlt, kann im schlimmsten Fall die Wohnung verlieren.
 B: Sie können auch zahlen und dazuschreiben: unter Vorbehalt der Rückforderung.
 L: Genau so mache ich es. Und zu Hause schreibe ich den Brief. Zeile für Zeile. Was ist falsch, und warum?
+L: Ob das reicht?
 
 ## 6. Der zweite Brief
 
