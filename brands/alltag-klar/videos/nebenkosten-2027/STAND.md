@@ -1,5 +1,8 @@
 # Stand: Nebenkostenabrechnung prüfen
 
+- 24.12.2026: Zweite Film-Fassung (nebenkosten-film-2.mp4) nach Hinweisen des Nutzers: Gespräche bleiben an einem Ort,
+  neueres Haus. Haus-Clip: Pixabay 383765 von cami_snapshot (https://pixabay.com/videos/id-383765/), Pixabay-Lizenz.
+  nebenkosten-film.mp4 nicht mehr verwenden.
 - 24.12.2026 abends: **Film-Fassung fertig** (4:07, out/nebenkosten-film.mp4, -14,0 LUFS, 0 Fehler, 0 Hinweise). Drehbuch:
   DREHBUCH-FILM.md. Wartet auf die Freigabe des Nutzers. Alle früheren Fassungen (nebenkosten.mp4, nebenkosten-lena.mp4)
   nicht hochladen. Beim Upload "Veränderte oder synthetische Inhalte" auf Ja.
