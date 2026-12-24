@@ -69,7 +69,7 @@ L: Und was mache ich jetzt?
 B: Sie dürfen die Rechnungen und Belege ansehen. Und dann schreiben Sie einen Widerspruch. Dafür haben Sie 12 Monate Zeit.
 L: Also zahle ich erst mal nicht?
 B: Vorsicht! Die Nachzahlung ist oft schon nach einem Monat fällig. Wer nicht zahlt, kann im schlimmsten Fall die Wohnung verlieren.
-B: Sie können auch zahlen und dazuschreiben: unter Vorbehalt der Rückforderung.
+B: Sie können auch zahlen und schreiben dazu: unter Vorbehalt der Rückforderung.
 L: Genau so mache ich es. Und zu Hause schreibe ich den Brief. Zeile für Zeile. Was ist falsch, und warum?
 L: Ob das reicht?
 
