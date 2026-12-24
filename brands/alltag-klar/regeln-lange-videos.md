@@ -63,3 +63,6 @@ Zeichnungen wirken zu kindlich, 79 % des Publikums sind 55 oder älter.
   zwei Orte richtig.
 - Figuren bleiben gleich: Lena, Nachbar (weißes Haar, grauer Schal), Vermieter (Schnurrbart), Beraterin (grüne Jacke).
 - Unschärfe für den Hintergrund vorher mit ffmpeg rechnen, sonst dauert der Render fünfmal so lang.
+- **Mimik passend zum Anlass** (Nutzer, 24.12.2026): kein Entsetzen wegen einer Rechnung, kein schallendes Lachen im
+  Gespräch. Ruhige Stellen der Clips nehmen, neue Clips mit "calm, everyday expression" bestellen.
+- Beraterin: etwa 40, nicht im Rentenalter. Häuser gepflegt, nicht verfallen.

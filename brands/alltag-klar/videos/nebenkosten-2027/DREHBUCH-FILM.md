@@ -18,7 +18,7 @@ Text im Bild: Erfundene Geschichte, echte Regeln.
 
 L: Ende Dezember. Ein Brief vom Vermieter.
 L: Nebenkosten für 2025. Ich soll nachzahlen.
-L: Eine Woche später treffe ich meinen Nachbarn im Treppenhaus. Er hat den gleichen Brief. Aber er lacht.
+L: Eine Woche später treffe ich meinen Nachbarn im Treppenhaus. Er hat den gleichen Brief. Aber er lächelt nur.
 N: Meiner kam erst im Januar. Zu spät!
 L: Zu spät? Wieso?
 N: Für 2025 hatte der Vermieter nur bis zum 31. Dezember 2026 Zeit. Danach darf er meistens nichts mehr nachfordern.

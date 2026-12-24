@@ -3,15 +3,16 @@
 // A conversation stays in one place: whoever answers is shown where the scene happens. Fourth value: start second.
 export type Shot = [number, string, string?, number?];
 export const SHOTS: Record<number, Shot[]> = {
-  0: [[0, 'nk_o_nachbar_lacht'], [1, 'ueber', 'c'], [2, 'haus_neu'], [3, 'vermieter'], [4, 'frage'], [6, 'nk_t_lena_freut'], [7, 'kaffee', 'title']],
-  1: [[0, 'nk_a_briefkasten'], [2, 'nk_a_briefkasten', 'c'], [3, 'ueber'], [4, 'flur'], [5, 'nk_o_nachbar_lacht'], [7, 'nk_o_nachbar_lacht', 'c'], [9, 'flur', 'c', 2.4], [11, 'nk_p_nachbar_spricht'], [12, 'nk_p_nachbar_spricht', 'c', 2], [13, 'flur', 'c', 0.4], [14, 'nk_p_nachbar_spricht'], [15, 'nk_o_nachbar_lacht'], [17, 'nk_a_briefkasten'], [19, 'arme'], [20, 'ordner'], [21, 'nk_b_rechner']],
-  2: [[0, 'ordner'], [1, 'nk_b_rechner'], [3, 'ordner'], [4, 'tippt'], [5, 'ueber', 'c'], [6, 'nk_g_leer'], [7, 'frage'], [8, 'nk_q_lena_telefon'], [9, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [10, 'arme'], [12, 'ordner', 'c']],
+  0: [[0, 'nk_p_nachbar_spricht', 'n', 0.4], [1, 'arme', 'n', 0.9], [2, 'haus_neu'], [3, 'vermieter', 'n', 2.2], [4, 'frage'], [6, 'nein', 'n', 3], [7, 'kaffee', 'title']],
+  1: [[0, 'nk_a_briefkasten'], [2, 'nk_a_briefkasten', 'c'], [3, 'arme', 'n', 1], [4, 'nk_p_nachbar_spricht', 'n', 0.3], [7, 'nk_p_nachbar_spricht', 'c', 2], [9, 'nk_o_nachbar_lacht', 'n', 2.9], [11, 'nk_p_nachbar_spricht', 'n', 1.9], [13, 'nk_o_nachbar_lacht', 'c', 3], [14, 'nk_p_nachbar_spricht', 'n', 2.2], [16, 'nk_p_nachbar_spricht', 'c', 0.6], [17, 'nk_a_briefkasten'], [19, 'arme'], [20, 'ordner'], [21, 'nk_b_rechner']],
+  2: [[0, 'ordner'], [1, 'nk_b_rechner'], [3, 'ordner'], [4, 'tippt'], [5, 'ueber', 'n', 1.6], [6, 'nk_g_leer'], [7, 'frage'], [8, 'nk_q_lena_telefon'], [9, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [10, 'arme'], [12, 'ordner', 'c']],
   3: [[0, 'ordner'], [1, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [3, 'nk_c_heizung'], [4, 'nk_d_handwerker'], [6, 'nk_e_verwaltung'], [7, 'nk_r_vermieter_telefon'], [8, 'nk_q_lena_telefon'], [9, 'nk_f_kabel'], [10, 'tippt'], [11, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [12, 'frage'], [13, 'ordner', 'c']],
-  4: [[0, 'klick'], [1, 'nk_l_beratung'], [3, 'nk_s_beraterin'], [4, 'nk_c_heizung'], [5, 'nk_l_beratung'], [6, 'nk_i_oeltank'], [7, 'nk_s_beraterin'], [8, 'nk_l_beratung', 'r'], [10, 'vermieter'], [11, 'haus_neu'], [12, 'nk_s_beraterin'], [14, 'nk_l_beratung', 'r', 2.5], [15, 'kaffee'], [16, 'teilt'], [18, 'flur']],
+  4: [[0, 'klick'], [1, 'nk_l_beratung'], [3, 'nk_s_beraterin'], [4, 'nk_c_heizung'], [5, 'nk_l_beratung'], [6, 'nk_i_oeltank'], [7, 'nk_s_beraterin'], [8, 'nk_l_beratung', 'r'], [10, 'vermieter'], [11, 'haus_neu'], [12, 'nk_s_beraterin'], [14, 'nk_l_beratung', 'r', 2.5], [15, 'kaffee'], [16, 'teilt'], [18, 'arme', 'n', 1.2]],
   5: [[0, 'nk_l_beratung', 'r', 1], [1, 'nk_s_beraterin'], [2, 'nk_l_beratung'], [4, 'nk_l_beratung', 'r', 3], [5, 'nk_s_beraterin', 'c'], [6, 'nk_l_beratung'], [7, 'nk_n_schluessel'], [8, 'nk_s_beraterin', 'n', 1.5], [9, 'klick'], [10, 'nk_k_brief'], [12, 'nk_k_brief', 'c'], [13, 'frage']],
-  6: [[0, 'haus_neu'], [1, 'nk_a_briefkasten'], [2, 'nk_t_lena_freut'], [3, 'froh'], [4, 'nk_o_nachbar_lacht'], [5, 'kaffee'], [6, 'ordner'], [7, 'nk_p_nachbar_spricht'], [8, 'nk_m_hausmeister'], [9, 'nk_d_handwerker'], [10, 'nk_p_nachbar_spricht']],
-  7: [[0, 'zeigt'], [1, 'nk_b_rechner'], [2, 'ordner'], [3, 'nk_k_brief'], [4, 'kaffee'], [6, 'teilt'], [7, 'zeigt'], [8, 'klick'], [9, 'frage'], [10, 'froh']],
+  6: [[0, 'haus_neu'], [1, 'nk_a_briefkasten'], [2, 'nk_t_lena_freut'], [3, 'nein', 'n', 3], [4, 'nk_o_nachbar_lacht', 'n', 2.9], [5, 'kaffee'], [6, 'ordner'], [7, 'nk_p_nachbar_spricht'], [8, 'nk_m_hausmeister'], [9, 'nk_d_handwerker'], [10, 'nk_p_nachbar_spricht']],
+  7: [[0, 'zeigt'], [1, 'nk_b_rechner'], [2, 'ordner'], [3, 'nk_k_brief'], [4, 'arme', 'n', 0.2], [6, 'teilt'], [7, 'zeigt'], [8, 'klick'], [9, 'frage'], [10, 'kaffee']],
 };
+// Faces stay calm and fit the matter: no shock (flur), no roaring laugh (first 2.8 s of nk_o), no raised fists (froh).
 // Vertical crop: 0 keeps the top of the clip, 1 the bottom. First number normal, second close.
 export const CROP: Record<string, [number, number]> = {
   nk_a_briefkasten: [0.42, 0.76], nk_b_rechner: [0.8, 0.72], nk_f_kabel: [0.88, 0.95], nk_n_schluessel: [0.88, 0.95], nk_s_beraterin: [0.62, 0.52], nk_k_brief: [0.55, 0.7], nk_m_hausmeister: [0.25, 0.3], nk_d_handwerker: [0.3, 0.3],
