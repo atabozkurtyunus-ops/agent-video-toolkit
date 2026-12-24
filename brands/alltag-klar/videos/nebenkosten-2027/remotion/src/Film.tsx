@@ -3,7 +3,7 @@ import { AbsoluteFill, Audio, Easing, OffthreadVideo, Sequence, getStaticFiles, 
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import TM from '../public/audio/film/timing.json';
-import { CROP, SHOTS, SKIP, SOURCES, STAND_IN, WIDTH } from './filmShots';
+import { CROP, SHOTS, type Shot, SKIP, SOURCES, STAND_IN, WIDTH } from './filmShots';
 
 // Film look (chosen 24.12.2026): the scene fills the frame, no cards. One soft caption, coloured by who speaks.
 const FPS = 30, F = 'Fira Sans, system-ui, sans-serif';
@@ -16,12 +16,14 @@ const have = new Set(getStaticFiles().map((x) => x.name));
 const file = (c: string) => `lena/${have.has(`lena/${c}.mp4`) ? c : STAND_IN[c] ?? c}.mp4`;
 const CLIP = 5 * FPS - 3;
 
+// Lip-synced clips (SoulX, lena/sync) are 704x672 and start 0.12 s before their line; they always play at normal speed.
+const lip = (c: string) => c.startsWith('sync/');
 const Vid: React.FC<{ c: string; w: number; y: number; len: number; at?: number; style?: React.CSSProperties }> = ({ c, w, y, len, at = 0, style }) => {
-  const h = w * 16 / 9, sk = Math.round((at || (SKIP[c] ?? 0)) * FPS);
-  return <OffthreadVideo muted startFrom={sk} playbackRate={Math.min(1, (CLIP - sk) / len)} src={staticFile(file(c))} style={{ position: 'absolute', width: w, height: h, top: (1080 - h) * y, ...style }} />;
+  const h = w * (lip(c) ? 672 / 704 : 16 / 9), sk = Math.round((at || (SKIP[c] ?? 0)) * FPS);
+  return <OffthreadVideo muted startFrom={sk} playbackRate={lip(c) ? 1 : Math.min(1, (CLIP - sk) / len)} src={staticFile(file(c))} style={{ position: 'absolute', width: w, height: h, top: (1080 - h) * y, ...style }} />;
 };
 // Blurred beforehand with ffmpeg (lena_bg): a live 60 px blur made the render five times slower.
-const Back: React.FC<{ c: string; len: number }> = ({ c, len }) => <OffthreadVideo muted playbackRate={Math.min(1, CLIP / len)} src={staticFile(file(c).replace('lena/', 'lena_bg/'))} style={{ position: 'absolute', width: 2300, height: 2300 * 16 / 9, left: -190, top: (1080 - 2300 * 16 / 9) * 0.3 }} />;
+const Back: React.FC<{ c: string; len: number }> = ({ c, len }) => <OffthreadVideo muted playbackRate={lip(c) ? 1 : Math.min(1, CLIP / len)} src={staticFile(file(c).replace('lena/', 'lena_bg/'))} style={{ position: 'absolute', width: 2300, height: 2300 * (lip(c) ? 672 / 704 : 16 / 9), left: -190, top: (1080 - 2300 * (lip(c) ? 672 / 704 : 16 / 9)) * 0.3 }} />;
 const FADE = 'linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%)';
 const FADE2 = 'linear-gradient(90deg, transparent 0%, #000 11%, #000 89%, transparent 100%)';
 const Full: React.FC<{ c: string; close?: boolean; len: number; side: number; at?: number; right?: boolean; flip?: boolean }> = ({ c, close, len, side, at, right, flip }) => {
@@ -69,7 +71,7 @@ const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
   return (
     <AbsoluteFill style={{ background: '#000', fontFamily: F }}>
       <Audio src={staticFile(`audio/film/${n}.mp3`)} />
-      {shots.map(([a, c, k, st], i) => { const from = at(a), to = i + 1 < shots.length ? at(shots[i + 1][0]) : len, L = to - from; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={st} len={L} flip={k === 'm'} side={k === 'l' ? 0.22 : k === 'm' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
+      {shots.map(([, c, k, st], i) => { const cut = (x: Shot) => at(x[0]) - (lip(x[1]) && !x[3] ? 4 : 0); const from = cut(shots[i]), to = i + 1 < shots.length ? cut(shots[i + 1]) : len, L = to - from; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={st} len={L} flip={k === 'm' || k === 'k'} side={k === 'l' || k === 'k' ? 0.22 : k === 'm' || k === 'p' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 60%, rgba(0,0,0,.64) 100%)' }} />
       {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 36px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
       {end && f >= at(7) && f < at(9) && <div style={{ position: 'absolute', left: 60, top: 60 }}><div style={{ font: `900 64px/1.1 ${F}`, color: '#fff', textShadow: '0 3px 14px rgba(0,0,0,.8)' }}>Nächstes Mal: Strompreis</div>{f >= at(8) && <div style={{ marginTop: 22, display: 'inline-block', background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}</div>}

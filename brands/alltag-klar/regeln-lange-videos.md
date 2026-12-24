@@ -73,3 +73,4 @@ Zeichnungen wirken zu kindlich, 79 % des Publikums sind 55 oder älter.
 - **Gespräche mit passenden Lippen** (Nutzer, 24.12.2026: "aynı ağız hareketi, konuşma gerçekçi olmuyor"): Wer im Bild
   spricht, bekommt einen eigenen Clip pro Satz (SoulX, `tools/soulx.py`, Standbild plus Ton). Derselbe Clip höchstens
   zweimal im Film und nie zweimal im selben Gespräch. Handlungen (Briefkasten öffnen) nur einmal zeigen.
+- Lippensynchrone Clips (SoulX): Das Ausgangsbild hat einen geschlossenen Mund, und die Augen schauen in dieselbe Richtung wie der Kopf. Sonst wandert der Blick beim Sprechen in die Kopfrichtung.
