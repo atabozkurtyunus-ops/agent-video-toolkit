@@ -14,11 +14,11 @@ const Pill: React.FC<{ bg: string; color: string; children: React.ReactNode }> =
 
 export const ThumbNkA: React.FC = () => (
   <AbsoluteFill style={{ background: C.wine }}><Photo src="ueber" y={150} />
-    <Big size={124}>Das darf<br /><span style={{ color: C.yellow }}>nicht</span> auf die<br />Rechnung!</Big><Pill bg={C.white} color={C.red}>Nebenkosten</Pill></AbsoluteFill>
+    <Big size={114}>Das darf<br /><span style={{ color: C.yellow }}>nicht</span> auf die<br />Rechnung!</Big><Pill bg={C.white} color={C.red}>Nebenkosten</Pill></AbsoluteFill>
 );
 export const ThumbNkB: React.FC = () => (
   <AbsoluteFill style={{ background: C.teal }}><Photo src="froh" y={150} />
-    <Big size={138}>Oft nichts<br /><span style={{ color: C.yellow }}>zahlen!</span></Big>
+    <Big size={120}>Oft nichts<br /><span style={{ color: C.yellow }}>nachzahlen!</span></Big>
     <div style={{ position: 'absolute', left: 54, top: 370, font: `700 58px/1.12 ${F}`, color: C.white }}>Brief zu spät?</div><Pill bg={C.yellow} color={C.navy}>Nebenkosten 2025</Pill></AbsoluteFill>
 );
 export const ThumbNkC: React.FC = () => (
