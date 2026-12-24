@@ -1,5 +1,7 @@
 # Stand: Nebenkostenabrechnung prüfen
 
+- 24.12.2026: **Dritte Film-Fassung, die aktuelle: nebenkosten-film-3.mp4.** Neue Beraterin (etwa 40) mit neuer Stimme,
+  ruhige Mimik, saubere leere Wohnung. Wartet auf die Freigabe. Alle früheren Dateien nicht hochladen.
 - 24.12.2026: Zweite Film-Fassung (nebenkosten-film-2.mp4) nach Hinweisen des Nutzers: Gespräche bleiben an einem Ort,
   neueres Haus. Haus-Clip: Pixabay 383765 von cami_snapshot (https://pixabay.com/videos/id-383765/), Pixabay-Lizenz.
   nebenkosten-film.mp4 nicht mehr verwenden.
