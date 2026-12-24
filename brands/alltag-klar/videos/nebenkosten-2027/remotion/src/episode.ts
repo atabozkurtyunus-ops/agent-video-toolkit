@@ -119,7 +119,7 @@ export const CHAPTERS: Chapter[] = [
       { s: 4, k: 'statement', text: 'Sag genau,\nwas falsch ist.', key: 'genau', art: nk('point') },
       { s: 5, k: 'figure', value: '12 Monate', unit: 'hast du dafür Zeit', art: nk('glass'), src: BGB },
       { s: 6, k: 'card', kind: 'achtung', text: 'Warte nicht\nso lange.', bg: 'danger', art: { a: 'calendar', day: '!', month: 'BALD' } },
-      { s: 7, k: 'statement', text: 'Zahlen musst du oft\nnach einem Monat.', bg: 'danger', art: nk('month'), src: VZ },
+      { s: 7, k: 'statement', text: 'Achte auf die\nZahlungsfrist.', bg: 'danger', art: nk('month'), src: VZ },
       { s: 8, k: 'statement', text: 'Im schlimmsten Fall:\nWohnung weg.', bg: 'danger', art: nk('key'), src: VZ },
       { s: 9, k: 'statement', text: 'Zahlen, aber\nmit diesem Satz.', key: 'Satz', say: 'Vorbehalt', art: nk('transfer'), src: VZ },
       { s: 10, k: 'statement', text: 'Bist du unsicher?', key: 'unsicher', art: { a: 'talk' } },
