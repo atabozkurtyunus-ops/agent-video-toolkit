@@ -16,15 +16,19 @@ const KEY = { normal: C.blue, danger: C.red, solution: C.green };
 const COL = 800, X = 90, W = 1920 - COL - X - 70;
 const CLIP_LEN = 5 * FPS - 2;
 const LAST = 7;
+type Look = 1 | 2 | 3;
+const LookCtx = React.createContext<Look>(1);
+const useLook = () => React.useContext(LookCtx);
+const LEFT = { 1: X, 2: X, 3: 850 }; // left edge of the text
 const have = new Set(getStaticFiles().map((s) => s.name));
 
-const Clip: React.FC<{ src: string; len: number; w?: number }> = ({ src, len, w = COL }) => {
+const Clip: React.FC<{ src: string; len: number; w?: number; h?: number; bare?: boolean }> = ({ src, len, w = COL, h = 1080, bare }) => {
   const f = useCurrentFrame(); const file = `lena/${src}.mp4`;
-  const vw = Math.max(w, 640); const skip = Math.round((SKIP[src] ?? 0) * FPS); const rate = Math.min(1, (CLIP_LEN - skip) / len); // a clip shorter than its sentence plays slower, never freezes
+  const vw = Math.max(w, h * 0.5926); const skip = Math.round((SKIP[src] ?? 0) * FPS); const rate = Math.min(1, (CLIP_LEN - skip) / len); // a clip shorter than its sentence plays slower, never freezes
   return (
-    <div style={{ position: 'absolute', width: w, height: 1080, overflow: 'hidden', background: '#2a2420' }}>
+    <div style={{ position: 'absolute', width: w, height: h, overflow: 'hidden', background: bare ? undefined : '#2a2420' }}>
       {have.has(file)
-        ? <OffthreadVideo muted startFrom={skip} src={staticFile(file)} playbackRate={rate} style={{ width: vw, height: vw * 16 / 9, position: 'absolute', left: (w - vw) / 2, top: (1080 - vw * 16 / 9) * (TOP[src] ?? 0.62), transform: `scale(${1.02 + f * 0.0005})`, transformOrigin: '50% 60%' }} />
+        ? <OffthreadVideo muted startFrom={skip} src={staticFile(file)} playbackRate={rate} style={{ width: vw, height: vw * 16 / 9, position: 'absolute', left: (w - vw) / 2, top: (h - vw * 16 / 9) * (TOP[src] ?? 0.62) * (bare ? 0.6 : 1), transform: `scale(${1.02 + f * 0.0005})`, transformOrigin: '50% 60%' }} />
         : <div style={{ height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#c9b9a8', font: `700 40px ${F}` }}>{src}</div>}
     </div>
   );
@@ -35,12 +39,12 @@ const cardText = (b: Beat) => (b.k === 'card' ? `${LABEL[b.kind][0]} ` : '') + (
 // The card says it already when most of the sentence's words stand on it.
 const said = (b: Beat, sentence: string) => { if (b.k === 'figure' || (b.k === 'card' && b.kind === 'frist')) return true; /* a number stands once */ const num = sentence.match(/\d{2,}/g) ?? []; if (num.some((x) => cardText(b).includes(x))) return true; const s = words(sentence), c = new Set(words(cardText(b))); return s.length > 0 && s.filter((w) => c.has(w)).length / s.length >= 0.5; };
 
-const Keyed: React.FC<{ t: string; k?: string; on: boolean; color: string; pop: number }> = ({ t, k, on, color, pop }) => (
-  <>{t.split('\n').map((l, i) => { const p = k ? l.indexOf(k) : -1; return <div key={i}>{p < 0 ? l : <>{l.slice(0, p)}<span style={{ display: 'inline-block', whiteSpace: 'pre', color: on ? color : undefined, transform: `scale(${1 + 0.06 * pop})`, transformOrigin: 'left bottom' }}>{k}</span>{l.slice(p + k!.length)}</>}</div>; })}</>
-);
+const Keyed: React.FC<{ t: string; k?: string; on: boolean; color: string; pop: number }> = ({ t, k, on, color, pop }) => { const mark = useLook() === 3; return (
+  <>{t.split('\n').map((l, i) => { const p = k ? l.indexOf(k) : -1; return <div key={i}>{p < 0 ? l : <>{l.slice(0, p)}<span style={{ display: 'inline-block', whiteSpace: 'pre', color: on ? color : undefined, background: mark && on ? `linear-gradient(transparent 62%, ${C.yellow} 62%, ${C.yellow} 92%, transparent 92%)` : undefined, transform: `scale(${1 + 0.06 * pop})`, transformOrigin: 'left bottom' }}>{k}</span>{l.slice(p + k!.length)}</>}</div>; })}</>
+); };
 const Panel: React.FC<{ f: number; children: React.ReactNode; fill?: string; top?: number }> = ({ f, children, fill = C.white, top = 230 }) => {
-  const p = spring({ frame: f, fps: FPS, config: { damping: 18, stiffness: 170 } });
-  return <div style={{ position: 'absolute', left: X, top, maxWidth: W, background: fill, color: C.ink, borderRadius: 26, padding: '44px 52px', transform: `translateX(${(1 - p) * -260}px)`, opacity: Math.min(1, p * 1.6), boxSizing: 'border-box' }}>{children}</div>;
+  const p = spring({ frame: f, fps: FPS, config: { damping: 18, stiffness: 170 } }); const look = useLook(); const flat = look === 3 && fill === C.white;
+  return <div style={{ position: 'absolute', left: LEFT[look] - (flat ? 0 : 0), top, maxWidth: W, background: flat ? 'transparent' : fill, color: C.ink, borderRadius: 26, padding: flat ? '10px 0' : '44px 52px', transform: `translateX(${(1 - p) * -260}px)`, opacity: Math.min(1, p * 1.6), boxSizing: 'border-box' }}>{children}</div>;
 };
 const LABEL = { achtung: ['Achtung', C.red], frist: ['Letzter Tag', C.red], tipp: ['Tipp', C.green], vergiss: ['Vergiss nicht', C.blue], hinweis: ['Gut zu wissen', C.blue] } as const;
 const fit = (t: string, max: number) => { const n = Math.max(...t.split('\n').map((l) => l.length)); return Math.min(max, Math.floor((W - 110) / (n * 0.535))); };
@@ -68,20 +72,21 @@ const Sub: React.FC<{ n: number; s: number; f: number; w?: number }> = ({ n, s, 
   const lines: number[][] = [[]]; let len = 0; const max = w > 900 ? 34 : 20;
   toks.forEach((q, i) => { if (len + q.length > max && lines[lines.length - 1].length) { lines.push([]); len = 0; } lines[lines.length - 1].push(i); len += q.length + 1; });
   const pages: number[][][] = []; if (lines.length <= 3) pages.push(lines); else for (let i = 0; i < lines.length; i += 2) pages.push(lines.slice(i, i + 2)); // no page with a single word
+  const look = useLook();
   const page = pages.find((p) => p.flat().includes(Math.max(0, hi))) ?? pages[0];
   return (
-    <div style={{ position: 'absolute', left: X, bottom: 70, background: 'rgba(6,12,24,.82)', borderRadius: 18, padding: '20px 30px', font: `700 ${w > 900 ? 52 : 44}px/1.25 ${F}`, color: C.white, maxWidth: w }}>
+    <div style={{ position: 'absolute', left: LEFT[look], bottom: 70, background: look === 3 ? C.navy : 'rgba(6,12,24,.82)', borderRadius: 18, padding: '20px 30px', font: `700 ${w > 900 ? 52 : 44}px/1.25 ${F}`, color: C.white, maxWidth: w }}>
       {page.map((l, i) => <div key={i}>{l.map((j) => <span key={j} style={{ color: j === hi ? C.yellow : undefined }}>{toks[j]}{' '}</span>)}</div>)}
     </div>
   );
 };
 
-const Head: React.FC<{ c: Chapter }> = ({ c }) => (
-  <div style={{ position: 'absolute', left: X, top: 70, width: W, fontFamily: F, color: C.white }}>
-    <div style={{ display: 'flex', gap: 12 }}>{[1, 2, 3, 4, 5, 6].map((i) => <div key={i} style={{ height: 12, flex: 1, borderRadius: 6, background: c.n === LAST || i < c.n ? C.light : i === c.n ? C.yellow : 'rgba(255,255,255,.2)' }} />)}</div>
-    <div style={{ marginTop: 22, font: `700 38px/1 ${F}`, color: C.light }}>{c.n >= 1 && c.n < LAST ? <><b style={{ fontWeight: 900, color: C.white }}>{c.n <= 5 ? `Schritt ${c.n}` : 'Bonus'}</b>&nbsp;&nbsp;{c.title.replace('\n', ' ')}</> : 'Alltag Klar'}</div>
+const Head: React.FC<{ c: Chapter }> = ({ c }) => { const look = useLook(); const lt = look === 3; const C2 = lt ? { light: C.grey, white: C.navy, off: '#ddd3bf', done: C.navy } : { light: C.light, white: C.white, off: 'rgba(255,255,255,.2)', done: C.light }; return (
+  <div style={{ position: 'absolute', left: LEFT[look], top: 70, width: W, fontFamily: F, color: C2.white }}>
+    <div style={{ display: 'flex', gap: 12 }}>{[1, 2, 3, 4, 5, 6].map((i) => <div key={i} style={{ height: 12, flex: 1, borderRadius: 6, background: c.n === LAST || i < c.n ? C2.done : i === c.n ? C.yellow : C2.off }} />)}</div>
+    <div style={{ marginTop: 22, font: `700 38px/1 ${F}`, color: C2.light }}>{c.n >= 1 && c.n < LAST ? <><b style={{ fontWeight: 900, color: C2.white }}>{c.n <= 5 ? `Schritt ${c.n}` : 'Bonus'}</b>&nbsp;&nbsp;{c.title.replace('\n', ' ')}</> : 'Alltag Klar'}</div>
   </div>
-);
+); };
 
 const Close: React.FC<{ f: number; at: (s: number) => number }> = ({ f, at }) => {
   // The right side stays free for YouTube's end screen, so Lena moves to the left edge.
@@ -113,22 +118,30 @@ const Body: React.FC<{ c: Chapter; len: number }> = ({ c, len }) => {
   const segs: { src: string; a: number; b: number }[] = [];
   CLIPS[c.n].forEach((src, i) => { const e = i + 1 < starts.length ? starts[i + 1] : len; const l = segs[segs.length - 1]; if (l && l.src === src) l.b = e; else segs.push({ src, a: starts[i], b: e }); });
   const bf = b ? f - start(b) : f;
+  const look = useLook();
   const kf = b?.key ? wordFrame(c.n, b.s, (b.say ?? b.key).split(' ')[0]) - start(b) : 0;
   return (
-    <AbsoluteFill style={{ background: BG[tone], fontFamily: F }}>
+    <AbsoluteFill style={{ background: look === 3 ? '#f6efe1' : look === 2 ? '#14100d' : BG[tone], fontFamily: F }}>
       <Audio src={staticFile(`audio/0${c.n}.mp3`)} />
-      <div style={{ position: 'absolute', right: 0, top: 0, width: COL, height: 1080 }}>{segs.map((q, i) => <Sequence key={i} from={q.a} durationInFrames={Math.max(1, q.b - q.a)} layout="none"><Clip src={q.src} len={q.b - q.a} /></Sequence>)}</div>
+      {look === 1 && <div style={{ position: 'absolute', right: 0, top: 0, width: COL, height: 1080 }}>{segs.map((q, i) => <Sequence key={i} from={q.a} durationInFrames={Math.max(1, q.b - q.a)} layout="none"><Clip src={q.src} len={q.b - q.a} /></Sequence>)}</div>}
+      {look === 2 && segs.map((q, i) => <Sequence key={i} from={q.a} durationInFrames={Math.max(1, q.b - q.a)} layout="none">
+        <div style={{ position: 'absolute', left: -60, top: -60, width: 2040, height: 1200, filter: 'blur(46px) brightness(.8)' }}><Clip src={q.src} len={q.b - q.a} w={2040} h={1200} /></div>
+        <div style={{ position: 'absolute', right: 0, top: 0, width: 960, height: 1080, WebkitMaskImage: 'linear-gradient(90deg, transparent 0%, #000 30%)', maskImage: 'linear-gradient(90deg, transparent 0%, #000 30%)' }}><Clip src={q.src} len={q.b - q.a} w={960} bare /></div>
+        <AbsoluteFill style={{ background: 'linear-gradient(90deg, rgba(8,10,18,.55) 0%, rgba(8,10,18,.25) 45%, rgba(8,10,18,0) 62%)' }} /></Sequence>)}
+      {look === 3 && <><div style={{ position: 'absolute', left: 48, top: 48, width: 724, height: 1008, borderRadius: 44, background: KEY[tone] }} /><div style={{ position: 'absolute', left: 68, top: 36, width: 724, height: 988, borderRadius: 44, overflow: 'hidden' }}>{segs.map((q, i) => <Sequence key={i} from={q.a} durationInFrames={Math.max(1, q.b - q.a)} layout="none"><Clip src={q.src} len={q.b - q.a} w={724} h={988} /></Sequence>)}</div></>}
       <Head c={c} />
       {!b && <Panel f={f} fill={C.yellow}><div style={{ font: `700 46px/1 ${F}`, marginBottom: 18 }}>{c.n <= 5 ? `Schritt ${c.n} von 5` : 'Bonus'}</div><div style={{ font: `900 ${fit(c.title, 124)}px/1.02 ${F}`, letterSpacing: '-0.03em' }}>{c.title.split('\n').map((l, i) => <div key={i}>{l}</div>)}</div></Panel>}
       {b && <BeatCard key={idx} b={b} f={bf + (idx === 0 && c.n === 0 ? 8 : 0)} kf={kf} tone={tone} big={c.n === 0} />}
-      {b?.src && <div style={{ position: 'absolute', left: X, bottom: 24, font: `700 28px/1 ${F}`, color: C.light }}>Quelle: {b.src}, Stand 22.12.2026</div>}
+      {b?.src && <div style={{ position: 'absolute', left: LEFT[look], bottom: 24, font: `700 28px/1 ${F}`, color: look === 3 ? C.grey : C.light }}>Quelle: {b.src}, Stand 22.12.2026</div>}
       {b && !(c.n === 0 && b.s === 0) && !said(b, tm[sent].text) && <Sub n={c.n} s={sent} f={f} />}
     </AbsoluteFill>
   );
 };
 
-export const NkFoto: React.FC = () => (
+export const NkFoto: React.FC<{ look?: Look }> = ({ look = 1 }) => (
+  <LookCtx.Provider value={look}>
   <AbsoluteFill style={{ background: C.navy }}>
     {LAYOUT.chapters.map((l) => <Sequence key={l.n} from={l.from} durationInFrames={l.len} name={`Kapitel ${l.n}`}><Body c={CHAPTERS.find((x) => x.n === l.n)!} len={l.len} />{l.n > 0 && <Sequence durationInFrames={45} layout="none"><Audio src={staticFile('sfx/whoosh_fast.wav')} volume={0.4} /></Sequence>}</Sequence>)}
   </AbsoluteFill>
+  </LookCtx.Provider>
 );
