@@ -4,7 +4,7 @@ import '@fontsource/fira-sans/400.css';
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import { Beat, CHAPTERS, Chapter } from './episode';
-import { CLIPS, CLOSE } from './clips';
+import { CLIPS, CLOSE, SKIP } from './clips';
 import { FPS, LAYOUT, TIMING, WORDS, wordFrame } from './timing';
 
 // Photo look (Lena, 24.12.2026): a portrait clip on the right, ONE card and the subtitle on the left.
@@ -20,11 +20,11 @@ const have = new Set(getStaticFiles().map((s) => s.name));
 
 const Clip: React.FC<{ src: string; len: number; w?: number }> = ({ src, len, w = COL }) => {
   const f = useCurrentFrame(); const file = `lena/${src}.mp4`;
-  const rate = Math.min(1, CLIP_LEN / len); // a clip shorter than its sentence plays slower, never freezes
+  const skip = Math.round((SKIP[src] ?? 0) * FPS); const rate = Math.min(1, (CLIP_LEN - skip) / len); // a clip shorter than its sentence plays slower, never freezes
   return (
     <div style={{ position: 'absolute', width: w, height: 1080, overflow: 'hidden', background: '#2a2420' }}>
       {have.has(file)
-        ? <OffthreadVideo muted src={staticFile(file)} playbackRate={rate} style={{ width: w, height: w * 16 / 9, position: 'absolute', top: (1080 - w * 16 / 9) * 0.62, transform: `scale(${1.02 + f * 0.0005})`, transformOrigin: '50% 60%' }} />
+        ? <OffthreadVideo muted startFrom={skip} src={staticFile(file)} playbackRate={rate} style={{ width: w, height: w * 16 / 9, position: 'absolute', top: (1080 - w * 16 / 9) * 0.62, transform: `scale(${1.02 + f * 0.0005})`, transformOrigin: '50% 60%' }} />
         : <div style={{ height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#c9b9a8', font: `700 40px ${F}` }}>{src}</div>}
     </div>
   );
