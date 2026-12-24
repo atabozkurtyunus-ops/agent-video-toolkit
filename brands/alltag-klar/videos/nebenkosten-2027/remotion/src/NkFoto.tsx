@@ -4,7 +4,7 @@ import '@fontsource/fira-sans/400.css';
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import { Beat, CHAPTERS, Chapter } from './episode';
-import { CLIPS, CLOSE, SKIP } from './clips';
+import { CLIPS, CLOSE, SKIP, TOP } from './clips';
 import { FPS, LAYOUT, TIMING, WORDS, wordFrame } from './timing';
 
 // Photo look (Lena, 24.12.2026): a portrait clip on the right, ONE card and the subtitle on the left.
@@ -20,11 +20,11 @@ const have = new Set(getStaticFiles().map((s) => s.name));
 
 const Clip: React.FC<{ src: string; len: number; w?: number }> = ({ src, len, w = COL }) => {
   const f = useCurrentFrame(); const file = `lena/${src}.mp4`;
-  const skip = Math.round((SKIP[src] ?? 0) * FPS); const rate = Math.min(1, (CLIP_LEN - skip) / len); // a clip shorter than its sentence plays slower, never freezes
+  const vw = Math.max(w, 640); const skip = Math.round((SKIP[src] ?? 0) * FPS); const rate = Math.min(1, (CLIP_LEN - skip) / len); // a clip shorter than its sentence plays slower, never freezes
   return (
     <div style={{ position: 'absolute', width: w, height: 1080, overflow: 'hidden', background: '#2a2420' }}>
       {have.has(file)
-        ? <OffthreadVideo muted startFrom={skip} src={staticFile(file)} playbackRate={rate} style={{ width: w, height: w * 16 / 9, position: 'absolute', top: (1080 - w * 16 / 9) * 0.62, transform: `scale(${1.02 + f * 0.0005})`, transformOrigin: '50% 60%' }} />
+        ? <OffthreadVideo muted startFrom={skip} src={staticFile(file)} playbackRate={rate} style={{ width: vw, height: vw * 16 / 9, position: 'absolute', left: (w - vw) / 2, top: (1080 - vw * 16 / 9) * (TOP[src] ?? 0.62), transform: `scale(${1.02 + f * 0.0005})`, transformOrigin: '50% 60%' }} />
         : <div style={{ height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#c9b9a8', font: `700 40px ${F}` }}>{src}</div>}
     </div>
   );
@@ -33,7 +33,7 @@ const Clip: React.FC<{ src: string; len: number; w?: number }> = ({ src, len, w 
 const words = (t: string) => t.toLowerCase().replace(/[^a-zäöüß0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 4);
 const cardText = (b: Beat) => (b.k === 'card' ? `${LABEL[b.kind][0]} ` : '') + ('text' in b ? `${b.text} ${('sub' in b && b.sub) || ''}` : 'words' in b ? b.words : 'value' in b ? `${b.value} ${b.unit}` : '').replace(/\n/g, ' ');
 // The card says it already when most of the sentence's words stand on it.
-const said = (b: Beat, sentence: string) => { if (b.k === 'figure' || (b.k === 'card' && b.kind === 'frist')) return true; /* a number stands once */ const s = words(sentence), c = new Set(words(cardText(b))); return s.length > 0 && s.filter((w) => c.has(w)).length / s.length >= 0.5; };
+const said = (b: Beat, sentence: string) => { if (b.k === 'figure' || (b.k === 'card' && b.kind === 'frist')) return true; /* a number stands once */ const num = sentence.match(/\d{2,}/g) ?? []; if (num.some((x) => cardText(b).includes(x))) return true; const s = words(sentence), c = new Set(words(cardText(b))); return s.length > 0 && s.filter((w) => c.has(w)).length / s.length >= 0.5; };
 
 const Keyed: React.FC<{ t: string; k?: string; on: boolean; color: string; pop: number }> = ({ t, k, on, color, pop }) => (
   <>{t.split('\n').map((l, i) => { const p = k ? l.indexOf(k) : -1; return <div key={i}>{p < 0 ? l : <>{l.slice(0, p)}<span style={{ display: 'inline-block', whiteSpace: 'pre', color: on ? color : undefined, transform: `scale(${1 + 0.06 * pop})`, transformOrigin: 'left bottom' }}>{k}</span>{l.slice(p + k!.length)}</>}</div>; })}</>
@@ -67,7 +67,7 @@ const Sub: React.FC<{ n: number; s: number; f: number; w?: number }> = ({ n, s, 
   const hi = heard.length ? Math.min(toks.length - 1, Math.floor((now - 1) * toks.length / heard.length)) : -1;
   const lines: number[][] = [[]]; let len = 0; const max = w > 900 ? 34 : 20;
   toks.forEach((q, i) => { if (len + q.length > max && lines[lines.length - 1].length) { lines.push([]); len = 0; } lines[lines.length - 1].push(i); len += q.length + 1; });
-  const pages: number[][][] = []; for (let i = 0; i < lines.length; i += 2) pages.push(lines.slice(i, i + 2));
+  const pages: number[][][] = []; if (lines.length <= 3) pages.push(lines); else for (let i = 0; i < lines.length; i += 2) pages.push(lines.slice(i, i + 2)); // no page with a single word
   const page = pages.find((p) => p.flat().includes(Math.max(0, hi))) ?? pages[0];
   return (
     <div style={{ position: 'absolute', left: X, bottom: 70, background: 'rgba(6,12,24,.82)', borderRadius: 18, padding: '20px 30px', font: `700 ${w > 900 ? 52 : 44}px/1.25 ${F}`, color: C.white, maxWidth: w }}>

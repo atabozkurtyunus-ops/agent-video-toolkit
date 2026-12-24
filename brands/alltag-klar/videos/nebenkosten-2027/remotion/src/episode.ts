@@ -90,7 +90,7 @@ export const CHAPTERS: Chapter[] = [
       { s: 5, k: 'statement', text: '2. Verwaltung', key: 'Verwaltung', art: nk('folder') },
       { s: 6, k: 'statement', text: 'Die bezahlt\nder Vermieter selbst.', art: nk('office'), src: BETR },
       { s: 7, k: 'statement', text: '3. Kabelfernsehen', key: 'Kabelfernsehen', art: nk('tv') },
-      { s: 8, k: 'statement', text: 'Seit Juli 2024\nnicht mehr erlaubt.', key: 'Juli 2024', say: 'Juli', art: nk('unplug'), src: VZ },
+      { s: 8, k: 'statement', text: 'Keine Kabelgebühr\nseit Juli 2024', key: 'Juli 2024', say: 'Juli', art: nk('unplug'), src: VZ },
       { s: 9, k: 'statement', text: 'So einen Posten\ngefunden?', key: 'gefunden', say: 'Posten', bg: 'normal', art: nk('pen') },
       { s: 10, k: 'statement', text: 'Streich ihn an.', key: 'Streich', say: 'streich', bg: 'normal', art: nk('penline') },
     ],
