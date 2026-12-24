@@ -8,15 +8,15 @@ export const SHOTS: Record<number, Shot[]> = {
   2: [[0, 'ordner'], [1, 'nk_b_rechner'], [3, 'ordner'], [4, 'tippt'], [5, 'ueber', 'n', 1.6], [6, 'nk_y_wohnung_leer'], [7, 'frage'], [8, 'nk_q_lena_telefon'], [9, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [10, 'arme'], [12, 'ordner', 'c']],
   3: [[0, 'ordner'], [1, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [3, 'nk_c_heizung'], [4, 'nk_d_handwerker'], [6, 'nk_e_verwaltung'], [7, 'nk_r_vermieter_telefon'], [8, 'nk_q_lena_telefon'], [9, 'nk_f_kabel'], [10, 'tippt'], [11, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [12, 'frage'], [13, 'ordner', 'c']],
   4: [[0, 'klick'], [1, 'nk_v_beratung_neu'], [3, 'nk_u_beraterin_neu'], [4, 'nk_c_heizung'], [5, 'nk_v_beratung_neu'], [6, 'nk_i_oeltank'], [7, 'nk_u_beraterin_neu'], [8, 'nk_w_lena_buero', 'n'], [10, 'vermieter'], [11, 'haus_neu'], [12, 'nk_u_beraterin_neu'], [14, 'nk_w_lena_buero', 'n', 2.5], [15, 'kaffee'], [16, 'teilt'], [18, 'arme', 'n', 1.2]],
-  5: [[0, 'nk_w_lena_buero', 'n', 1], [1, 'nk_u_beraterin_neu'], [2, 'nk_v_beratung_neu'], [4, 'nk_w_lena_buero', 'n', 3], [5, 'nk_u_beraterin_neu', 'c'], [6, 'nk_v_beratung_neu'], [7, 'nk_n_schluessel'], [8, 'nk_u_beraterin_neu', 'n', 1.5], [9, 'klick'], [10, 'nk_k_brief'], [12, 'nk_k_brief', 'c'], [13, 'frage']],
+  5: [[0, 'nk_w_lena_buero', 'n', 1], [1, 'nk_u_beraterin_neu'], [2, 'nk_v_beratung_neu'], [4, 'nk_w_lena_buero', 'n', 3], [5, 'nk_u_beraterin_neu', 'c'], [6, 'nk_v_beratung_neu'], [7, 'nk_n_schluessel'], [8, 'nk_u_beraterin_neu'], [9, 'klick'], [10, 'nk_k_brief'], [12, 'nk_k_brief', 'c'], [13, 'frage']],
   6: [[0, 'haus_neu'], [1, 'nk_a_briefkasten'], [2, 'nk_t_lena_freut'], [3, 'nein', 'n', 3], [4, 'nk_o_nachbar_lacht', 'n', 2.9], [5, 'kaffee'], [6, 'ordner'], [7, 'nk_p_nachbar_spricht'], [8, 'nk_m_hausmeister'], [9, 'nk_d_handwerker'], [10, 'nk_p_nachbar_spricht']],
   7: [[0, 'zeigt'], [1, 'nk_b_rechner'], [2, 'ordner'], [3, 'nk_k_brief'], [4, 'arme', 'n', 0.2], [6, 'teilt'], [7, 'zeigt'], [8, 'klick'], [9, 'frage'], [10, 'kaffee']],
 };
 // Faces stay calm and fit the matter: no shock (flur), no roaring laugh (first 2.8 s of nk_o), no raised fists (froh).
 // Vertical crop: 0 keeps the top of the clip, 1 the bottom. First number normal, second close.
 export const CROP: Record<string, [number, number]> = {
-  nk_a_briefkasten: [0.42, 0.76], nk_b_rechner: [0.8, 0.72], nk_f_kabel: [0.88, 0.95], nk_n_schluessel: [0.88, 0.95], nk_u_beraterin_neu: [0.62, 0.52], nk_k_brief: [0.55, 0.7], nk_m_hausmeister: [0.25, 0.3], nk_d_handwerker: [0.3, 0.3],
-  nk_c_heizung: [0.45, 0.5], nk_v_beratung_neu: [0.6, 0.6], haus_neu: [0.06, 0.1], nk_y_wohnung_leer: [0.5, 0.5], nk_i_oeltank: [0.6, 0.6], ordner: [0.45, 0.5], vermieter: [0.45, 0.4], nk_e_verwaltung: [0.5, 0.5], flur: [0.42, 0.4],
+  nk_a_briefkasten: [0.42, 0.76], nk_b_rechner: [0.8, 0.72], nk_f_kabel: [0.88, 0.95], nk_n_schluessel: [0.88, 0.95], nk_u_beraterin_neu: [0.36, 0.33], nk_w_lena_buero: [0.36, 0.33], nk_x_lena_treppe: [0.38, 0.35], nk_k_brief: [0.55, 0.7], nk_m_hausmeister: [0.25, 0.3], nk_d_handwerker: [0.3, 0.3],
+  nk_c_heizung: [0.45, 0.5], nk_v_beratung_neu: [0.52, 0.5], haus_neu: [0.06, 0.1], nk_y_wohnung_leer: [0.55, 0.5], nk_i_oeltank: [0.6, 0.6], ordner: [0.45, 0.5], vermieter: [0.45, 0.4], nk_e_verwaltung: [0.5, 0.5], flur: [0.42, 0.4],
 };
 // Narrower than usual, so the thing on the table stays in the picture.
 export const WIDTH: Record<string, number> = { nk_f_kabel: 820, nk_n_schluessel: 820, nk_b_rechner: 880, haus_neu: 1240 };
