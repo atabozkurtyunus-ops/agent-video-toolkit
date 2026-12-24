@@ -70,3 +70,6 @@ Zeichnungen wirken zu kindlich, 79 % des Publikums sind 55 oder älter.
   rechts, die andere rechts und schaut nach links, sonst Clip spiegeln. Stellen mit gesenktem Blick nicht nehmen.
 - **Keine Zeitlupe:** Clips laufen in normalem Tempo. Ist der Satz länger als der Clip, kommen mehr Einstellungen, auch
   der Zuhörer. Vor jedem Render `videos/nebenkosten-2027/tempo_pruefen.py` laufen lassen (Ergebnis 0).
+- **Gespräche mit passenden Lippen** (Nutzer, 24.12.2026: "aynı ağız hareketi, konuşma gerçekçi olmuyor"): Wer im Bild
+  spricht, bekommt einen eigenen Clip pro Satz (SoulX, `tools/soulx.py`, Standbild plus Ton). Derselbe Clip höchstens
+  zweimal im Film und nie zweimal im selben Gespräch. Handlungen (Briefkasten öffnen) nur einmal zeigen.
