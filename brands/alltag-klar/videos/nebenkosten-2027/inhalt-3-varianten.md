@@ -1,5 +1,7 @@
 # Nebenkosten-Video: drei Erzählweisen (24.12.2026)
 
+**Entscheidung 24.12.2026: Der Nutzer hat Variante 2 (Geschichte, Bild "Kino") gewählt.** Text: `VOICEOVER-GESCHICHTE.md`.
+
 Fakten und Quellen sind in allen drei gleich (`facts.md`). Es ändert sich nur, wie erzählt wird.
 
 ## 1. Ratgeber (jetzige Fassung)
