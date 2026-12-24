@@ -41,3 +41,14 @@ Länge um 25 s, 70 bis 80 Wörter, Überraschung bei Sekunde 5, Safe Zones, Cove
   gelb beim Sprechen, Zoom im selben Moment). Wortzeiten: `was-aendert-sich-2027/tools/words.py`.
 - Zeichnungen liegen auf einer hellen Tafel, damit die dunklen Umrisse auf Navy, Bordeaux und Petrol lesbar bleiben.
 - Farbe nur in zusammenhängenden Strecken wechseln, nicht bei jedem Satz.
+
+## Neuer Bildstil: Fotos statt Zeichnungen (ab 24.12.2026)
+Von der Session "Alltag Klar Youtube" übernommen, ersetzt den Stil "Klassik". Gründe des Nutzers laut dieser Session:
+Zeichnungen wirken zu kindlich, 79 % des Publikums sind 55 oder älter.
+- Hauptperson ist immer Lena (etwa 45, blond, blaue Augen, schmale dunkle Brille, rostroter Pullover). Nebenfigur:
+  Vermieter (etwa 62, grauer Schnurrbart, dunkelgrüne Jacke).
+- Niemand hält Zettel oder Schilder mit Text. Alles Wichtige steht auf einer einzigen Karte oben links.
+- Karte und Untertitel zeigen nie zugleich denselben Satz oder dieselbe Zahl.
+- Hände, Arme und Gesicht in jedem Bild prüfen. Beim Upload "KI-Inhalt" kennzeichnen.
+- 16:9: links Karte und Untertitel, rechts der hochkante Clip (800 x 1080). Am Schluss steht Lena links, damit rechts
+  Platz für den Endbildschirm bleibt. Umsetzung: `videos/nebenkosten-2027/remotion/src/NkFoto.tsx` und `clips.ts`.

@@ -105,7 +105,7 @@ export const CHAPTERS: Chapter[] = [
       { s: 6, k: 'statement', text: 'Einen Teil zahlt oft\ndein Vermieter.', key: 'Teil', bg: 'solution', art: nk('scale'), src: VZ },
       { s: 7, k: 'statement', text: 'Schlecht gedämmt:\nEr zahlt mehr.', key: 'mehr', bg: 'solution', art: nk('scaleold'), src: VZ },
       { s: 8, k: 'statement', text: 'Fehlt die\nAufteilung ganz?', key: 'Fehlt', bg: 'solution', art: nk('missing') },
-      { s: 9, k: 'figure', value: '3 %', unit: 'darfst du dann kürzen', bg: 'solution', art: nk('three'), src: CO2 },
+      { s: 9, k: 'figure', value: '3 %', unit: 'darfst du von deinem Anteil\nan den Heizkosten abziehen', bg: 'solution', art: nk('three'), src: CO2 },
       { s: 10, k: 'statement', text: 'Wohnt deine Familie\nzur Miete?', key: 'Miete', bg: 'normal', art: nk('family') },
       { s: 11, k: 'hook', words: 'Schick das\nVideo weiter', tone: 'white', bg: 'normal', art: { a: 'post' } },
       { s: 12, k: 'hook', words: 'Abonniere\nAlltag Klar', tone: 'white', bg: 'normal', art: { a: 'phone', button: 'Abonnieren', tapAt: 14 } },
