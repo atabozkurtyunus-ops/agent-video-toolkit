@@ -16,20 +16,21 @@ const have = new Set(getStaticFiles().map((x) => x.name));
 const file = (c: string) => `lena/${have.has(`lena/${c}.mp4`) ? c : STAND_IN[c] ?? c}.mp4`;
 const CLIP = 5 * FPS - 3;
 
-const Vid: React.FC<{ c: string; w: number; y: number; len: number; style?: React.CSSProperties }> = ({ c, w, y, len, style }) => {
-  const h = w * 16 / 9, sk = Math.round((SKIP[c] ?? 0) * FPS);
+const Vid: React.FC<{ c: string; w: number; y: number; len: number; at?: number; style?: React.CSSProperties }> = ({ c, w, y, len, at = 0, style }) => {
+  const h = w * 16 / 9, sk = Math.round((at || (SKIP[c] ?? 0)) * FPS);
   return <OffthreadVideo muted startFrom={sk} playbackRate={Math.min(1, (CLIP - sk) / len)} src={staticFile(file(c))} style={{ position: 'absolute', width: w, height: h, top: (1080 - h) * y, ...style }} />;
 };
-const Back: React.FC<{ c: string; len: number }> = ({ c, len }) => <Vid c={c} w={2300} y={0.3} len={len} style={{ left: -190, filter: 'blur(60px) brightness(.8)' }} />;
+// Blurred beforehand with ffmpeg (lena_bg): a live 60 px blur made the render five times slower.
+const Back: React.FC<{ c: string; len: number }> = ({ c, len }) => <OffthreadVideo muted playbackRate={Math.min(1, CLIP / len)} src={staticFile(file(c).replace('lena/', 'lena_bg/'))} style={{ position: 'absolute', width: 2300, height: 2300 * 16 / 9, left: -190, top: (1080 - 2300 * 16 / 9) * 0.3 }} />;
 const FADE = 'linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%)';
 const FADE2 = 'linear-gradient(90deg, transparent 0%, #000 11%, #000 89%, transparent 100%)';
-const Full: React.FC<{ c: string; close?: boolean; len: number; side: number }> = ({ c, close, len, side }) => {
+const Full: React.FC<{ c: string; close?: boolean; len: number; side: number; at?: number; right?: boolean }> = ({ c, close, len, side, at, right }) => {
   const f = useCurrentFrame(); const w = close ? 1480 : WIDTH[c] ?? 1140; const [n, k] = CROP[c] ?? [0.34, 0.26]; const m = close ? FADE2 : FADE;
   return (
     <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}>
       <Back c={c} len={len} />
       <AbsoluteFill style={{ transform: `scale(${1 + f * (close ? 0.0009 : 0.0006)})`, transformOrigin: '50% 40%' }}>
-        <div style={{ position: 'absolute', left: (1920 - w) * (close ? 0.5 : side), top: 0, width: w, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}><Vid c={c} w={w} y={close ? k : n} len={len} /></div>
+        <div style={{ position: 'absolute', left: (1920 - w) * (close ? 0.5 : side), top: 0, width: w, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}>{right ? <Vid c={c} w={1700} y={0.5} len={len} at={at} style={{ left: -560 }} /> : <Vid c={c} w={w} y={close ? k : n} len={len} at={at} />}</div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -68,7 +69,7 @@ const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
   return (
     <AbsoluteFill style={{ background: '#000', fontFamily: F }}>
       <Audio src={staticFile(`audio/film/${n}.mp3`)} />
-      {shots.map(([a, c, k], i) => { const from = at(a), to = i + 1 < shots.length ? at(shots[i + 1][0]) : len, L = to - from; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k !== 'c' ? <Split a={c} b={k} len={L} /> : <Full c={c} close={k === 'c'} len={L} side={[0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
+      {shots.map(([a, c, k, st], i) => { const from = at(a), to = i + 1 < shots.length ? at(shots[i + 1][0]) : len, L = to - from; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={st} len={L} side={[0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 60%, rgba(0,0,0,.64) 100%)' }} />
       {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 36px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
       {end && f >= at(7) && f < at(9) && <div style={{ position: 'absolute', left: 60, top: 60 }}><div style={{ font: `900 64px/1.1 ${F}`, color: '#fff', textShadow: '0 3px 14px rgba(0,0,0,.8)' }}>Nächstes Mal: Strompreis</div>{f >= at(8) && <div style={{ marginTop: 22, display: 'inline-block', background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}</div>}

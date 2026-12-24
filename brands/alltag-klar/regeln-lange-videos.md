@@ -52,3 +52,14 @@ Zeichnungen wirken zu kindlich, 79 % des Publikums sind 55 oder älter.
 - Hände, Arme und Gesicht in jedem Bild prüfen. Beim Upload "KI-Inhalt" kennzeichnen.
 - 16:9: links Karte und Untertitel, rechts der hochkante Clip (800 x 1080). Am Schluss steht Lena links, damit rechts
   Platz für den Endbildschirm bleibt. Umsetzung: `videos/nebenkosten-2027/remotion/src/NkFoto.tsx` und `clips.ts`.
+
+## Film-Stil (vom Nutzer am 24.12.2026 gewählt, ersetzt die Karten-Fassung)
+- Eine Geschichte mit Lena als Ich-Erzählerin und eigenen Stimmen für die anderen Figuren. Vollbild, keine Karten,
+  keine Leiste (der Nutzer: "wie eine Nachrichtensendung"). Nur ein Untertitel, Farbe je nach Sprecher.
+- Einstieg mit Behauptung, dann Titelbild "Alltag Klar". Jede Szene endet mit einem Satz, der neugierig macht. Schluss
+  mit Zusammenfassung, nächstem Thema, Abo und Frage, rechts frei für den Endbildschirm.
+- **Anschluss prüfen:** Ein Gespräch bleibt an einem Ort. Wer antwortet, ist dort zu sehen, wo die Szene spielt.
+  Fehler vom Nutzer gefunden: Gespräch im Treppenhaus, aber Lena antwortete aus der Küche. Nur beim Telefonieren sind
+  zwei Orte richtig.
+- Figuren bleiben gleich: Lena, Nachbar (weißes Haar, grauer Schal), Vermieter (Schnurrbart), Beraterin (grüne Jacke).
+- Unschärfe für den Hintergrund vorher mit ffmpeg rechnen, sonst dauert der Render fünfmal so lang.

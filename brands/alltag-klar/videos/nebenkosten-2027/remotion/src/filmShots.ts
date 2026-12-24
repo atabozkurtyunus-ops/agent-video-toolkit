@@ -1,13 +1,14 @@
 // Shot list of the film version. [first line, clip, framing]: n = normal, c = close, 'other clip' = split screen.
 // Line numbers follow DREHBUCH-FILM.md (one line per sentence, per scene).
-export type Shot = [number, string, string?];
+// A conversation stays in one place: whoever answers is shown where the scene happens. Fourth value: start second.
+export type Shot = [number, string, string?, number?];
 export const SHOTS: Record<number, Shot[]> = {
   0: [[0, 'nk_o_nachbar_lacht'], [1, 'ueber', 'c'], [2, 'nk_j_altbau'], [3, 'vermieter'], [4, 'frage'], [6, 'nk_t_lena_freut'], [7, 'kaffee', 'title']],
-  1: [[0, 'nk_a_briefkasten'], [2, 'nk_a_briefkasten', 'c'], [3, 'ueber'], [4, 'flur'], [5, 'nk_o_nachbar_lacht'], [7, 'nk_o_nachbar_lacht', 'c'], [9, 'frage'], [11, 'nk_p_nachbar_spricht'], [12, 'vermieter'], [13, 'ueber', 'c'], [14, 'nk_p_nachbar_spricht'], [15, 'nk_o_nachbar_lacht'], [17, 'nk_a_briefkasten'], [19, 'arme'], [20, 'ordner'], [21, 'nk_b_rechner']],
+  1: [[0, 'nk_a_briefkasten'], [2, 'nk_a_briefkasten', 'c'], [3, 'ueber'], [4, 'flur'], [5, 'nk_o_nachbar_lacht'], [7, 'nk_o_nachbar_lacht', 'c'], [9, 'flur', 'c', 2.4], [11, 'nk_p_nachbar_spricht'], [12, 'nk_p_nachbar_spricht', 'c', 2], [13, 'flur', 'c', 0.4], [14, 'nk_p_nachbar_spricht'], [15, 'nk_o_nachbar_lacht'], [17, 'nk_a_briefkasten'], [19, 'arme'], [20, 'ordner'], [21, 'nk_b_rechner']],
   2: [[0, 'ordner'], [1, 'nk_b_rechner'], [3, 'ordner'], [4, 'tippt'], [5, 'ueber', 'c'], [6, 'nk_g_leer'], [7, 'frage'], [8, 'nk_q_lena_telefon'], [9, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [10, 'arme'], [12, 'ordner', 'c']],
   3: [[0, 'ordner'], [1, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [3, 'nk_c_heizung'], [4, 'nk_d_handwerker'], [6, 'nk_e_verwaltung'], [7, 'nk_r_vermieter_telefon'], [8, 'nk_q_lena_telefon'], [9, 'nk_f_kabel'], [10, 'tippt'], [11, 'nk_q_lena_telefon', 'nk_r_vermieter_telefon'], [12, 'frage'], [13, 'ordner', 'c']],
-  4: [[0, 'klick'], [1, 'nk_l_beratung'], [3, 'nk_s_beraterin'], [4, 'nk_c_heizung'], [5, 'nk_l_beratung'], [6, 'nk_i_oeltank'], [7, 'nk_s_beraterin'], [8, 'ordner'], [9, 'ueber', 'c'], [10, 'vermieter'], [11, 'nk_j_altbau'], [12, 'nk_s_beraterin'], [14, 'ueber'], [15, 'kaffee'], [16, 'teilt'], [18, 'flur']],
-  5: [[0, 'frage'], [1, 'nk_s_beraterin'], [2, 'nk_l_beratung'], [4, 'ueber'], [5, 'nk_s_beraterin', 'c'], [6, 'klick'], [7, 'nk_n_schluessel'], [8, 'nk_s_beraterin'], [9, 'klick'], [10, 'nk_k_brief'], [12, 'nk_k_brief', 'c'], [13, 'frage']],
+  4: [[0, 'klick'], [1, 'nk_l_beratung'], [3, 'nk_s_beraterin'], [4, 'nk_c_heizung'], [5, 'nk_l_beratung'], [6, 'nk_i_oeltank'], [7, 'nk_s_beraterin'], [8, 'nk_l_beratung', 'r'], [10, 'vermieter'], [11, 'nk_j_altbau'], [12, 'nk_s_beraterin'], [14, 'nk_l_beratung', 'r', 2.5], [15, 'kaffee'], [16, 'teilt'], [18, 'flur']],
+  5: [[0, 'nk_l_beratung', 'r', 1], [1, 'nk_s_beraterin'], [2, 'nk_l_beratung'], [4, 'nk_l_beratung', 'r', 3], [5, 'nk_s_beraterin', 'c'], [6, 'nk_l_beratung'], [7, 'nk_n_schluessel'], [8, 'nk_s_beraterin', 'n', 1.5], [9, 'klick'], [10, 'nk_k_brief'], [12, 'nk_k_brief', 'c'], [13, 'frage']],
   6: [[0, 'nk_j_altbau'], [1, 'nk_a_briefkasten'], [2, 'nk_t_lena_freut'], [3, 'froh'], [4, 'nk_o_nachbar_lacht'], [5, 'kaffee'], [6, 'ordner'], [7, 'nk_p_nachbar_spricht'], [8, 'nk_m_hausmeister'], [9, 'nk_d_handwerker'], [10, 'nk_p_nachbar_spricht']],
   7: [[0, 'zeigt'], [1, 'nk_b_rechner'], [2, 'ordner'], [3, 'nk_k_brief'], [4, 'kaffee'], [6, 'teilt'], [7, 'zeigt'], [8, 'klick'], [9, 'frage'], [10, 'froh']],
 };
