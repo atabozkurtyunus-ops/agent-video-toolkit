@@ -1,6 +1,6 @@
 # Stand: Nebenkostenabrechnung prüfen
 
-- 24.12.2026: Aktuelle Fassung ist jetzt **nebenkosten-film-5.mp4** (Blickrichtungen, keine Zeitlupe, ruhiger Vermieter).
+- 24.12.2026: Aktuelle Fassung ist jetzt **nebenkosten-film-6.mp4** (Gespräche lippensynchron, ruhiger Nachbar, weniger Wiederholungen). Wartet auf die Freigabe.
   Alle Dateien davor nicht hochladen.
 - 24.12.2026: **Dritte Film-Fassung, die aktuelle: nebenkosten-film-3.mp4.** Neue Beraterin (etwa 40) mit neuer Stimme,
   ruhige Mimik, saubere leere Wohnung. Wartet auf die Freigabe. Alle früheren Dateien nicht hochladen.
