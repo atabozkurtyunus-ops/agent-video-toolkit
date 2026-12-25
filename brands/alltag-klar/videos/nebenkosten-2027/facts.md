@@ -40,4 +40,6 @@ Links: verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabr
   die Verspätung nicht zu vertreten. Einwendungen zwölf Monate nach Zugang. Belege einsehen: Abs. 4. Passt zum Film.
 - 25.12.2026, BetrKV § 1: Verwaltung und Instandsetzung gehören nicht zu den Betriebskosten. Passt zum Film.
 - 25.12.2026, CO2KostAufG § 7 Abs. 4: Kürzung des Anteils an den Heizkosten um 3 Prozent. Passt zum Film.
-- Noch offen: BetrKV § 2 (Wartung), HeizkostenV § 7 (Verbrauch), EStG § 35a (Steuer).
+- 25.12.2026, HeizkostenV § 7 Abs. 1 und 2: mindestens 50, höchstens 70 Prozent nach Verbrauch; Pflege und regelmäßige
+  Prüfung der Heizung gehören zu den umlegbaren Kosten. Passt zum Film.
+- Noch offen: BetrKV § 2 (Wartung), EStG § 35a (Steuer).
