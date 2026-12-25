@@ -1,11 +1,11 @@
 // Shot list of the electricity film. [first line, clip or picture, framing, start second]; see the licence film for the framings.
 export type Shot = [number, string, string?, number?];
 export const SHOTS: Record<number, Shot[]> = {
-  0: [[0, 'img/haushalt', 'in'], [2, 'img/n6', 'in'], [3, 'img/b8', 'in'], [4, 'img/vertrag', 'in'], [5, 's5_nachbar_brief', 'w'], [6, 'kaffee', 'title']],
+  0: [[0, 'img/wasserkocher', 'in'], [2, 'img/n6', 'in'], [3, 'img/b8', 'in'], [4, 'img/vertrag', 'in'], [5, 's5_nachbar_brief', 'w'], [6, 'kaffee', 'title']],
   1: [[0, 'img/zaehler', 'in'], [1, 'img/n6', 'in'], [4, 'img/l7', 'in'], [5, 'img/n6', 'c'], [7, 'img/l7', 'out'], [8, 'img/n6', 'out'], [9, 'haus_neu'], [10, 'img/l7', 'c'], [11, 'img/n6', 'in'], [12, 'img/l7', 'in']],
   2: [[0, 's2_kuechentisch', 'w'], [1, 'img/vertrag', 'out'], [2, 'ordner'], [3, 'arme', 'n', 0.4], [4, 'tippt'], [5, 'img/vertrag', 'c'], [6, 'frage']],
   3: [[0, 'klick'], [1, 'img/b8', 'in'], [3, 'img/lb', 'in'], [4, 'img/b8', 'out'], [6, 'img/lb', 'out'], [7, 'img/b8', 'in'], [9, 'img/vertrag', 'in'], [10, 'img/lb', 'in'], [11, 'img/b8', 'c'], [12, 'img/lb', 'c'], [13, 'img/b8', 'in'], [15, 'img/lb', 'in'], [16, 'img/b8', 'out'], [17.4, 'img/vertrag', 'out'], [18, 'img/lb', 'in']],
-  4: [[0, 'img/lb', 'out'], [1, 'img/b8', 'in'], [2, 'img/haushalt', 'out'], [3, 'img/b8', 'c'], [5, 'img/lb', 'in'], [6, 'img/b8', 'in'], [7, 'img/lb', 'c'], [8, 'img/zaehler', 'c'], [9, 'img/b8', 'out'], [10, 'haus_neu'], [11, 'img/n1', 'in']],
+  4: [[0, 'img/lb', 'out'], [1, 'img/b8', 'in'], [2, 'img/wasserkocher', 'out'], [3, 'img/b8', 'c'], [5, 'img/lb', 'in'], [6, 'img/b8', 'in'], [7, 'img/lb', 'c'], [8, 'img/zaehler', 'c'], [9, 'img/b8', 'out'], [10, 'haus_neu'], [11, 'img/n1', 'in']],
   5: [[0, 'img/n1', 'in'], [1, 'nk_x_lena_treppe', 'w', 1.3], [3, 's5_nachbar_brief', 'w'], [4, 'nk_x_lena_treppe', 'w', 2.6], [5, 'img/n1', 'c'], [6, 'nk_x_lena_treppe', 'w', 0.2], [8, 'img/n1', 'in']],
   6: [[0, 'zeigt'], [1, 'frage'], [2, 'teilt'], [3, 'ordner'], [4, 'kaffee'], [5, 'arme', 'n', 0.2], [7, 'klick'], [8, 'teilt'], [9, 'tippt'], [10, 'zeigt'], [11, 'frage', 'n', 1], [12, 'kaffee'], [13, 'teilt', 'n', 0.1]],
 };

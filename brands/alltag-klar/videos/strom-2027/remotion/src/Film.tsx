@@ -47,7 +47,7 @@ const Pic: React.FC<{ c: string; k?: string; len: number }> = ({ c, k, len }) =>
   const f = useCurrentFrame(); const p = f / Math.max(len, 1); const z = k === 'c' ? 1.32 + 0.05 * p : k === 'out' ? 1.1 - 0.06 * p : 1.02 + 0.06 * p; const o = ORIGIN[c] ?? '50% 40%';
   return <AbsoluteFill style={{ overflow: 'hidden' }}><Img src={staticFile(`${c}.png`)} style={{ width: 1920, height: 1080, transform: `scale(${z})`, transformOrigin: o }} /></AbsoluteFill>;
 };
-const ORIGIN: Record<string, string> = { 'img/vertrag': '51% 60%', 'img/haushalt': '62% 26%', 'img/zaehler': '45% 42%', 'img/n6': '33% 30%', 'img/l7': '69% 30%', 'img/b8': '42% 33%', 'img/lb': '62% 34%', 'img/n1': '49% 40%' };
+const ORIGIN: Record<string, string> = { 'img/vertrag': '51% 60%', 'img/wasserkocher': '32% 60%', 'img/zaehler': '45% 42%', 'img/n6': '33% 30%', 'img/l7': '69% 30%', 'img/b8': '42% 33%', 'img/lb': '62% 34%', 'img/n1': '49% 40%' };
 const Split: React.FC<{ a: string; b: string; len: number; at?: number }> = ({ a, b, len, at }) => {
   const f = useCurrentFrame();
   const half = (c: string, left: number) => <div style={{ position: 'absolute', left, top: 0, width: 955, height: 1080, overflow: 'hidden' }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1.02 + f * 0.0006})` }}><Vid c={c} w={lip(c) ? 1140 : 955} y={CROP[c]?.[0] ?? 0.4} len={len} at={lip(c) ? at : 0} style={lip(c) ? { left: -92 } : undefined} /></div></div>;

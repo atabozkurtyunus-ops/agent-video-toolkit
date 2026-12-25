@@ -103,3 +103,6 @@ Kolcu. Erfahrungen von YouTubern, keine Regeln von YouTube. Eigene Messwerte und
   `videos/strom-2027/gif_vergroessern.py`, dann Zwischenbilder mit ffmpeg.
 - **Deutsche Technik** (25.12.2026): Zähler, Briefkästen, Steckdosen und Straßen müssen nach Deutschland aussehen. Gemini zeigt sonst
   amerikanische Stromzähler (runde Glasglocke, graue Kästen).
+- **Gleicher Ort, gleiche Dinge** (Nutzer, 25.12.2026): Keller, Küche und Büro sehen in allen Einstellungen gleich aus. Vor der Vorschau
+  alle Bilder eines Ortes nebeneinander legen und Türen, Möbel und Licht vergleichen. Beim Bestellen in Gemini das erste Bild des
+  Ortes als Vorlage mitgeben. Fehlt etwas, kostenlos einsetzen (`videos/strom-2027/ort_angleichen.py`).
