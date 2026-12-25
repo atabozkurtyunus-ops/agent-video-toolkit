@@ -3,7 +3,7 @@
 - 25.12.2026: Recherche, Drehbuch-Entwurf und Gemini-Prompts fertig (kostenlos). Drehbuch vom Nutzer am 25.12. freigegeben. Der Nutzer erzeugt die Clips und Bilder mit Gemini.
   Rückmeldung von Ask Studio eingearbeitet (keine Begrüßung, Abo nur am Ende, wichtige Zahlen groß).
   Vorschlag für den Termin: So 10.01.2027, 12:00.
-- Vor dem Vertonen: Bundesgesetzblatt prüfen (Haushaltsbegleitgesetz 2027), ab 29.12.
+- Bundesgesetzblatt geprüft am 25.12.2026: verkündet, BGBl. 2026 I Nr. 393 vom 21.12.2026. Vertonen möglich, sobald der Nutzer die Kosten freigibt.
 - Prüfung nach den Kanalregeln: betrifft fast alle Haushalte; Gewinn klein, aber leicht erreichbar und ohne Antrag. Beleg für
   lange Videos schwach (Kapierbar 6.495), kurzes Video stark (André Petrov 168.403).
 - 25.12.2026: Vom Nutzer da: Nachbar mit Brief (GIF), Küchentisch (GIF), Vertrag (Bild), Beraterin, Lena im Keller. Neu nötig: Nachbar

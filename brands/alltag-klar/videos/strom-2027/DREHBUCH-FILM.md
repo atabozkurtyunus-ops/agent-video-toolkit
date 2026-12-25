@@ -44,13 +44,13 @@ B: Welche Preisgarantie haben Sie? Es gibt zwei Arten.
 L: Zwei?
 B: Bei der ersten sind Steuern ausgenommen. Dann muss der Anbieter die Senkung weitergeben.
 L: Und bei der zweiten?
-B: Das ist ein voller Festpreis. Der bleibt gleich. Auch wenn die Steuer sinkt.
+B: Das ist ein voller Festpreis. Da muss der Anbieter die Senkung nicht weitergeben.
 L: Ich suche die Stelle in meinem Vertrag. Da steht: Steuern sind ausgenommen.
 B: Dann bekommen Sie das Geld.
 L: Aber in dem Brief steht ein anderer Preis!
 B: Der Brief kam vor dem 1. Januar. Fehlt die Senkung, dann sinkt der Preis trotzdem.
 L: Und wann merke ich das?
-B: Spätestens auf Ihrer Jahresrechnung.
+B: Spätestens auf Ihrer Jahresrechnung. Dort müssen beide Steuersätze stehen: der alte und der neue.
 L: Gut. Aber eine Frage habe ich noch.
 
 ## 4. Und wenn der Preis steigt?
@@ -71,7 +71,7 @@ L: Ja. Und du? Welche Preisgarantie hast du?
 N: Moment. Hier steht: voller Festpreis.
 L: Oh.
 N: Dann bekomme ich nichts?
-L: Jetzt nicht. Erst mit einem neuen Vertrag.
+L: Dein Anbieter muss dir nichts geben. Erst ein neuer Vertrag ändert das.
 N: Und ich habe dir noch davon erzählt!
 
 ## 6. Schluss

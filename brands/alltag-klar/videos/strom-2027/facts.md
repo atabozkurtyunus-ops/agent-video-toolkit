@@ -1,6 +1,6 @@
 # Fakten und Quellen: Strom wird billiger, bekommst du das Geld?
 
-Stand 25.12.2026. **Nicht vertonen, bevor das Haushaltsbegleitgesetz 2027 im Bundesgesetzblatt steht** (ab 29.12. prüfen).
+Stand 25.12.2026. **Verkündet: Haushaltsbegleitgesetz 2027, BGBl. 2026 I Nr. 393 vom 21.12.2026** (Volltext gelesen am 25.12.2026, https://www.recht.bund.de/bgbl/1/2026/393/VO.html).
 
 | Satz | Quelle | Geprüft |
 |---|---|---|
@@ -17,5 +17,12 @@ Stand 25.12.2026. **Nicht vertonen, bevor das Haushaltsbegleitgesetz 2027 im Bun
 | Bei einer Preiserhöhung in der Regel Sonderkündigungsrecht, Kündigung muss vor dem Tag der Erhöhung beim Anbieter sein | Verbraucherzentrale, "Preiserhöhungen bei Strom und Gas" (Stand 19.11.2025), direkt gelesen | 25.12.2026 |
 | Umlagen für das Netz steigen 2027 von 2,946 auf 3,621 Cent netto | IHK Lippe, Rödl (über Suche); im Film ohne Zahl | 25.12.2026 |
 
-Offen vor dem Vertonen: Bundesgesetzblatt; § 118 Abs. 55 EnWG im Gesetzestext.
+Aus dem Gesetzestext (25.12.2026):
+- Art. 15, § 16 Abs. 2 StromStG: 1,00 Euro je Megawattstunde (0,1 Cent je kWh) vom 1.1. bis 31.12.2027.
+- Art. 17, § 118 Abs. 55 EnWG: Lieferanten müssen die Steuer für 2027 in der Verbrauchsabrechnung berücksichtigen. Umfasst die
+  Rechnung 2026 und 2027, müssen beide Steuersätze in Cent je kWh darauf stehen.
+- Preise aus Schreiben vor dem 1.1.2027 sind kraft Gesetzes um die Senkung verringert, falls sie nicht schon eingerechnet war.
+- Ohne Ablesung zum 1.1. wird der Verbrauch zeitanteilig berechnet.
+- Die Ausnahme für volle Festpreise steht **nicht im Gesetzestext**, sondern laut Verbraucherzentrale in der Begründung. Deshalb im
+  Film: "muss der Anbieter nicht weitergeben", nicht "du bekommst sicher nichts".
 Nicht verwendet: Prognosen zum Gesamtpreis und Netzentgelte, die Quellen nennen verschiedene Werte.

@@ -38,6 +38,6 @@ Links für die Beschreibung (vor Upload öffnen und Datum eintragen):
 | Gesetz zur Änderung des Tabaksteuergesetzes | BGBl. 2026 I Nr. 309 vom 20.10.2026 | verkündet |
 | Gesetz zur Änderung des Finanzausgleichsgesetzes 2026 und des Tabaksteuergesetzes (Inkrafttreten 1.1./1.3.2027) | BGBl. 2026 I Nr. 354 vom 25.11.2026 | verkündet |
 | Digitale Identitätengesetz (DIdG) | BGBl. 2026 I Nr. 372 vom 11.12.2026 | verkündet |
-| Haushaltsbegleitgesetz 2027 (Stromsteuer, Zuckersteuer) | noch nicht gefunden (Liste bis Nr. 389 vom 18.12.2026) | offen: ab 29.12. erneut prüfen |
+| Haushaltsbegleitgesetz 2027 (Stromsteuer, Zuckersteuer) | BGBl. 2026 I Nr. 393 vom 21.12.2026 | verkündet |
 | Pflegeneuordnungsgesetz (Pflegereform) | noch nicht gefunden | offen: ab 29.12. erneut prüfen |
 | EUDI-Wallet tatsächlich verfügbar ab 2.1.2027? | | am 2.1.2027 prüfen |
