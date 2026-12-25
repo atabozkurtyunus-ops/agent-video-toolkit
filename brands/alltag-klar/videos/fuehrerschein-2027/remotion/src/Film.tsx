@@ -9,7 +9,7 @@ import { CROP, SHOTS, type Shot, SKIP, SOURCES, STAND_IN, WIDTH } from './filmSh
 const FPS = 30, F = 'Fira Sans, system-ui, sans-serif';
 type Line = { w: string; text: string; start: number; end: number };
 const T = TM as unknown as Record<string, Line[]>;
-const VOICE: Record<string, string> = { L: '#ffffff', N: '#a9d4ff', V: '#ffcf8a', B: '#b6ecc4' };
+const VOICE: Record<string, string> = { L: '#ffffff', N: '#a9d4ff', V: '#ffcf8a', B: '#b6ecc4', S: '#b6ecc4' };
 const HOLD: Record<number, number> = { 0: 24, 6: 165 }, PAUSE = 14, LAST = 6;
 export const FILM = (() => { let f = 0; const s = Object.keys(T).map(Number).map((n) => { const len = Math.ceil(T[n][T[n].length - 1].end * FPS) + (HOLD[n] ?? PAUSE); const from = f; f += len; return { n, from, len }; }); return { s, total: f }; })();
 const have = new Set(getStaticFiles().map((x) => x.name));

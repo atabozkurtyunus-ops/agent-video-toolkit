@@ -1,0 +1,508 @@
+{
+ "0": [
+  {
+   "w": "L",
+   "text": "Mein Führerschein ist bald ungültig.",
+   "start": 0.0,
+   "end": 2.25
+  },
+  {
+   "w": "L",
+   "text": "Dabei fahre ich seit mehr als zwanzig Jahren Auto.",
+   "start": 2.59,
+   "end": 5.58
+  },
+  {
+   "w": "L",
+   "text": "Und fast hätte ich es nicht gemerkt.",
+   "start": 5.92,
+   "end": 7.86
+  },
+  {
+   "w": "L",
+   "text": "Willkommen bei Alltag Klar.",
+   "start": 8.2,
+   "end": 9.91
+  }
+ ],
+ "1": [
+  {
+   "w": "L",
+   "text": "Kurz nach Weihnachten treffe ich meinen Nachbarn.",
+   "start": 0.0,
+   "end": 2.48
+  },
+  {
+   "w": "L",
+   "text": "Er hat einen neuen Führerschein.",
+   "start": 2.82,
+   "end": 4.31
+  },
+  {
+   "w": "N",
+   "text": "Mein alter war noch aus Papier.",
+   "start": 4.73,
+   "end": 6.39
+  },
+  {
+   "w": "N",
+   "text": "Meine Frist war schon lange vorbei.",
+   "start": 6.73,
+   "end": 8.67
+  },
+  {
+   "w": "L",
+   "text": "Welche Frist?",
+   "start": 9.09,
+   "end": 9.82
+  },
+  {
+   "w": "N",
+   "text": "Alte Führerscheine muss man umtauschen.",
+   "start": 10.24,
+   "end": 12.76
+  },
+  {
+   "w": "N",
+   "text": "Aber nicht alle zur gleichen Zeit.",
+   "start": 13.1,
+   "end": 14.59
+  },
+  {
+   "w": "L",
+   "text": "Und meiner?",
+   "start": 15.01,
+   "end": 15.68
+  },
+  {
+   "w": "L",
+   "text": "Ich habe eine Karte.",
+   "start": 16.02,
+   "end": 17.15
+  },
+  {
+   "w": "N",
+   "text": "Schau vorne bei Punkt 4a.",
+   "start": 17.57,
+   "end": 19.15
+  },
+  {
+   "w": "N",
+   "text": "Da steht das Ausstellungsdatum.",
+   "start": 19.49,
+   "end": 21.13
+  },
+  {
+   "w": "L",
+   "text": "Ich suche meine Karte.",
+   "start": 21.55,
+   "end": 22.74
+  },
+  {
+   "w": "L",
+   "text": "Punkt 4a.",
+   "start": 23.08,
+   "end": 24.12
+  },
+  {
+   "w": "L",
+   "text": "Da steht 2003.",
+   "start": 24.46,
+   "end": 25.98
+  },
+  {
+   "w": "L",
+   "text": "Ist das gut oder schlecht?",
+   "start": 26.32,
+   "end": 28.0
+  }
+ ],
+ "2": [
+  {
+   "w": "L",
+   "text": "Zu Hause lese ich nach.",
+   "start": 0.0,
+   "end": 1.61
+  },
+  {
+   "w": "L",
+   "text": "Karten von 2002 bis 2004: Umtausch bis zum 19. Januar 2027.",
+   "start": 1.95,
+   "end": 8.39
+  },
+  {
+   "w": "L",
+   "text": "Das bin ich!",
+   "start": 8.73,
+   "end": 9.67
+  },
+  {
+   "w": "L",
+   "text": "Karten von 1999 bis 2001: Die Frist ist schon vorbei.",
+   "start": 10.01,
+   "end": 15.45
+  },
+  {
+   "w": "L",
+   "text": "Karten von 2005 bis Januar 2013: Da ist noch mehr Zeit.",
+   "start": 15.79,
+   "end": 20.65
+  },
+  {
+   "w": "L",
+   "text": "Und Führerscheine aus Papier?",
+   "start": 20.99,
+   "end": 22.46
+  },
+  {
+   "w": "L",
+   "text": "Auch da ist die Frist vorbei.",
+   "start": 22.8,
+   "end": 24.79
+  },
+  {
+   "w": "L",
+   "text": "Nur wer vor 1953 geboren ist, hat bis 2033 Zeit.",
+   "start": 25.13,
+   "end": 29.87
+  },
+  {
+   "w": "L",
+   "text": "Ich habe also nur noch wenige Wochen.",
+   "start": 30.21,
+   "end": 32.05
+  },
+  {
+   "w": "L",
+   "text": "Und wenn ich das nicht schaffe?",
+   "start": 32.39,
+   "end": 33.75
+  }
+ ],
+ "3": [
+  {
+   "w": "L",
+   "text": "Ich rufe bei der Führerscheinstelle an.",
+   "start": 0.0,
+   "end": 1.85
+  },
+  {
+   "w": "S",
+   "text": "Nach dem 19. Januar ist Ihre alte Karte ungültig.",
+   "start": 2.27,
+   "end": 5.03
+  },
+  {
+   "w": "L",
+   "text": "Darf ich dann nie wieder fahren?",
+   "start": 5.45,
+   "end": 7.22
+  },
+  {
+   "w": "S",
+   "text": "Doch, Ihre Fahrerlaubnis bleibt.",
+   "start": 7.64,
+   "end": 9.51
+  },
+  {
+   "w": "S",
+   "text": "Sie brauchen keine neue Prüfung.",
+   "start": 9.85,
+   "end": 11.25
+  },
+  {
+   "w": "S",
+   "text": "Und auch keinen Arzt.",
+   "start": 11.59,
+   "end": 12.57
+  },
+  {
+   "w": "S",
+   "text": "Aber bei einer Kontrolle haben Sie dann keinen gültigen Führerschein dabei.",
+   "start": 12.91,
+   "end": 16.08
+  },
+  {
+   "w": "L",
+   "text": "Geht der Umtausch auch online?",
+   "start": 16.5,
+   "end": 17.89
+  },
+  {
+   "w": "S",
+   "text": "Bei uns nicht.",
+   "start": 18.31,
+   "end": 19.12
+  },
+  {
+   "w": "S",
+   "text": "Aber das ist überall anders.",
+   "start": 19.46,
+   "end": 20.71
+  },
+  {
+   "w": "S",
+   "text": "Machen Sie am besten einen Termin.",
+   "start": 21.05,
+   "end": 22.42
+  },
+  {
+   "w": "L",
+   "text": "Kennst du jemanden mit einer Karte von 2002 bis 2004?",
+   "start": 22.84,
+   "end": 26.57
+  },
+  {
+   "w": "L",
+   "text": "Dann schick das Video weiter.",
+   "start": 26.91,
+   "end": 28.51
+  },
+  {
+   "w": "L",
+   "text": "Und abonniere Alltag Klar.",
+   "start": 28.85,
+   "end": 30.81
+  },
+  {
+   "w": "L",
+   "text": "Denn beim Termin fehlt mir etwas.",
+   "start": 31.15,
+   "end": 33.19
+  }
+ ],
+ "4": [
+  {
+   "w": "S",
+   "text": "Guten Tag, was haben Sie dabei?",
+   "start": 0.0,
+   "end": 1.53
+  },
+  {
+   "w": "L",
+   "text": "Meinen Ausweis und meinen alten Führerschein.",
+   "start": 1.95,
+   "end": 4.86
+  },
+  {
+   "w": "S",
+   "text": "Und das Foto?",
+   "start": 5.28,
+   "end": 6.1
+  },
+  {
+   "w": "L",
+   "text": "Oh nein, das Foto!",
+   "start": 6.52,
+   "end": 8.12
+  },
+  {
+   "w": "S",
+   "text": "Sie brauchen ein aktuelles biometrisches Foto.",
+   "start": 8.54,
+   "end": 10.83
+  },
+  {
+   "w": "L",
+   "text": "Also schnell zum Fotografen und wieder zurück.",
+   "start": 11.25,
+   "end": 13.78
+  },
+  {
+   "w": "S",
+   "text": "Das macht 25 Euro 50.",
+   "start": 14.2,
+   "end": 15.89
+  },
+  {
+   "w": "S",
+   "text": "Dazu kommt 1 Euro.",
+   "start": 16.23,
+   "end": 17.33
+  },
+  {
+   "w": "L",
+   "text": "Zusammen 26 Euro 50.",
+   "start": 17.75,
+   "end": 20.11
+  },
+  {
+   "w": "S",
+   "text": "Manchmal kommt die neue Karte direkt nach Hause.",
+   "start": 20.53,
+   "end": 22.64
+  },
+  {
+   "w": "S",
+   "text": "Das kostet 6 Euro 50 mehr.",
+   "start": 22.98,
+   "end": 24.82
+  },
+  {
+   "w": "L",
+   "text": "Und wie lange gilt sie?",
+   "start": 25.24,
+   "end": 26.5
+  },
+  {
+   "w": "S",
+   "text": "Sie gilt 15 Jahre.",
+   "start": 26.92,
+   "end": 28.26
+  },
+  {
+   "w": "L",
+   "text": "Darf ich die alte Karte behalten?",
+   "start": 28.68,
+   "end": 30.64
+  },
+  {
+   "w": "S",
+   "text": "Ja, aber wir machen sie vorher ungültig.",
+   "start": 31.06,
+   "end": 33.43
+  },
+  {
+   "w": "L",
+   "text": "Geschafft!",
+   "start": 33.85,
+   "end": 34.35
+  },
+  {
+   "w": "L",
+   "text": "Aber mein Nachbar hat noch einen Tipp.",
+   "start": 34.69,
+   "end": 36.77
+  }
+ ],
+ "5": [
+  {
+   "w": "N",
+   "text": "Ich habe den Führerschein jetzt auch auf dem Handy.",
+   "start": 0.0,
+   "end": 2.15
+  },
+  {
+   "w": "L",
+   "text": "Auf dem Handy?",
+   "start": 2.57,
+   "end": 3.47
+  },
+  {
+   "w": "N",
+   "text": "In der i-Kfz-App.",
+   "start": 3.89,
+   "end": 5.61
+  },
+  {
+   "w": "N",
+   "text": "Die ist kostenlos.",
+   "start": 5.95,
+   "end": 7.05
+  },
+  {
+   "w": "N",
+   "text": "Aber das gilt nur in Deutschland.",
+   "start": 7.39,
+   "end": 9.14
+  },
+  {
+   "w": "N",
+   "text": "Und du brauchst deinen Ausweis dazu.",
+   "start": 9.48,
+   "end": 11.5
+  },
+  {
+   "w": "L",
+   "text": "Dann hätte ich mir das Amt sparen können!",
+   "start": 11.92,
+   "end": 14.04
+  },
+  {
+   "w": "N",
+   "text": "Nein, die App ersetzt den Umtausch nicht.",
+   "start": 14.46,
+   "end": 17.06
+  },
+  {
+   "w": "N",
+   "text": "Du brauchst eine gültige Karte.",
+   "start": 17.4,
+   "end": 19.14
+  }
+ ],
+ "6": [
+  {
+   "w": "L",
+   "text": "Also: Schau bei Punkt 4a.",
+   "start": 0.0,
+   "end": 2.84
+  },
+  {
+   "w": "L",
+   "text": "Steht da 2002, 2003 oder 2004?",
+   "start": 3.18,
+   "end": 7.72
+  },
+  {
+   "w": "L",
+   "text": "Dann tausch bis zum 19. Januar 2027 um.",
+   "start": 8.06,
+   "end": 11.99
+  },
+  {
+   "w": "L",
+   "text": "Nimm Ausweis, Foto und den alten Führerschein mit.",
+   "start": 12.33,
+   "end": 14.95
+  },
+  {
+   "w": "L",
+   "text": "Meine Geschichte ist erfunden.",
+   "start": 15.29,
+   "end": 16.98
+  },
+  {
+   "w": "L",
+   "text": "Die Regeln sind echt.",
+   "start": 17.32,
+   "end": 18.78
+  },
+  {
+   "w": "L",
+   "text": "Alle Quellen stehen in der Beschreibung.",
+   "start": 19.12,
+   "end": 20.95
+  },
+  {
+   "w": "L",
+   "text": "Beim nächsten Mal kommt ein Brief vom Vermieter.",
+   "start": 21.29,
+   "end": 23.66
+  },
+  {
+   "w": "L",
+   "text": "Und ich zahle fast zu viel.",
+   "start": 24.0,
+   "end": 25.5
+  },
+  {
+   "w": "L",
+   "text": "Abonniere Alltag Klar, dann verpasst du es nicht.",
+   "start": 25.84,
+   "end": 28.85
+  },
+  {
+   "w": "L",
+   "text": "Von welchem Jahr ist dein Führerschein?",
+   "start": 29.19,
+   "end": 31.06
+  },
+  {
+   "w": "L",
+   "text": "Schreib es in die Kommentare.",
+   "start": 31.4,
+   "end": 33.1
+  }
+ ]
+}
