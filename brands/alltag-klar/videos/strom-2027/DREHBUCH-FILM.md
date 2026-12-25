@@ -1,6 +1,6 @@
 # Drehbuch: Strom wird billiger. Nur bei mir nicht?
 
-Entwurf vom 25.12.2026, wartet auf die Freigabe des Nutzers. Vorschlag: So 10.01.2027, 12:00.
+Vom Nutzer freigegeben am 25.12.2026. Vorschlag: So 10.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. Fakten: `facts.md`.
 L = Lena, N = Nachbar, B = Beraterin der Verbraucherzentrale (wie im Nebenkosten-Film).
 Kern: Lena glaubt, sie bekommt nichts. Am Ende geht ausgerechnet der Nachbar leer aus.
