@@ -14,9 +14,8 @@ N: Zu zweit sind das rund 44 Euro im Jahr.
 B: Welche Preisgarantie haben Sie?
 L: Ein Wort im Vertrag entscheidet.
 L: Und am Ende bekommt einer von uns nichts.
-L: Willkommen bei Alltag Klar.
 
-Text im Bild: Erfundene Geschichte, echte Regeln.
+Danach 1,5 Sekunden Titelbild "Alltag Klar" mit "Erfundene Geschichte, echte Regeln", ohne gesprochene Begrüßung.
 
 ## 1. Im Keller
 
@@ -25,7 +24,7 @@ N: Hast du schon gehört? Die Stromsteuer ist fast weg.
 L: Und was bringt mir das?
 N: Jede Kilowattstunde kostet rund 2 Cent weniger. Zu zweit sind das rund 44 Euro im Jahr.
 L: Und allein?
-N: Allein in der Wohnung rund 28 Euro. Eine Familie mit vier Personen im Haus spart rund 88 Euro.
+N: In einer Wohnung rund 28 Euro. Eine Familie im eigenen Haus spart mehr.
 L: Muss ich dafür einen Antrag stellen?
 N: Nein. Das läuft von allein.
 L: Das glaube ich erst, wenn ich es sehe.
@@ -52,9 +51,7 @@ L: Aber in dem Brief steht ein anderer Preis!
 B: Der Brief kam vor dem 1. Januar. Fehlt die Senkung, dann sinkt der Preis trotzdem.
 L: Und wann merke ich das?
 B: Spätestens auf Ihrer Jahresrechnung.
-L: Kennst du jemanden, der gerade über seinen Strompreis schimpft? Dann schick das Video weiter.
-L: Und abonniere Alltag Klar.
-L: Denn eine Frage habe ich noch.
+L: Gut. Aber eine Frage habe ich noch.
 
 ## 4. Und wenn der Preis steigt?
 
@@ -85,6 +82,17 @@ L: Schreib deinen Zählerstand auf und prüf die Rechnung.
 L: Die Senkung gilt erst einmal nur für 2027.
 L: Meine Geschichte ist erfunden. Die Regeln sind echt.
 L: Alle Quellen stehen in der Beschreibung.
-L: Abonniere Alltag Klar, dann verpasst du nichts.
+L: Kennst du jemanden, der über seinen Strompreis schimpft? Dann schick das Video weiter.
+L: Und abonniere Alltag Klar.
 L: Welche Preisgarantie hast du?
 L: Schreib es in die Kommentare.
+
+## Bild und Schrift (nach Rückmeldung von Ask Studio, 25.12.2026)
+
+- Keine Karten und keine Grafik im Nachrichtenstil (Regel des Nutzers). Stattdessen im Untertitel: Die wichtige Zahl oder das
+  Schlüsselwort steht größer und in Gelb, immer nur eins auf einmal: 2 Cent, 44 Euro, 28 Euro.
+- Szene 2: Nahaufnahme vom Vertrag, der Finger stoppt, das Wort "Preisgarantie" erscheint groß an dieser Stelle.
+- Szene 3: Bei der Erklärung stehen die zwei Arten nacheinander groß in der freien Bildhälfte neben der Beraterin:
+  "1 Steuern ausgenommen", dann "2 Voller Festpreis". Der Untertitel wiederholt diese Wörter in dem Moment nicht.
+- Aufruf zum Teilen und Abonnieren nur im Schluss. Abweichung von der bisherigen Regel (Abo auch in der Mitte), als Test:
+  Haltekurve später mit dem Nebenkosten-Film vergleichen.

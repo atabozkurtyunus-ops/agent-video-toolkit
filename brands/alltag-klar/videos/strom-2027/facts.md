@@ -6,7 +6,7 @@ Stand 25.12.2026. **Nicht vertonen, bevor das Haushaltsbegleitgesetz 2027 im Bun
 |---|---|---|
 | Stromsteuer für Haushalte 2,05 auf 0,1 Cent je kWh, mit Mehrwertsteuer 2,32 Cent weniger, 1.1. bis 31.12.2027 | Verbraucherzentrale, "Stromsteuersenkung: Wie viel sparen Haushalte wirklich?" (Stand 9.12.2026), direkt gelesen | 25.12.2026 |
 | Bundestag 27.11.2026, Bundesrat 18.12.2026 zugestimmt | Verbraucherzentrale; Bundesrat KOMPAKT 1071 (recherche.md in januar-2027) | 25.12.2026 |
-| Rund 28 € (1 Person, Wohnung, 1.200 kWh), 44 € (2 Personen, Wohnung, 1.900 kWh), 88 € (4 Personen, Einfamilienhaus, 3.800 kWh) im Jahr, wenn der Anbieter alles weitergibt und der Rest gleich bleibt | Verbraucherzentrale | 25.12.2026 |
+| Rund 28 € (1 Person, Wohnung, 1.200 kWh), 44 € (2 Personen, Wohnung, 1.900 kWh), 88 € (nur in der Beschreibung; 4 Personen, Einfamilienhaus, 3.800 kWh) im Jahr, wenn der Anbieter alles weitergibt und der Rest gleich bleibt | Verbraucherzentrale | 25.12.2026 |
 | Kein Antrag nötig | Verbraucherzentrale | 25.12.2026 |
 | Anbieter müssen die Senkung in voller Höhe weitergeben, Grundversorgung und Sonderverträge, spätestens mit der Verbrauchsabrechnung | Verbraucherzentrale zu § 118 Abs. 55 EnWG | 25.12.2026 |
 | Ausnahme: absolute Preisgarantie (Festpreis ohne Anpassung bei Steuern). Dort erst mit neuem Vertrag | Verbraucherzentrale, Gesetzesbegründung | 25.12.2026 |
