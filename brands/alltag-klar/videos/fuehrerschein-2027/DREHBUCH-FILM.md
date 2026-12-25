@@ -1,6 +1,6 @@
 # Drehbuch: Mein Führerschein ist bald ungültig
 
-Film-Fassung vom 25.12.2026, Entwurf, wartet auf die Freigabe des Nutzers. Ersetzt das Video mit den Zeichnungen.
+Film-Fassung vom 25.12.2026, vom Nutzer am 25.12.2026 mit eigenen Bildern umgesetzt. Ersetzt das Video mit den Zeichnungen.
 Die Geschichte ist erfunden, das steht am Anfang im Bild und wird am Ende gesagt. Fakten unverändert: `facts.md`.
 L = Lena (Ich-Erzählerin), N = Nachbar, S = Sachbearbeiter in der Führerscheinstelle (neu, etwa 50).
 
@@ -39,7 +39,7 @@ L: Ich habe also nur noch wenige Wochen. Und wenn ich das nicht schaffe?
 L: Ich rufe bei der Führerscheinstelle an.
 S: Nach dem 19. Januar ist Ihre alte Karte ungültig.
 L: Darf ich dann nie wieder fahren?
-S: Doch. Ihre Fahrerlaubnis bleibt. Sie brauchen keine neue Prüfung. Und auch keinen Arzt.
+S: Doch, Ihre Fahrerlaubnis bleibt. Sie brauchen keine neue Prüfung. Und auch keinen Arzt.
 S: Aber bei einer Kontrolle haben Sie dann keinen gültigen Führerschein dabei.
 L: Geht der Umtausch auch online?
 S: Bei uns nicht. Aber das ist überall anders. Machen Sie am besten einen Termin.
@@ -49,20 +49,20 @@ L: Denn beim Termin fehlt mir etwas.
 
 ## 4. Beim Amt
 
-S: Guten Tag. Was haben Sie dabei?
-L: Meinen Ausweis. Und meinen alten Führerschein.
+S: Guten Tag, was haben Sie dabei?
+L: Meinen Ausweis und meinen alten Führerschein.
 S: Und das Foto?
-L: Oh. Das Foto!
+L: Oh nein, das Foto!
 S: Sie brauchen ein aktuelles biometrisches Foto.
-L: Also schnell zum Fotografen. Und wieder zurück.
+L: Also schnell zum Fotografen und wieder zurück.
 S: Das macht 25 Euro 50. Dazu kommt 1 Euro.
 L: Zusammen 26 Euro 50.
 S: Manchmal kommt die neue Karte direkt nach Hause. Das kostet 6 Euro 50 mehr.
 L: Und wie lange gilt sie?
-S: 15 Jahre.
+S: Sie gilt 15 Jahre.
 L: Darf ich die alte Karte behalten?
-S: Ja. Wir machen sie vorher ungültig.
-L: Geschafft. Aber mein Nachbar hat noch einen Tipp.
+S: Ja, aber wir machen sie vorher ungültig.
+L: Geschafft! Aber mein Nachbar hat noch einen Tipp.
 
 ## 5. Der Tipp
 
@@ -70,7 +70,7 @@ N: Ich habe den Führerschein jetzt auch auf dem Handy.
 L: Auf dem Handy?
 N: In der i-Kfz-App. Die ist kostenlos. Aber das gilt nur in Deutschland. Und du brauchst deinen Ausweis dazu.
 L: Dann hätte ich mir das Amt sparen können!
-N: Nein. Die App ersetzt den Umtausch nicht. Du brauchst eine gültige Karte.
+N: Nein, die App ersetzt den Umtausch nicht. Du brauchst eine gültige Karte.
 
 ## 6. Schluss
 
