@@ -48,7 +48,7 @@ ANGEPINNTER KOMMENTAR
 Wann kam dein Brief für 2025: vor oder nach dem 31. Dezember? Schreib es hier.
 
 KAPAK
-kapak/kapak_A.png, kapak_B.png, kapak_C.png (alle drei in "Testen und vergleichen")
+Hauptbild: kapak/kapak_B.png (blau, vom Nutzer gewählt am 25.12.2026). Test: kapak_B.png gegen kapak_C.png
 
 BEIM HOCHLADEN
 "Veränderte oder synthetische Inhalte": Ja
