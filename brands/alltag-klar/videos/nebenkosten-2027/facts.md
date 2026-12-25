@@ -42,4 +42,6 @@ Links: verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabr
 - 25.12.2026, CO2KostAufG § 7 Abs. 4: Kürzung des Anteils an den Heizkosten um 3 Prozent. Passt zum Film.
 - 25.12.2026, HeizkostenV § 7 Abs. 1 und 2: mindestens 50, höchstens 70 Prozent nach Verbrauch; Pflege und regelmäßige
   Prüfung der Heizung gehören zu den umlegbaren Kosten. Passt zum Film.
-- Noch offen: BetrKV § 2 (Wartung), EStG § 35a (Steuer).
+- 25.12.2026, BetrKV § 2: Nr. 4 Pflege und Prüfung der Heizung umlegbar; Nr. 15 Kabelgebühren nur bis 30. Juni 2024. Passt.
+- 25.12.2026, EStG § 35a: haushaltsnahe Dienste und Handwerker, nur Arbeitskosten (Abs. 5). Passt zum Film.
+- Damit sind alle Gesetzestexte direkt gelesen. Am 2.1.2027 kurz nachsehen, ob sich zum Jahreswechsel etwas geändert hat.
