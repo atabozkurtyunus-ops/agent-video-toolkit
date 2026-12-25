@@ -1,7 +1,7 @@
 # Stand: Nebenkostenabrechnung prüfen
 
-- 25.12.2026: Aktuelle Fassung wird **nebenkosten-film-7.mp4** (Gegenschuss: Lena vor den Briefkästen und vor dem Regal,
-  nicht mehr vor derselben Treppe wie der Nachbar). Film 6 nicht hochladen.
+- 25.12.2026: **Vom Nutzer freigegeben: nebenkosten-film-7.mp4** (4:07, -14,0 LUFS, 0 Fehler). Offen: Gesetzestexte direkt prüfen, Titelbild wählen, dann Upload durch den Nutzer für den 3.1.2027, 12:00 (Gegenschuss: Lena vor den Briefkästen und vor dem Regal,
+  nicht mehr vor derselben Treppe wie der Nachbar). Ältere Fassungen nicht hochladen.
 - 24.12.2026: Aktuelle Fassung ist jetzt **nebenkosten-film-6.mp4** (Gespräche lippensynchron, ruhiger Nachbar, weniger Wiederholungen). Wartet auf die Freigabe.
   Alle Dateien davor nicht hochladen.
 - 24.12.2026: **Dritte Film-Fassung, die aktuelle: nebenkosten-film-3.mp4.** Neue Beraterin (etwa 40) mit neuer Stimme,
