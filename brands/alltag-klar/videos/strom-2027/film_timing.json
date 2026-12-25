@@ -1,0 +1,490 @@
+{
+ "0": [
+  {
+   "w": "L",
+   "text": "Strom wird billiger.",
+   "start": 0.0,
+   "end": 1.27
+  },
+  {
+   "w": "L",
+   "text": "Nur bei mir nicht?",
+   "start": 1.61,
+   "end": 2.71
+  },
+  {
+   "w": "N",
+   "text": "Zu zweit sind das rund 44 Euro im Jahr.",
+   "start": 3.13,
+   "end": 5.89
+  },
+  {
+   "w": "B",
+   "text": "Welche Preisgarantie haben Sie?",
+   "start": 6.31,
+   "end": 7.78
+  },
+  {
+   "w": "L",
+   "text": "Ein Wort im Vertrag entscheidet.",
+   "start": 8.2,
+   "end": 10.03
+  },
+  {
+   "w": "L",
+   "text": "Und am Ende bekommt einer von uns nichts.",
+   "start": 10.37,
+   "end": 12.8
+  }
+ ],
+ "1": [
+  {
+   "w": "L",
+   "text": "Anfang Januar lese ich meinen Stromzähler ab.",
+   "start": 0.0,
+   "end": 2.6
+  },
+  {
+   "w": "L",
+   "text": "Mein Nachbar ist auch da.",
+   "start": 2.94,
+   "end": 4.28
+  },
+  {
+   "w": "N",
+   "text": "Hast du schon gehört?",
+   "start": 4.7,
+   "end": 5.57
+  },
+  {
+   "w": "N",
+   "text": "Die Stromsteuer ist fast weg.",
+   "start": 5.91,
+   "end": 7.38
+  },
+  {
+   "w": "L",
+   "text": "Und was bringt mir das?",
+   "start": 7.8,
+   "end": 9.18
+  },
+  {
+   "w": "N",
+   "text": "Jede Kilowattstunde kostet rund 2 Cent weniger.",
+   "start": 9.6,
+   "end": 12.7
+  },
+  {
+   "w": "N",
+   "text": "Zu zweit sind das rund 44 Euro im Jahr.",
+   "start": 13.04,
+   "end": 15.79
+  },
+  {
+   "w": "L",
+   "text": "Und allein?",
+   "start": 16.21,
+   "end": 16.84
+  },
+  {
+   "w": "N",
+   "text": "In einer Wohnung rund 28 Euro.",
+   "start": 17.26,
+   "end": 19.55
+  },
+  {
+   "w": "N",
+   "text": "Eine Familie im eigenen Haus spart mehr.",
+   "start": 19.89,
+   "end": 22.31
+  },
+  {
+   "w": "L",
+   "text": "Muss ich dafür einen Antrag stellen?",
+   "start": 22.73,
+   "end": 24.55
+  },
+  {
+   "w": "N",
+   "text": "Nein, das läuft von allein.",
+   "start": 24.97,
+   "end": 26.9
+  },
+  {
+   "w": "L",
+   "text": "Das glaube ich erst, wenn ich es sehe.",
+   "start": 27.32,
+   "end": 29.26
+  }
+ ],
+ "2": [
+  {
+   "w": "L",
+   "text": "Zu Hause suche ich den Brief von meinem Anbieter.",
+   "start": 0.0,
+   "end": 2.54
+  },
+  {
+   "w": "L",
+   "text": "Er ist vom November.",
+   "start": 2.88,
+   "end": 4.26
+  },
+  {
+   "w": "L",
+   "text": "Da steht mein Preis für das neue Jahr.",
+   "start": 4.6,
+   "end": 6.92
+  },
+  {
+   "w": "L",
+   "text": "Aber kein Wort von der Steuer.",
+   "start": 7.26,
+   "end": 9.3
+  },
+  {
+   "w": "L",
+   "text": "Dann lese ich meinen Vertrag.",
+   "start": 9.64,
+   "end": 11.38
+  },
+  {
+   "w": "L",
+   "text": "Dort steht: Preisgarantie.",
+   "start": 11.72,
+   "end": 13.58
+  },
+  {
+   "w": "L",
+   "text": "Heißt das, mein Preis bleibt einfach gleich?",
+   "start": 13.92,
+   "end": 16.48
+  }
+ ],
+ "3": [
+  {
+   "w": "L",
+   "text": "Ich frage bei der Verbraucherzentrale nach.",
+   "start": 0.0,
+   "end": 2.13
+  },
+  {
+   "w": "B",
+   "text": "Welche Preisgarantie haben Sie?",
+   "start": 2.55,
+   "end": 4.31
+  },
+  {
+   "w": "B",
+   "text": "Es gibt zwei Arten.",
+   "start": 4.65,
+   "end": 5.73
+  },
+  {
+   "w": "L",
+   "text": "Zwei Arten?",
+   "start": 6.15,
+   "end": 7.02
+  },
+  {
+   "w": "B",
+   "text": "Bei der ersten sind Steuern ausgenommen.",
+   "start": 7.44,
+   "end": 9.34
+  },
+  {
+   "w": "B",
+   "text": "Dann muss der Anbieter die Senkung weitergeben.",
+   "start": 9.68,
+   "end": 11.81
+  },
+  {
+   "w": "L",
+   "text": "Und bei der zweiten?",
+   "start": 12.23,
+   "end": 13.25
+  },
+  {
+   "w": "B",
+   "text": "Das ist ein voller Festpreis.",
+   "start": 13.67,
+   "end": 15.14
+  },
+  {
+   "w": "B",
+   "text": "Da muss der Anbieter die Senkung nicht weitergeben.",
+   "start": 15.48,
+   "end": 17.78
+  },
+  {
+   "w": "L",
+   "text": "Ich suche die Stelle in meinem Vertrag.",
+   "start": 18.2,
+   "end": 20.69
+  },
+  {
+   "w": "L",
+   "text": "Da steht: Steuern sind ausgenommen.",
+   "start": 21.03,
+   "end": 23.02
+  },
+  {
+   "w": "B",
+   "text": "Dann bekommen Sie das Geld.",
+   "start": 23.44,
+   "end": 24.76
+  },
+  {
+   "w": "L",
+   "text": "Aber in dem Brief steht ein anderer Preis!",
+   "start": 25.18,
+   "end": 27.88
+  },
+  {
+   "w": "B",
+   "text": "Der Brief kam vor dem 1. Januar.",
+   "start": 28.3,
+   "end": 30.0
+  },
+  {
+   "w": "B",
+   "text": "Fehlt die Senkung, dann sinkt der Preis trotzdem.",
+   "start": 30.34,
+   "end": 32.91
+  },
+  {
+   "w": "L",
+   "text": "Und wann merke ich das?",
+   "start": 33.33,
+   "end": 34.7
+  },
+  {
+   "w": "B",
+   "text": "Spätestens auf Ihrer Jahresrechnung.",
+   "start": 35.12,
+   "end": 36.9
+  },
+  {
+   "w": "B",
+   "text": "Dort müssen beide Steuersätze stehen: der alte und der neue.",
+   "start": 37.24,
+   "end": 40.44
+  },
+  {
+   "w": "L",
+   "text": "Gut, aber eine Frage habe ich noch.",
+   "start": 40.86,
+   "end": 43.15
+  }
+ ],
+ "4": [
+  {
+   "w": "L",
+   "text": "Was ist, wenn mein Strom trotzdem teurer wird?",
+   "start": 0.0,
+   "end": 2.97
+  },
+  {
+   "w": "B",
+   "text": "Das kann passieren.",
+   "start": 3.39,
+   "end": 4.25
+  },
+  {
+   "w": "B",
+   "text": "Andere Teile vom Strompreis steigen.",
+   "start": 4.59,
+   "end": 6.48
+  },
+  {
+   "w": "B",
+   "text": "Bei einer Preiserhöhung dürfen Sie meistens kündigen.",
+   "start": 6.82,
+   "end": 9.51
+  },
+  {
+   "w": "B",
+   "text": "Aber nur, bevor der neue Preis gilt.",
+   "start": 9.85,
+   "end": 11.72
+  },
+  {
+   "w": "L",
+   "text": "Und wegen der Steuer?",
+   "start": 12.14,
+   "end": 13.44
+  },
+  {
+   "w": "B",
+   "text": "Nur deshalb können Sie nicht früher kündigen.",
+   "start": 13.86,
+   "end": 15.83
+  },
+  {
+   "w": "L",
+   "text": "Was soll ich jetzt tun?",
+   "start": 16.25,
+   "end": 17.52
+  },
+  {
+   "w": "B",
+   "text": "Schreiben Sie Ihren Zählerstand auf.",
+   "start": 17.94,
+   "end": 19.52
+  },
+  {
+   "w": "B",
+   "text": "Und prüfen Sie die nächste Rechnung.",
+   "start": 19.86,
+   "end": 21.29
+  },
+  {
+   "w": "L",
+   "text": "Ich gehe nach Hause.",
+   "start": 21.71,
+   "end": 22.59
+  },
+  {
+   "w": "L",
+   "text": "Und treffe meinen Nachbarn.",
+   "start": 22.93,
+   "end": 24.24
+  }
+ ],
+ "5": [
+  {
+   "w": "N",
+   "text": "Und, bekommst du etwas?",
+   "start": 0.0,
+   "end": 2.06
+  },
+  {
+   "w": "L",
+   "text": "Ja, und du?",
+   "start": 2.48,
+   "end": 3.65
+  },
+  {
+   "w": "L",
+   "text": "Welche Preisgarantie hast du?",
+   "start": 3.99,
+   "end": 5.55
+  },
+  {
+   "w": "N",
+   "text": "Moment, hier steht: voller Festpreis.",
+   "start": 5.97,
+   "end": 8.79
+  },
+  {
+   "w": "L",
+   "text": "Oh nein.",
+   "start": 9.21,
+   "end": 9.81
+  },
+  {
+   "w": "N",
+   "text": "Dann bekomme ich nichts?",
+   "start": 10.23,
+   "end": 11.71
+  },
+  {
+   "w": "L",
+   "text": "Dein Anbieter muss dir nichts geben.",
+   "start": 12.13,
+   "end": 13.94
+  },
+  {
+   "w": "L",
+   "text": "Erst ein neuer Vertrag ändert das.",
+   "start": 14.28,
+   "end": 16.18
+  },
+  {
+   "w": "N",
+   "text": "Und ich habe dir noch davon erzählt!",
+   "start": 16.6,
+   "end": 18.41
+  }
+ ],
+ "6": [
+  {
+   "w": "L",
+   "text": "Also: Such in deinem Vertrag das Wort Preisgarantie.",
+   "start": 0.0,
+   "end": 3.93
+  },
+  {
+   "w": "L",
+   "text": "Sind Steuern ausgenommen?",
+   "start": 4.27,
+   "end": 5.79
+  },
+  {
+   "w": "L",
+   "text": "Dann muss die Senkung bei dir ankommen.",
+   "start": 6.13,
+   "end": 8.16
+  },
+  {
+   "w": "L",
+   "text": "Schreib deinen Zählerstand auf und prüf die Rechnung.",
+   "start": 8.5,
+   "end": 11.37
+  },
+  {
+   "w": "L",
+   "text": "Die Senkung gilt erst einmal nur für 2027.",
+   "start": 11.71,
+   "end": 14.88
+  },
+  {
+   "w": "L",
+   "text": "Meine Geschichte ist erfunden.",
+   "start": 15.22,
+   "end": 16.67
+  },
+  {
+   "w": "L",
+   "text": "Die Regeln sind echt.",
+   "start": 17.01,
+   "end": 18.38
+  },
+  {
+   "w": "L",
+   "text": "Alle Quellen stehen in der Beschreibung.",
+   "start": 18.72,
+   "end": 20.61
+  },
+  {
+   "w": "L",
+   "text": "Kennst du jemanden, der über seinen Strompreis schimpft?",
+   "start": 20.95,
+   "end": 23.49
+  },
+  {
+   "w": "L",
+   "text": "Dann schick das Video weiter.",
+   "start": 23.83,
+   "end": 25.38
+  },
+  {
+   "w": "L",
+   "text": "Und abonniere Alltag Klar.",
+   "start": 25.72,
+   "end": 27.6
+  },
+  {
+   "w": "L",
+   "text": "Welche Preisgarantie hast du?",
+   "start": 27.94,
+   "end": 29.52
+  },
+  {
+   "w": "L",
+   "text": "Schreib es in die Kommentare.",
+   "start": 29.86,
+   "end": 31.39
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 // Shot list of the electricity film. [first line, clip or picture, framing, start second]; see the licence film for the framings.
 export type Shot = [number, string, string?, number?];
 export const SHOTS: Record<number, Shot[]> = {
-  0: [[0, 'img/wasserkocher', 'in'], [2, 'img/n6', 'in'], [3, 'img/b8', 'in'], [4, 'img/vertrag', 'in'], [5, 's5_nachbar_brief', 'w'], [6, 'kaffee', 'title']],
-  1: [[0, 'img/zaehler', 'in'], [1, 'img/n6', 'in'], [4, 'img/l7', 'in'], [5, 'img/n6', 'c'], [7, 'img/l7', 'out'], [8, 'img/n6', 'out'], [9, 'haus_neu'], [10, 'img/l7', 'c'], [11, 'img/n6', 'in'], [12, 'img/l7', 'in']],
+  0: [[0, 'img/wasserkocher', 'in'], [2, 'sync/s0_02_N', 'w'], [3, 'sync/s0_03_B', 'w'], [4, 'img/vertrag', 'in'], [5, 's5_nachbar_brief', 'w'], [6, 'kaffee', 'title']],
+  1: [[0, 'img/zaehler', 'in'], [1, 'img/n6', 'in'], [2, 'sync/s1_02_N', 'w'], [4, 'sync/s1_04_L', 'w'], [5, 'sync/s1_05_N', 'w'], [7, 'sync/s1_07_L', 'w'], [8, 'sync/s1_08_N', 'w'], [9, 'haus_neu'], [10, 'sync/s1_10_L', 'w'], [11, 'sync/s1_11_N', 'w'], [12, 'sync/s1_12_L', 'w']],
   2: [[0, 's2_kuechentisch', 'w'], [1, 'img/vertrag', 'out'], [2, 'ordner'], [3, 'arme', 'n', 0.4], [4, 'tippt'], [5, 'img/vertrag', 'c'], [6, 'frage']],
-  3: [[0, 'klick'], [1, 'img/b8', 'in'], [3, 'img/lb', 'in'], [4, 'img/b8', 'out'], [6, 'img/lb', 'out'], [7, 'img/b8', 'in'], [9, 'img/vertrag', 'in'], [10, 'img/lb', 'in'], [11, 'img/b8', 'c'], [12, 'img/lb', 'c'], [13, 'img/b8', 'in'], [15, 'img/lb', 'in'], [16, 'img/b8', 'out'], [17.4, 'img/vertrag', 'out'], [18, 'img/lb', 'in']],
-  4: [[0, 'img/lb', 'out'], [1, 'img/b8', 'in'], [2, 'img/wasserkocher', 'out'], [3, 'img/b8', 'c'], [5, 'img/lb', 'in'], [6, 'img/b8', 'in'], [7, 'img/lb', 'c'], [8, 'img/zaehler', 'c'], [9, 'img/b8', 'out'], [10, 'haus_neu'], [11, 'img/n1', 'in']],
-  5: [[0, 'img/n1', 'in'], [1, 'nk_x_lena_treppe', 'w', 1.3], [3, 's5_nachbar_brief', 'w'], [4, 'nk_x_lena_treppe', 'w', 2.6], [5, 'img/n1', 'c'], [6, 'nk_x_lena_treppe', 'w', 0.2], [8, 'img/n1', 'in']],
+  3: [[0, 'klick'], [1, 'sync/s3_01_B', 'w'], [3, 'sync/s3_03_LB', 'w'], [4, 'sync/s3_04_B', 'w'], [6, 'sync/s3_06_LB', 'w'], [7, 'sync/s3_07_B', 'w'], [9, 'img/vertrag', 'in'], [10, 'sync/s3_10_LB', 'w'], [11, 'sync/s3_11_B', 'w'], [12, 'sync/s3_12_LB', 'w'], [13, 'sync/s3_13_B', 'w'], [15, 'sync/s3_15_LB', 'w'], [16, 'sync/s3_16_B', 'w'], [17.4, 'img/vertrag', 'out'], [18, 'sync/s3_18_LB', 'w']],
+  4: [[0, 'sync/s4_00_LB', 'w'], [1, 'sync/s4_01_B', 'w'], [2, 'img/wasserkocher', 'out'], [3, 'sync/s4_03_B', 'w'], [5, 'sync/s4_05_LB', 'w'], [6, 'sync/s4_06_B', 'w'], [7, 'sync/s4_07_LB', 'w'], [8, 'img/zaehler', 'c'], [9, 'sync/s4_09_B', 'w'], [10, 'haus_neu'], [11, 'img/n1', 'in']],
+  5: [[0, 'sync/s5_00_NT', 'w'], [1, 'sync/s5_01_LT', 'w'], [3, 'sync/s5_03_NB', 'w'], [4, 'sync/s5_04_LT', 'w'], [5, 'sync/s5_05_NT', 'w'], [6, 'sync/s5_06_LT', 'w'], [8, 'sync/s5_08_NT', 'w']],
   6: [[0, 'zeigt'], [1, 'frage'], [2, 'teilt'], [3, 'ordner'], [4, 'kaffee'], [5, 'arme', 'n', 0.2], [7, 'klick'], [8, 'teilt'], [9, 'tippt'], [10, 'zeigt'], [11, 'frage', 'n', 1], [12, 'kaffee'], [13, 'teilt', 'n', 0.1]],
 };
 export const CROP: Record<string, [number, number]> = { ordner: [0.45, 0.5], haus_neu: [0.06, 0.1] };
