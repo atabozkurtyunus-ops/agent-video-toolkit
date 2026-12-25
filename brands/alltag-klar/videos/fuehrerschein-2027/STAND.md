@@ -11,3 +11,5 @@
   Am selben Abend vom Nutzer freigegeben. Fassung ohne Gruß zusätzlich aufbewahrt: fuehrerschein-short-ohne-gruss.mp4.
 - Der Short (short/fuehrerschein-short.mp4, mit Gruß) wird laut Shorts-Session von dort hochgeladen, Termin
   27.12.2026 20:00 Berlin. Link zum langen Video: noch nicht online, hier eintragen, sobald bekannt.
+- 25.12.2026: Der Nutzer will auch dieses Video im neuen Film-Stil mit Menschen, nicht mehr mit Zeichnungen. Entwurf:
+  DREHBUCH-FILM.md, wartet auf Freigabe. fuehrerschein-neu-2.mp4 (Zeichnungen) nur als Reserve, nicht hochladen.
