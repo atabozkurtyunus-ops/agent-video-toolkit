@@ -26,7 +26,7 @@ N: Jede Kilowattstunde kostet rund 2 Cent weniger. Zu zweit sind das rund 44 Eur
 L: Und allein?
 N: In einer Wohnung rund 28 Euro. Eine Familie im eigenen Haus spart mehr.
 L: Muss ich dafür einen Antrag stellen?
-N: Nein. Das läuft von allein.
+N: Nein, das läuft von allein.
 L: Das glaube ich erst, wenn ich es sehe.
 
 ## 2. Am Küchentisch
@@ -41,7 +41,7 @@ L: Heißt das, mein Preis bleibt einfach gleich?
 
 L: Ich frage bei der Verbraucherzentrale nach.
 B: Welche Preisgarantie haben Sie? Es gibt zwei Arten.
-L: Zwei?
+L: Zwei Arten?
 B: Bei der ersten sind Steuern ausgenommen. Dann muss der Anbieter die Senkung weitergeben.
 L: Und bei der zweiten?
 B: Das ist ein voller Festpreis. Da muss der Anbieter die Senkung nicht weitergeben.
@@ -51,7 +51,7 @@ L: Aber in dem Brief steht ein anderer Preis!
 B: Der Brief kam vor dem 1. Januar. Fehlt die Senkung, dann sinkt der Preis trotzdem.
 L: Und wann merke ich das?
 B: Spätestens auf Ihrer Jahresrechnung. Dort müssen beide Steuersätze stehen: der alte und der neue.
-L: Gut. Aber eine Frage habe ich noch.
+L: Gut, aber eine Frage habe ich noch.
 
 ## 4. Und wenn der Preis steigt?
 
@@ -66,10 +66,10 @@ L: Ich gehe nach Hause. Und treffe meinen Nachbarn.
 
 ## 5. Die Überraschung
 
-N: Und? Bekommst du etwas?
-L: Ja. Und du? Welche Preisgarantie hast du?
-N: Moment. Hier steht: voller Festpreis.
-L: Oh.
+N: Und, bekommst du etwas?
+L: Ja, und du? Welche Preisgarantie hast du?
+N: Moment, hier steht: voller Festpreis.
+L: Oh nein.
 N: Dann bekomme ich nichts?
 L: Dein Anbieter muss dir nichts geben. Erst ein neuer Vertrag ändert das.
 N: Und ich habe dir noch davon erzählt!
