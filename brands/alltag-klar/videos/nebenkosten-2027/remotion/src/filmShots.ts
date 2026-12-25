@@ -5,15 +5,16 @@
 // 'k' = mirrored on the left, 'p' = on the right as it is (lip-synced clips are mirrored beforehand).
 // 'sync/s1_07_N1' = lip-synced clip that begins with scene 1, line 7. It finds its own place in the sound, so a
 // cutaway can sit in the middle and the clip goes on where the voice is.
+// 'w' = reverse angle, full frame with its own background: two people who face each other never have the same wall behind them.
 // A conversation stays in one place: whoever answers is shown where the scene happens. Fourth value: start second.
 export type Shot = [number, string, string?, number?];
 export const SHOTS: Record<number, Shot[]> = {
   0: [[0, 'nk_z_nachbar_ruhig', 'n', 1], [1, 'arme', 'n', 0.9], [2, 'haus_neu'], [3, 'vermieter_ruhig', 'n', 0], [4, 'frage'], [6, 'nein', 'n', 2.4], [7, 'kaffee', 'title']],
-  1: [[0, 'nk_a_briefkasten'], [2, 'arme', 'n', 0.4], [4, 'nk_x_lena_treppe'], [5, 'nk_z_nachbar_ruhig', 'k'], [7, 'sync/s1_07_N1', 'l'], [9, 'sync/s1_09_LT', 'p'], [11, 'sync/s1_11_N2', 'l'], [11.7, 'nk_x_lena_treppe', 'p', 1.3], [12, 'sync/s1_12_N1', 'l'], [13, 'sync/s1_13_LT', 'p'], [14, 'sync/s1_14_N3', 'l'], [17, 'sync/s1_17_LK'], [20, 'ordner']],
+  1: [[0, 'nk_a_briefkasten'], [2, 'arme', 'n', 0.4], [4, 'nk_x_lena_treppe', 'w'], [5, 'nk_z_nachbar_ruhig', 'k'], [7, 'sync/s1_07_N1', 'l'], [9, 'sync/s1_09_LT', 'w'], [11, 'sync/s1_11_N2', 'l'], [11.7, 'nk_x_lena_treppe', 'w', 1.3], [12, 'sync/s1_12_N1', 'l'], [13, 'sync/s1_13_LT', 'w'], [14, 'sync/s1_14_N3', 'l'], [17, 'sync/s1_17_LK'], [20, 'ordner']],
   2: [[0, 'nk_b_rechner'], [2, 'tippt'], [4, 'ordner', 'c'], [5, 'ueber', 'n', 1.6], [6, 'nk_y_wohnung_leer'], [7, 'frage'], [8, 'nk_q_ruhig'], [9, 'nk_q_ruhig', 'sync/s2_09_V'], [10, 'sync/s2_10_LP'], [12, 'nk_q_ruhig', 'c', 0.4]],
   3: [[0, 'sync/s3_00_LP'], [1, 'nk_q_ruhig', 'sync/s3_01_V'], [3, 'sync/s3_03_LP'], [4.4, 'nk_d_handwerker'], [6, 'nk_e_verwaltung'], [7, 'nk_q_ruhig', 'sync/s3_07_V'], [8, 'sync/s3_08_LP2'], [9.3, 'nk_f_kabel'], [10.2, 'sync/s3_08_LP2'], [11, 'sync/s3_11_V'], [12, 'nk_q_ruhig', 'c', 1.7], [13, 'ordner']],
-  4: [[0, 'klick'], [1, 'nk_v_beratung_neu'], [3, 'sync/s4_03_B1', 'l'], [4.4, 'nk_c_heizung'], [5, 'sync/s4_03_B1', 'l'], [6, 'nk_i_oeltank'], [7, 'sync/s4_03_B1', 'l'], [8, 'sync/s4_08_LB', 'p'], [10, 'sync/s4_10_B2', 'l'], [11, 'haus_neu'], [12, 'sync/s4_10_B2', 'l'], [14, 'sync/s4_14_LB', 'p'], [15, 'kaffee'], [16, 'teilt'], [18, 'arme', 'n', 1.2]],
-  5: [[0, 'sync/s5_00_LB', 'p'], [1, 'sync/s5_01_B1', 'l'], [2, 'nk_v_beratung_neu', 'n', 2.4], [3, 'sync/s5_01_B1', 'l'], [4, 'sync/s5_04_LB', 'p'], [5, 'sync/s5_05_B2', 'l'], [7, 'nk_n_schluessel'], [8, 'sync/s5_05_B2', 'l'], [9, 'klick'], [10, 'nk_k_brief'], [12, 'ueber', 'n', 1.6], [13, 'frage']],
+  4: [[0, 'klick'], [1, 'nk_v_beratung_neu'], [3, 'sync/s4_03_B1', 'l'], [4.4, 'nk_c_heizung'], [5, 'sync/s4_03_B1', 'l'], [6, 'nk_i_oeltank'], [7, 'sync/s4_03_B1', 'l'], [8, 'sync/s4_08_LB', 'w'], [10, 'sync/s4_10_B2', 'l'], [11, 'haus_neu'], [12, 'sync/s4_10_B2', 'l'], [14, 'sync/s4_14_LB', 'w'], [15, 'kaffee'], [16, 'teilt'], [18, 'arme', 'n', 1.2]],
+  5: [[0, 'sync/s5_00_LB', 'w'], [1, 'sync/s5_01_B1', 'l'], [2, 'nk_v_beratung_neu', 'n', 2.4], [3, 'sync/s5_01_B1', 'l'], [4, 'sync/s5_04_LB', 'w'], [5, 'sync/s5_05_B2', 'l'], [7, 'nk_n_schluessel'], [8, 'sync/s5_05_B2', 'l'], [9, 'klick'], [10, 'nk_k_brief'], [12, 'ueber', 'n', 1.6], [13, 'frage']],
   6: [[0, 'haus_neu'], [1, 'nk_t_lena_freut'], [2, 'ordner', 'n', 1.5], [3, 'nein', 'n', 3], [4, 'sync/s6_04_N3', 'l'], [5, 'kaffee'], [6, 'tippt'], [7, 'sync/s6_07_N1', 'l'], [8.03, 'nk_m_hausmeister'], [8.75, 'sync/s6_07_N1', 'l'], [9.3, 'nk_d_handwerker'], [10, 'sync/s6_07_N1', 'l']],
   7: [[0, 'zeigt'], [1, 'nk_b_rechner'], [2, 'ordner'], [3, 'nk_k_brief'], [4, 'arme', 'n', 0.2], [6, 'teilt'], [7, 'zeigt'], [8, 'klick'], [9, 'frage'], [10, 'kaffee'], [11, 'teilt', 'n', 0.1]],
 };

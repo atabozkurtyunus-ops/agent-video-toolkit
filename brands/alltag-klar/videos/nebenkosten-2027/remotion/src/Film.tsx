@@ -37,6 +37,11 @@ const Full: React.FC<{ c: string; close?: boolean; len: number; side: number; at
     </AbsoluteFill>
   );
 };
+// Reverse angle: the clip fills the frame and has its own background (lena/wide, made by gegenschuss.py).
+const Wide: React.FC<{ c: string; len: number; at?: number }> = ({ c, len, at = 0 }) => {
+  const f = useCurrentFrame(); const sk = Math.round(at * FPS);
+  return <AbsoluteFill style={{ overflow: 'hidden' }}><OffthreadVideo muted startFrom={sk} playbackRate={lip(c) ? 1 : Math.min(1, (CLIP - sk) / len)} src={staticFile(`lena/wide/${c.replace('sync/', '')}.mp4`)} style={{ width: 1920, height: 1080, transform: `scale(${1 + f * 0.0006})`, transformOrigin: '60% 40%' }} /></AbsoluteFill>;
+};
 const Split: React.FC<{ a: string; b: string; len: number; at?: number }> = ({ a, b, len, at }) => {
   const f = useCurrentFrame();
   const half = (c: string, left: number) => <div style={{ position: 'absolute', left, top: 0, width: 955, height: 1080, overflow: 'hidden' }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1.02 + f * 0.0006})` }}><Vid c={c} w={lip(c) ? 1140 : 955} y={CROP[c]?.[0] ?? 0.4} len={len} at={lip(c) ? at : 0} style={lip(c) ? { left: -92 } : undefined} /></div></div>;
@@ -71,7 +76,7 @@ const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
   return (
     <AbsoluteFill style={{ background: '#000', fontFamily: F }}>
       <Audio src={staticFile(`audio/film/${n}.mp3`)} />
-      {shots.map(([, c, k, st], i) => { const lp = (x: Shot) => [x[1], x[2] ?? ''].find(lip); const own = (c: string) => Number(c.split('_')[1]); const cut = (x: Shot) => { const c = lp(x); return Math.max(0, at(x[0]) - (c && own(c) === x[0] ? 4 : 0)); }; const from = cut(shots[i]), to = i + 1 < shots.length ? cut(shots[i + 1]) : len, L = to - from; const sc = lp(shots[i]); const pos = sc ? Math.max(0, from / FPS - Math.max(0, t[own(sc)].start - 0.12)) : st; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} at={pos} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={pos} len={L} flip={k === 'm' || k === 'k'} side={k === 'l' || k === 'k' ? 0.22 : k === 'm' || k === 'p' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
+      {shots.map(([, c, k, st], i) => { const lp = (x: Shot) => [x[1], x[2] ?? ''].find(lip); const own = (c: string) => Number(c.split('_')[1]); const cut = (x: Shot) => { const c = lp(x); return Math.max(0, at(x[0]) - (c && own(c) === x[0] ? 4 : 0)); }; const from = cut(shots[i]), to = i + 1 < shots.length ? cut(shots[i + 1]) : len, L = to - from; const sc = lp(shots[i]); const pos = sc ? Math.max(0, from / FPS - Math.max(0, t[own(sc)].start - 0.12)) : st; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : k === 'w' ? <Wide c={c} len={L} at={pos} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} at={pos} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={pos} len={L} flip={k === 'm' || k === 'k'} side={k === 'l' || k === 'k' ? 0.22 : k === 'm' || k === 'p' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 60%, rgba(0,0,0,.64) 100%)' }} />
       {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 36px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
       {end && f >= at(7) && f < at(9) && <div style={{ position: 'absolute', left: 60, top: 60 }}><div style={{ font: `900 64px/1.1 ${F}`, color: '#fff', textShadow: '0 3px 14px rgba(0,0,0,.8)' }}>Nächstes Mal: Strompreis</div>{f >= at(8) && <div style={{ marginTop: 22, display: 'inline-block', background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}</div>}

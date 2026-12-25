@@ -74,3 +74,4 @@ Zeichnungen wirken zu kindlich, 79 % des Publikums sind 55 oder älter.
   spricht, bekommt einen eigenen Clip pro Satz (SoulX, `tools/soulx.py`, Standbild plus Ton). Derselbe Clip höchstens
   zweimal im Film und nie zweimal im selben Gespräch. Handlungen (Briefkasten öffnen) nur einmal zeigen.
 - Lippensynchrone Clips (SoulX): Das Ausgangsbild hat einen geschlossenen Mund, und die Augen schauen in dieselbe Richtung wie der Kopf. Sonst wandert der Blick beim Sprechen in die Kopfrichtung.
+- Schuss und Gegenschuss: Zwei Leute, die sich gegenüberstehen, haben nie denselben Hintergrund. Der Nachbar steht vor der Treppe, Lena vor den Briefkästen. Die Beraterin sitzt vor dem Fenster, Lena vor dem Regal. Das gilt schon bei der Bestellung neuer Clips. Rettung ohne Kosten: Figur freistellen (gegenschuss_figur.py), Raum aus einem anderen Clip leeren (gegenschuss_raum.py), zusammensetzen.
