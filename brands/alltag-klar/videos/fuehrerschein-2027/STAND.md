@@ -15,4 +15,4 @@
   DREHBUCH-FILM.md, wartet auf Freigabe. fuehrerschein-neu-2.mp4 (Zeichnungen) nur als Reserve, nicht hochladen.
 - 25.12.2026: Film gesprochen und geschnitten (3:23), Bilder vom Nutzer aus Gemini. Offen: Lippen (Paket R2
   alltag-klar/fs-sync, Shorts-Session, Grenze 0,60 USD, sobald der PC des Nutzers an ist). Danach: lippen_einsetzen.py,
-  tempo_pruefen.py, Render, QC. Upload-Texte: youtube_film.txt, Titelbilder: kapak_film/ (A Hauptbild, B Test).
+  tempo_pruefen.py, Render, QC. Upload-Texte: youtube_film.txt, Titelbilder: kapak_film/ (B Hauptbild, A Test).

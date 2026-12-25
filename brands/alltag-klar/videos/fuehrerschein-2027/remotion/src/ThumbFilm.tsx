@@ -13,4 +13,4 @@ const Cover: React.FC<{ img: string; h: number; x: number; y: number; size?: num
 );
 const Y: React.FC<{ children: React.ReactNode }> = ({ children }) => <span style={{ color: '#f2c94c' }}>{children}</span>;
 export const FilmCoverA: React.FC = () => <Cover img="karte" h={900} x={492} y={20} size={106} pill="Bis 19. Januar 2027" red>Führerschein<br /><Y>ungültig?</Y></Cover>;
-export const FilmCoverB: React.FC = () => <Cover img="kontrolle" h={860} x={420} y={70} size={106} pill="Führerschein" red>2002, 2003,<br />2004?<br /><Y>Umtauschen!</Y></Cover>;
+export const FilmCoverB: React.FC = () => <Cover img="kontrolle" h={730} x={478} y={0} size={104} split={655} pill="Führerschein" red>2002, 2003,<br />2004?<br /><Y>Umtauschen!</Y></Cover>;

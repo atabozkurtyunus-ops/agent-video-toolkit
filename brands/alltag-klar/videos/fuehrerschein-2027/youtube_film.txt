@@ -38,7 +38,7 @@ ANGEPINNTER KOMMENTAR
 Von welchem Jahr ist dein Führerschein? Schau bei Punkt 4a und schreib das Jahr in die Kommentare.
 
 KAPAK
-Hauptbild: kapak_film/film_kapak_A.png. Test: film_kapak_A.png gegen film_kapak_B.png
+Hauptbild: kapak_film/film_kapak_B.png (Empfehlung von Ask Studio, 25.12.2026). Test: B gegen film_kapak_A.png
 
 BEIM HOCHLADEN
 "Veränderte oder synthetische Inhalte": Ja
