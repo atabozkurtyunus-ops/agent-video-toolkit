@@ -84,16 +84,7 @@ L: Abonniere Alltag Klar, dann verpasst du es nicht.
 L: Von welchem Jahr ist dein Führerschein?
 L: Schreib es in die Kommentare.
 
-## Neue Clips (Bestellung an die Shorts-Session, erst nach Freigabe)
+## Bilder
 
-Alle: hochkant 1080x1920, 5 s, 24 fps, ruhige Alltagsmimik, kein lesbarer Text, Hände prüfen.
-1. fs_a_sachbearbeiter: Mann, etwa 50, kurzes dunkles Haar, blaues Hemd, am Schreibtisch im Amt, helle Glaswand hinter ihm, schaut nach rechts, Mund zu.
-2. fs_b_am_schalter: Lena und der Sachbearbeiter sitzen sich gegenüber, er links, sie rechts, seitlich gesehen.
-3. fs_c_lena_auto: Lena am Steuer, Auto steht, schaut ruhig nach vorne.
-4. fs_d_geldbeutel: Lena am Küchentisch, holt eine Karte aus dem Geldbeutel, Karte unscharf, ohne lesbare Schrift.
-5. fs_e_fotostudio: Lena sitzt vor hellem Hintergrund beim Fotografen, neutraler Blick.
-6. fs_f_nachbar_handy: Nachbar (wie nk_z) im Treppenhaus mit Handy, lächelt leicht.
-7. fs_g_kontrolle: Polizist steht neben einem Auto, freundlich, Lena am Steuer, Fenster offen.
-8. fs_h_lena_amt: Lena sitzt im Amt, schaut nach links, Mund zu, hinter ihr ein Flur mit Stühlen (nicht die Glaswand).
-
-Danach Lippen: 14 Gesprächsstellen von Lena, Nachbar und Sachbearbeiter mit SoulX.
+Der Nutzer erzeugt die acht neuen Bilder selbst mit Gemini (25.12.2026, keine bezahlte Erzeugung): `gemini_promptlari.md`.
+Stimmen, Bewegung und Lippen erst nach eigener Zusage des Nutzers.
