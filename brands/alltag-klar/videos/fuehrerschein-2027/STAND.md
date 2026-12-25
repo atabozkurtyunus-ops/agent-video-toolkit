@@ -18,4 +18,4 @@
   tempo_pruefen.py, Render, QC. Upload-Texte: youtube_film.txt, Titelbilder: kapak_film/ (B Hauptbild, A Test).
 - 25.12.2026: **Film fertig: fuehrerschein-film-1.mp4** (3:27, -14,1 LUFS, 0 Fehler), Lippen für 0,39 USD. Vom Nutzer am 25.12. freigegeben,
   Upload durch den Nutzer. Alle früheren Dateien nicht hochladen. Upload So 27.12., 12:00, Texte: youtube_film.txt, KI-Inhalt: Ja.
-- 25.12.2026: Teaser (13 s, Szenen aus dem Film) auf Wunsch des Nutzers über die Shorts-Session: neue Fassung fuehrerschein-film-2.mp4 (3:32) mit neuen Kapitelzeiten, ersetzt film-1, wartet auf Freigabe.
+- 25.12.2026: Teaser (13 s, Szenen aus dem Film) auf Wunsch des Nutzers über die Shorts-Session: neue Fassung fuehrerschein-film-2.mp4 (3:32) mit neuen Kapitelzeiten, ersetzt film-1. **Vom Nutzer am 25.12. freigegeben, das ist die Datei für den Upload.**
