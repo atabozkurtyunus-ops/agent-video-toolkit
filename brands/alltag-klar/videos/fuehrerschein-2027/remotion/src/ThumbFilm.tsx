@@ -1,0 +1,16 @@
+import React from 'react';
+import { AbsoluteFill, Img, staticFile } from 'remotion';
+import '@fontsource/fira-sans/900.css';
+
+// Covers of the licence film (1280 x 720): brand blue, one headline, one badge, Lena on the right.
+const F = 'Fira Sans, system-ui, sans-serif';
+const Cover: React.FC<{ img: string; h: number; x: number; y: number; size?: number; pill: string; red?: boolean; split?: number; children: React.ReactNode }> = ({ img, h, x, y, size = 118, pill, red, split = 680, children }) => (
+  <AbsoluteFill style={{ background: '#0e2750' }}>
+    <div style={{ position: 'absolute', left: split, top: 0, right: 0, height: 720, overflow: 'hidden' }}><Img src={staticFile(`img/${img}.png`)} style={{ position: 'absolute', height: h, width: h * 16 / 9, left: -x, top: -y, maxWidth: 'none' }} /></div>
+    <div style={{ position: 'absolute', left: 50, top: 50, font: `900 ${size}px/0.98 ${F}`, letterSpacing: '-0.04em', color: '#fff', whiteSpace: 'nowrap' }}>{children}</div>
+    <div style={{ position: 'absolute', left: 50, bottom: 48, background: red ? '#c4202b' : '#f2c94c', color: red ? '#fff' : '#0e2750', font: `900 56px/1 ${F}`, padding: '20px 30px', borderRadius: 18 }}>{pill}</div>
+  </AbsoluteFill>
+);
+const Y: React.FC<{ children: React.ReactNode }> = ({ children }) => <span style={{ color: '#f2c94c' }}>{children}</span>;
+export const FilmCoverA: React.FC = () => <Cover img="karte" h={900} x={492} y={20} size={106} pill="Bis 19. Januar 2027" red>Führerschein<br /><Y>ungültig?</Y></Cover>;
+export const FilmCoverB: React.FC = () => <Cover img="kontrolle" h={860} x={420} y={70} size={106} pill="Führerschein" red>2002, 2003,<br />2004?<br /><Y>Umtauschen!</Y></Cover>;

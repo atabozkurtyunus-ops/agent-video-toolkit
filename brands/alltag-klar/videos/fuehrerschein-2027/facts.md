@@ -1,6 +1,7 @@
 # Fakten und Quellen: Führerschein umtauschen, Frist 19. Januar 2027
 
-Geprüft am 21.12.2026.
+Geprüft am 21.12.2026. Am 25.12.2026 FeV § 24a noch einmal direkt geöffnet: vor dem 19.1.2013 ausgestellte
+Führerscheine müssen nach Anlage 8e umgetauscht werden, danach verlieren sie die Gültigkeit; neue gelten 15 Jahre.
 
 | Satz im Video | Quelle | Stand |
 |---|---|---|
