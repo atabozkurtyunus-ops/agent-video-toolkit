@@ -16,3 +16,5 @@
 - 25.12.2026: Film gesprochen und geschnitten (3:23), Bilder vom Nutzer aus Gemini. Offen: Lippen (Paket R2
   alltag-klar/fs-sync, Shorts-Session, Grenze 0,60 USD, sobald der PC des Nutzers an ist). Danach: lippen_einsetzen.py,
   tempo_pruefen.py, Render, QC. Upload-Texte: youtube_film.txt, Titelbilder: kapak_film/ (B Hauptbild, A Test).
+- 25.12.2026: **Film fertig: fuehrerschein-film-1.mp4** (3:27, -14,1 LUFS, 0 Fehler), Lippen für 0,39 USD. Wartet auf die Freigabe
+  des Nutzers. Alle früheren Dateien nicht hochladen. Upload So 27.12., 12:00, Texte: youtube_film.txt, KI-Inhalt: Ja.
