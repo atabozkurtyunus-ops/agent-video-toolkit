@@ -1,0 +1,7 @@
+# Stand: Strom wird billiger
+
+- 25.12.2026: Recherche, Drehbuch-Entwurf und Gemini-Prompts fertig (kostenlos). Wartet auf die Freigabe des Drehbuchs.
+  Vorschlag für den Termin: So 10.01.2027, 12:00.
+- Vor dem Vertonen: Bundesgesetzblatt prüfen (Haushaltsbegleitgesetz 2027), ab 29.12.
+- Prüfung nach den Kanalregeln: betrifft fast alle Haushalte; Gewinn klein, aber leicht erreichbar und ohne Antrag. Beleg für
+  lange Videos schwach (Kapierbar 6.495), kurzes Video stark (André Petrov 168.403).
