@@ -20,3 +20,4 @@
 - Vor der Veröffentlichung: Gesetzestexte direkt auf gesetze-im-internet.de öffnen (am 22.12. nicht erreichbar) und
   den Steuerbonus (§ 35a EStG) auf den aktuellen Stand prüfen.
 - Im Schluss angekündigt: Strompreis 2027.
+- 25.12.2026: Endfassung, Texte, Titelbilder und SRT an die Shorts-Session übergeben, sie lädt auf Wunsch des Nutzers hoch. Nicht zusätzlich hochladen.

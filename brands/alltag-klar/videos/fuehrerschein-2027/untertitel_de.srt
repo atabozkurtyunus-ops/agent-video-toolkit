@@ -1,0 +1,343 @@
+1
+00:00:00,000 --> 00:00:02,500
+Mein Führerschein ist bald ungültig.
+
+2
+00:00:02,590 --> 00:00:04,610
+Darf ich dann nie wieder fahren?
+
+3
+00:00:04,780 --> 00:00:08,200
+Aber bei einer Kontrolle haben Sie dann keinen gültigen Führerschein dabei.
+
+4
+00:00:08,290 --> 00:00:09,360
+Und das Foto?
+
+5
+00:00:09,530 --> 00:00:11,380
+Oh nein, das Foto!
+
+6
+00:00:11,470 --> 00:00:13,650
+Und fast hätte ich es nicht gemerkt.
+
+7
+00:00:13,740 --> 00:00:15,700
+Willkommen bei Alltag Klar.
+
+8
+00:00:16,267 --> 00:00:18,997
+Kurz nach Weihnachten treffe ich meinen Nachbarn.
+
+9
+00:00:19,087 --> 00:00:20,827
+Er hat einen neuen Führerschein.
+
+10
+00:00:20,997 --> 00:00:22,907
+Mein alter war noch aus Papier.
+
+11
+00:00:22,997 --> 00:00:25,187
+Meine Frist war schon lange vorbei.
+
+12
+00:00:25,357 --> 00:00:26,337
+Welche Frist?
+
+13
+00:00:26,507 --> 00:00:29,277
+Alte Führerscheine muss man umtauschen.
+
+14
+00:00:29,367 --> 00:00:31,107
+Aber nicht alle zur gleichen Zeit.
+
+15
+00:00:31,277 --> 00:00:32,197
+Und meiner?
+
+16
+00:00:32,287 --> 00:00:33,667
+Ich habe eine Karte.
+
+17
+00:00:33,837 --> 00:00:35,667
+Schau vorne bei Punkt 4a.
+
+18
+00:00:35,757 --> 00:00:37,647
+Da steht das Ausstellungsdatum.
+
+19
+00:00:37,817 --> 00:00:39,257
+Ich suche meine Karte.
+
+20
+00:00:39,347 --> 00:00:40,637
+Punkt 4a.
+
+21
+00:00:40,727 --> 00:00:42,497
+Da steht 2003.
+
+22
+00:00:42,587 --> 00:00:44,517
+Ist das gut oder schlecht?
+
+23
+00:00:44,733 --> 00:00:46,593
+Zu Hause lese ich nach.
+
+24
+00:00:46,683 --> 00:00:53,373
+Karten von 2002 bis 2004: Umtausch bis zum 19. Januar 2027.
+
+25
+00:00:53,463 --> 00:00:54,653
+Das bin ich!
+
+26
+00:00:54,743 --> 00:01:00,433
+Karten von 1999 bis 2001: Die Frist ist schon vorbei.
+
+27
+00:01:00,523 --> 00:01:05,633
+Karten von 2005 bis Januar 2013: Da ist noch mehr Zeit.
+
+28
+00:01:05,723 --> 00:01:07,443
+Und Führerscheine aus Papier?
+
+29
+00:01:07,533 --> 00:01:09,773
+Auch da ist die Frist vorbei.
+
+30
+00:01:09,863 --> 00:01:16,543
+Eine Ausnahme gibt es: Wer vor 1953 geboren ist, hat bis 2033 Zeit.
+
+31
+00:01:16,633 --> 00:01:18,883
+Egal, von wann der Führerschein ist.
+
+32
+00:01:18,973 --> 00:01:21,073
+Ich habe also nur noch wenige Wochen.
+
+33
+00:01:21,163 --> 00:01:22,763
+Und wenn ich das nicht schaffe?
+
+34
+00:01:23,000 --> 00:01:25,100
+Ich rufe bei der Führerscheinstelle an.
+
+35
+00:01:25,270 --> 00:01:28,280
+Nach dem 19. Januar ist Ihre alte Karte ungültig.
+
+36
+00:01:28,450 --> 00:01:30,470
+Darf ich dann nie wieder fahren?
+
+37
+00:01:30,640 --> 00:01:32,760
+Doch, Ihre Fahrerlaubnis bleibt.
+
+38
+00:01:32,850 --> 00:01:34,500
+Sie brauchen keine neue Prüfung.
+
+39
+00:01:34,590 --> 00:01:35,820
+Und auch keinen Arzt.
+
+40
+00:01:35,910 --> 00:01:39,330
+Aber bei einer Kontrolle haben Sie dann keinen gültigen Führerschein dabei.
+
+41
+00:01:39,500 --> 00:01:41,140
+Geht der Umtausch auch online?
+
+42
+00:01:41,310 --> 00:01:42,370
+Bei uns nicht.
+
+43
+00:01:42,460 --> 00:01:43,960
+Aber das ist überall anders.
+
+44
+00:01:44,050 --> 00:01:45,670
+Machen Sie am besten einen Termin.
+
+45
+00:01:45,840 --> 00:01:49,820
+Kennst du jemanden mit einer Karte von 2002 bis 2004?
+
+46
+00:01:49,910 --> 00:01:51,760
+Dann schick das Video weiter.
+
+47
+00:01:51,850 --> 00:01:54,060
+Und abonniere Alltag Klar.
+
+48
+00:01:54,150 --> 00:01:56,440
+Denn beim Termin fehlt mir etwas.
+
+49
+00:01:56,667 --> 00:01:58,447
+Guten Tag, was haben Sie dabei?
+
+50
+00:01:58,617 --> 00:02:01,777
+Meinen Ausweis und meinen alten Führerschein.
+
+51
+00:02:01,947 --> 00:02:03,017
+Und das Foto?
+
+52
+00:02:03,187 --> 00:02:05,037
+Oh nein, das Foto!
+
+53
+00:02:05,207 --> 00:02:07,747
+Sie brauchen ein aktuelles biometrisches Foto.
+
+54
+00:02:07,917 --> 00:02:10,697
+Also schnell zum Fotografen und wieder zurück.
+
+55
+00:02:10,867 --> 00:02:12,807
+Das macht 25 Euro 50.
+
+56
+00:02:12,897 --> 00:02:14,247
+Dazu kommt 1 Euro.
+
+57
+00:02:14,417 --> 00:02:17,027
+Zusammen 26 Euro 50.
+
+58
+00:02:17,197 --> 00:02:19,557
+Manchmal kommt die neue Karte direkt nach Hause.
+
+59
+00:02:19,647 --> 00:02:21,737
+Das kostet 6 Euro 50 mehr.
+
+60
+00:02:21,907 --> 00:02:23,417
+Und wie lange gilt sie?
+
+61
+00:02:23,587 --> 00:02:25,177
+Sie gilt 15 Jahre.
+
+62
+00:02:25,347 --> 00:02:27,557
+Darf ich die alte Karte behalten?
+
+63
+00:02:27,727 --> 00:02:30,347
+Ja, aber wir machen sie vorher ungültig.
+
+64
+00:02:30,517 --> 00:02:31,267
+Geschafft!
+
+65
+00:02:31,357 --> 00:02:33,687
+Aber mein Nachbar hat noch einen Tipp.
+
+66
+00:02:33,933 --> 00:02:36,333
+Ich habe den Führerschein jetzt auch auf dem Handy.
+
+67
+00:02:36,503 --> 00:02:37,653
+Auf dem Handy?
+
+68
+00:02:37,823 --> 00:02:39,793
+In der i-Kfz-App.
+
+69
+00:02:39,883 --> 00:02:41,233
+Die ist kostenlos.
+
+70
+00:02:41,323 --> 00:02:43,323
+Aber das gilt nur in Deutschland.
+
+71
+00:02:43,413 --> 00:02:45,683
+Und du brauchst deinen Ausweis dazu.
+
+72
+00:02:45,853 --> 00:02:48,223
+Dann hätte ich mir das Amt sparen können!
+
+73
+00:02:48,393 --> 00:02:51,243
+Nein, die App ersetzt den Umtausch nicht.
+
+74
+00:02:51,333 --> 00:02:53,323
+Du brauchst eine gültige Karte.
+
+75
+00:02:53,567 --> 00:02:56,657
+Also: Schau bei Punkt 4a.
+
+76
+00:02:56,747 --> 00:03:01,537
+Steht da 2002, 2003 oder 2004?
+
+77
+00:03:01,627 --> 00:03:05,807
+Dann tausch bis zum 19. Januar 2027 um.
+
+78
+00:03:05,897 --> 00:03:08,767
+Nimm Ausweis, Foto und den alten Führerschein mit.
+
+79
+00:03:08,857 --> 00:03:10,797
+Meine Geschichte ist erfunden.
+
+80
+00:03:10,887 --> 00:03:12,597
+Die Regeln sind echt.
+
+81
+00:03:12,687 --> 00:03:14,767
+Alle Quellen stehen in der Beschreibung.
+
+82
+00:03:14,857 --> 00:03:17,477
+Beim nächsten Mal kommt ein Brief vom Vermieter.
+
+83
+00:03:17,567 --> 00:03:19,317
+Und ich zahle fast zu viel.
+
+84
+00:03:19,407 --> 00:03:22,667
+Abonniere Alltag Klar, dann verpasst du es nicht.
+
+85
+00:03:22,757 --> 00:03:24,877
+Von welchem Jahr ist dein Führerschein?
+
+86
+00:03:24,967 --> 00:03:26,917
+Schreib es in die Kommentare.
