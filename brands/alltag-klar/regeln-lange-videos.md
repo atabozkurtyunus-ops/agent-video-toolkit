@@ -77,3 +77,22 @@ Zeichnungen wirken zu kindlich, 79 % des Publikums sind 55 oder älter.
 - Schuss und Gegenschuss: Zwei Leute, die sich gegenüberstehen, haben nie denselben Hintergrund. Der Nachbar steht vor der Treppe, Lena vor den Briefkästen. Die Beraterin sitzt vor dem Fenster, Lena vor dem Regal. Das gilt schon bei der Bestellung neuer Clips. Rettung ohne Kosten: Figur freistellen (gegenschuss_figur.py), Raum aus einem anderen Clip leeren (gegenschuss_raum.py), zusammensetzen.
 - **Kosten** (Nutzer, 25.12.2026: "Her zaman ücretsiz yönteme yönlen"): Immer zuerst den kostenlosen Weg nehmen: vorhandene Clips und Stimmen, Bilder vom Nutzer aus Gemini, Kamerafahrt mit ffmpeg oder Remotion. Bezahlt wird nur, was anders nicht geht, in einem Durchgang, eine Bildgröße, mit vorher genannter Obergrenze.
 - **Prompts für Gemini** (Nutzer, 25.12.2026): Gleich als Video-Prompt liefern, nicht erst Bild und später Bewegung. Jeder Prompt enthält schon: 16:9, 5 bis 8 Sekunden, "very small natural movements, calm face, mouth closed, camera still, no sound". Für Sprechszenen zusätzlich ein Standbild, das für die Lippen gebraucht wird.
+
+## Kanalregeln aus der Shorts-Session (25.12.2026)
+Der Nutzer ließ sie über die Session "Alltag Klar Youtube" schicken. Quelle: acht Videos von Onur Güler, eins von Erkan
+Kolcu. Erfahrungen von YouTubern, keine Regeln von YouTube. Eigene Messwerte und die Regeln oben gehen vor.
+- **Thema:** Alltag in Deutschland, Rechte, Geld, Fristen. Viele Ideen sammeln, nur die besten umsetzen. Beleg suchen, dass
+  Ähnliches schon lief; Nachbarthemen ansehen, nie Text oder Bild übernehmen. Vier Fragen: Was gewinnt der Zuschauer, ist es
+  erreichbar, wie schnell, wie leicht? Die erste und mindestens eine weitere müssen stark sein. Kein Thema für wenige. Fällt
+  in einer Minute kein guter Titel mit Titelbild ein, fliegt es raus.
+- **Stil:** Lena-Geschichten mindestens 15 Videos lang gleich lassen. Läuft ein Thema gut, sofort ein Folgevideo.
+- **Einstieg:** Handlung in Sekunde 1, keine Begrüßung. In den ersten 10 bis 15 s ein Teaser: stärkster Moment oder Frage,
+  aus Szenen des Films, ohne die Antwort zu verraten.
+- **Schnitt:** Kein Bild länger als 5 bis 10 s. Erst der Ort, dann nah. Jeder Satz hat ein eigenes Bild. Nichts strecken.
+  Untertitel immer im Bild.
+- **Austausch:** eine echte, leichte Frage pro Video, Fakten müssen stimmen. Keine absichtlichen Fehler für Kommentare.
+- **Veröffentlichung:** nicht löschen und neu hochladen (außer bei falscher Rechtsinfo), abgelaufene Infos verbergen. Titel,
+  Beschreibung und Tags nie leer. Short und langes Video zum selben Thema mit "Ähnliches Video" verbinden. Keine fremden
+  Logos, Wasserzeichen oder Videos.
+- **Versprechen:** Der Titel muss rechtlich stimmen, kein "sicher" oder "garantiert". Bei schwachen Zahlen zuerst Einstieg,
+  Thema und Schnitt prüfen, Titel und Titelbild sind genauso wichtig.
