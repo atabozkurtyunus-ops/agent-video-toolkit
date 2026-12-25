@@ -97,3 +97,8 @@ Kolcu. Erfahrungen von YouTubern, keine Regeln von YouTube. Eigene Messwerte und
 - **Versprechen:** Der Titel muss rechtlich stimmen, kein "sicher" oder "garantiert". Bei schwachen Zahlen zuerst Einstieg,
   Thema und Schnitt prüfen, Titel und Titelbild sind genauso wichtig.
 - **Short und langes Video** (Nutzer, 25.12.2026): Steht ein langes Video zum Thema im Plan, verlinkt der Short genau darauf. Thema und Termin jedes langen Videos deshalb früh an die Shorts-Session melden.
+- **Gemini im Gratis-Tarif** (Nutzer, 25.12.2026): Statt Video kommt ein GIF (640x360, 10 Bilder pro Sekunde, 3 Sekunden). Also
+  vor allem Bilder bestellen (1344x756, scharf) und ein GIF nur, wenn eine Handlung zählt. GIFs kostenlos aufbereiten:
+  `videos/strom-2027/gif_vergroessern.py`, dann Zwischenbilder mit ffmpeg.
+- **Deutsche Technik** (25.12.2026): Zähler, Briefkästen, Steckdosen und Straßen müssen nach Deutschland aussehen. Gemini zeigt sonst
+  amerikanische Stromzähler (runde Glasglocke, graue Kästen).

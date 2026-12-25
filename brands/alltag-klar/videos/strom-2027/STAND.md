@@ -6,3 +6,5 @@
 - Vor dem Vertonen: Bundesgesetzblatt prüfen (Haushaltsbegleitgesetz 2027), ab 29.12.
 - Prüfung nach den Kanalregeln: betrifft fast alle Haushalte; Gewinn klein, aber leicht erreichbar und ohne Antrag. Beleg für
   lange Videos schwach (Kapierbar 6.495), kurzes Video stark (André Petrov 168.403).
+- 25.12.2026: Vom Nutzer da: Nachbar mit Brief (GIF), Küchentisch (GIF), Vertrag (Bild), Beraterin, Lena im Keller. Neu nötig: Nachbar
+  im Keller und Lena am Zähler mit deutschem Zählerschrank; Wasserkocher fehlt noch.
