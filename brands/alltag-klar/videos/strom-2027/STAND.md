@@ -9,3 +9,4 @@
 - 25.12.2026: Vom Nutzer da: Nachbar mit Brief (GIF), Küchentisch (GIF), Vertrag (Bild), Beraterin, Lena im Keller. Neu nötig: Nachbar
   im Keller und Lena am Zähler mit deutschem Zählerschrank; Wasserkocher fehlt noch.
 - 25.12.2026: Alle Bilder da. Nachbar im Keller hier kostenlos vor den deutschen Zählerschrank gesetzt (keller_bild.py).
+- 25.12.2026: Beide GIFs als 1080p-Clips fertig (2,8 s), Seitenwechsel am Küchentisch nur überblendet.
