@@ -8,3 +8,4 @@
   lange Videos schwach (Kapierbar 6.495), kurzes Video stark (André Petrov 168.403).
 - 25.12.2026: Vom Nutzer da: Nachbar mit Brief (GIF), Küchentisch (GIF), Vertrag (Bild), Beraterin, Lena im Keller. Neu nötig: Nachbar
   im Keller und Lena am Zähler mit deutschem Zählerschrank; Wasserkocher fehlt noch.
+- 25.12.2026: Alle Bilder da. Nachbar im Keller hier kostenlos vor den deutschen Zählerschrank gesetzt (keller_bild.py).
