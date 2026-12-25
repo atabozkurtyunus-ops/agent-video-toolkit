@@ -96,3 +96,4 @@ Kolcu. Erfahrungen von YouTubern, keine Regeln von YouTube. Eigene Messwerte und
   Logos, Wasserzeichen oder Videos.
 - **Versprechen:** Der Titel muss rechtlich stimmen, kein "sicher" oder "garantiert". Bei schwachen Zahlen zuerst Einstieg,
   Thema und Schnitt prüfen, Titel und Titelbild sind genauso wichtig.
+- **Short und langes Video** (Nutzer, 25.12.2026): Steht ein langes Video zum Thema im Plan, verlinkt der Short genau darauf. Thema und Termin jedes langen Videos deshalb früh an die Shorts-Session melden.
