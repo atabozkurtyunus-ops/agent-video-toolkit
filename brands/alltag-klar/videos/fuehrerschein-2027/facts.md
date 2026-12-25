@@ -6,6 +6,7 @@ Führerscheine müssen nach Anlage 8e umgetauscht werden, danach verlieren sie d
 | Satz im Video | Quelle | Stand |
 |---|---|---|
 | Kartenführerschein ausgestellt 2002 bis 2004: Umtausch bis 19. Januar 2027; danach ungültig | FeV § 24a Abs. 2 und Anlage 8e (gesetze-im-internet.de/fev_2010/anlage_8e.html, /__24a.html); BMV FAQ | 21.12.2026 |
+| Ausnahme: vor 1953 Geborene müssen erst bis 19.1.2033 umtauschen, **unabhängig vom Ausstellungsjahr** (auch Karten von 2002 bis 2004) | FeV Anlage 8e, Fußnote *, direkt geöffnet | 25.12.2026 |
 | 1999 bis 2001: bis 19.1.2026; Papier bis 31.12.1998: nach Geburtsjahr, 1953 bis 1958 19.1.2022 … 1971+ 19.1.2025; vor 1953 geboren: bis 19.1.2033; 2005 bis 2007: 19.1.2028 usw. | FeV Anlage 8e; BMV FAQ | 21.12.2026 |
 | Achtung Abweichung: FeV nennt für 1953 bis 1958 "19. Juli 2022", 1959 bis 1964 "19. Januar 2023"; BMV-FAQ nennt 1953 bis 1958 "19. Januar 2022", 1959 bis 1964 "19. Juli 2023". Im Video nicht genannt (nur "war schon früher"). | | |
 | Ausstellungsdatum steht bei Punkt 4a | FeV Anlage 8 (Muster, "4a. Ausstellungsdatum gemäß § 24a") | 21.12.2026 |

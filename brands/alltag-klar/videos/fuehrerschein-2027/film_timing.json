@@ -162,21 +162,27 @@
   },
   {
    "w": "L",
-   "text": "Nur wer vor 1953 geboren ist, hat bis 2033 Zeit.",
+   "text": "Eine Ausnahme gibt es: Wer vor 1953 geboren ist, hat bis 2033 Zeit.",
    "start": 25.13,
-   "end": 29.87
+   "end": 31.56
+  },
+  {
+   "w": "L",
+   "text": "Egal, von wann der Führerschein ist.",
+   "start": 31.9,
+   "end": 33.9
   },
   {
    "w": "L",
    "text": "Ich habe also nur noch wenige Wochen.",
-   "start": 30.21,
-   "end": 32.05
+   "start": 34.24,
+   "end": 36.09
   },
   {
    "w": "L",
    "text": "Und wenn ich das nicht schaffe?",
-   "start": 32.39,
-   "end": 33.75
+   "start": 36.43,
+   "end": 37.78
   }
  ],
  "3": [

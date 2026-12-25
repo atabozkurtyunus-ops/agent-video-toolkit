@@ -7,6 +7,7 @@ Lenas Führerschein ist von 2003. Das heißt: Sie muss ihn bis zum 19. Januar 20
 Das Wichtigste:
 Wo schauen: Vorderseite, Punkt 4a (Ausstellungsdatum)
 Karten von 2002 bis 2004: Umtausch bis 19.01.2027
+Ausnahme: Wer vor 1953 geboren ist, hat bis 19.01.2033 Zeit, egal von wann der Führerschein ist
 Mitbringen: Personalausweis oder Pass, ein aktuelles biometrisches Foto, alter Führerschein
 Kosten: 25,50 € plus 1,00 €, also 26,50 €. Kommt die Karte direkt nach Hause: 6,50 € mehr
 Die Fahrerlaubnis bleibt. Keine neue Prüfung, kein Arzt.
@@ -16,12 +17,12 @@ KAPITEL
 0:00 Mein Führerschein ist bald ungültig
 0:10 Punkt 4a: Von wann ist deine Karte?
 0:39 Welche Frist gilt für dich?
-1:13 Was passiert nach der Frist?
-1:47 Beim Amt: Unterlagen und Kosten
-2:24 Führerschein auf dem Handy
-2:44 Kurz zusammengefasst
+1:17 Was passiert nach der Frist?
+1:51 Beim Amt: Unterlagen und Kosten
+2:28 Führerschein auf dem Handy
+2:48 Kurz zusammengefasst
 
-Offizielle Quellen (geprüft am 21.12.2026):
+Offizielle Quellen (geprüft am 21. und 25.12.2026):
 Bundesverkehrsministerium, Führerschein-Umtausch: https://www.bmv.de/SharedDocs/DE/Artikel/StV/Strassenverkehr/faq-fuehrerschein-umtausch.html
 Fristen (Fahrerlaubnis-Verordnung, Anlage 8e): https://www.gesetze-im-internet.de/fev_2010/anlage_8e.html
 Gültigkeit (FeV § 24a): https://www.gesetze-im-internet.de/fev_2010/__24a.html

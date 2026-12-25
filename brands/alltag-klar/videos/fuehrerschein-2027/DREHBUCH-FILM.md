@@ -31,7 +31,8 @@ L: Karten von 2002 bis 2004: Umtausch bis zum 19. Januar 2027.
 L: Das bin ich!
 L: Karten von 1999 bis 2001: Die Frist ist schon vorbei.
 L: Karten von 2005 bis Januar 2013: Da ist noch mehr Zeit.
-L: Und Führerscheine aus Papier? Auch da ist die Frist vorbei. Nur wer vor 1953 geboren ist, hat bis 2033 Zeit.
+L: Und Führerscheine aus Papier? Auch da ist die Frist vorbei.
+L: Eine Ausnahme gibt es: Wer vor 1953 geboren ist, hat bis 2033 Zeit. Egal, von wann der Führerschein ist.
 L: Ich habe also nur noch wenige Wochen. Und wenn ich das nicht schaffe?
 
 ## 3. Der Anruf

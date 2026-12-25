@@ -34,3 +34,10 @@ Links: verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabr
 .../so-viel-teurer-macht-der-co2preis-ihre-heizkosten-43806 ·
 /wissen/energie/preise-tarife-anbieterwechsel/nachzahlungsschock-hilfe-bei-hoher-betriebs-und-heizkostenabrechnung-83065 ·
 /wissen/digitale-welt/fernsehen/nebenkostenprivileg-das-bedeutet-die-abschaffung-fuer-ihr-kabeltv-53330
+
+## Gesetzestexte direkt geöffnet (gesetze-im-internet.de)
+- 25.12.2026, BGB § 556: Abrechnung bis zum Ende des zwölften Monats, danach keine Nachforderung, außer der Vermieter hat
+  die Verspätung nicht zu vertreten. Einwendungen zwölf Monate nach Zugang. Belege einsehen: Abs. 4. Passt zum Film.
+- 25.12.2026, BetrKV § 1: Verwaltung und Instandsetzung gehören nicht zu den Betriebskosten. Passt zum Film.
+- 25.12.2026, CO2KostAufG § 7 Abs. 4: Kürzung des Anteils an den Heizkosten um 3 Prozent. Passt zum Film.
+- Noch offen: BetrKV § 2 (Wartung), HeizkostenV § 7 (Verbrauch), EStG § 35a (Steuer).

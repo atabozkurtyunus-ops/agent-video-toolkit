@@ -15,7 +15,7 @@ def lines():
     cnt={}; r=[]
     for sc,w,s in out: i=cnt.get(sc,0); cnt[sc]=i+1; r.append((sc,i,w,s))
     return r
-spoken=lambda s:s.replace('4a','vier a').replace('i-Kfz-App','I-Ka-Eff-Zett-App').replace('25 Euro 50','fünfundzwanzig Euro fünfzig').replace('26 Euro 50','sechsundzwanzig Euro fünfzig').replace('6 Euro 50','sechs Euro fünfzig')
+spoken=lambda s:s.replace('4a','vier a').replace('vor 1953','vor neunzehnhundertdreiundfünfzig').replace('bis 2033','bis zweitausenddreiunddreißig').replace('i-Kfz-App','I-Ka-Eff-Zett-App').replace('25 Euro 50','fünfundzwanzig Euro fünfzig').replace('26 Euro 50','sechsundzwanzig Euro fünfzig').replace('6 Euro 50','sechs Euro fünfzig')
 def path(sc,i): return f'{O}/sent/{sc:02d}_{i:03d}.mp3'
 os.makedirs(f'{O}/sent',exist_ok=True); L=lines()
 if sys.argv[1]=='list': [print(*x) for x in L]
