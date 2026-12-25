@@ -4,7 +4,7 @@
 // Portrait clips: 'n' normal, 'c' close, 'title'. 1.45 = 45 % into line 1. Clips never play slower than normal.
 export type Shot = [number, string, string?, number?];
 export const SHOTS: Record<number, Shot[]> = {
-  0: [[0, 'img/auto', 'in'], [2, 'img/karte', 'in'], [3, 'kaffee', 'title']],
+  0: [[0, 'img/auto', 'in'], [1, 'sync/s0_01_LP'], [2, 'img/kontrolle', 'in'], [3, 'sync/s0_03_S', 'w'], [4, 'sync/s0_04_LA', 'w'], [5, 'img/karte', 'in'], [6, 'kaffee', 'title']],
   1: [[0, 'nk_x_lena_treppe', 'w'], [1, 'img/n1', 'in'], [2, 'sync/s1_02_N', 'w'], [4, 'sync/s1_04_LT', 'w'], [5, 'sync/s1_05_N', 'w'], [7, 'sync/s1_07_LT', 'w'], [9, 'sync/s1_09_N', 'w'], [11, 'img/karte', 'out'], [13, 'img/karte', 'c'], [14, 'frage']],
   2: [[0, 'klick'], [1, 'tippt'], [1.55, 'nk_b_rechner', 'n', 0.8], [2, 'nein', 'n', 2.4], [3, 'ordner'], [3.6, 'arme', 'n', 0.4], [4, 'img/auto', 'out'], [5, 'img/n1', 'out'], [7, 'ueber', 'n', 1], [7.45, 'teilt'], [8, 'zeigt'], [9, 'klick', 'n', 1], [10, 'frage', 'n', 1.5]],
   3: [[0, 'nk_q_ruhig'], [1, 'nk_q_ruhig', 'c', 1], [2, 'sync/s3_02_LP'], [3, 'img/auto', 'c'], [4, 'nk_q_ruhig', 'c', 0.5], [6, 'img/kontrolle', 'in'], [7, 'sync/s3_07_LP'], [8, 'nk_q_ruhig', 'n', 0], [11, 'kaffee'], [12, 'teilt'], [13, 'klick', 'n', 1.5], [14, 'arme', 'n', 1.2]],

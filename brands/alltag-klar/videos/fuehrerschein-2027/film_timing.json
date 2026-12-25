@@ -8,21 +8,39 @@
   },
   {
    "w": "L",
-   "text": "Dabei fahre ich seit mehr als zwanzig Jahren Auto.",
+   "text": "Darf ich dann nie wieder fahren?",
    "start": 2.59,
-   "end": 5.58
+   "end": 4.36
+  },
+  {
+   "w": "S",
+   "text": "Aber bei einer Kontrolle haben Sie dann keinen gültigen Führerschein dabei.",
+   "start": 4.78,
+   "end": 7.95
+  },
+  {
+   "w": "S",
+   "text": "Und das Foto?",
+   "start": 8.29,
+   "end": 9.11
+  },
+  {
+   "w": "L",
+   "text": "Oh nein, das Foto!",
+   "start": 9.53,
+   "end": 11.13
   },
   {
    "w": "L",
    "text": "Und fast hätte ich es nicht gemerkt.",
-   "start": 5.92,
-   "end": 7.86
+   "start": 11.47,
+   "end": 13.4
   },
   {
    "w": "L",
    "text": "Willkommen bei Alltag Klar.",
-   "start": 8.2,
-   "end": 9.91
+   "start": 13.74,
+   "end": 15.45
   }
  ],
  "1": [

@@ -6,8 +6,13 @@ L = Lena (Ich-Erzählerin), N = Nachbar, S = Sachbearbeiter in der Führerschein
 
 ## 0. Einstieg
 
+Teaser aus Szenen des Films (Wunsch des Nutzers, 25.12.2026), gleicher Ton, keine neuen Clips.
+
 L: Mein Führerschein ist bald ungültig.
-L: Dabei fahre ich seit mehr als zwanzig Jahren Auto.
+L: Darf ich dann nie wieder fahren?
+S: Aber bei einer Kontrolle haben Sie dann keinen gültigen Führerschein dabei.
+S: Und das Foto?
+L: Oh nein, das Foto!
 L: Und fast hätte ich es nicht gemerkt.
 L: Willkommen bei Alltag Klar.
 

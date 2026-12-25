@@ -48,7 +48,7 @@ if sys.argv[1]=='join':
             for _,i,w,s in X:
                 gap=0 if prev is None else (0.42 if prev!=w else 0.34); prev=w
                 a=f'{w_}/{sc}_{i}.wav'
-                subprocess.run(['ffmpeg','-y','-v','error','-i',path(sc,i),'-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,atempo='+('0.95' if w=='L' else '1.0')+(',highpass=f=220,lowpass=f=4200' if w=='S' and sc==3 else ''),'-ar','44100','-ac','1','-c:a','pcm_s16le',a+'.a.wav'],check=True)
+                subprocess.run(['ffmpeg','-y','-v','error','-i',path(sc,i),'-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,atempo='+('0.95' if w=='L' else '1.0')+(',highpass=f=220,lowpass=f=4200' if w=='S' and (sc==3 or (sc==0 and 'Kontrolle' in s)) else ''),'-ar','44100','-ac','1','-c:a','pcm_s16le',a+'.a.wav'],check=True)
                 m=subprocess.run(['ffmpeg','-i',a+'.a.wav','-af','silenceremove=stop_periods=-1:stop_threshold=-40dB:stop_duration=0.08,volumedetect','-f','null','-'],capture_output=True,text=True).stderr
                 g=max(-10,min(14,-22-float([l for l in m.splitlines() if 'mean_volume' in l][-1].split('mean_volume:')[1].split()[0])))
                 d0=dur(a+'.a.wav')
