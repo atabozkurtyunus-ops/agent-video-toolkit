@@ -1,6 +1,8 @@
 # Kuralları okuyacak gerçek ses: fiyat araştırması
 
 Stand: 26.12.2026. Fiverr ilanları yalnız arama özetinden okundu; fiyat, kelime sayısı ve haklar teklif isterken doğrulanır. Kimseye yazılmadı.
+**Karar (kullanıcı, 26.12.2026): şimdilik ücretli ses yok, ücretsiz yol. Kanal gelir getirince ya da bir tanıdık çıkınca yeniden bakılır.**
+
 İhtiyaç: film başına yaklaşık 100 ila 150 kelime.
 
 | Seçenek | Fiyat | Haklar | Not |
