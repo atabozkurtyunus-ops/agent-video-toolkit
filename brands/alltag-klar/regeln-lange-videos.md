@@ -106,3 +106,10 @@ Kolcu. Erfahrungen von YouTubern, keine Regeln von YouTube. Eigene Messwerte und
 - **Gleicher Ort, gleiche Dinge** (Nutzer, 25.12.2026): Keller, Küche und Büro sehen in allen Einstellungen gleich aus. Vor der Vorschau
   alle Bilder eines Ortes nebeneinander legen und Türen, Möbel und Licht vergleichen. Beim Bestellen in Gemini das erste Bild des
   Ortes als Vorlage mitgeben. Fehlt etwas, kostenlos einsetzen (`videos/strom-2027/ort_angleichen.py`).
+
+## Titel-Prüfung (9 Fragen, Video von @leyungman, vom Nutzer am 26.12.2026 geschickt)
+Erfahrungswerte eines YouTubers, keine offizielle Regel.
+1. Unter 55 Zeichen? 2. Aktiv formuliert? 3. Ein Wort, das neugierig macht? (Bei uns nie "verboten" oder "illegal", wenn es rechtlich
+nicht stimmt.) 4. Entsteht im Kopf eine Frage? 5. Versteht es ein Kind mit zehn Jahren? 6. Lief ein ähnlicher Titel schon gut?
+7. Mehrere Titel gegeneinander testen. 8. Passt er zum Titelbild, ohne es zu wiederholen? 9. Oma-Test: Versteht ein älterer Mensch,
+worum es geht?
