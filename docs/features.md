@@ -27,6 +27,7 @@ Claude Code has deep knowledge in:
 | **talking-head-b-roll** | Motion graphics laid over a recording of someone talking to camera, drawn from what they say. From [iart-ai](https://github.com/iart-ai/b-roll-skills), MIT |
 | **kinetic-typography** | Text reveals by line, word or character, and their timing. From [iart-ai](https://github.com/iart-ai/kinetic-typography-skills), MIT |
 | **map-animation** | Map zooms, routes, pins and highlighted regions. From [iart-ai](https://github.com/iart-ai/map-animation-skills), MIT |
+| **animate** | Short animations drawn in code on one canvas with a synthesized score: cut paper, crosshatch, riso, sketchbook, math, pixel or isometric, or a new style from references. From [animate](https://github.com/cth9191/animate), MIT |
 | **yt-script**, **yt-package**, **yt-edit**, **yt-shorts**, **yt-retention**, **yt-viral**, **yt-comment**, **yt-plan**, **yt-seo**, **yt-chapters**, **yt-audit** | Running a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as a pair, an edit list from a transcript, Shorts inside a long video, where viewers leave, outliers in a niche, comment replies, a weekly plan. Each reads `~/.claude/youtube/voice.md` (template in `yt-script/voice-template.md`). From [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill), MIT |
 
 > The always-current catalog of skills, commands, tools, and templates lives in [`_internal/toolkit-registry.json`](../_internal/toolkit-registry.json).

@@ -203,6 +203,7 @@ def generate_audio(
 
         # Upload reference audio for clone mode
         ref_audio_url = None
+        ref_audio_b64 = None
         if mode == "clone":
             if not Path(ref_audio).exists():
                 return {"success": False, "error": f"Reference audio not found: {ref_audio}"}
@@ -210,10 +211,16 @@ def generate_audio(
                 return {"success": False, "error": "ref_text is required for voice cloning"}
 
             ref_audio_url, ref_r2_key = upload_to_storage(ref_audio, "qwen3-tts/input")
-            if not ref_audio_url:
-                return {"success": False, "error": "Failed to upload reference audio"}
             if ref_r2_key:
                 r2_keys_to_cleanup.append(ref_r2_key)
+            if not ref_audio_url:
+                # No file host reachable (no R2, a locked-down network): send the
+                # clip inline. A reference is a few seconds, so this stays small.
+                if Path(ref_audio).stat().st_size > 8 * 1024 * 1024:
+                    return {"success": False, "error": "Failed to upload reference audio"}
+                ref_audio_b64 = base64.b64encode(Path(ref_audio).read_bytes()).decode()
+                if verbose:
+                    print("  Upload failed; sending the reference inline instead", file=sys.stderr)
 
         if verbose:
             print(f"Cloud provider: {cloud}", file=sys.stderr)
@@ -235,7 +242,10 @@ def generate_audio(
         }
 
         if mode == "clone":
-            payload["input"]["ref_audio_url"] = ref_audio_url
+            if ref_audio_url:
+                payload["input"]["ref_audio_url"] = ref_audio_url
+            else:
+                payload["input"]["ref_audio_base64"] = ref_audio_b64
             payload["input"]["ref_text"] = ref_text
         elif mode == "voice_design":
             payload["input"]["instruct"] = design_instruct

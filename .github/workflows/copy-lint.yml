@@ -29,4 +29,4 @@ jobs:
             . ':(exclude).claude/skills/remotion-official' ':(exclude,glob)**/OFL.txt' \
             ':(exclude).claude/skills/lower-thirds' ':(exclude).claude/skills/talking-head-b-roll' \
             ':(exclude).claude/skills/kinetic-typography' ':(exclude).claude/skills/map-animation' \
-            ':(exclude,glob).claude/skills/yt-*/**'
+            ':(exclude,glob).claude/skills/yt-*/**' ':(exclude).claude/skills/animate'
