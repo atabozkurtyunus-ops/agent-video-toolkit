@@ -6,3 +6,5 @@
 - Offen: 7 Bilder aus Gemini (Nutzer), dann kostenlose Vorschau. Danach Kosten für Stimmen und Lippen nennen und auf ein Ja warten.
 - P (Anrufer) und T (Tochter) sind nur Ton. Für die echten Stimmen fehlen noch zwei Stimmvorlagen.
 - Am 23.01.2027 alle Quellen in `facts.md` noch einmal öffnen.
+- 26.12.2026: Bilder 1 bis 3 vom Nutzer da (schock, wn, wl). Haut weniger rot, Haar heller, Schultern am Rand umgefärbt
+  (bilder_angleichen.py, kostenlos). Lena schaut in Bild 3 etwas nach oben und lächelt: für die ernste Szene zweite Fassung erbeten.
