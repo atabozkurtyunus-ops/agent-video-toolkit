@@ -88,17 +88,19 @@ def text_block(draw, xy, lines, f, fill, spacing):
 def panel(heading: str, text: str, pal: dict, width: int = W - 2 * MARGIN) -> Image.Image:
     """A flat panel with a heading and a line of text, sized to its content."""
     probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-    fh, ft = font(SERIF, 58), font(SANS, 36)
-    pad = 40
+    fh, ft = font(SERIF, 42), font(SANS, 28)  # smaller after the owner's review (26 December 2026)
+    pad = 28
     hl = wrap(probe, heading, fh, width - 2 * pad)
     tl = wrap(probe, text, ft, width - 2 * pad) if text else []
-    height = pad + len(hl) * (fh.size + 10) + (24 + len(tl) * (ft.size + 12) if tl else 0) + pad
+    widest = max([probe.textlength(l, font=fh) for l in hl] + [probe.textlength(l, font=ft) for l in tl])
+    width = min(width, round(widest) + 2 * pad + 10)  # the panel hugs its text
+    height = pad + len(hl) * (fh.size + 8) + (16 + len(tl) * (ft.size + 10) if tl else 0) + pad
     img = Image.new("RGBA", (width, height), pal["panel"] + "EE")
     d = ImageDraw.Draw(img)
-    d.rectangle((0, 0, 10, height), fill=pal["accent"])
-    y = text_block(d, (pad, pad), hl, fh, pal["ink"], 10)
+    d.rectangle((0, 0, 7, height), fill=pal["accent"])
+    y = text_block(d, (pad, pad), hl, fh, pal["ink"], 8)
     if tl:
-        text_block(d, (pad, y + 24), tl, ft, pal["ink"], 12)
+        text_block(d, (pad, y + 16), tl, ft, pal["ink"], 10)
     return img
 
 
@@ -119,8 +121,8 @@ def collage(images: list[Image.Image], w: int = W, h: int = H) -> Image.Image:
 def points_panel(heading: str, points: list[str], pal: dict, width: int = W - 2 * MARGIN) -> Image.Image:
     """A panel with a heading and short points, each after a check mark."""
     probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-    fh, ft = font(SERIF, 58), font(SANS, 38)
-    pad, mark = 40, 52
+    fh, ft = font(SERIF, 42), font(SANS, 30)
+    pad, mark = 28, 42
     hl = wrap(probe, heading, fh, width - 2 * pad)
     lines = [wrap(probe, pt, ft, width - 2 * pad - mark) for pt in points]
     height = pad + len(hl) * (fh.size + 10) + 20 + sum(len(l) * (ft.size + 10) + 14 for l in lines) + pad
@@ -129,7 +131,7 @@ def points_panel(heading: str, points: list[str], pal: dict, width: int = W - 2 
     d.rectangle((0, 0, 10, height), fill=pal["accent"])
     y = text_block(d, (pad, pad), hl, fh, pal["ink"], 10) + 20
     for l in lines:
-        d.text((pad, y), "\u2713", font=font(SANS, 40), fill=pal["accent"])
+        d.text((pad, y), "\u2713", font=font(SANS, 32), fill=pal["accent"])
         y = text_block(d, (pad + mark, y), l, ft, pal["ink"], 10) + 14
     return img
 
@@ -140,15 +142,17 @@ def title_frame(bg: Image.Image, title: str, subtitle: str, handle: str, pal: di
     img = cover_crop(bg, w, h).convert("RGBA")
     scale = w / W
     probe = ImageDraw.Draw(img)
-    ft, fs, fhd = font(SERIF, round(78 * scale)), font(SANS, round(40 * scale)), font(SANS, round(32 * scale))
-    pad, inner = round(48 * scale), w - 2 * round(MARGIN * scale)
+    ft, fs, fhd = font(SERIF, round(58 * scale)), font(SANS, round(28 * scale)), font(SANS, round(26 * scale))
+    pad, inner = round(32 * scale), w - 2 * round(MARGIN * scale)
     tl = wrap(probe, title, ft, inner - 2 * pad)
-    height = pad + len(tl) * (ft.size + 12) + (fs.size + 36 if subtitle else 0) + pad
+    widest = max([probe.textlength(l, font=ft) for l in tl] + [probe.textlength(subtitle, font=fs)])
+    inner = min(inner, round(widest) + 2 * pad + 10)
+    height = pad + len(tl) * (ft.size + 10) + (fs.size + 24 if subtitle else 0) + pad
     box = Image.new("RGBA", (inner, height), pal["panel"] + "F2")
     d = ImageDraw.Draw(box)
-    y = text_block(d, (pad, pad), tl, ft, pal["ink"], 12)
+    y = text_block(d, (pad, pad), tl, ft, pal["ink"], 10)
     if subtitle:
-        d.text((pad, y + 24), subtitle, font=fs, fill=pal["accent"])
+        d.text((pad, y + 16), subtitle, font=fs, fill=pal["accent"])
     img.alpha_composite(box, (round(MARGIN * scale), min(round(h * top), h - height - round(240 * scale))))
     if handle:  # the account name on a small solid tag, so it reads on any photo
         d2 = ImageDraw.Draw(img)
