@@ -1689,15 +1689,14 @@
         "slide1": "channels/lohnt-sich-das/images/2026-12-27/man-sofa.jpg",
         "slide1b": "channels/lohnt-sich-das/images/2026-12-27/woman-train.jpg",
         "slide2": "channels/lohnt-sich-das/images/2026-12-27/woman-train.jpg",
-        "slide3": "channels/lohnt-sich-das/images/2026-12-27/man-sofa.jpg"
+        "slide3": "channels/lohnt-sich-das/images/2026-12-27/family-sofa.jpg"
       },
       "photos": {},
       "music": "synth:upbeat",
       "title_top": 0.62,
       "voice": "channels/lohnt-sich-das/images/2026-12-27/voice.mp3",
       "narration": "Lohnt sich die Switch 2? Du spielst am Fernseher oder unterwegs in der Hand. Was du wissen solltest: Die Spiele kosten extra, die Konsole allein reicht nicht. Für Familien, die abends zusammen spielen? Lohnt sich. Link im Profil.",
-      "title_s": 2.3,
-      "needs_image": "slide3: family image showed a different console, replacement asked from the owner"
+      "title_s": 2.3
     },
     {
       "date": "2026-12-28",
