@@ -60,7 +60,7 @@ const TitleShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
   const f = useCurrentFrame(); const p = interpolate(f, [0, 14], [0, 1], { extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic) });
   return (
     <AbsoluteFill style={{ background: '#17120e' }}>
-      <Back c={c} len={len} /><AbsoluteFill style={{ background: 'rgba(10,18,36,.55)' }} />
+      <Img src={staticFile('img/kueche_leer.png')} style={{ position: 'absolute', width: 1920, height: 1080 }} /><AbsoluteFill style={{ background: 'rgba(10,18,36,.55)' }} />
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', textAlign: 'center', opacity: p, transform: `scale(${1.08 - 0.08 * p + f * 0.0005})` }}>
         <div style={{ font: `900 210px/1 ${F}`, letterSpacing: '-0.04em', color: '#fff' }}>Alltag <span style={{ color: '#f2c94c' }}>Klar</span></div>
         <div style={{ marginTop: 40, font: `700 54px/1.2 ${F}`, color: '#fff' }}>Erfundene Geschichte, echte Regeln</div>

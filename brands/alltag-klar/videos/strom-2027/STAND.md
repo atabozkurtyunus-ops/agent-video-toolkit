@@ -17,3 +17,4 @@
   kein Schwarzbild, Ton auf 3 ms genau, Lippen auf ein Bild genau. Untertitel in untertitel_de.srt. Wartet auf die Freigabe des Nutzers.
 - 26.12.2026: strom-film-2.mp4 (Rückmeldung des Nutzers): Mund in Pausen geschlossen, Schluss ohne zweites Gesicht, Vertrag statt Handy. Gleiche Länge, QC bestanden. Wartet auf Freigabe.
 - 26.12.2026: strom-film-4.mp4: Lena spricht im Beratungsraum und Treppenhaus nur noch im Off, Gegenschuss auf die zuhörende Person. QC bestanden. Wartet auf Freigabe.
+- 26.12.2026: strom-film-5.mp4: Titelbild ohne unscharfes Gesicht. Sonst wie Fassung 4.
