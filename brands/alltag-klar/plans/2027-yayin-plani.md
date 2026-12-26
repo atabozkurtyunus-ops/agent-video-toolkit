@@ -4,6 +4,23 @@ Stand: 26.12.2026. Taslak, onay bekliyor. Uzun videolar için; Shorts "Alltag Kl
 Durum işaretleri: **[R]** resmi sayfa 26.12. günü açılıp okundu. **[A]** resmi ya da güvenilir sayfanın arama özeti görüldü, sayfa açılmadı.
 **[M]** yalnız medya ya da rehber siteler. **[E]** daha önceki facts.md kontrolü. [A] ve [M] olan hiçbir şey, kaynağı okunmadan senaryoya girmez.
 
+## 0. Ana hedef: para kazanmak (kullanıcı, 26.12.2026)
+Her konu, biçim ve harcama kararı bu hedefe göre verilir. Doğruluk kuralları değişmez; güven kaybı geliri de bitirir.
+
+| Yol | Şart | Ne zaman |
+|---|---|---|
+| **1. Tavsiye linki (affiliate)** | YouTube onayı gerekmez. "Werbung" yazılır, Impressum netleşir, vergi durumu sorulur | İlk deneme 7.3. vergi filmi |
+| **2. YouTube reklamı** | 1.000 abone ve 12 ayda 8.000 saat (1.2.'den itibaren), ayrıca yapay kişi kuralına uymak | Eşik dolunca |
+| 3. Sponsor, kendi ürünün | Düzenli izleyici | 2. yarıyıldan önce bakılmaz |
+
+- Vergi örneği: smartsteuer ortaklık sayfası yeni müşteri başına 20 € yazıyor [A] https://www.smartsteuer.de/online/partnerprogramm/ Başvuru kullanıcı onayıyla.
+- 8.000 saat hesabı: kişi başı ortalama 2 dakika izlenirse 240.000, 4 dakika izlenirse 120.000 izlenme gerekir. 27 filme bölünce film başına
+  yaklaşık 8.900 ya da 4.400. Bu bir hesap, tahmin değil. Shorts akışındaki izlenmeler bu saate sayılmaz [R] support.google.com/youtube/answer/72851
+- Sonuç: 3 ila 4 dakikalık filmler eşiği yavaşlatır. İçerik taşıyorsa 6 ila 8 dakika hedeflenir, asla uzatmak için uzatılmaz.
+- Reklam geliri için güvenilir resmi rakam yok; bloglar uzun videoda 1.000 izlenmeye çoğunlukla 1 ila 5 € yazıyor [M].
+- Yayındaki filmin sesi sonradan değiştirilemez, kanal bütün olarak incelenir. Bu yüzden kuralları okuyan gerçek ses reklam geliri için önemli.
+- Konu seçimine beşinci soru: bu film para getiren bir yere bağlanıyor mu?
+
 ## 1. Önce karar verilmesi gereken konu: yapay sunucu kuralı
 
 YouTube'un para kazanma kurallarına göre, sağlık, hukuk, finans ya da siyaset gibi hassas konularda bilgi vermek için yapay
@@ -21,7 +38,7 @@ Kural videoyu yasaklamıyor, reklam gelirini kapatıyor. İzlenmeye etkisi hakk�
 Araştırma ve öneri (karma biçim): ses-karari-2026-12-26.md
 
 Ek bilgi: 1.2.2027'den itibaren yeni başvuru eşiği 1.000 abone ile 12 ayda 8.000 saat ya da 90 günde 20 milyon Shorts izlenmesi. [A]
-https://support.google.com/youtube/thread/451804019 Yani bu yılki hedef önce abone ve güven, reklam geliri değil.
+https://support.google.com/youtube/thread/451804019 Sıra: önce abone ve izlenme saati, yanında tavsiye linki.
 
 ## 2. Gazete gibi çalışmak: redaksiyon düzeni
 
