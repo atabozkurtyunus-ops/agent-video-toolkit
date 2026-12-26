@@ -11,3 +11,4 @@
 - 25.12.2026: Alle Bilder da. Nachbar im Keller hier kostenlos vor den deutschen Zählerschrank gesetzt (keller_bild.py).
 - 25.12.2026: Beide GIFs als 1080p-Clips fertig (2,8 s), Seitenwechsel am Küchentisch nur überblendet.
 - 26.12.2026: Echte Stimmen fertig und geprüft. Lippen-Paket (36 Clips, 102 s) in R2 alltag-klar/strom-sync, wartet auf die Shorts-Session.
+- 26.12.2026: Titel vom Nutzer gewählt: "Ein Wort im Vertrag: Strom billiger oder nicht?". Titelbilder A (Vertrag) und B (Lena am Zähler) in kapak/, Texte in youtube.txt.
