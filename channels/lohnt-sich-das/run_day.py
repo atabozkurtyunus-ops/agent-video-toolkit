@@ -169,11 +169,12 @@ def music_bed(entry: dict, folder: Path, plan: dict | None) -> str:
     import ambient_bed
     mood = mood_of(entry)
     track = pick_track(entry, plan, mood)
-    if track:
-        name = "bed" + track.suffix.lower()
-        shutil.copyfile(track, folder / name)
+    if track:  # the owner's tracks differ by 13 LU and some open on silence: trim the start, level them
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(track), "-af",
+                        "silenceremove=start_periods=1:start_threshold=-40dB,atrim=0:40,loudnorm=I=-16:TP=-2",
+                        "-ar", "48000", str(folder / "bed.mp3")], check=True)
         entry["music"] = f"{mood}/{track.name}"
-        return name
+        return "bed.mp3"
     seed = int(hashlib.sha1(entry["date"].encode()).hexdigest(), 16) % 1000
     ambient_bed.write(ambient_bed.compose(20, seed, mood), folder / "bed.mp3")
     entry["music"] = f"synth:{mood}"

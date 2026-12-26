@@ -295,7 +295,7 @@ def render(spec_path: Path, out: Path, covers: bool = True) -> dict:
             subprocess.run(
                 ["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-stream_loop", "-1", "-i", str(base / music),
                  "-i", str(base / voice), "-filter_complex",
-                 f"[1:a]atrim=0:{total:.2f},volume=0.18,afade=t=in:d=0.5,afade=t=out:st={fade_at:.2f}:d=1.5[m];"
+                 f"[1:a]atrim=0:{total:.2f},volume={spec.get('music_under_voice', 0.3)},afade=t=in:d=0.5,afade=t=out:st={fade_at:.2f}:d=1.5[m];"
                  f"[2:a]adelay={delay}|{delay},apad[v];[m][v]amix=inputs=2:duration=first:normalize=0,"
                  "loudnorm=I=-14:TP=-1.5:LRA=11[a]",
                  "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
