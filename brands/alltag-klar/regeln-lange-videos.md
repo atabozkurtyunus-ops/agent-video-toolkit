@@ -113,3 +113,8 @@ Erfahrungswerte eines YouTubers, keine offizielle Regel.
 nicht stimmt.) 4. Entsteht im Kopf eine Frage? 5. Versteht es ein Kind mit zehn Jahren? 6. Lief ein ähnlicher Titel schon gut?
 7. Mehrere Titel gegeneinander testen. 8. Passt er zum Titelbild, ohne es zu wiederholen? 9. Oma-Test: Versteht ein älterer Mensch,
 worum es geht?
+
+## Skill "antialgorithm" (vom Nutzer gewünscht, 26.12.2026)
+Liegt in `.claude/skills/antialgorithm`. Einsatz nur für offene Ideen: Themenwinkel, Titel, Text und Motiv auf dem Titelbild,
+Einstieg einer Geschichte. Unsere Regeln gehen vor: Figuren, Blau mit Gelb und Rot, Film-Stil, einfache Sprache und geprüfte Fakten
+bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Quellen.
