@@ -1,6 +1,6 @@
 # Drehbuch: Polizei am Telefon? Mein Nachbar will zahlen
 
-Stand 26.12.2026, zweite Fassung nach Ask Studio, noch nicht freigegeben. Vorschlag: So 24.01.2027, 12:00.
+Stand 26.12.2026, dritte Fassung. Ask Studio: bereit für die Produktion. Freigabe durch den Nutzer offen. Vorschlag: So 24.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
 L = Lena, N = Nachbar, P = Stimme am Telefon (nur Ton, kein Gesicht), T = Tochter Sabine (nur Ton). Keine Beraterin.
 Rechts steht die türkische Übersetzung für die Freigabe.
@@ -14,7 +14,7 @@ Teaser, rund 15 Sekunden. Danach kurz das Titelbild: Erfundene Geschichte, echte
 | P | Ihre Tochter hatte einen schweren Unfall. Legen Sie nicht auf! | Kızınız ağır bir kaza geçirdi. Telefonu kapatmayın! |
 | L | Mein Nachbar glaubt jedes Wort. | Komşum her kelimeye inanıyor. |
 | N | Wie viel? Ich habe Geld zu Hause. | Ne kadar? Evde param var. |
-| L | Zum Glück sitze ich neben ihm. | Neyse ki yanında ben oturuyorum. |
+| L | Wenn ich nichts tue, ist sein Geld gleich weg. | Bir şey yapmazsam parası birazdan gidecek. |
 
 ## 1. Ein kurzer Anruf / Kısa bir telefon
 
@@ -91,18 +91,17 @@ Beide am Tisch mit dem Kaffee vom Anfang. Quelle nur als Schrift im Bild: Polize
 
 ## 6. Mein Fehler / Benim hatam
 
-Ein paar Tage später, Lenas Küchentisch.
+Ein paar Tage später bei den Briefkästen, danach Lenas Küchentisch. Quelle als Schrift im Bild: Verbraucherzentrale.
 
 | | Deutsch | Türkçe |
 |---|---|---|
 | L | In meinem Briefkasten liegt eine Rechnung für ein Gewinnspiel. | Posta kutumda bir çekiliş için fatura var. |
-| L | Ich habe angeblich am Telefon zugestimmt. | Sözde telefonda kabul etmişim. |
-| L | Mit einem einzigen Ja? | Tek bir evet ile mi? |
-| L | Ich suche bei der Verbraucherzentrale. | Verbraucherzentrale'nin sayfasında arıyorum. |
-| L | Dort steht: Ich wollte keinen Vertrag. Also muss ich auch nicht zahlen. | Orada yazan şu: Bir sözleşme istemedim. O halde ödemem de gerekmez. |
-| L | Aber ich soll den Brief nicht einfach wegwerfen. | Ama mektubu öylece atmamalıyım. |
-| L | Es gibt dort kostenlose Musterbriefe. Einen davon schicke ich ab. | Orada ücretsiz örnek mektuplar var. Birini gönderiyorum. |
-| L | Statt Ja sage ich ab jetzt: Ich höre Sie. | Artık evet yerine şunu diyorum: Sizi duyuyorum. |
+| L | Ich habe angeblich am Telefon zugestimmt. Mit einem einzigen Ja? | Sözde telefonda kabul etmişim. Tek bir evet ile mi? |
+| N | Und, musst du das jetzt zahlen? | Peki, şimdi bunu ödemek zorunda mısın? |
+| L | Nein. Ich wollte keinen Vertrag. Also muss ich auch nicht zahlen. | Hayır. Bir sözleşme istemedim. O halde ödemem de gerekmez. |
+| N | Dann wirf den Brief doch weg! | O zaman mektubu at gitsin! |
+| L | Besser nicht. Bei der Verbraucherzentrale gibt es kostenlose Musterbriefe. | Atmasam iyi olur. Verbraucherzentrale'de ücretsiz örnek mektuplar var. |
+| L | Einen davon schicke ich ab. Und statt Ja sage ich ab jetzt: Ich höre Sie. | Birini gönderiyorum. Artık evet yerine de şunu diyorum: Sizi duyuyorum. |
 
 ## 7. Das Kennwort / Parola
 
@@ -127,4 +126,4 @@ Lena schaut in die Kamera.
 | L | Alle Quellen stehen in der Beschreibung. | Bütün kaynaklar açıklamada. |
 | L | Wen in deiner Familie willst du warnen? Schick das Video weiter. | Ailende kimi uyarmak istersin? Videoyu ona gönder. |
 | L | Und abonniere Alltag Klar. | Ve Alltag Klar'a abone ol. |
-| L | Eine unbekannte Nummer ruft an: Gehst du ran? Schreib es in die Kommentare. | Bilinmeyen bir numara arıyor: Açar mısın? Yorumlara yaz. |
+| L | Unbekannte Nummer: Gehst du ran oder lässt du es klingeln? Schreib es in die Kommentare. | Bilinmeyen numara: Açar mısın, yoksa çalsın mı dersin? Yorumlara yaz. |
