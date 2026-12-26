@@ -8,8 +8,8 @@ Durum işaretleri: **[R]** resmi sayfa 26.12. günü açılıp okundu. **[A]** r
 
 YouTube'un para kazanma kurallarına göre, sağlık, hukuk, finans ya da siyaset gibi hassas konularda bilgi vermek için yapay
 kişiler (AI personas) kullanan kanallar para kazanamıyor. Verilen örnekler: teşhis koyan yapay doktor, yatırım öneren yapay
-podcast sunucuları, **kanun yorumlayan yapay kişiler**. [A] https://support.google.com/youtube/answer/1311392
-Bizim filmlerde Lena ve danışman tam bu alana girebilir. Anlatıcı ya da kurgu hikâye istisnası resmi olarak bulunamadı.
+podcast sunucuları, **kanun yorumlayan yapay kişiler**. [R] https://support.google.com/youtube/answer/1311392
+Bizim filmlerde Lena ve danışman tam bu alana girebilir. Aynı sayfa, kendi uydurduğun karakter ve hikâyeyi yapay zekâ ile göstermeye izin veriyor. Hikâye serbest, hukuk açıklaması riskli.
 Kural videoyu yasaklamıyor, reklam gelirini kapatıyor. İzlenmeye etkisi hakkında resmi bir bilgi bulunmadı.
 
 | Yol | Ne değişir | Artı ve eksi |
@@ -45,7 +45,7 @@ Görüntü haber programına benzemeyecek (daha önceki kararın: insanlı hikâ
 2. "Beschlossen", "verkündet" ve "geplant" ayrı söylenir. Taslak asla kesin gibi anlatılmaz.
 3. Hata çıkarsa sabitlenmiş yorum ve açıklamada açık düzeltme yazılır ("Korrektur vom ..."). Sessizce değiştirilmez. Yanlış hukuk bilgisi olan video gizlenir, sana sorularak.
 4. Reklam ve içerik ayrı. Affiliate varsa "Werbung" yazılır.
-5. Yapay görüntü ve ses açıkça söylenir: açıklamada (var) ve YouTube Studio'daki yapay içerik sorusunda. AB kuralı (KI-VO Art. 50) 2.8.2026'dan beri geçerli; bizim kurgu kişilerimizin "Deepfake" sayılıp sayılmadığı kesin değil, bu yüzden açık söylemek güvenli yol. [M]
+5. Yapay görüntü ve ses açıkça söylenir: açıklamada (var) ve YouTube Studio'da "AI use: Yes" (gerçekçi sahnelerde zorunlu [R]). AB kuralı (KI-VO Art. 50) 2.8.2026'dan beri geçerli; bizim kurgu kişilerimizin "Deepfake" sayılıp sayılmadığı kesin değil, bu yüzden açık söylemek güvenli yol. [M]
 6. Kişisel danışmanlık yok, kurum adı taklidi yok.
 7. **Impressum:** İşletme amaçlı ya da redaksiyonel kanallarda ad ve adres gerekiyor; posta kutusu yetmiyor. [A] https://www.medienanstalt-hessen.de/aufsicht/telemedien-digitale-dienste-internetaufsicht/impressumspflicht/ Bizim kanal için gerekli olup olmadığını bir uzmana ya da Medienanstalt'a sormak doğru olur.
 
@@ -63,16 +63,16 @@ Görüntü haber programına benzemeyecek (daha önceki kararın: insanlı hikâ
 | 1. çeyrek | Rundfunkbeitrag mahkeme kararı bekleniyor, şimdilik 18,36 € | Belirsiz [M] |
 | 1.7. | Rentenanpassung. Tahmin %4,09, kesin oran ilkbaharda | Tahmin [M] |
 | 1.7. | Yeni ehliyet eğitimi başlıyor | Bundesrat 18.12. [R] |
-| 10.7. | İşletmelere nakit ödemede 10.000 € üst sınırı (AB) | [A] evz.de |
+| 10.7. | İşletmelere nakit ödemede 10.000 € üst sınırı (AB) | Kesin [R] evz.de |
 | 2.8. | 2026 vergi beyannamesinin son günü (31.7. Cumartesi) | Kesin [E] |
 | 9.9. 11:00 | Bundesweiter Warntag | Kesin [R] |
-| 23.10. | Yeni AB uçuş yolcu hakları | [M], AB metni okunacak |
+| 23.10. | Yeni AB uçuş yolcu hakları | Kesin [R] evz.de |
 | 1.11. | Elterngeld reformu | Yalnız taslak [M] |
 | 31.12. | Yılın son tarihleri | Kasımda araştırılacak |
 | 19.1.2028 | Führerschein değişimi, 2005 ile 2007 arası | Kesin [R] |
 
 **Kira reformu (Mietrecht II):** Bundestag 17.12.2026'da kabul etti. Indexmiete artışı, möbel ücreti ve kısa süreli kira değişiyor. [A]
-https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 Henüz yürürlükte değil. Kanalın en güçlü konusu olduğu için yılın en önemli fırsatı.
+https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 (sayfa okundu, yürürlük tarihi yok) Henüz yürürlükte değil. Kanalın en güçlü konusu olduğu için yılın en önemli fırsatı.
 
 **Bundesrat oturumları 2027 [R]:** 29.1., 26.2., 19.3., 30.4., 11.6., 9.7., 24.9., 15.10., 19.11., 17.12. Her oturumdan sonra plan gözden geçirilir.
 
@@ -127,7 +127,7 @@ Sayısal abone hedefi yazmıyorum: ilk insanlı film 27.12.'de çıkıyor, dayan
 | 4 | Son tarihler: yılın en güçlü dönemi olması beklenir (kendi Shorts verimize göre) |
 
 ## 6. Araştırmanın sınırları
-- YouTube yardım sayfası, Pressekodex, KI-VO metni, EVZ ve Bundestag sayfaları bu makineden açılamadı; arama özetleri okundu.
+- Kanun sitesi gesetze-im-internet.de 26.12. günü açılmadı, KI-VO metni de okunamadı; maddeler arama özetinden. Liste: 2027-kanunlar.md. YouTube eşik duyurusu açıldı ama metni gelmedi.
 - Rakip sonuçları yalnız son 30 videoya dayanıyor. Yaz ayları için talep verisi yok.
 - 50 yaş üstünün YouTube kullanımı için güvenilir rakam bulunamadı (kaynaklar çelişkili), o yüzden yazılmadı.
 
@@ -138,9 +138,8 @@ Sayısal abone hedefi yazmıyorum: ilk insanlı film 27.12.'de çıkıyor, dayan
 - https://www.bundesregierung.de/breg-de/aktuelles/bundesweiter-warntag-2383690 [R]
 - https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574 [R]
 - https://www.vzbv.de/verbraucherreport/2026/beschwerden (istenmeden sözleşme, en sık şikâyet) [A]
-- https://www.evz.de/aktuelles/pressemitteilungen/neue-eu-regeln-2027/ [A]
+- https://www.evz.de/aktuelles/pressemitteilungen/neue-eu-regeln-2027/ [R]
 - https://nord.vdk.de/aktuelles/news-termine/news/was-steht-mir-2027-bei-pflegebeduerftigkeit-zu/ [A]
-- https://support.google.com/youtube/answer/14328491 (yapay içerik bildirimi) [A]
+- https://support.google.com/youtube/answer/14328491 (yapay içerik bildirimi) [R]
 - https://uebermedien.de/dokumentation-fehlerkorrektur-regeln-in-deutschen-redaktionen/ [A]
-- https://www.jusora.de/news/neue-fluggastrechte-oktober-2027/ [M]
 - https://www.dwdl.de/nachrichten/108666/karlsruhe_verschiebt_urteil_zum_rundfunkbeitrag_erneut/ [M]
