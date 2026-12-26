@@ -1,6 +1,6 @@
 # Drehbuch: Polizei am Telefon? Mein Nachbar will zahlen
 
-Stand 26.12.2026, dritte Fassung. Ask Studio: bereit für die Produktion. Freigabe durch den Nutzer offen. Vorschlag: So 24.01.2027, 12:00.
+Stand 26.12.2026, Endfassung, von Ask Studio dreimal geprüft (26.12.2026, bereit). Ausdrückliche Freigabe durch den Nutzer offen. Vorschlag: So 24.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
 L = Lena, N = Nachbar, P = Stimme am Telefon (nur Ton, kein Gesicht), T = Tochter Sabine (nur Ton). Keine Beraterin.
 Rechts steht die türkische Übersetzung für die Freigabe.
@@ -87,11 +87,11 @@ Beide am Tisch mit dem Kaffee vom Anfang. Quelle nur als Schrift im Bild: Polize
 | L | Auch die kann heute gefälscht sein. Macht ein Kennwort aus, nur für die Familie. | O da bugün sahte olabilir. Yalnız aile için bir parola belirleyin. |
 | N | Gute Idee. Ich weiß auch schon eins. | İyi fikir. Aklıma bir tane geldi bile. |
 | N | Aber du mit deinem Ja, pass bloß auf! | Ama sen o evetinle dikkat et! |
-| L | Ich lache. Vier Tage später lache ich nicht mehr. | Gülüyorum. Dört gün sonra artık gülmüyorum. |
+| L | Ich lache. Eine Woche später lache ich nicht mehr. | Gülüyorum. Bir hafta sonra artık gülmüyorum. |
 
 ## 6. Mein Fehler / Benim hatam
 
-Ein paar Tage später bei den Briefkästen, danach Lenas Küchentisch. Quelle als Schrift im Bild: Verbraucherzentrale.
+Eine Woche später bei den Briefkästen, danach Lenas Küchentisch. Quelle als Schrift im Bild: Verbraucherzentrale.
 
 | | Deutsch | Türkçe |
 |---|---|---|
