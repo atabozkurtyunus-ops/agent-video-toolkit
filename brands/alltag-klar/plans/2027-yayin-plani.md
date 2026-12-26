@@ -18,6 +18,8 @@ Kural videoyu yasaklamıyor, reklam gelirini kapatıyor. İzlenmeye etkisi hakk�
 | B. Olduğu gibi | Hiçbir şey | En kolay. Reklam geliri büyük olasılıkla gelmez |
 | C. Konuyu değiştirmek | Para ve hukuk dışı konular | Kanalın gücü kaybolur |
 
+Araştırma ve öneri (karma biçim): ses-karari-2026-12-26.md
+
 Ek bilgi: 1.2.2027'den itibaren yeni başvuru eşiği 1.000 abone ile 12 ayda 8.000 saat ya da 90 günde 20 milyon Shorts izlenmesi. [A]
 https://support.google.com/youtube/thread/451804019 Yani bu yılki hedef önce abone ve güven, reklam geliri değil.
 
