@@ -68,6 +68,8 @@ def fetch_photos(entry: dict, plan: dict, folder: Path) -> dict:
     skip = used_photo_ids(plan, entry["date"]) | set(chosen.values()) | set(entry.get("rejected", []))
     wanted = {"cover": entry["cover_query"]}
     people = {"cover"} if entry.get("cover_people") else set()
+    if plan.get("settings", {}).get("people"):  # the owner wants people in the videos (December 2026)
+        people |= {"cover"} | {f"slide{i + 1}{x}" for i in range(len(entry["slides"])) for x in ("", "b")}
     for i, s in enumerate(entry["slides"]):
         wanted[f"slide{i + 1}"] = s["query"]
         if s.get("query_b"):
