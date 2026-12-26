@@ -124,3 +124,6 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - **Schluss** (Nutzer, 26.12.2026): Kein unscharfes zweites Gesicht hinter Lena. Rechts nur ein leerer, unscharfer Raum. Ratschläge im Schluss
   mit Bildern der Sache zeigen (Vertrag, Zähler).
 - **Handlung passt zum Satz** (Nutzer, 26.12.2026): Wer "ich lese meinen Vertrag" sagt, schaut auf Papier und nicht aufs Handy.
+- **Gegenschuss auf den Zuhörer** (26.12.2026): Lippen nur zeigen, wo sie wirklich passen. Bei schiefem Mund das Gesicht der zuhörenden
+  Person zeigen (`GANZ=1 lippen_pausen.py` macht aus einem Sprechclip einen Zuhörer), nie die sprechende Person mit geschlossenem Mund.
+- **Geste passt zum Satz** (Nutzer, 26.12.2026): Bei "Schreib es in die Kommentare" tippt Lena am Handy, kein Finger in die Luft.

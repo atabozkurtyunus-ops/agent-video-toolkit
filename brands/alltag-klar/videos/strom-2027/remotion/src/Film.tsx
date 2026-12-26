@@ -38,16 +38,18 @@ const Full: React.FC<{ c: string; close?: boolean; len: number; side: number; at
   );
 };
 // Reverse angle: the clip fills the frame and has its own background (lena/wide, made by gegenschuss.py).
-const Wide: React.FC<{ c: string; len: number; at?: number }> = ({ c, len, at = 0 }) => {
+// near: closer on a listener, so that cutting to the same person speaking is a real change of shot.
+const FACE: Record<string, string> = { h3_16_B: '40% 26%', h3_12_LB: '61% 30%', h1_05_N: '32% 22%', h5_00_NT: '48% 34%', h5_05_NT: '48% 34%' };
+const Wide: React.FC<{ c: string; len: number; at?: number; near?: boolean }> = ({ c, len, at = 0, near }) => {
   const f = useCurrentFrame(); const sk = Math.round(at * FPS);
-  return <AbsoluteFill style={{ overflow: 'hidden' }}><OffthreadVideo muted startFrom={sk} playbackRate={lip(c) ? 1 : Math.min(1, (CLIP - sk) / len)} src={staticFile(`lena/wide/${c.replace('sync/', '')}.mp4`)} style={{ width: 1920, height: 1080, transform: `scale(${1 + f * 0.0006})`, transformOrigin: '60% 40%' }} /></AbsoluteFill>;
+  return <AbsoluteFill style={{ overflow: 'hidden' }}><OffthreadVideo muted startFrom={sk} playbackRate={lip(c) ? 1 : Math.min(1, (CLIP - sk) / len)} src={staticFile(`lena/wide/${c.replace('sync/', '')}.mp4`)} style={{ width: 1920, height: 1080, transform: `scale(${(near ? 1.26 : 1) + f * 0.0006})`, transformOrigin: near ? FACE[c] ?? '50% 35%' : '60% 40%' }} /></AbsoluteFill>;
 };
 // A still picture lives from a slow, eased camera move; 'c' starts closer on the face or the card.
 const Pic: React.FC<{ c: string; k?: string; len: number }> = ({ c, k, len }) => {
   const f = useCurrentFrame(); const p = f / Math.max(len, 1); const z = k === 'c' ? 1.32 + 0.05 * p : k === 'out' ? 1.1 - 0.06 * p : 1.02 + 0.06 * p; const o = ORIGIN[c] ?? '50% 40%';
   return <AbsoluteFill style={{ overflow: 'hidden' }}><Img src={staticFile(`${c}.png`)} style={{ width: 1920, height: 1080, transform: `scale(${z})`, transformOrigin: o }} /></AbsoluteFill>;
 };
-const ORIGIN: Record<string, string> = { 'img/vertrag': '51% 60%', 'img/wasserkocher': '32% 60%', 'img/zaehler': '45% 42%', 'img/n6': '33% 30%', 'img/l7': '69% 30%', 'img/b8': '42% 33%', 'img/lb': '62% 34%', 'img/n1': '49% 40%' };
+const ORIGIN: Record<string, string> = { 'img/vertrag': '51% 60%', 'img/wasserkocher': '32% 60%', 'img/zaehler': '45% 42%', 'img/n6': '33% 30%', 'img/l7': '69% 30%', 'img/b8': '42% 33%', 'img/lb': '62% 34%', 'img/n1': '49% 40%', 'img/lt': '60% 35%' };
 const Split: React.FC<{ a: string; b: string; len: number; at?: number }> = ({ a, b, len, at }) => {
   const f = useCurrentFrame();
   const half = (c: string, left: number) => <div style={{ position: 'absolute', left, top: 0, width: 955, height: 1080, overflow: 'hidden' }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1.02 + f * 0.0006})` }}><Vid c={c} w={lip(c) ? 1140 : 955} y={CROP[c]?.[0] ?? 0.4} len={len} at={lip(c) ? at : 0} style={lip(c) ? { left: -92 } : undefined} /></div></div>;
@@ -83,7 +85,7 @@ const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
   return (
     <AbsoluteFill style={{ background: '#000', fontFamily: F }}>
       <Audio src={staticFile(`audio/film/${n}.mp3`)} />
-      {shots.map(([, c, k, st], i) => { const lp = (x: Shot) => [x[1], x[2] ?? ''].find(lip); const own = (c: string) => Number(c.split('_')[1]); const cut = (x: Shot) => { const c = lp(x); return Math.max(0, at(x[0]) - (c && own(c) === x[0] ? 4 : 0)); }; const from = cut(shots[i]), to = i + 1 < shots.length ? cut(shots[i + 1]) : len, L = to - from; const sc = lp(shots[i]); const pos = sc ? Math.max(0, from / FPS - Math.max(0, t[own(sc)].start - 0.12)) : st; return <Sequence key={i} from={from} durationInFrames={L}>{end && shots[i][0] >= 5 ? <EndShot c={c} len={L} /> : c.startsWith('img/') ? <Pic c={c} k={k} len={L} /> : k === 'w' ? <Wide c={c} len={L} at={pos} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} at={pos} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={pos} len={L} flip={k === 'm' || k === 'k'} side={k === 'l' || k === 'k' ? 0.22 : k === 'm' || k === 'p' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
+      {shots.map(([, c, k, st], i) => { const lp = (x: Shot) => [x[1], x[2] ?? ''].find(lip); const own = (c: string) => Number(c.split('_')[1]); const cut = (x: Shot) => { const c = lp(x); return Math.max(0, at(x[0]) - (c && own(c) === x[0] ? 4 : 0)); }; const from = cut(shots[i]), to = i + 1 < shots.length ? cut(shots[i + 1]) : len, L = to - from; const sc = lp(shots[i]); const pos = sc ? Math.max(0, from / FPS - Math.max(0, t[own(sc)].start - 0.12)) : st; return <Sequence key={i} from={from} durationInFrames={L}>{end && shots[i][0] >= 5 ? <EndShot c={c} len={L} /> : c.startsWith('img/') ? <Pic c={c} k={k} len={L} /> : k === 'w' || k === 'z' ? <Wide c={c} len={L} at={pos} near={k === 'z'} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} at={pos} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={pos} len={L} flip={k === 'm' || k === 'k'} side={k === 'l' || k === 'k' ? 0.22 : k === 'm' || k === 'p' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 60%, rgba(0,0,0,.64) 100%)' }} />
       {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 36px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
       {end && f >= at(10) && f < at(11) && <div style={{ position: 'absolute', left: 60, top: 60, background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}
