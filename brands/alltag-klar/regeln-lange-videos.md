@@ -119,3 +119,8 @@ Liegt in `.claude/skills/antialgorithm`. Einsatz nur für offene Ideen: Themenwi
 Einstieg einer Geschichte. Unsere Regeln gehen vor: Figuren, Blau mit Gelb und Rot, Film-Stil, einfache Sprache und geprüfte Fakten
 bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Quellen.
 - **Publikum** (Ask Studio, 26.12.2026): rund 78 % der Aufrufe ab 55 Jahren (55 bis 64: 38,9 %, ab 65: 39,5 %). Nur eine Handlung im Teaser, Quellen als Schrift im Bild statt gesprochen.
+- **Lippen in Pausen** (Nutzer, 26.12.2026): Nach jedem Lippen-Paket messen, ob der Mund in Sprechpausen offen bleibt, und mit
+  `videos/lippen_pausen.py` kostenlos schließen. Unter Erzählstimme nur Clips, in denen sich der Mund nicht bewegt (`klick` nie).
+- **Schluss** (Nutzer, 26.12.2026): Kein unscharfes zweites Gesicht hinter Lena. Rechts nur ein leerer, unscharfer Raum. Ratschläge im Schluss
+  mit Bildern der Sache zeigen (Vertrag, Zähler).
+- **Handlung passt zum Satz** (Nutzer, 26.12.2026): Wer "ich lese meinen Vertrag" sagt, schaut auf Papier und nicht aufs Handy.

@@ -66,11 +66,11 @@ const TitleShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
     </AbsoluteFill>
   );
 };
-// The close: Lena on the left, the right side is out of focus and free for YouTube's end screen.
+// The close: Lena on the left, on the right only the blurred kitchen (no second, ghostly face), free for YouTube's end screen.
 const EndShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
-  const f = useCurrentFrame(); const m = 'linear-gradient(90deg, #000 78%, transparent 100%)';
-  return <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}><Back c={c} len={len} /><AbsoluteFill style={{ background: 'linear-gradient(90deg, transparent 40%, rgba(10,18,36,.55) 62%)' }} />
-    <div style={{ position: 'absolute', left: 0, top: 0, width: 900, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1 + f * 0.0005})` }}><Vid c={c} w={900} y={CROP[c]?.[0] ?? 0.4} len={len} /></div></div></AbsoluteFill>;
+  const f = useCurrentFrame(); const m = 'linear-gradient(90deg, #000 58%, rgba(0,0,0,.55) 80%, transparent 100%)';
+  return <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}><Img src={staticFile('img/kueche_leer.png')} style={{ position: 'absolute', width: 1920, height: 1080 }} /><AbsoluteFill style={{ background: 'rgba(10,18,36,.28)' }} />
+    <div style={{ position: 'absolute', left: 0, top: 0, width: 1000, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1 + f * 0.0005})` }}><Vid c={c} w={1000} y={CROP[c]?.[0] ?? 0.34} len={len} /></div></div></AbsoluteFill>;
 };
 
 const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
@@ -79,16 +79,16 @@ const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
   const shots = SHOTS[n]; const cur = s >= 0 ? t[s] : undefined; const src = s >= 0 ? SOURCES[`${n}-${s}`] : undefined;
   const side = s >= 0 ? SIDE[`${n}-${s}`] : undefined; const key = s >= 0 ? KEY[`${n}-${s}`] : undefined;
   const titleOn = n === 0 && f >= at(shots[shots.length - 1][0]);
-  const end = n === LAST;
+  const end = n === LAST; const cl = end && f >= at(5);
   return (
     <AbsoluteFill style={{ background: '#000', fontFamily: F }}>
       <Audio src={staticFile(`audio/film/${n}.mp3`)} />
-      {shots.map(([, c, k, st], i) => { const lp = (x: Shot) => [x[1], x[2] ?? ''].find(lip); const own = (c: string) => Number(c.split('_')[1]); const cut = (x: Shot) => { const c = lp(x); return Math.max(0, at(x[0]) - (c && own(c) === x[0] ? 4 : 0)); }; const from = cut(shots[i]), to = i + 1 < shots.length ? cut(shots[i + 1]) : len, L = to - from; const sc = lp(shots[i]); const pos = sc ? Math.max(0, from / FPS - Math.max(0, t[own(sc)].start - 0.12)) : st; return <Sequence key={i} from={from} durationInFrames={L}>{end ? <EndShot c={c} len={L} /> : c.startsWith('img/') ? <Pic c={c} k={k} len={L} /> : k === 'w' ? <Wide c={c} len={L} at={pos} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} at={pos} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={pos} len={L} flip={k === 'm' || k === 'k'} side={k === 'l' || k === 'k' ? 0.22 : k === 'm' || k === 'p' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
+      {shots.map(([, c, k, st], i) => { const lp = (x: Shot) => [x[1], x[2] ?? ''].find(lip); const own = (c: string) => Number(c.split('_')[1]); const cut = (x: Shot) => { const c = lp(x); return Math.max(0, at(x[0]) - (c && own(c) === x[0] ? 4 : 0)); }; const from = cut(shots[i]), to = i + 1 < shots.length ? cut(shots[i + 1]) : len, L = to - from; const sc = lp(shots[i]); const pos = sc ? Math.max(0, from / FPS - Math.max(0, t[own(sc)].start - 0.12)) : st; return <Sequence key={i} from={from} durationInFrames={L}>{end && shots[i][0] >= 5 ? <EndShot c={c} len={L} /> : c.startsWith('img/') ? <Pic c={c} k={k} len={L} /> : k === 'w' ? <Wide c={c} len={L} at={pos} /> : k === 'title' ? <TitleShot c={c} len={L} /> : k && k.length > 1 ? <Split a={c} b={k} len={L} at={pos} /> : <Full c={c} close={k === 'c'} right={k === 'r'} at={pos} len={L} flip={k === 'm' || k === 'k'} side={k === 'l' || k === 'k' ? 0.22 : k === 'm' || k === 'p' ? 0.78 : [0.42, 0.58, 0.5][(i + n) % 3]} />}</Sequence>; })}
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, transparent 60%, rgba(0,0,0,.64) 100%)' }} />
       {src && <div style={{ position: 'absolute', left: 60, top: 48, font: `700 36px/1 ${F}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9)' }}>Quelle: {src}</div>}
       {end && f >= at(10) && f < at(11) && <div style={{ position: 'absolute', left: 60, top: 60, background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}
       {side && <div style={{ position: 'absolute', left: side[1], top: side[2], font: `900 112px/1.02 ${F}`, letterSpacing: '-0.03em', color: '#fff', textShadow: '0 4px 22px rgba(0,0,0,.85), 0 0 4px rgba(0,0,0,.7)' }}>{side[0].map((x, i) => <div key={i} style={{ color: side[0].length === 1 || i === 0 ? '#f2c94c' : '#fff' }}>{x}</div>)}</div>}
-      {cur && !titleOn && !side && <div style={{ position: 'absolute', left: end ? 60 : 180, width: end ? 900 : 1560, bottom: 66, textAlign: end ? 'left' : 'center', font: `700 ${end ? 56 : 64}px/1.2 ${F}`, color: VOICE[cur.w], textShadow: '0 3px 14px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.8)', textWrap: 'balance' }}>{key && cur.text.includes(key) ? <>{cur.text.split(key)[0]}<span style={{ color: '#f2c94c', fontSize: '1.35em', fontWeight: 900 }}>{key}</span>{cur.text.split(key).slice(1).join(key)}</> : cur.text}</div>}
+      {cur && !titleOn && !side && <div style={{ position: 'absolute', left: cl ? 60 : 180, width: cl ? 900 : 1560, bottom: 66, textAlign: cl ? 'left' : 'center', font: `700 ${cl ? 56 : 64}px/1.2 ${F}`, color: VOICE[cur.w], textShadow: '0 3px 14px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.8)', textWrap: 'balance' }}>{key && cur.text.includes(key) ? <>{cur.text.split(key)[0]}<span style={{ color: '#f2c94c', fontSize: '1.35em', fontWeight: 900 }}>{key}</span>{cur.text.split(key).slice(1).join(key)}</> : cur.text}</div>}
     </AbsoluteFill>
   );
 };
