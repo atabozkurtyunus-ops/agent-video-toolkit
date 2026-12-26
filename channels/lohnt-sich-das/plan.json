@@ -1647,22 +1647,26 @@
           "heading": "Zuhause und unterwegs",
           "text": "Am Fernseher oder in der Hand spielen",
           "query": "own",
-          "query_b": "own"
+          "query_b": "own",
+          "seconds": 3.1
         },
         {
           "heading": "Was du wissen solltest",
           "text": "Spiele kosten extra, die Konsole allein reicht nicht",
-          "query": "own"
+          "query": "own",
+          "seconds": 5.1
         },
         {
           "heading": "Für Familien? Lohnt sich.",
           "text": "Für Abende, an denen alle zusammen spielen",
-          "query": "own"
+          "query": "own",
+          "seconds": 3.3
         }
       ],
       "end": {
         "heading": "Link im Profil",
-        "text": "Werbung | Affiliate-Link"
+        "text": "Werbung | Affiliate-Link",
+        "seconds": 2.4
       },
       "caption": "Werbung | Affiliate-Link\n\nDie Nintendo Switch 2 läuft am Fernseher und unterwegs in der Hand.\n\nWas du wissen solltest: Spiele kosten extra, die Konsole allein reicht nicht.\n\nFür Familien, die abends zusammen spielen, lohnt sie sich.\n\nLink im Profil.\n\nZuhause oder unterwegs: Wo würdest du spielen?\n\nKI-Bilder, Produktdarstellung kann abweichen",
       "hashtags": [
@@ -1685,11 +1689,15 @@
         "slide1": "channels/lohnt-sich-das/images/2026-12-27/man-sofa.jpg",
         "slide1b": "channels/lohnt-sich-das/images/2026-12-27/woman-train.jpg",
         "slide2": "channels/lohnt-sich-das/images/2026-12-27/woman-train.jpg",
-        "slide3": "channels/lohnt-sich-das/images/2026-12-27/family-sofa.jpg"
+        "slide3": "channels/lohnt-sich-das/images/2026-12-27/man-sofa.jpg"
       },
       "photos": {},
       "music": "synth:upbeat",
-      "title_top": 0.62
+      "title_top": 0.62,
+      "voice": "channels/lohnt-sich-das/images/2026-12-27/voice.mp3",
+      "narration": "Lohnt sich die Switch 2? Du spielst am Fernseher oder unterwegs in der Hand. Was du wissen solltest: Die Spiele kosten extra, die Konsole allein reicht nicht. Für Familien, die abends zusammen spielen? Lohnt sich. Link im Profil.",
+      "title_s": 2.3,
+      "needs_image": "slide3: family image showed a different console, replacement asked from the owner"
     },
     {
       "date": "2026-12-28",

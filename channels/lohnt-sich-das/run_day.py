@@ -107,6 +107,8 @@ def slide_spec(i: int, s: dict) -> dict:
         spec["images"] = [f"slide{i + 1}.jpg", f"slide{i + 1}b.jpg"]
     if s.get("points"):
         spec["points"] = s["points"]
+    if s.get("seconds"):
+        spec["seconds"] = s["seconds"]
     return spec
 
 
@@ -178,6 +180,16 @@ def music_bed(entry: dict, folder: Path, plan: dict | None) -> str:
     return "bed.mp3"
 
 
+def voice_spec(entry: dict, folder: Path) -> dict:
+    """The entry's narration (an audio file in the repo), copied next to the reel."""
+    if not entry.get("voice"):
+        return {}
+    import shutil
+    src = ROOT / entry["voice"]
+    shutil.copyfile(src, folder / ("voice" + src.suffix))
+    return {"voice": "voice" + src.suffix}
+
+
 def render(entry: dict, folder: Path, plan: dict | None = None) -> dict:
     import photo_reel
     music = music_bed(entry, folder, plan)
@@ -187,7 +199,8 @@ def render(entry: dict, folder: Path, plan: dict | None = None) -> dict:
         "title": entry.get("hook") or entry["title"],
         "subtitle": " · ".join(x for x in (label or entry.get("subtitle", ""), entry.get("first_frame_label", "")) if x),
         "cover_image": "cover.jpg", "title_top": entry.get("title_top", 0.16),
-        "handle": HANDLE, "music": music, "end": entry.get("end", END),
+        "handle": HANDLE, "music": music, **voice_spec(entry, folder),
+        **({"title_s": entry["title_s"]} if entry.get("title_s") else {}), "end": entry.get("end", END),
         "slides": [slide_spec(i, s) for i, s in enumerate(entry["slides"])],
     }
     (folder / "spec.json").write_text(json.dumps(spec, indent=2, ensure_ascii=False))

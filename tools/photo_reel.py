@@ -177,7 +177,8 @@ def build_timeline(spec: dict, base: Path, pal: dict) -> list[dict]:
     title_img = title_frame(cover, spec["title"], spec.get("subtitle", ""), spec.get("handle", ""), pal,
                             top=spec.get("title_top", 0.16))
     title_big = cover_crop(title_img, W, H, 1 + ZOOM)
-    segs.append({"dur": TITLE_S, "draw": lambda t, im=title_big: kenburns(im, t, TITLE_S, False)})
+    ts = spec.get("title_s", TITLE_S)  # durations can follow a narration's lines
+    segs.append({"dur": ts, "draw": lambda t, im=title_big, ts=ts: kenburns(im, t, ts, False)})
     for i, s in enumerate(spec["slides"]):
         if s.get("images"):  # a collage: two or three photos stacked, one heading
             photo = collage([Image.open(base / x) for x in s["images"]], W, H)
@@ -186,21 +187,25 @@ def build_timeline(spec: dict, base: Path, pal: dict) -> list[dict]:
         pnl = points_panel(s["heading"], s["points"], pal) if s.get("points") else \
             panel(s["heading"], s.get("text", ""), pal)
 
-        def draw(t, photo=photo, pnl=pnl, zin=i % 2 == 0):
-            frame = kenburns(photo, t, SLIDE_S, zin).convert("RGBA")
+        dur = s.get("seconds", SLIDE_S)
+
+        def draw(t, photo=photo, pnl=pnl, zin=i % 2 == 0, dur=dur):
+            frame = kenburns(photo, t, dur, zin).convert("RGBA")
             frame.alpha_composite(pnl, (MARGIN, H - pnl.height - 260))
             return frame.convert("RGB")
-        segs.append({"dur": SLIDE_S, "draw": draw})
+        segs.append({"dur": dur, "draw": draw})
     end = spec.get("end")
     if end:
         last = cover_crop(Image.open(base / (end.get("image") or spec["cover_image"])), W, H, 1 + ZOOM)
         pnl = panel(end["heading"], end.get("text", ""), pal)
 
-        def draw_end(t, photo=last, pnl=pnl):
-            frame = kenburns(photo, t, END_S, True).convert("RGBA")
+        end_s = end.get("seconds", END_S)
+
+        def draw_end(t, photo=last, pnl=pnl, end_s=end_s):
+            frame = kenburns(photo, t, end_s, True).convert("RGBA")
             frame.alpha_composite(pnl, (MARGIN, (H - pnl.height) // 2))
             return frame.convert("RGB")
-        segs.append({"dur": END_S, "draw": draw_end})
+        segs.append({"dur": end_s, "draw": draw_end})
     return segs
 
 
@@ -283,7 +288,19 @@ def render(spec_path: Path, out: Path, covers: bool = True) -> dict:
         if enc.wait() != 0:
             raise RuntimeError("ffmpeg failed while encoding the frames")
         music = spec.get("music")
-        if music:
+        voice = spec.get("voice")
+        if music and voice:  # narration on top, the music ducked under it
+            fade_at = max(total - 1.5, 0)
+            delay = int(spec.get("voice_delay", 0.4) * 1000)
+            subprocess.run(
+                ["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-stream_loop", "-1", "-i", str(base / music),
+                 "-i", str(base / voice), "-filter_complex",
+                 f"[1:a]atrim=0:{total:.2f},volume=0.18,afade=t=in:d=0.5,afade=t=out:st={fade_at:.2f}:d=1.5[m];"
+                 f"[2:a]adelay={delay}|{delay},apad[v];[m][v]amix=inputs=2:duration=first:normalize=0,"
+                 "loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+                 "-shortest", "-movflags", "+faststart", str(out)], check=True)
+        elif music:
             fade_at = max(total - 1.5, 0)
             subprocess.run(
                 ["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-stream_loop", "-1", "-i", str(base / music),
