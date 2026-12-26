@@ -1,6 +1,6 @@
 # Drehbuch: Polizei am Telefon? Mein Nachbar will zahlen
 
-Stand 26.12.2026, Endfassung, von Ask Studio dreimal geprüft (26.12.2026, bereit). Ausdrückliche Freigabe durch den Nutzer offen. Vorschlag: So 24.01.2027, 12:00.
+Stand 26.12.2026, Endfassung, von Ask Studio dreimal geprüft (26.12.2026, bereit). Vom Nutzer freigegeben am 26.12.2026. Vorschlag: So 24.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
 L = Lena, N = Nachbar, P = Stimme am Telefon (nur Ton, kein Gesicht), T = Tochter Sabine (nur Ton). Keine Beraterin.
 Rechts steht die türkische Übersetzung für die Freigabe.
