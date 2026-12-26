@@ -185,7 +185,8 @@ def render(entry: dict, folder: Path, plan: dict | None = None) -> dict:
     spec = {
         # A series post opens on its hook question, with the series number under it
         "title": entry.get("hook") or entry["title"],
-        "subtitle": label or entry.get("subtitle", ""), "cover_image": "cover.jpg",
+        "subtitle": " · ".join(x for x in (label or entry.get("subtitle", ""), entry.get("first_frame_label", "")) if x),
+        "cover_image": "cover.jpg", "title_top": entry.get("title_top", 0.16),
         "handle": HANDLE, "music": music, "end": entry.get("end", END),
         "slides": [slide_spec(i, s) for i, s in enumerate(entry["slides"])],
     }
@@ -223,7 +224,11 @@ def caption(entry: dict, plan: dict | None = None) -> str:
     tags = " ".join(f"#{t}" for t in entry.get("hashtags", []))
     label = series_label(entry, plan) if plan else ""
     head = f"{label}: {entry['title']}\n\n" if label else ""
-    return f"{head}{entry['caption']}\n\n{tags}".strip()
+    body = entry["caption"]
+    first, _, rest = body.partition("\n\n")
+    if head and rest and first.startswith(("Werbung", "Anzeige")):  # the disclosure stays the first line
+        return f"{first}\n\n{head}{rest}\n\n{tags}".strip()
+    return f"{head}{body}\n\n{tags}".strip()
 
 
 def run_tool(args: list[str]) -> dict:

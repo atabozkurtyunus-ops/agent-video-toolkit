@@ -135,7 +135,7 @@ def points_panel(heading: str, points: list[str], pal: dict, width: int = W - 2 
 
 
 def title_frame(bg: Image.Image, title: str, subtitle: str, handle: str, pal: dict, w: int = W,
-                h: int = H) -> Image.Image:
+                h: int = H, top: float = 0.16) -> Image.Image:
     """The title card, also the cover: the photo, a panel with the title, the handle."""
     img = cover_crop(bg, w, h).convert("RGBA")
     scale = w / W
@@ -149,7 +149,7 @@ def title_frame(bg: Image.Image, title: str, subtitle: str, handle: str, pal: di
     y = text_block(d, (pad, pad), tl, ft, pal["ink"], 12)
     if subtitle:
         d.text((pad, y + 24), subtitle, font=fs, fill=pal["accent"])
-    img.alpha_composite(box, (round(MARGIN * scale), round(h * 0.16)))
+    img.alpha_composite(box, (round(MARGIN * scale), min(round(h * top), h - height - round(240 * scale))))
     if handle:  # the account name on a small solid tag, so it reads on any photo
         d2 = ImageDraw.Draw(img)
         tw = d2.textlength(handle, font=fhd)
@@ -174,7 +174,8 @@ def build_timeline(spec: dict, base: Path, pal: dict) -> list[dict]:
     """Every segment with its duration and a function that draws its frame at time t."""
     segs = []
     cover = Image.open(base / spec["cover_image"])
-    title_img = title_frame(cover, spec["title"], spec.get("subtitle", ""), spec.get("handle", ""), pal)
+    title_img = title_frame(cover, spec["title"], spec.get("subtitle", ""), spec.get("handle", ""), pal,
+                            top=spec.get("title_top", 0.16))
     title_big = cover_crop(title_img, W, H, 1 + ZOOM)
     segs.append({"dur": TITLE_S, "draw": lambda t, im=title_big: kenburns(im, t, TITLE_S, False)})
     for i, s in enumerate(spec["slides"]):
@@ -214,7 +215,8 @@ def render_carousel(spec_path: Path, out_dir: Path) -> list[str]:
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     cover = Image.open(base / spec["cover_image"])
-    pages = [title_frame(cover, spec["title"], spec.get("subtitle", ""), spec.get("handle", ""), pal, CW, CH)]
+    pages = [title_frame(cover, spec["title"], spec.get("subtitle", ""), spec.get("handle", ""), pal, CW, CH,
+                         top=spec.get("title_top", 0.16))]
     width = CW - 2 * MARGIN
     for s in spec["slides"]:
         if s.get("images"):
@@ -302,7 +304,7 @@ def render(spec_path: Path, out: Path, covers: bool = True) -> dict:
         for name, (w, h) in {"cover": (W, H), "pin_cover": (1000, 1500)}.items():
             path = out.with_name(f"{out.stem}_{name}.jpg")
             title_frame(cover_src, spec["title"], spec.get("subtitle", ""), spec.get("handle", ""), pal,
-                        w, h).save(path, quality=92)
+                        w, h, top=spec.get("title_top", 0.16)).save(path, quality=92)
             result[name] = str(path)
     return result
 

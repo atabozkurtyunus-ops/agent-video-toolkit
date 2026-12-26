@@ -1645,36 +1645,51 @@
       "slides": [
         {
           "heading": "Zuhause und unterwegs",
-          "text": "Am Fernseher oder in der Hand",
-          "query": "video game controller"
+          "text": "Am Fernseher oder in der Hand spielen",
+          "query": "own",
+          "query_b": "own"
         },
         {
-          "heading": "Neue Generation",
-          "text": "Die zweite Switch",
-          "query": "gaming living room"
+          "heading": "Was du wissen solltest",
+          "text": "Spiele kosten extra, die Konsole allein reicht nicht",
+          "query": "own"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Für Familie und Gamer",
-          "query": "tv living room"
+          "heading": "Für Familien? Lohnt sich.",
+          "text": "Für Abende, an denen alle zusammen spielen",
+          "query": "own"
         }
       ],
       "end": {
-        "heading": "Link in Bio",
-        "text": "Direkt zum Produkt (Anzeige)"
+        "heading": "Link im Profil",
+        "text": "Werbung | Affiliate-Link"
       },
-      "caption": "Anzeige | Die Nintendo Switch 2: zuhause am Fernseher oder unterwegs. Link in meiner Bio (Affiliate-Link). Symbolbilder.",
+      "caption": "Werbung | Affiliate-Link\n\nDie Nintendo Switch 2 läuft am Fernseher und unterwegs in der Hand.\n\nWas du wissen solltest: Spiele kosten extra, die Konsole allein reicht nicht.\n\nFür Familien, die abends zusammen spielen, lohnt sie sich.\n\nLink im Profil.\n\nZuhause oder unterwegs: Wo würdest du spielen?\n\nKI-Bilder, Produktdarstellung kann abweichen",
       "hashtags": [
-        "anzeige",
+        "lohntsichdas",
         "nintendoswitch2",
-        "nintendo",
         "gaming",
+        "familienzeit",
         "geschenkidee"
       ],
       "pin_title": "Nintendo Switch 2: Die neue Konsole",
-      "pin_description": "Anzeige | Die Nintendo Switch 2: zuhause am Fernseher oder unterwegs. Affiliate-Link, Symbolbilder.",
-      "alt_text": "Symbolbild zu Nintendo Switch 2",
-      "link": "https://www.amazon.de/dp/B0F2J4SYJ2?tag=lohntsichda04-21"
+      "pin_description": "Werbung | Die Nintendo Switch 2 läuft am Fernseher und unterwegs. Spiele kosten extra. Affiliate-Link, KI-Bilder.",
+      "alt_text": "KI-Bild: ein Mann mit einer Handheld-Konsole auf dem Sofa",
+      "link": "https://www.amazon.de/dp/B0F2J4SYJ2?tag=lohntsichda04-21",
+      "hook": "Lohnt sich die Switch 2?",
+      "first_frame_label": "Anzeige · KI-Bilder",
+      "ai_generated": true,
+      "needs_price": true,
+      "images": {
+        "cover": "channels/lohnt-sich-das/images/2026-12-27/man-sofa.jpg",
+        "slide1": "channels/lohnt-sich-das/images/2026-12-27/man-sofa.jpg",
+        "slide1b": "channels/lohnt-sich-das/images/2026-12-27/woman-train.jpg",
+        "slide2": "channels/lohnt-sich-das/images/2026-12-27/woman-train.jpg",
+        "slide3": "channels/lohnt-sich-das/images/2026-12-27/family-sofa.jpg"
+      },
+      "photos": {},
+      "music": "synth:upbeat",
+      "title_top": 0.62
     },
     {
       "date": "2026-12-28",
