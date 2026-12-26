@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Audio, Easing, OffthreadVideo, Sequence, getStaticFiles, interpolate, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, getStaticFiles, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import TM from '../public/audio/film/timing.json';
@@ -62,9 +62,9 @@ const TitleShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
 };
 // The close: Lena on the left, the right side is out of focus and free for YouTube's end screen.
 const EndShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
-  const f = useCurrentFrame(); const m = 'linear-gradient(90deg, #000 78%, transparent 100%)';
-  return <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}><Back c={c} len={len} /><AbsoluteFill style={{ background: 'linear-gradient(90deg, transparent 40%, rgba(10,18,36,.55) 62%)' }} />
-    <div style={{ position: 'absolute', left: 0, top: 0, width: 900, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1 + f * 0.0005})` }}><Vid c={c} w={900} y={CROP[c]?.[0] ?? 0.4} len={len} /></div></div></AbsoluteFill>;
+  const f = useCurrentFrame(); const m = 'linear-gradient(90deg, #000 58%, rgba(0,0,0,.55) 80%, transparent 100%)';
+  return <AbsoluteFill style={{ background: '#17120e', overflow: 'hidden' }}><Img src={staticFile('img/kueche_leer.png')} style={{ position: 'absolute', width: 1920, height: 1080 }} /><AbsoluteFill style={{ background: 'rgba(10,18,36,.28)' }} />
+    <div style={{ position: 'absolute', left: 0, top: 0, width: 1000, height: 1080, overflow: 'hidden', WebkitMaskImage: m, maskImage: m }}><div style={{ position: 'absolute', inset: 0, transform: `scale(${1 + f * 0.0005})` }}><Vid c={c} w={1000} y={CROP[c]?.[0] ?? 0.34} len={len} /></div></div></AbsoluteFill>;
 };
 
 const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {

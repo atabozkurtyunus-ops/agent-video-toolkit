@@ -16,7 +16,7 @@ export const SHOTS: Record<number, Shot[]> = {
   4: [[0, 'klick'], [1, 'nk_v_beratung_neu'], [3, 'sync/s4_03_B1', 'l'], [4.4, 'nk_c_heizung'], [5, 'sync/s4_03_B1', 'l'], [6, 'nk_i_oeltank'], [7, 'sync/s4_03_B1', 'l'], [8, 'sync/s4_08_LB', 'w'], [10, 'sync/s4_10_B2', 'l'], [11, 'haus_neu'], [12, 'sync/s4_10_B2', 'l'], [14, 'sync/s4_14_LB', 'w'], [15, 'kaffee'], [16, 'teilt'], [18, 'arme', 'n', 1.2]],
   5: [[0, 'sync/s5_00_LB', 'w'], [1, 'sync/s5_01_B1', 'l'], [2, 'nk_v_beratung_neu', 'n', 2.4], [3, 'sync/s5_01_B1', 'l'], [4, 'sync/s5_04_LB', 'w'], [5, 'sync/s5_05_B2', 'l'], [7, 'nk_n_schluessel'], [8, 'sync/s5_05_B2', 'l'], [9, 'klick'], [10, 'nk_k_brief'], [12, 'ueber', 'n', 1.6], [13, 'frage']],
   6: [[0, 'haus_neu'], [1, 'nk_t_lena_freut'], [2, 'ordner', 'n', 1.5], [3, 'nein', 'n', 3], [4, 'sync/s6_04_N3', 'l'], [5, 'kaffee'], [6, 'tippt'], [7, 'sync/s6_07_N1', 'l'], [8.03, 'nk_m_hausmeister'], [8.75, 'sync/s6_07_N1', 'l'], [9.3, 'nk_d_handwerker'], [10, 'sync/s6_07_N1', 'l']],
-  7: [[0, 'zeigt'], [1, 'nk_b_rechner'], [2, 'ordner'], [3, 'nk_k_brief'], [4, 'arme', 'n', 0.2], [6, 'teilt'], [7, 'zeigt'], [8, 'klick'], [9, 'frage'], [10, 'kaffee'], [11, 'teilt', 'n', 0.1]],
+  7: [[0, 'zeigt'], [1, 'ordner'], [3, 'nk_k_brief'], [4, 'frage'], [6, 'tippt'], [7, 'arme'], [8, 'zeigt'], [9, 'frage'], [10, 'zeigt'], [11, 'kaffee']],
 };
 // Faces stay calm and fit the matter: no shock (flur), no roaring laugh (first 2.8 s of nk_o), no raised fists (froh).
 // Vertical crop: 0 keeps the top of the clip, 1 the bottom. First number normal, second close.

@@ -7,7 +7,7 @@ export const SHOTS: Record<number, Shot[]> = {
   3: [[0, 'tippt'], [1, 'sync/s3_01_B', 'w'], [3, 'sync/s3_03_LB', 'w'], [4, 'sync/s3_04_B', 'w'], [6, 'sync/s3_06_LB', 'w'], [7, 'sync/s3_07_B', 'w'], [9, 'img/vertrag', 'in'], [10, 'sync/s3_10_LB', 'w'], [11, 'sync/s3_11_B', 'w'], [12, 'sync/s3_12_LB', 'w'], [13, 'sync/s3_13_B', 'w'], [15, 'sync/s3_15_LB', 'w'], [16, 'sync/s3_16_B', 'w'], [17.4, 'img/vertrag', 'out'], [18, 'sync/s3_18_LB', 'w']],
   4: [[0, 'sync/s4_00_LB', 'w'], [1, 'sync/s4_01_B', 'w'], [2, 'img/wasserkocher', 'out'], [3, 'sync/s4_03_B', 'w'], [5, 'sync/s4_05_LB', 'w'], [6, 'sync/s4_06_B', 'w'], [7, 'sync/s4_07_LB', 'w'], [8, 'img/zaehler', 'c'], [9, 'sync/s4_09_B', 'w'], [10, 'haus_neu'], [11, 'img/n1', 'in']],
   5: [[0, 'sync/s5_00_NT', 'w'], [1, 'sync/s5_01_LT', 'w'], [3, 'sync/s5_03_NB', 'w'], [4, 'sync/s5_04_LT', 'w'], [5, 'sync/s5_05_NT', 'w'], [6, 'sync/s5_06_LT', 'w'], [8, 'sync/s5_08_NT', 'w']],
-  6: [[0, 'img/vertrag', 'in'], [1, 'frage'], [2, 'img/wasserkocher', 'in'], [3, 'img/zaehler', 'in'], [4, 'img/zaehler', 'c'], [5, 'arme', 'n', 0.2], [7, 'ordner'], [8, 'tippt'], [10, 'zeigt'], [11, 'frage'], [12, 'zeigt'], [13, 'arme']],
+  6: [[0, 'img/vertrag', 'in'], [1, 'frage'], [2, 'img/wasserkocher', 'in'], [3, 'img/zaehler', 'in'], [4, 'img/zaehler', 'c'], [5, 'arme', 'n', 0.2], [7, 'ordner'], [8, 'tippt'], [10, 'zeigt'], [11, 'frage'], [12, 'zeigt'], [13, 'kaffee']],
 };
 export const CROP: Record<string, [number, number]> = { ordner: [0.45, 0.5], haus_neu: [0.06, 0.1] };
 export const WIDTH: Record<string, number> = { haus_neu: 1240 };

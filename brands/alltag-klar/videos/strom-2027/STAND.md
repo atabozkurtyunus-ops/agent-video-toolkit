@@ -15,3 +15,4 @@
 - 26.12.2026: Ask Studio empfiehlt Titelbild B (Gesicht, Zähler) und den Strom vorn im Titel. B näher zugeschnitten, Schild "Stromvertrag". Titelvorschlag "Strom 2027 billiger? Dieses Wort entscheidet" vom Nutzer am 26.12. gewählt.
 - 26.12.2026: Lippen da (36 Clips, rund 0,49 USD). strom-film-1.mp4 fertig: 3:06, -14,0 LUFS, -2,7 dBTP, keine Standbilder über 1,2 s,
   kein Schwarzbild, Ton auf 3 ms genau, Lippen auf ein Bild genau. Untertitel in untertitel_de.srt. Wartet auf die Freigabe des Nutzers.
+- 26.12.2026: strom-film-2.mp4 (Rückmeldung des Nutzers): Mund in Pausen geschlossen, Schluss ohne zweites Gesicht, Vertrag statt Handy. Gleiche Länge, QC bestanden. Wartet auf Freigabe.
