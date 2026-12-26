@@ -38,7 +38,7 @@ ANGEPINNTER KOMMENTAR
 Welche Preisgarantie steht in deinem Vertrag: Steuern ausgenommen oder voller Festpreis? Schreib es hier.
 
 KAPAK
-Hauptbild: kapak/kapak_A.png. Test: kapak_A.png gegen kapak_B.png
+Hauptbild: kapak/kapak_B.png (Empfehlung von Ask Studio, 26.12.2026). Test: B gegen kapak_A.png
 
 BEIM HOCHLADEN
 "Veränderte oder synthetische Inhalte": Ja

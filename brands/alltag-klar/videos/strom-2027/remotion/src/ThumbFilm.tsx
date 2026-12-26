@@ -16,4 +16,4 @@ const Cover: React.FC<{ img: string; h: number; x: number; y: number; size: numb
 );
 const Y: React.FC<{ children: React.ReactNode }> = ({ children }) => <span style={{ color: '#f2c94c' }}>{children}</span>;
 export const CoverA: React.FC = () => <Cover img="vertrag" h={830} x={440} y={60} size={128} pill="Stromvertrag" split={620} mark>Steht das<br /><Y>bei dir?</Y></Cover>;
-export const CoverB: React.FC = () => <Cover img="zaehler" h={790} x={385} y={40} size={112} pill="Strom 2027" split={610}>Nicht jeder<br /><Y>spart!</Y></Cover>;
+export const CoverB: React.FC = () => <Cover img="zaehler" h={900} x={500} y={66} size={112} pill="Stromvertrag" split={610}>Nicht jeder<br /><Y>spart!</Y></Cover>;
