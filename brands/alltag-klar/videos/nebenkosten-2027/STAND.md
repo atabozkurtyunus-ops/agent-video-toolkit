@@ -22,3 +22,4 @@
 - Im Schluss angekündigt: Strompreis 2027.
 - 25.12.2026: Endfassung, Texte, Titelbilder und SRT an die Shorts-Session übergeben, sie lädt auf Wunsch des Nutzers hoch. Nicht zusätzlich hochladen.
 - 25.12.2026: Hochgeladen und geplant (Meldung der Shorts-Session): https://youtu.be/S6zgoRQygck, öffentlich So 03.01.2027, 12:00. Stopp nur mit Ja des Nutzers.
+- 26.12.2026: Titel auf Wunsch des Nutzers gekürzt: "Nebenkosten zu spät? Mein Nachbar zahlt nichts". Änderung in YouTube an die Shorts-Session gegeben.
