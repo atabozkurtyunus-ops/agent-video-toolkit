@@ -13,3 +13,5 @@
 - 26.12.2026: Echte Stimmen fertig und geprüft. Lippen-Paket (36 Clips, 102 s) in R2 alltag-klar/strom-sync, wartet auf die Shorts-Session.
 - 26.12.2026: Titel vom Nutzer gewählt: "Ein Wort im Vertrag: Strom billiger oder nicht?". Titelbilder A (Vertrag) und B (Lena am Zähler) in kapak/, Texte in youtube.txt.
 - 26.12.2026: Ask Studio empfiehlt Titelbild B (Gesicht, Zähler) und den Strom vorn im Titel. B näher zugeschnitten, Schild "Stromvertrag". Titelvorschlag "Strom 2027 billiger? Dieses Wort entscheidet" vom Nutzer am 26.12. gewählt.
+- 26.12.2026: Lippen da (36 Clips, rund 0,49 USD). strom-film-1.mp4 fertig: 3:06, -14,0 LUFS, -2,7 dBTP, keine Standbilder über 1,2 s,
+  kein Schwarzbild, Ton auf 3 ms genau, Lippen auf ein Bild genau. Untertitel in untertitel_de.srt. Wartet auf die Freigabe des Nutzers.

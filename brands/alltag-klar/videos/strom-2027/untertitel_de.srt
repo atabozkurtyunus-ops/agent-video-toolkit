@@ -1,0 +1,315 @@
+1
+00:00:00,000 --> 00:00:01,520
+Strom wird billiger.
+
+2
+00:00:01,610 --> 00:00:02,960
+Nur bei mir nicht?
+
+3
+00:00:03,130 --> 00:00:06,140
+Zu zweit sind das rund 44 Euro im Jahr.
+
+4
+00:00:06,310 --> 00:00:08,030
+Welche Preisgarantie haben Sie?
+
+5
+00:00:08,200 --> 00:00:10,280
+Ein Wort im Vertrag entscheidet.
+
+6
+00:00:10,370 --> 00:00:13,050
+Und am Ende bekommt einer von uns nichts.
+
+7
+00:00:14,900 --> 00:00:17,750
+Anfang Januar lese ich meinen Stromzähler ab.
+
+8
+00:00:17,840 --> 00:00:19,430
+Mein Nachbar ist auch da.
+
+9
+00:00:19,600 --> 00:00:20,720
+Hast du schon gehört?
+
+10
+00:00:20,810 --> 00:00:22,530
+Die Stromsteuer ist fast weg.
+
+11
+00:00:22,700 --> 00:00:24,330
+Und was bringt mir das?
+
+12
+00:00:24,500 --> 00:00:27,850
+Jede Kilowattstunde kostet rund 2 Cent weniger.
+
+13
+00:00:27,940 --> 00:00:30,940
+Zu zweit sind das rund 44 Euro im Jahr.
+
+14
+00:00:31,110 --> 00:00:31,990
+Und allein?
+
+15
+00:00:32,160 --> 00:00:34,700
+In einer Wohnung rund 28 Euro.
+
+16
+00:00:34,790 --> 00:00:37,460
+Eine Familie im eigenen Haus spart mehr.
+
+17
+00:00:37,630 --> 00:00:39,700
+Muss ich dafür einen Antrag stellen?
+
+18
+00:00:39,870 --> 00:00:42,050
+Nein, das läuft von allein.
+
+19
+00:00:42,220 --> 00:00:44,410
+Das glaube ich erst, wenn ich es sehe.
+
+20
+00:00:44,633 --> 00:00:47,423
+Zu Hause suche ich den Brief von meinem Anbieter.
+
+21
+00:00:47,513 --> 00:00:49,143
+Er ist vom November.
+
+22
+00:00:49,233 --> 00:00:51,803
+Da steht mein Preis für das neue Jahr.
+
+23
+00:00:51,893 --> 00:00:54,183
+Aber kein Wort von der Steuer.
+
+24
+00:00:54,273 --> 00:00:56,263
+Dann lese ich meinen Vertrag.
+
+25
+00:00:56,353 --> 00:00:58,463
+Dort steht: Preisgarantie.
+
+26
+00:00:58,553 --> 00:01:01,363
+Heißt das, mein Preis bleibt einfach gleich?
+
+27
+00:01:01,600 --> 00:01:03,980
+Ich frage bei der Verbraucherzentrale nach.
+
+28
+00:01:04,150 --> 00:01:06,160
+Welche Preisgarantie haben Sie?
+
+29
+00:01:06,250 --> 00:01:07,580
+Es gibt zwei Arten.
+
+30
+00:01:07,750 --> 00:01:08,870
+Zwei Arten?
+
+31
+00:01:09,040 --> 00:01:11,190
+Bei der ersten sind Steuern ausgenommen.
+
+32
+00:01:11,280 --> 00:01:13,660
+Dann muss der Anbieter die Senkung weitergeben.
+
+33
+00:01:13,830 --> 00:01:15,100
+Und bei der zweiten?
+
+34
+00:01:15,270 --> 00:01:16,990
+Das ist ein voller Festpreis.
+
+35
+00:01:17,080 --> 00:01:19,630
+Da muss der Anbieter die Senkung nicht weitergeben.
+
+36
+00:01:19,800 --> 00:01:22,540
+Ich suche die Stelle in meinem Vertrag.
+
+37
+00:01:22,630 --> 00:01:24,870
+Da steht: Steuern sind ausgenommen.
+
+38
+00:01:25,040 --> 00:01:26,610
+Dann bekommen Sie das Geld.
+
+39
+00:01:26,780 --> 00:01:29,730
+Aber in dem Brief steht ein anderer Preis!
+
+40
+00:01:29,900 --> 00:01:31,850
+Der Brief kam vor dem 1. Januar.
+
+41
+00:01:31,940 --> 00:01:34,760
+Fehlt die Senkung, dann sinkt der Preis trotzdem.
+
+42
+00:01:34,930 --> 00:01:36,550
+Und wann merke ich das?
+
+43
+00:01:36,720 --> 00:01:38,750
+Spätestens auf Ihrer Jahresrechnung.
+
+44
+00:01:38,840 --> 00:01:42,290
+Dort müssen beide Steuersätze stehen: der alte und der neue.
+
+45
+00:01:42,460 --> 00:01:45,000
+Gut, aber eine Frage habe ich noch.
+
+46
+00:01:45,233 --> 00:01:48,453
+Was ist, wenn mein Strom trotzdem teurer wird?
+
+47
+00:01:48,623 --> 00:01:49,733
+Das kann passieren.
+
+48
+00:01:49,823 --> 00:01:51,963
+Andere Teile vom Strompreis steigen.
+
+49
+00:01:52,053 --> 00:01:54,993
+Bei einer Preiserhöhung dürfen Sie meistens kündigen.
+
+50
+00:01:55,083 --> 00:01:57,203
+Aber nur, bevor der neue Preis gilt.
+
+51
+00:01:57,373 --> 00:01:58,923
+Und wegen der Steuer?
+
+52
+00:01:59,093 --> 00:02:01,313
+Nur deshalb können Sie nicht früher kündigen.
+
+53
+00:02:01,483 --> 00:02:03,003
+Was soll ich jetzt tun?
+
+54
+00:02:03,173 --> 00:02:05,003
+Schreiben Sie Ihren Zählerstand auf.
+
+55
+00:02:05,093 --> 00:02:06,773
+Und prüfen Sie die nächste Rechnung.
+
+56
+00:02:06,943 --> 00:02:08,073
+Ich gehe nach Hause.
+
+57
+00:02:08,163 --> 00:02:09,723
+Und treffe meinen Nachbarn.
+
+58
+00:02:09,967 --> 00:02:12,277
+Und, bekommst du etwas?
+
+59
+00:02:12,447 --> 00:02:13,867
+Ja, und du?
+
+60
+00:02:13,957 --> 00:02:15,767
+Welche Preisgarantie hast du?
+
+61
+00:02:15,937 --> 00:02:19,007
+Moment, hier steht: voller Festpreis.
+
+62
+00:02:19,177 --> 00:02:20,027
+Oh nein.
+
+63
+00:02:20,197 --> 00:02:21,927
+Dann bekomme ich nichts?
+
+64
+00:02:22,097 --> 00:02:24,157
+Dein Anbieter muss dir nichts geben.
+
+65
+00:02:24,247 --> 00:02:26,397
+Erst ein neuer Vertrag ändert das.
+
+66
+00:02:26,567 --> 00:02:28,627
+Und ich habe dir noch davon erzählt!
+
+67
+00:02:28,867 --> 00:02:33,047
+Also: Such in deinem Vertrag das Wort Preisgarantie.
+
+68
+00:02:33,137 --> 00:02:34,907
+Sind Steuern ausgenommen?
+
+69
+00:02:34,997 --> 00:02:37,277
+Dann muss die Senkung bei dir ankommen.
+
+70
+00:02:37,367 --> 00:02:40,487
+Schreib deinen Zählerstand auf und prüf die Rechnung.
+
+71
+00:02:40,577 --> 00:02:43,997
+Die Senkung gilt erst einmal nur für 2027.
+
+72
+00:02:44,087 --> 00:02:45,787
+Meine Geschichte ist erfunden.
+
+73
+00:02:45,877 --> 00:02:47,497
+Die Regeln sind echt.
+
+74
+00:02:47,587 --> 00:02:49,727
+Alle Quellen stehen in der Beschreibung.
+
+75
+00:02:49,817 --> 00:02:52,607
+Kennst du jemanden, der über seinen Strompreis schimpft?
+
+76
+00:02:52,697 --> 00:02:54,497
+Dann schick das Video weiter.
+
+77
+00:02:54,587 --> 00:02:56,717
+Und abonniere Alltag Klar.
+
+78
+00:02:56,807 --> 00:02:58,637
+Welche Preisgarantie hast du?
+
+79
+00:02:58,727 --> 00:03:00,507
+Schreib es in die Kommentare.
