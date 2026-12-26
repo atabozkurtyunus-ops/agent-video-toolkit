@@ -1,6 +1,6 @@
-# Drehbuch: Unbekannte Nummer? Sag das nicht!
+# Drehbuch: Polizei am Telefon? Mein Nachbar will zahlen
 
-Stand 26.12.2026, Entwurf, noch nicht freigegeben. Vorschlag: So 24.01.2027, 12:00.
+Stand 26.12.2026, zweite Fassung nach Ask Studio, noch nicht freigegeben. Vorschlag: So 24.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
 L = Lena, N = Nachbar, P = Stimme am Telefon (nur Ton, kein Gesicht), T = Tochter Sabine (nur Ton). Keine Beraterin.
 Rechts steht die türkische Übersetzung für die Freigabe.
@@ -11,10 +11,10 @@ Teaser, rund 15 Sekunden. Danach kurz das Titelbild: Erfundene Geschichte, echte
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| P | Ihre Tochter hatte einen schweren Unfall. | Kızınız ağır bir kaza geçirdi. |
-| L | Mein Nachbar wird ganz blass. | Komşumun rengi attı. |
-| P | Legen Sie auf keinen Fall auf! | Sakın telefonu kapatmayın! |
-| L | Und ich habe am Telefon auch einen Fehler gemacht. Mit nur einem Wort. | Telefonda ben de bir hata yaptım. Tek bir kelimeyle. |
+| P | Ihre Tochter hatte einen schweren Unfall. Legen Sie nicht auf! | Kızınız ağır bir kaza geçirdi. Telefonu kapatmayın! |
+| L | Mein Nachbar glaubt jedes Wort. | Komşum her kelimeye inanıyor. |
+| N | Wie viel? Ich habe Geld zu Hause. | Ne kadar? Evde param var. |
+| L | Zum Glück sitze ich neben ihm. | Neyse ki yanında ben oturuyorum. |
 
 ## 1. Ein kurzer Anruf / Kısa bir telefon
 
@@ -67,30 +67,27 @@ Noch in der Wohnung des Nachbarn.
 | N | Was hast du getan? Die Polizei war dran! | Ne yaptın sen? Arayan polisti! |
 | L | Dann ruf Sabine an. Aber nimm ihre Nummer aus deinem Telefonbuch. | O zaman Sabine'yi ara. Ama numarayı kendi rehberinden al. |
 | N | Kann ich nicht einfach zurückrufen? | Doğrudan geri arayamaz mıyım? |
-| L | Nein, dann hast du vielleicht wieder den Betrüger am Apparat. | Hayır, o zaman belki yine dolandırıcı çıkar. |
+| L | Nein. Die Nummer auf dem Display kann gefälscht sein. | Hayır. Ekrandaki numara sahte olabilir. |
 | T | Hallo Papa! Ich bin bei der Arbeit. Ist etwas passiert? | Alo baba! İşteyim. Bir şey mi oldu? |
 | N | Sabine! Geht es dir gut? | Sabine! İyi misin? |
 | T | Ja, natürlich! Papa, weinst du? | Evet, tabii! Baba, ağlıyor musun? |
 | L | Es gab keinen Unfall. Und keinen Polizisten. | Kaza yoktu. Polis de yoktu. |
 | L | Jetzt wählt mein Nachbar selbst die 110. | Şimdi komşum 110'u kendisi arıyor. |
 
-## 5. Warum fällt man darauf rein? / Neden inanılıyor?
+## 5. Nie wieder / Bir daha asla
 
-Beide am Tisch, Lena liest am Handy. Die Quelle steht im Bild.
+Beide am Tisch mit dem Kaffee vom Anfang. Quelle nur als Schrift im Bild: Polizei, Bundesnetzagentur.
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| N | Ich dachte immer, mir passiert das nicht. | Benim başıma gelmez sanıyordum. |
-| L | Auf der Seite der Polizei steht: Die Täter machen Angst und Zeitdruck. | Polisin sayfasında yazıyor: Suçlular korkutup acele ettiriyor. |
-| L | Darum heißt die erste Regel: sofort auflegen. Das ist nicht unhöflich. | Bu yüzden ilk kural: hemen kapat. Bu kabalık değil. |
-| N | Aber auf dem Display kann doch eine echte Nummer stehen! | Ama ekranda gerçek bir numara görünebilir! |
-| L | Leider kann die Nummer gefälscht sein. Das schreibt die Bundesnetzagentur. | Ne yazık ki numara sahte olabilir. Bunu Bundesnetzagentur yazıyor. |
-| L | Und niemals die 110. Von dieser Nummer ruft die Polizei nicht an. | Hele 110 asla. Polis bu numaradan aramaz. |
-| N | Und wenn ich Sabines Stimme gehört hätte? | Peki ya Sabine'nin sesini duysaydım? |
-| L | Auch eine Stimme lässt sich heute mit KI nachmachen. | Bugün bir ses de yapay zekayla taklit edilebiliyor. |
-| N | Was hilft dann? | O zaman ne işe yarar? |
-| L | Die Polizei rät zu einem Kennwort. Nur eure Familie kennt es. | Polis bir parola öneriyor. Onu yalnız aileniz bilir. |
+| N | Er klang so echt. Und ich hatte solche Angst. | Sesi o kadar gerçekti ki. Ve çok korktum. |
+| L | Genau das will er. Du sollst Angst haben und nicht nachdenken. | Tam da bunu istiyor. Korkasın ve düşünmeyesin. |
+| L | Darum: sofort auflegen. Das ist nicht unhöflich. | O yüzden: hemen kapat. Bu kabalık değil. |
+| N | Und wenn es beim nächsten Mal Sabines Stimme ist? | Ya bir dahaki sefere Sabine'nin sesi olursa? |
+| L | Auch die kann heute gefälscht sein. Macht ein Kennwort aus, nur für die Familie. | O da bugün sahte olabilir. Yalnız aile için bir parola belirleyin. |
 | N | Gute Idee. Ich weiß auch schon eins. | İyi fikir. Aklıma bir tane geldi bile. |
+| N | Aber du mit deinem Ja, pass bloß auf! | Ama sen o evetinle dikkat et! |
+| L | Ich lache. Vier Tage später lache ich nicht mehr. | Gülüyorum. Dört gün sonra artık gülmüyorum. |
 
 ## 6. Mein Fehler / Benim hatam
 
@@ -98,14 +95,14 @@ Ein paar Tage später, Lenas Küchentisch.
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Am Freitag liegt ein Brief in meinem Briefkasten. | Cuma günü posta kutumda bir mektup var. |
-| L | Eine Rechnung für ein Gewinnspiel. Ich habe angeblich zugestimmt. | Bir çekiliş için fatura. Sözde kabul etmişim. |
+| L | In meinem Briefkasten liegt eine Rechnung für ein Gewinnspiel. | Posta kutumda bir çekiliş için fatura var. |
+| L | Ich habe angeblich am Telefon zugestimmt. | Sözde telefonda kabul etmişim. |
 | L | Mit einem einzigen Ja? | Tek bir evet ile mi? |
 | L | Ich suche bei der Verbraucherzentrale. | Verbraucherzentrale'nin sayfasında arıyorum. |
-| L | Dort steht: Habe ich keinem Vertrag bewusst zugestimmt, muss ich nicht zahlen. | Orada yazıyor: Bilerek bir sözleşme kabul etmediysem ödemem gerekmez. |
+| L | Dort steht: Ich wollte keinen Vertrag. Also muss ich auch nicht zahlen. | Orada yazan şu: Bir sözleşme istemedim. O halde ödemem de gerekmez. |
 | L | Aber ich soll den Brief nicht einfach wegwerfen. | Ama mektubu öylece atmamalıyım. |
 | L | Es gibt dort kostenlose Musterbriefe. Einen davon schicke ich ab. | Orada ücretsiz örnek mektuplar var. Birini gönderiyorum. |
-| L | Und beim nächsten Mal sage ich einen ganzen Satz: Ich höre Sie. | Bir dahaki sefere tam cümle söylerim: Sizi duyuyorum. |
+| L | Statt Ja sage ich ab jetzt: Ich höre Sie. | Artık evet yerine şunu diyorum: Sizi duyuyorum. |
 
 ## 7. Das Kennwort / Parola
 
@@ -130,4 +127,4 @@ Lena schaut in die Kamera.
 | L | Alle Quellen stehen in der Beschreibung. | Bütün kaynaklar açıklamada. |
 | L | Wen in deiner Familie willst du warnen? Schick das Video weiter. | Ailende kimi uyarmak istersin? Videoyu ona gönder. |
 | L | Und abonniere Alltag Klar. | Ve Alltag Klar'a abone ol. |
-| L | Hattest du auch schon so einen Anruf? Schreib es in die Kommentare. | Sana da böyle bir telefon geldi mi? Yorumlara yaz. |
+| L | Eine unbekannte Nummer ruft an: Gehst du ran? Schreib es in die Kommentare. | Bilinmeyen bir numara arıyor: Açar mısın? Yorumlara yaz. |
