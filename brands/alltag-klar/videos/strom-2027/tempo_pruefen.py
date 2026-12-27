@@ -1,6 +1,6 @@
 # Checks every shot of the film: clip long enough (no slow motion), lip-synced clips cover their line, clip not repeated too often.
 import re,json,math,subprocess,glob,os,sys,collections
-s=open('src/filmShots.ts').read(); q=s[s.index('export const SHOTS'):s.index('export const CROP')]; t=json.load(open('public/audio/film/timing.json')); h={0:63,6:165}
+s=open('src/filmShots.ts').read(); q=s[s.index('export const SHOTS'):s.index('export const CROP')]; t=json.load(open('public/audio/film/timing.json')); h={0:60,6:165}
 D={f[len('public/lena/'):-4]:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f])) for f in glob.glob('public/lena/**/*.mp4',recursive=True)}
 D.update({'sync/'+k[5:]:v for k,v in list(D.items()) if k.startswith('wide/s')}); bad=0; use=collections.defaultdict(list); off=0; st_=[]
 own=lambda c:int(c.split('_')[1])

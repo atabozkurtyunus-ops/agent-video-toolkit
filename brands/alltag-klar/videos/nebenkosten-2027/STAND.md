@@ -1,5 +1,6 @@
 # Stand: Nebenkostenabrechnung prüfen
 
+- 27.12.2026: **Aktuelle Fassung nebenkosten-film-15.mp4**: alle Lippenclips entfernt (Nutzer sah weiter Fehler), man sieht immer die Person, die zuhört. Wartet auf Freigabe. Film 13 nicht hochladen.
 - 27.12.2026: **Aktuelle Fassung nebenkosten-film-13.mp4** (4:18) ohne Beraterin. Text und Ton freigegeben, QC bestanden (-14,0 LUFS). Film wartet auf Freigabe, danach Tausch von S6zgoRQygck. Ältere Fassungen nicht hochladen.
 - 25.12.2026: **Vom Nutzer freigegeben: nebenkosten-film-7.mp4** (4:07, -14,0 LUFS, 0 Fehler). Gesetzestexte am 25.12. direkt gelesen, alles passt; am 2.1. kurz nachsehen. Titelbild ist gewählt: kapak_B (blau), im Test gegen kapak_C, dann Upload durch den Nutzer für den 3.1.2027, 12:00 (Gegenschuss: Lena vor den Briefkästen und vor dem Regal,
   nicht mehr vor derselben Treppe wie der Nachbar). Ältere Fassungen nicht hochladen.

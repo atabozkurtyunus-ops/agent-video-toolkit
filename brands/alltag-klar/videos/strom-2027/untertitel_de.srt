@@ -3,23 +3,23 @@
 Strom wird billiger.
 
 2
-00:00:01,610 --> 00:00:02,960
+00:00:01,610 --> 00:00:03,080
 Nur bei mir nicht?
 
 3
-00:00:03,130 --> 00:00:06,140
+00:00:03,250 --> 00:00:06,260
 Zu zweit sind das rund 44 Euro im Jahr.
 
 4
-00:00:06,310 --> 00:00:08,700
+00:00:06,430 --> 00:00:08,820
 Es gibt zwei Arten von Preisgarantie.
 
 5
-00:00:08,790 --> 00:00:10,870
+00:00:08,910 --> 00:00:10,990
 Ein Wort im Vertrag entscheidet.
 
 6
-00:00:10,960 --> 00:00:13,640
+00:00:11,080 --> 00:00:13,720
 Und am Ende bekommt einer von uns nichts.
 
 7
