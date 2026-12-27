@@ -1149,6 +1149,114 @@
       "created": "2026-06-09",
       "updated": "2026-11-14"
     },
+    "pexels_photos": {
+      "path": "tools/pexels_photos.py",
+      "description": "Search and download free stock photos from Pexels (free for commercial use, no attribution needed); pick skips ids already used",
+      "usage": "uv run tools/pexels_photos.py pick \"cozy living room\" --out photos/1.jpg",
+      "status": "beta",
+      "category": "utility",
+      "envVars": ["PEXELS_API_KEY"],
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "pixabay_photos": {
+      "path": "tools/pixabay_photos.py",
+      "description": "Search and download free stock photos from Pixabay (Content License: commercial use, no attribution); same interface as pexels_photos.py, images up to 1280 px",
+      "usage": "uv run tools/pixabay_photos.py pick \"cozy living room\" --out photos/1.jpg",
+      "status": "beta",
+      "category": "utility",
+      "envVars": ["PIXABAY_API_KEY"],
+      "note": "The key travels in the URL, so it must be an environment variable, not a network secret.",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "fal_image": {
+      "path": "tools/fal_image.py",
+      "description": "An image from FLUX on fal.ai over plain HTTPS (works in cloud sessions, where Modal's gRPC is blocked); about 2.5 cents for 768x1344 with FLUX.1 [dev]",
+      "usage": "uv run tools/fal_image.py --prompt \"red velvet bow on a christmas tree\" --out bow.jpg",
+      "status": "beta",
+      "category": "utility",
+      "envVars": ["FAL_KEY"],
+      "created": "2026-12-02",
+      "updated": "2026-12-02"
+    },
+    "photo_reel": {
+      "path": "tools/photo_reel.py",
+      "description": "A vertical list video from a few stills: title card, one slide per point with a slow zoom and a text panel, end card, crossfades and a music bed; also writes a 1080x1920 cover and a 1000x1500 Pinterest cover",
+      "usage": "uv run tools/photo_reel.py spec.json --out out/reel.mp4",
+      "status": "beta",
+      "category": "utility",
+      "backend": "Pillow frames piped to FFmpeg (no GPU, no paid API)",
+      "options": {"spec": "title, subtitle, cover_image, slides[{image, heading, text}], end, handle, music, palette", "noCovers": "--no-covers"},
+      "note": "Loudness normalised to -16 LUFS; a silent audio track is added when there is no music, as Instagram wants one.",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "ambient_bed": {
+      "path": "tools/ambient_bed.py",
+      "description": "A calm music bed synthesised from scratch (pad chords, a piano-like arpeggio, echo); the seed picks key, progression and tempo, so there is no licence to check and nothing to pay",
+      "usage": "uv run tools/ambient_bed.py --seconds 20 --seed 3 --out music/bed.mp3",
+      "status": "beta",
+      "category": "project",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "instagram_publish": {
+      "path": "tools/instagram_publish.py",
+      "description": "Publish a rendered video to Instagram as a Reel or Story, or an image as a post, through the Graph API content publishing flow: container, resumable upload from disk, processing wait, publish; caption from project.json and the post written back",
+      "usage": "uv run tools/instagram_publish.py --project projects/my-video --json-out",
+      "status": "beta",
+      "category": "publishing",
+      "backend": "Instagram API with Instagram Login (graph.instagram.com) or with Facebook Login (graph.facebook.com)",
+      "requires": "an Instagram Business or Creator account and a Meta app with the Instagram product; INSTAGRAM_ACCESS_TOKEN or --save-token",
+      "options": {
+        "media": ["--video", "--image", "--image-url", "--project", "--story"],
+        "post": ["--caption", "--thumb-offset", "--cover-url", "--no-feed", "--collaborators", "--alt-text", "--ai-generated"],
+        "account": ["--check", "--save-token", "--account", "--api"],
+        "dryRun": true,
+        "jsonOut": true,
+        "notes": "advice before publishing, never a refusal: no caption, no hashtags, a landscape or square video"
+      },
+      "envVars": [
+        "INSTAGRAM_ACCESS_TOKEN",
+        "INSTAGRAM_API",
+        "INSTAGRAM_USER_ID",
+        "INSTAGRAM_GRAPH_VERSION",
+        "INSTAGRAM_TOKEN_DIR"
+      ],
+      "note": "Videos upload from disk (rupload.facebook.com); image posts need a public URL or R2. Instagram Login tokens last 60 days and are renewed from the cache in _internal/.instagram/ (gitignored). The copy lint gates the caption (--allow-copy).",
+      "documentation": "docs/instagram-publish.md",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
+    "pinterest_publish": {
+      "path": "tools/pinterest_publish.py",
+      "description": "Publish a rendered video or an image to Pinterest as a Pin through the API v5: registers and uploads the video, waits for processing, creates the Pin on a board by name; fills title and description from project.json and writes the Pin back",
+      "usage": "uv run tools/pinterest_publish.py --project projects/my-video --board \"Videos\" --json-out",
+      "status": "beta",
+      "category": "publishing",
+      "backend": "Pinterest API v5 (OAuth 2.0 bearer token)",
+      "requires": "a Pinterest Business account and a developer app; PINTEREST_ACCESS_TOKEN, or PINTEREST_APP_ID and PINTEREST_APP_SECRET with --auth-url/--auth-code",
+      "options": {
+        "media": ["--video", "--image", "--image-url", "--project"],
+        "pin": ["--board", "--title", "--description", "--link", "--alt-text", "--cover", "--cover-time", "--ai-disclosure"],
+        "account": ["--check", "--boards", "--create-board", "--account", "--sandbox"],
+        "dryRun": true,
+        "jsonOut": true,
+        "notes": "advice before publishing, never a refusal: no title, description or link, a landscape or square video"
+      },
+      "envVars": [
+        "PINTEREST_ACCESS_TOKEN",
+        "PINTEREST_APP_ID",
+        "PINTEREST_APP_SECRET",
+        "PINTEREST_TOKEN_DIR",
+        "PINTEREST_SANDBOX"
+      ],
+      "note": "Trial access apps make Pins that are not public; apply for Standard access. Cached tokens live in _internal/.pinterest/ (gitignored). The copy lint gates the title, description and alt text (--allow-copy).",
+      "documentation": "docs/pinterest-publish.md",
+      "created": "2026-12-01",
+      "updated": "2026-12-01"
+    },
     "publish_kit": {
       "path": "tools/publish_kit.py",
       "description": "Subtitles and chapters for YouTube from a finished render: the render's audio transcribed once and aligned to the scene scripts gives one whole-video SRT and a chapter at each scene's cut, under YouTube's chapter rules",
