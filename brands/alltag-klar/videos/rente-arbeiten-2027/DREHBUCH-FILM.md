@@ -1,6 +1,6 @@
 # Drehbuch: Arbeiten in der Rente: Wird Mama die Rente gekürzt?
 
-Entwurf vom 27.12.2026, nach Rückmeldung von Ask Studio überarbeitet, wartet auf die Freigabe des Nutzers. Vorschlag: So 17.01.2027, 12:00. Nichts produziert.
+Entwurf vom 27.12.2026, nach Rückmeldung von Ask Studio überarbeitet, Endkontrolle bei Ask Studio am 27.12.2026: bereit. Wartet auf die Freigabe des Nutzers. Vorschlag: So 17.01.2027, 12:00. Nichts produziert.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, M = Lenas Mutter (70). Keine Beraterin.
 Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als drei- bis viermal.
 
