@@ -1,6 +1,6 @@
 # Drehbuch: Vermieter kommt einfach rein: Was darf er nicht?
 
-Entwurf vom 27.12.2026, Geschichte von Ask Studio geprüft. Vorschlag: So 31.01.2027, 12:00. Nichts produziert.
+Entwurf vom 27.12.2026, Geschichte und Skript von Ask Studio geprüft: bereit. Wartet auf die Freigabe des Nutzers. Vorschlag: So 31.01.2027, 12:00. Nichts produziert.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, N = Nachbar, V = Vermieter. Keine Beraterin.
 Titelbild: Vermieter im Flur mit Schlüssel, Text „Einfach rein?“
 
@@ -79,7 +79,7 @@ Titelbild: Vermieter im Flur mit Schlüssel, Text „Einfach rein?“
 | L | Der Vermieter steht nicht im Flur. Er steht vor der Tür und wartet. | Ev sahibi koridorda değil. Kapının önünde bekliyor. |
 | V | Guten Morgen. Darf ich reinkommen? | Günaydın. İçeri girebilir miyim? |
 | L | Dann gibt er mir etwas in die Hand. Meinen Schlüssel. | Sonra elime bir şey veriyor. Anahtarımı. |
-| L | Nicht jeder Vermieter ist so einsichtig. Dann kann ein Mieterverein helfen. | Her ev sahibi bu kadar anlayışlı değil. O zaman bir kiracı derneği yardımcı olabilir. |
+| L | Nicht jeder Vermieter gibt so leicht nach. Dann kann ein Mieterverein helfen. | Her ev sahibi bu kadar kolay geri adım atmaz. O zaman bir kiracı derneği yardımcı olabilir. |
 | N | Und meine Blumen? | Peki benim çiçeklerim? |
 | L | Um die kümmere ich mich im Mai. | Onlara mayısta ben bakarım. |
 
@@ -87,8 +87,8 @@ Titelbild: Vermieter im Flur mit Schlüssel, Text „Einfach rein?“
 
 | | Deutsch | Türkçe |
 |---|---|---|
+| L | Nächste Woche stehe ich in der Apotheke. Und zahle plötzlich mehr. | Haftaya eczanedeyim. Ve birden daha çok ödüyorum. |
+| L | Abonniere Alltag Klar, dann verpasst du es nicht. | Alltag Klar'a abone ol, kaçırma. |
 | L | Meine Geschichte ist erfunden. Die Regeln sind echt. | Hikâyem uydurma. Kurallar gerçek. |
 | L | Alle Quellen stehen in der Beschreibung. | Bütün kaynaklar açıklamada. |
 | L | Hat dein Vermieter noch einen Schlüssel? Schreib es in die Kommentare. | Ev sahibinde hâlâ anahtarın var mı? Yorumlara yaz. |
-| L | Nächste Woche stehe ich in der Apotheke. Und zahle plötzlich mehr. | Haftaya eczanedeyim. Ve birden daha çok ödüyorum. |
-| L | Abonniere Alltag Klar, dann verpasst du es nicht. | Alltag Klar'a abone ol, kaçırma. |
