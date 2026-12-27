@@ -1,0 +1,21 @@
+# Fakten und Quellen: Rente und arbeiten
+
+Gelesen am 27.12.2026, wenn nicht anders vermerkt. Letzte Prüfung vor der Veröffentlichung: 16.01.2027.
+Die Seiten der Deutschen Rentenversicherung sind bis 28.12.2026, 7:30, und vom 30.12.2026 bis 04.01.2027 abgeschaltet.
+
+| Aussage im Film | Quelle | Status |
+|---|---|---|
+| Normale Altersrente: beliebig viel dazuverdienen | bundesregierung.de, FAQ Rente (13.01.2026) | gelesen |
+| Vorgezogene Altersrente: keine Grenze seit 01.01.2023 | gleiche Seite; § 34 SGB VI nennt keine Grenze mehr | gelesen |
+| Aktivrente seit 01.01.2026: Steuervorteil, 2.000 Euro im Monat, nur sozialversicherungspflichtige Beschäftigte, keine Selbstständigen und Beamten | gleiche Seite | gelesen |
+| 24.000 Euro im Jahr, ab dem Monat nach der Regelaltersgrenze, je fehlendem Monat ein Zwölftel weniger | § 3 Nr. 21 EStG | im Gesetz gelesen 26.12.2026 |
+| Nicht beim Minijob | § 3 Nr. 21 EStG nennt nur Beiträge nach § 172 Abs. 1 SGB VI, dort sind Minijobs ausgenommen; FAQ des Finanzministeriums | Gesetz gelesen, FAQ nur Suchauszug |
+| Rechnung: 9 × 2.000 = 18.000; 9 × 1.200 = 10.800 | eigene Rechnung | geprüft |
+| Karin, Jahrgang 1962: 66 Jahre 8 Monate | § 235 SGB VI | im Gesetz gelesen 26.12.2026 |
+| Volle Altersrente nach der Altersgrenze: keine eigenen Rentenbeiträge; Verzicht darauf gegenüber dem Arbeitgeber, für die Dauer der Beschäftigung bindend | § 5 Abs. 4 SGB VI | im Gesetz gelesen |
+| Höhere Rente ab Juli des Folgejahres | bundesregierung.de, FAQ Rente | gelesen |
+| Witwenrente: Einkommen kann angerechnet werden, erst über einem Freibetrag | § 97 SGB VI; ähnlich beim Grundrentenzuschlag, § 97a | im Gesetz gelesen |
+| Kranken- und Pflegeversicherung werden weiter vom Lohn abgezogen | Finanzministerium: Aktivrente ändert nichts an der Sozialversicherung | **offen**, nur Suchauszug, ab 28.12.2026 bei der Rentenversicherung nachlesen |
+| Minijob: 633 Euro im Monat ab 2027 | Bundesregierung und Minijob-Zentrale | Suchauszug, im Januar-Film schon geprüft, vor Veröffentlichung nachlesen |
+
+Nicht im Film: Steuer beim Minijob (5 Prozent nur geplant), Nettolohn (hängt vom Fall ab), Grenzen bei Erwerbsminderung.
