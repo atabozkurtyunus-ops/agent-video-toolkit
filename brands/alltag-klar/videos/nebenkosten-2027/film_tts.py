@@ -22,11 +22,12 @@ os.makedirs(f'{O}/sent',exist_ok=True); L=lines()
 if sys.argv[1]=='list': [print(*x) for x in L]
 if sys.argv[1]=='gen':
     w=sys.argv[2]
-    for a in range(4):
+    for a in range(7):
         todo=[x for x in L if x[2]==w and not (os.path.exists(path(x[0],x[1])) and os.path.exists(path(x[0],x[1])[:-4]+'.txt') and open(path(x[0],x[1])[:-4]+'.txt').read()==w+'|'+x[3])]
         print(w,'offen',len(todo),flush=True)
         if not todo: break
         if w=='L':
+            todo=todo[:8]  # larger batches ran into the endpoint's time limit
             t=f'{O}/_L'; shutil.rmtree(t,ignore_errors=True); os.makedirs(t)
             for x in todo: open(f'{t}/{x[0]:02d}_{x[1]:03d}.txt','w').write(spoken(x[3])+'\n')
             r=subprocess.run(['uv','run','tools/voiceover.py','--provider','qwen3','--brand','alltag-klar','--cloud','modal','--scene-dir',t,'--json'],cwd=ROOT,capture_output=True,text=True)

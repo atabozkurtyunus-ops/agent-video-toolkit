@@ -2,7 +2,8 @@
 
 Vom Nutzer freigegeben am 25.12.2026. Vorschlag: So 10.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. Fakten: `facts.md`.
-L = Lena, N = Nachbar, B = Beraterin der Verbraucherzentrale (wie im Nebenkosten-Film).
+L = Lena, N = Nachbar.
+Neue Fassung vom 27.12.2026 ohne Beraterin, Text und Ton vom Nutzer freigegeben am 27.12.2026.
 Kern: Lena glaubt, sie bekommt nichts. Am Ende geht ausgerechnet der Nachbar leer aus.
 
 ## 0. Einstieg
@@ -11,7 +12,7 @@ Teaser aus Szenen des Films, rund 13 Sekunden.
 
 L: Strom wird billiger. Nur bei mir nicht?
 N: Zu zweit sind das rund 44 Euro im Jahr.
-B: Welche Preisgarantie haben Sie?
+L: Es gibt zwei Arten von Preisgarantie.
 L: Ein Wort im Vertrag entscheidet.
 L: Und am Ende bekommt einer von uns nichts.
 
@@ -37,32 +38,30 @@ L: Aber kein Wort von der Steuer.
 L: Dann lese ich meinen Vertrag. Dort steht: Preisgarantie.
 L: Heißt das, mein Preis bleibt einfach gleich?
 
-## 3. Die Beraterin
+## 3. Auf der Seite der Verbraucherzentrale
 
-L: Ich frage bei der Verbraucherzentrale nach.
-B: Welche Preisgarantie haben Sie? Es gibt zwei Arten.
-L: Zwei Arten?
-B: Bei der ersten sind Steuern ausgenommen. Dann muss der Anbieter die Senkung weitergeben.
+L: Ich lese auf der Seite der Verbraucherzentrale nach.
+L: Da stehen zwei Arten von Preisgarantie.
+L: Bei der ersten gehören die Steuern nicht zur Garantie. Dann muss der Anbieter die Senkung weitergeben.
 L: Und bei der zweiten?
-B: Das ist ein voller Festpreis. Da muss der Anbieter die Senkung nicht weitergeben.
-L: Ich suche die Stelle in meinem Vertrag. Da steht: Steuern sind ausgenommen.
-B: Dann bekommen Sie das Geld.
+L: Das ist ein voller Festpreis. Da muss der Anbieter die Senkung nicht weitergeben.
+L: Ich suche die Stelle in meinem Vertrag. Da steht: Steuern sind ausgenommen. Sie gehören also nicht zur Garantie.
+L: Also bekomme ich das Geld!
 L: Aber in dem Brief steht ein anderer Preis!
-B: Der Brief kam vor dem 1. Januar. Fehlt die Senkung, dann sinkt der Preis trotzdem.
+L: Der Brief kam vor dem 1. Januar. Im Gesetz steht: Auch wenn die Senkung im Brief fehlt, sinkt der Preis trotzdem.
 L: Und wann merke ich das?
-B: Spätestens auf Ihrer Jahresrechnung. Dort müssen beide Steuersätze stehen: der alte und der neue.
-L: Gut, aber eine Frage habe ich noch.
+L: Spätestens auf meiner Jahresrechnung. Geht sie über beide Jahre, müssen dort die alte und die neue Steuer stehen.
+L: Gut, aber eine Sorge habe ich noch.
 
 ## 4. Und wenn der Preis steigt?
 
 L: Was ist, wenn mein Strom trotzdem teurer wird?
-B: Das kann passieren. Andere Teile vom Strompreis steigen.
-B: Bei einer Preiserhöhung dürfen Sie meistens kündigen. Aber nur, bevor der neue Preis gilt.
+L: Das kann passieren. Andere Teile vom Strompreis steigen.
+L: Bei einer Preiserhöhung darf ich meistens kündigen. Aber nur, bevor der neue Preis gilt.
 L: Und wegen der Steuer?
-B: Nur deshalb können Sie nicht früher kündigen.
-L: Was soll ich jetzt tun?
-B: Schreiben Sie Ihren Zählerstand auf. Und prüfen Sie die nächste Rechnung.
-L: Ich gehe nach Hause. Und treffe meinen Nachbarn.
+L: Nur deshalb kann ich nicht früher kündigen.
+L: Ich schreibe meinen Zählerstand auf. Die nächste Rechnung prüfe ich genau.
+L: Am nächsten Tag treffe ich meinen Nachbarn.
 
 ## 5. Die Überraschung
 
@@ -76,9 +75,9 @@ N: Und ich habe dir noch davon erzählt!
 
 ## 6. Schluss
 
-L: Also: Such in deinem Vertrag das Wort Preisgarantie.
-L: Sind Steuern ausgenommen? Dann muss die Senkung bei dir ankommen.
-L: Schreib deinen Zählerstand auf und prüf die Rechnung.
+L: Also: Bei mir hat ein Wort im Vertrag entschieden: Preisgarantie.
+L: Steuern sind bei mir ausgenommen. Dann muss die Senkung bei mir ankommen.
+L: Meinen Zählerstand habe ich aufgeschrieben.
 L: Die Senkung gilt erst einmal nur für 2027.
 L: Meine Geschichte ist erfunden. Die Regeln sind echt.
 L: Alle Quellen stehen in der Beschreibung.

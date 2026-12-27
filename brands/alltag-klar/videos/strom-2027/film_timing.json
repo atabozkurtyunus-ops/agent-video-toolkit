@@ -19,22 +19,22 @@
    "end": 5.89
   },
   {
-   "w": "B",
-   "text": "Welche Preisgarantie haben Sie?",
+   "w": "L",
+   "text": "Es gibt zwei Arten von Preisgarantie.",
    "start": 6.31,
-   "end": 7.78
+   "end": 8.45
   },
   {
    "w": "L",
    "text": "Ein Wort im Vertrag entscheidet.",
-   "start": 8.2,
-   "end": 10.03
+   "start": 8.79,
+   "end": 10.62
   },
   {
    "w": "L",
    "text": "Und am Ende bekommt einer von uns nichts.",
-   "start": 10.37,
-   "end": 12.8
+   "start": 10.96,
+   "end": 13.39
   }
  ],
  "1": [
@@ -164,117 +164,111 @@
  "3": [
   {
    "w": "L",
-   "text": "Ich frage bei der Verbraucherzentrale nach.",
+   "text": "Ich lese auf der Seite der Verbraucherzentrale nach.",
    "start": 0.0,
-   "end": 2.13
-  },
-  {
-   "w": "B",
-   "text": "Welche Preisgarantie haben Sie?",
-   "start": 2.55,
-   "end": 4.31
-  },
-  {
-   "w": "B",
-   "text": "Es gibt zwei Arten.",
-   "start": 4.65,
-   "end": 5.73
+   "end": 2.83
   },
   {
    "w": "L",
-   "text": "Zwei Arten?",
-   "start": 6.15,
-   "end": 7.02
+   "text": "Da stehen zwei Arten von Preisgarantie.",
+   "start": 3.17,
+   "end": 5.48
   },
   {
-   "w": "B",
-   "text": "Bei der ersten sind Steuern ausgenommen.",
-   "start": 7.44,
-   "end": 9.34
+   "w": "L",
+   "text": "Bei der ersten gehören die Steuern nicht zur Garantie.",
+   "start": 5.82,
+   "end": 8.76
   },
   {
-   "w": "B",
+   "w": "L",
    "text": "Dann muss der Anbieter die Senkung weitergeben.",
-   "start": 9.68,
-   "end": 11.81
+   "start": 9.1,
+   "end": 11.59
   },
   {
    "w": "L",
    "text": "Und bei der zweiten?",
-   "start": 12.23,
-   "end": 13.25
+   "start": 11.93,
+   "end": 12.96
   },
   {
-   "w": "B",
+   "w": "L",
    "text": "Das ist ein voller Festpreis.",
-   "start": 13.67,
-   "end": 15.14
+   "start": 13.3,
+   "end": 14.98
   },
   {
-   "w": "B",
+   "w": "L",
    "text": "Da muss der Anbieter die Senkung nicht weitergeben.",
-   "start": 15.48,
-   "end": 17.78
+   "start": 15.32,
+   "end": 17.98
   },
   {
    "w": "L",
    "text": "Ich suche die Stelle in meinem Vertrag.",
-   "start": 18.2,
-   "end": 20.69
+   "start": 18.32,
+   "end": 20.81
   },
   {
    "w": "L",
    "text": "Da steht: Steuern sind ausgenommen.",
-   "start": 21.03,
-   "end": 23.02
+   "start": 21.15,
+   "end": 23.14
   },
   {
-   "w": "B",
-   "text": "Dann bekommen Sie das Geld.",
-   "start": 23.44,
-   "end": 24.76
+   "w": "L",
+   "text": "Sie gehören also nicht zur Garantie.",
+   "start": 23.48,
+   "end": 25.39
+  },
+  {
+   "w": "L",
+   "text": "Also bekomme ich das Geld!",
+   "start": 25.73,
+   "end": 27.4
   },
   {
    "w": "L",
    "text": "Aber in dem Brief steht ein anderer Preis!",
-   "start": 25.18,
-   "end": 27.88
+   "start": 27.74,
+   "end": 30.44
   },
   {
-   "w": "B",
+   "w": "L",
    "text": "Der Brief kam vor dem 1. Januar.",
-   "start": 28.3,
-   "end": 30.0
+   "start": 30.78,
+   "end": 33.19
   },
   {
-   "w": "B",
-   "text": "Fehlt die Senkung, dann sinkt der Preis trotzdem.",
-   "start": 30.34,
-   "end": 32.91
+   "w": "L",
+   "text": "Im Gesetz steht: Auch wenn die Senkung im Brief fehlt, sinkt der Preis trotzdem.",
+   "start": 33.53,
+   "end": 38.49
   },
   {
    "w": "L",
    "text": "Und wann merke ich das?",
-   "start": 33.33,
-   "end": 34.7
-  },
-  {
-   "w": "B",
-   "text": "Spätestens auf Ihrer Jahresrechnung.",
-   "start": 35.12,
-   "end": 36.9
-  },
-  {
-   "w": "B",
-   "text": "Dort müssen beide Steuersätze stehen: der alte und der neue.",
-   "start": 37.24,
-   "end": 40.44
+   "start": 38.83,
+   "end": 40.21
   },
   {
    "w": "L",
-   "text": "Gut, aber eine Frage habe ich noch.",
-   "start": 40.86,
-   "end": 43.15
+   "text": "Spätestens auf meiner Jahresrechnung.",
+   "start": 40.55,
+   "end": 42.56
+  },
+  {
+   "w": "L",
+   "text": "Geht sie über beide Jahre, müssen dort die alte und die neue Steuer stehen.",
+   "start": 42.9,
+   "end": 47.7
+  },
+  {
+   "w": "L",
+   "text": "Gut, aber eine Sorge habe ich noch.",
+   "start": 48.04,
+   "end": 50.45
   }
  ],
  "4": [
@@ -285,70 +279,58 @@
    "end": 2.97
   },
   {
-   "w": "B",
+   "w": "L",
    "text": "Das kann passieren.",
-   "start": 3.39,
-   "end": 4.25
+   "start": 3.31,
+   "end": 4.19
   },
   {
-   "w": "B",
+   "w": "L",
    "text": "Andere Teile vom Strompreis steigen.",
-   "start": 4.59,
-   "end": 6.48
+   "start": 4.53,
+   "end": 6.54
   },
   {
-   "w": "B",
-   "text": "Bei einer Preiserhöhung dürfen Sie meistens kündigen.",
-   "start": 6.82,
-   "end": 9.51
+   "w": "L",
+   "text": "Bei einer Preiserhöhung darf ich meistens kündigen.",
+   "start": 6.88,
+   "end": 9.36
   },
   {
-   "w": "B",
+   "w": "L",
    "text": "Aber nur, bevor der neue Preis gilt.",
-   "start": 9.85,
-   "end": 11.72
+   "start": 9.7,
+   "end": 11.95
   },
   {
    "w": "L",
    "text": "Und wegen der Steuer?",
-   "start": 12.14,
-   "end": 13.44
-  },
-  {
-   "w": "B",
-   "text": "Nur deshalb können Sie nicht früher kündigen.",
-   "start": 13.86,
-   "end": 15.83
+   "start": 12.29,
+   "end": 13.58
   },
   {
    "w": "L",
-   "text": "Was soll ich jetzt tun?",
-   "start": 16.25,
-   "end": 17.52
-  },
-  {
-   "w": "B",
-   "text": "Schreiben Sie Ihren Zählerstand auf.",
-   "start": 17.94,
-   "end": 19.52
-  },
-  {
-   "w": "B",
-   "text": "Und prüfen Sie die nächste Rechnung.",
-   "start": 19.86,
-   "end": 21.29
+   "text": "Nur deshalb kann ich nicht früher kündigen.",
+   "start": 13.92,
+   "end": 16.17
   },
   {
    "w": "L",
-   "text": "Ich gehe nach Hause.",
-   "start": 21.71,
-   "end": 22.59
+   "text": "Ich schreibe meinen Zählerstand auf.",
+   "start": 16.51,
+   "end": 18.43
   },
   {
    "w": "L",
-   "text": "Und treffe meinen Nachbarn.",
-   "start": 22.93,
-   "end": 24.24
+   "text": "Die nächste Rechnung prüfe ich genau.",
+   "start": 18.77,
+   "end": 20.91
+  },
+  {
+   "w": "L",
+   "text": "Am nächsten Tag treffe ich meinen Nachbarn.",
+   "start": 21.25,
+   "end": 23.5
   }
  ],
  "5": [
@@ -410,81 +392,81 @@
  "6": [
   {
    "w": "L",
-   "text": "Also: Such in deinem Vertrag das Wort Preisgarantie.",
+   "text": "Also: Bei mir hat ein Wort im Vertrag entschieden: Preisgarantie.",
    "start": 0.0,
-   "end": 3.93
+   "end": 4.46
   },
   {
    "w": "L",
-   "text": "Sind Steuern ausgenommen?",
-   "start": 4.27,
-   "end": 5.79
+   "text": "Steuern sind bei mir ausgenommen.",
+   "start": 4.8,
+   "end": 6.64
   },
   {
    "w": "L",
-   "text": "Dann muss die Senkung bei dir ankommen.",
-   "start": 6.13,
-   "end": 8.16
+   "text": "Dann muss die Senkung bei mir ankommen.",
+   "start": 6.98,
+   "end": 9.23
   },
   {
    "w": "L",
-   "text": "Schreib deinen Zählerstand auf und prüf die Rechnung.",
-   "start": 8.5,
-   "end": 11.37
+   "text": "Meinen Zählerstand habe ich aufgeschrieben.",
+   "start": 9.57,
+   "end": 11.4
   },
   {
    "w": "L",
    "text": "Die Senkung gilt erst einmal nur für 2027.",
-   "start": 11.71,
-   "end": 14.88
+   "start": 11.74,
+   "end": 14.91
   },
   {
    "w": "L",
    "text": "Meine Geschichte ist erfunden.",
-   "start": 15.22,
-   "end": 16.67
+   "start": 15.25,
+   "end": 16.7
   },
   {
    "w": "L",
    "text": "Die Regeln sind echt.",
-   "start": 17.01,
-   "end": 18.38
+   "start": 17.04,
+   "end": 18.41
   },
   {
    "w": "L",
    "text": "Alle Quellen stehen in der Beschreibung.",
-   "start": 18.72,
-   "end": 20.61
+   "start": 18.75,
+   "end": 20.64
   },
   {
    "w": "L",
    "text": "Kennst du jemanden, der über seinen Strompreis schimpft?",
-   "start": 20.95,
-   "end": 23.49
+   "start": 20.98,
+   "end": 23.52
   },
   {
    "w": "L",
    "text": "Dann schick das Video weiter.",
-   "start": 23.83,
-   "end": 25.38
+   "start": 23.86,
+   "end": 25.41
   },
   {
    "w": "L",
    "text": "Und abonniere Alltag Klar.",
-   "start": 25.72,
-   "end": 27.6
+   "start": 25.75,
+   "end": 27.63
   },
   {
    "w": "L",
    "text": "Welche Preisgarantie hast du?",
-   "start": 27.94,
-   "end": 29.52
+   "start": 27.97,
+   "end": 29.53
   },
   {
    "w": "L",
    "text": "Schreib es in die Kommentare.",
-   "start": 29.86,
-   "end": 31.39
+   "start": 29.87,
+   "end": 31.4
   }
  ]
 }

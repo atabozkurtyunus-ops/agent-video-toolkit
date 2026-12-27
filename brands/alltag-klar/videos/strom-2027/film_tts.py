@@ -21,7 +21,7 @@ os.makedirs(f'{O}/sent',exist_ok=True); L=lines()
 if sys.argv[1]=='list': [print(*x) for x in L]
 if sys.argv[1]=='gen':
     w=sys.argv[2]
-    for a in range(14):
+    for a in range(7):
         todo=[x for x in L if x[2]==w and not (os.path.exists(path(x[0],x[1])) and os.path.exists(path(x[0],x[1])[:-4]+'.txt') and open(path(x[0],x[1])[:-4]+'.txt').read()==w+'|'+x[3])]
         print(w,'offen',len(todo),flush=True)
         if not todo: break
