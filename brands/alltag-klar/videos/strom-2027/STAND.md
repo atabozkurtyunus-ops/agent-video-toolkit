@@ -1,5 +1,6 @@
 # Stand: Strom wird billiger
 
+- 27.12.2026: **Aktuelle Fassung strom-film-7.mp4** (3:13) ohne Beraterin. Text und Ton freigegeben, QC bestanden (-14,0 LUFS). Film wartet auf Freigabe. Ältere Fassungen nicht hochladen.
 - 25.12.2026: Recherche, Drehbuch-Entwurf und Gemini-Prompts fertig (kostenlos). Drehbuch vom Nutzer am 25.12. freigegeben. Der Nutzer erzeugt die Clips und Bilder mit Gemini.
   Rückmeldung von Ask Studio eingearbeitet (keine Begrüßung, Abo nur am Ende, wichtige Zahlen groß).
   Vorschlag für den Termin: So 10.01.2027, 12:00.
