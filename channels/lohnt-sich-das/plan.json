@@ -1703,22 +1703,22 @@
       "product": "Nintendo Switch 2 mit Mario Kart World",
       "title": "Nintendo Switch 2 mit Mario Kart World",
       "subtitle": "Konsole im Bundle",
-      "cover_query": "video game controller",
+      "cover_query": "cozy sofa",
       "slides": [
         {
-          "heading": "Im Paket",
-          "text": "Konsole und Spiel zusammen",
-          "query": "gaming console"
+          "heading": "Was ist das?",
+          "text": "Die Switch 2 im Paket mit Mario Kart World",
+          "query": "couch living room"
         },
         {
-          "heading": "Mario Kart World",
-          "text": "Rennen mit der ganzen Familie",
-          "query": "racing game"
+          "heading": "Der Haken",
+          "text": "Lohnt sich nur, wenn du Mario Kart auch spielst",
+          "query": "armchair"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Sofort losspielen",
-          "query": "gaming living room"
+          "heading": "Fazit",
+          "text": "Für Familien, die gern Rennen fahren",
+          "query": "tv living room"
         }
       ],
       "end": {
@@ -1736,7 +1736,43 @@
       "pin_title": "Nintendo Switch 2 mit Mario Kart World: Konsole im Bundle",
       "pin_description": "Anzeige | Die Nintendo Switch 2 im Paket mit Mario Kart World. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Nintendo Switch 2 mit Mario Kart World",
-      "link": "https://www.amazon.de/dp/B0F2JCL3NZ?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0F2JCL3NZ?tag=lohntsichda04-21",
+      "hook": "Switch 2 gleich mit Mario Kart?",
+      "needs_price": true,
+      "photos": {
+        "slide3": 5194967,
+        "cover": 4226020,
+        "slide1": 6893089,
+        "slide2": 9265386
+      },
+      "credits": {
+        "slide3": "HakimSantoso on Pixabay (https://pixabay.com/photos/interior-design-photo-decor-5194967/)",
+        "cover": "atanaspaskalev on Pixabay (https://pixabay.com/photos/interior-room-couch-window-4226020/)",
+        "slide1": "23555986 on Pixabay (https://pixabay.com/photos/living-room-interior-design-couch-6893089/)",
+        "slide2": "23555986 on Pixabay (https://pixabay.com/photos/real-estate-interior-house-luxury-9265386/)"
+      },
+      "sources": {
+        "slide3": "https://pixabay.com/get/g7b24577bb173024b68d060a35a1a3192d3ce4a844da6965831a49d78583683b6417f25ec7c8c2f536aaa53d06153f3ba9468095b80edcf78484e41a115933fd7_1280.jpg",
+        "cover": "https://pixabay.com/get/g60661701d97b66739a9c79e52281bc3b71a91fb2a68fb991b948033a2179f2d3250cee56fe41d4c6daa14964b30dd49f9ae5a59f18b9f98c8e4bd4333c87cb2c_1280.jpg",
+        "slide1": "https://pixabay.com/get/gffef5e26fc02cd961e6b80734e90af2fa1824e9174039bc6231b298ecdbc897fc6bd256001d5a5b6a9c3fe7ae9b3531dfe9c9b077f0bbafd4fba9dc0003ca7b1_1280.jpg",
+        "slide2": "https://pixabay.com/get/gcc953c29243dacbd63e6491d5a5ea84fa57bf158ab05c160e1e885e97a15d3329b3c5dcae3fdb40ad8d24958e1e278eebd3836cee1c7f15d2905311160a7c619_1280.jpg"
+      },
+      "music": "upbeat/bunny-hop.mp3",
+      "rejected": [
+        10225432,
+        2202590,
+        7986823,
+        1850095,
+        3804146,
+        2202570,
+        2202663,
+        6817906,
+        1201692,
+        2652780,
+        214255,
+        171156,
+        4702515
+      ]
     },
     {
       "date": "2026-12-29",
@@ -1746,19 +1782,19 @@
       "cover_query": "smartphone",
       "slides": [
         {
-          "heading": "Das neue iPhone",
-          "text": "Das iPhone 17",
-          "query": "smartphone hand"
+          "heading": "Was ist das?",
+          "text": "Das iPhone 17 mit 256 GB Speicher",
+          "query": "smartphone on table"
         },
         {
-          "heading": "256 GB Speicher",
-          "text": "Platz für Fotos und Videos",
-          "query": "phone camera"
+          "heading": "Der Haken",
+          "text": "Teurer als das 16e, ein Ladegerät liegt nicht dabei",
+          "query": "usb cable"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Für alle, die wechseln wollen",
-          "query": "desk technology"
+          "heading": "Fazit",
+          "text": "Für alle, deren altes Handy nicht mehr mitmacht",
+          "query": "bedside table"
         }
       ],
       "end": {
@@ -1776,29 +1812,58 @@
       "pin_title": "Apple iPhone 17: 256 GB",
       "pin_description": "Anzeige | Das iPhone 17 mit 256 GB. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu Apple iPhone 17",
-      "link": "https://www.amazon.de/dp/B0FQFJVJBQ?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0FQFJVJBQ?tag=lohntsichda04-21",
+      "hook": "Brauchst du das iPhone 17?",
+      "needs_price": true,
+      "photos": {
+        "cover": 8544672,
+        "slide1": 1785522,
+        "slide2": 6920458,
+        "slide3": 8539174
+      },
+      "credits": {
+        "cover": "BKjaev on Pixabay (https://pixabay.com/photos/sunset-phone-capture-view-scenery-8544672/)",
+        "slide1": "markusspiske on Pixabay (https://pixabay.com/photos/smartphone-cellphone-mobile-1785522/)",
+        "slide2": "8618939 on Pixabay (https://pixabay.com/photos/phone-connector-usb-connector-6920458/)",
+        "slide3": "23555986 on Pixabay (https://pixabay.com/photos/bedroom-bed-pillows-real-estate-8539174/)"
+      },
+      "sources": {
+        "cover": "https://pixabay.com/get/g528cf2f536bb2ae3d1cff48ae72e89ee30fb39ff1d01912d319ae49c19d6e72d4973f011940673c8bc2f91453a5d7d4d87d7b33620caf0739d88ae38cab2a585_1280.jpg",
+        "slide1": "https://pixabay.com/get/gb7b27d9e6d6656992be92b0e22d14b96b764ba88f04adf99bccbb6a3cb54f053b1a3d4f06b52e4da5a1ac1b832898b9d7ec8f47985a3f3525d2c574e8d7fe992_1280.jpg",
+        "slide2": "https://pixabay.com/get/g897ec202f08f3092f0763ddc0f08fda7ce95e2133859f6d8cb0c535e5838c1ad527aeaa3758d15121544a397faf01dda50d975769bf572b9e74239044d852488_1280.jpg",
+        "slide3": "https://pixabay.com/get/g776a04e4d2424257cc1468a166f4141af78c97137b3f9b0807a2785ef1b91a221d7f4ea3f176b76731080e6d3da6a01e7371dd6591c2ac0f2141bb962d685542_1280.jpg"
+      },
+      "music": "calm/bike-rides.mp3",
+      "rejected": [
+        5029292,
+        2772122,
+        1052020,
+        2571416,
+        2559688,
+        2587598
+      ]
     },
     {
       "date": "2026-12-30",
       "product": "PlayStation 5 Digital Edition",
       "title": "PlayStation 5 Digital Edition",
       "subtitle": "Ohne Laufwerk",
-      "cover_query": "game controller",
+      "cover_query": "playstation controller",
       "slides": [
         {
-          "heading": "Digital",
-          "text": "Spiele direkt herunterladen",
-          "query": "gaming console"
+          "heading": "Was ist das?",
+          "text": "Eine PS5, die Spiele aus dem Netz lädt",
+          "query": "sofa"
         },
         {
-          "heading": "Ohne Laufwerk",
-          "text": "Schlanker im Wohnzimmer",
-          "query": "tv living room"
+          "heading": "Der Haken",
+          "text": "Discs laufen nur mit extra Laufwerk",
+          "query": "dvd disc"
         },
         {
-          "heading": "Geschenkidee",
-          "text": "Für Gamer",
-          "query": "gaming"
+          "heading": "Fazit",
+          "text": "Für alle, die Spiele nur digital kaufen",
+          "query": "sofa"
         }
       ],
       "end": {
@@ -1816,29 +1881,62 @@
       "pin_title": "PlayStation 5 Digital Edition: Ohne Laufwerk",
       "pin_description": "Anzeige | Die PlayStation 5 Digital Edition: Spiele herunterladen, ohne Laufwerk. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu PlayStation 5 Digital Edition",
-      "link": "https://www.amazon.de/dp/B0FN7ZG39D?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0FN7ZG39D?tag=lohntsichda04-21",
+      "hook": "PS5 ohne Laufwerk: reicht das?",
+      "needs_price": true,
+      "photos": {
+        "slide2": 2711212,
+        "cover": 7714412,
+        "slide3": 9181557,
+        "slide1": 8268914
+      },
+      "credits": {
+        "slide2": "chapay on Pixabay (https://pixabay.com/photos/cd-compact-disc-data-music-disc-2711212/)",
+        "cover": "Mahavir-Shah on Pixabay (https://pixabay.com/photos/controller-analogue-watch-time-7714412/)",
+        "slide3": "rahucare on Pixabay (https://pixabay.com/photos/sofa-side-table-aesthetic-wall-9181557/)",
+        "slide1": "nicolagiordano on Pixabay (https://pixabay.com/photos/lounge-area-sofa-modern-inside-8268914/)"
+      },
+      "sources": {
+        "slide2": "https://pixabay.com/get/g89bbeefb2afe6f3029cee70ca4d59f0ebc317912e77de293affdfce83ba5e201d38bfe1c4924b9426907f7a3a17956e468c157b4c17ac01d45fde55854227fe6_1280.jpg",
+        "cover": "https://pixabay.com/get/g4dc9f57d70609b1d361928a6b08b6dea98f777410a8bed44f288613b6393f960d5510cd417fd106f8f9b14d7cddebd3e65441ca6eeaf8e5776c38c3fd169dd1b_1280.jpg",
+        "slide3": "https://pixabay.com/get/gb0ff08e888da5fdb92d3efdf00628bc5ee6db46e994347aa449b8d71c0941408126bd2cccc1ad7da4772a21a5d54b4a5744d54590ed76f93323035038bee2cf3_1280.jpg",
+        "slide1": "https://pixabay.com/get/g86306db8f669e8b3d1c97b4d1a77ae0a6692822449bf112e7dc2e689a35c38f03a8939ce9813b2a1ba9e04e7f16fb01cb805fd6a9c3f8b4762eabdc208bbfc63_1280.jpg"
+      },
+      "music": "upbeat/spring-in-my-step.mp3",
+      "rejected": [
+        4261598,
+        2202663,
+        8431262,
+        6646645,
+        7121425,
+        9957216,
+        3567130,
+        1002326,
+        4107510,
+        1850095
+      ]
     },
     {
       "date": "2026-12-31",
       "product": "roborock Saros 10R",
       "title": "roborock Saros 10R",
       "subtitle": "Saug- und Wischroboter",
-      "cover_query": "robot vacuum",
+      "cover_query": "wooden floor",
       "slides": [
         {
-          "heading": "Saugen und wischen",
-          "text": "Ein Roboter für beides",
+          "heading": "Was ist das?",
+          "text": "Ein Roboter, der saugt und wischt, mit Station",
           "query": "clean floor living room"
         },
         {
-          "heading": "Mit Station",
-          "text": "Die Station im Set",
-          "query": "living room floor"
+          "heading": "Der Haken",
+          "text": "Teuer, und Ecken wischst du manchmal selbst nach",
+          "query": "room corner wooden floor"
         },
         {
-          "heading": "Mehr Zeit",
-          "text": "Der Boden wird nebenbei sauber",
-          "query": "vacuum cleaner"
+          "heading": "Fazit",
+          "text": "Für große Wohnungen mit viel Hartboden",
+          "query": "empty apartment wooden floor"
         }
       ],
       "end": {
@@ -1856,7 +1954,32 @@
       "pin_title": "roborock Saros 10R: Saug- und Wischroboter",
       "pin_description": "Anzeige | Saugen und wischen, während du etwas anderes machst: der roborock Saros 10R im Set. Affiliate-Link, Symbolbilder.",
       "alt_text": "Symbolbild zu roborock Saros 10R",
-      "link": "https://www.amazon.de/dp/B0FC2VSX1R?tag=lohntsichda04-21"
+      "link": "https://www.amazon.de/dp/B0FC2VSX1R?tag=lohntsichda04-21",
+      "hook": "Nie wieder selbst wischen?",
+      "needs_price": true,
+      "photos": {
+        "slide1": 8276985,
+        "slide2": 1484853,
+        "slide3": 8390068,
+        "cover": 3117024
+      },
+      "credits": {
+        "slide1": "InteriorLens on Pixabay (https://pixabay.com/photos/apartment-architecture-background-8276985/)",
+        "slide2": "sarahdorweiler on Pixabay (https://pixabay.com/photos/chair-wall-living-room-furniture-1484853/)",
+        "slide3": "InteriorLens on Pixabay (https://pixabay.com/photos/chair-interior-furniture-room-8390068/)",
+        "cover": "sabinevanerp on Pixabay (https://pixabay.com/photos/indoors-door-house-wood-window-3117024/)"
+      },
+      "sources": {
+        "slide1": "https://pixabay.com/get/g00d408819a2d2572f72d16affcc85cff950e222c134952903f1e6d378915faa9a3fb6d3421d45f232764d48b40c54dc1cdabc15ace2d8cf96395f722ecab4cdb_1280.jpg",
+        "slide2": "https://pixabay.com/get/ge5a6608879d50773c023b71746ec31efbef06b3de3ee606301457626bd848455e5b26ffeddbd3f43708e9ce2acff35fb61e039783d6543510c4be62775ac6645_1280.jpg",
+        "slide3": "https://pixabay.com/get/gc05d88f883ac9d92884781918607bb2325c9985e2c1ee6182125fc34f0c78d29e40f1808ed7d2ea1639d34a2162d643ae32f6758873fa5f664acd89d9ec05303_1280.jpg",
+        "cover": "https://pixabay.com/get/g4da217a5b0e4b671442c795c387c1b8a8b642960c051961d0c747c199e3c8d1b447ebd66e12423ec6c3349160c913a5f140a35a60b5c17953c9877a9b7c2b4e5_1280.jpg"
+      },
+      "music": "calm/if-i-had-a-chicken.mp3",
+      "rejected": [
+        2255,
+        8589874
+      ]
     }
   ],
   "settings": {
