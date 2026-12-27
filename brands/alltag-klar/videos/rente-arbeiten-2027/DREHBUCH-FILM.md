@@ -1,6 +1,6 @@
-# Drehbuch: Rente und arbeiten? Mama hat zwei Angebote
+# Drehbuch: Arbeiten in der Rente: Wird Mama die Rente gekürzt?
 
-Entwurf vom 27.12.2026, wartet auf die Freigabe des Nutzers. Vorschlag: So 17.01.2027, 12:00. Nichts produziert.
+Entwurf vom 27.12.2026, nach Rückmeldung von Ask Studio überarbeitet, wartet auf die Freigabe des Nutzers. Vorschlag: So 17.01.2027, 12:00. Nichts produziert.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, M = Lenas Mutter (70). Keine Beraterin.
 Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als drei- bis viermal.
 
@@ -11,7 +11,7 @@ Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als 
 | M | Ich gehe wieder arbeiten. | Yeniden çalışmaya başlıyorum. |
 | L | Mama, du bist 70! Du bist in Rente! | Anne, 70 yaşındasın! Emeklisin! |
 | M | Eben. Und wenn sie mir dann die Rente kürzen? | İşte o yüzden. Ya emekli maaşımı keserlerse? |
-| L | In einer Woche soll sie unterschreiben. Und wir wissen es nicht. | Bir hafta sonra imza atacak. Ve biz bunu bilmiyoruz. |
+| L | In einer Woche soll sie unterschreiben. Weißt du, was jetzt gilt? | Bir hafta sonra imza atacak. Sen şimdi ne geçerli biliyor musun? |
 | L | Willkommen bei Alltag Klar. | Alltag Klar'a hoş geldin. |
 
 ## 1. Zwei Blätter / İki kâğıt
@@ -49,7 +49,7 @@ Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als 
 | L | Nein, der Name täuscht. Es ist ein Steuervorteil. | Hayır, adı yanıltıyor. Bu bir vergi avantajı. |
 | L | Bis zu 2.000 Euro Lohn im Monat bleiben steuerfrei. | Ayda 2.000 euroya kadar maaş vergisiz kalıyor. |
 | M | Auch beim Minijob? | Minijob'da da mı? |
-| L | Nein. Nur bei einer Stelle mit Sozialversicherung. | Hayır. Yalnız sosyal sigortalı bir işte. |
+| L | Nein. Nur bei einer Stelle, für die der Chef Rentenbeiträge zahlt. | Hayır. Yalnız işverenin normal emeklilik primi ödediği bir işte. |
 | M | Dann ist das zweite Blatt ja viel besser! | O zaman ikinci kâğıt çok daha iyi! |
 | L | Das denke ich auch. Bis ich weiterlese. | Ben de öyle düşünüyorum. Okumaya devam edene kadar. |
 
@@ -62,11 +62,10 @@ Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als 
 | M | Also bekomme ich nicht die ganzen 1.200 Euro? | Yani 1.200 euronun hepsini almıyor muyum? |
 | L | Nein. Und du fängst erst im April an. | Hayır. Üstelik ancak nisanda başlıyorsun. |
 | L | Dann zählt der Vorteil in diesem Jahr nur für neun Monate. | O zaman avantaj bu yıl yalnız dokuz ay için geçerli. |
-| L | Neun mal 2.000. Das sind 18.000 Euro. | Dokuz çarpı 2.000. Yani 18.000 euro. |
-| L | Mama verdient in dieser Zeit 10.800 Euro. Das passt. | Annem bu sürede 10.800 euro kazanıyor. Yetiyor. |
+| L | Aber für deinen Lohn reicht er locker. | Ama senin maaşına rahat rahat yetiyor. |
 | M | Und Karin? Die ist 64 und auch schon in Rente. | Peki Karin? O 64 yaşında ve o da emekli. |
 | L | Dazuverdienen darf sie. Aber den Steuervorteil gibt es noch nicht. | Ek kazanabilir. Ama vergi avantajı henüz yok. |
-| L | Der kommt erst nach der normalen Altersgrenze. Bei Karin mit 66 Jahren und 8 Monaten. | O, ancak normal emeklilik yaşından sonra geliyor. Karin'de 66 yaş 8 ay. |
+| L | Den gibt es erst nach der normalen Altersgrenze. | O, ancak normal emeklilik yaşından sonra var. |
 
 ## 5. Der Satz, den keiner kannte / Kimsenin bilmediği cümle
 
@@ -85,7 +84,7 @@ Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als 
 | | Deutsch | Türkçe |
 |---|---|---|
 | L | Mama nimmt einen Zettel. Sie schreibt drei Fragen für die Chefin auf. | Annem bir kâğıt alıyor. Patrona üç soru yazıyor. |
-| M | Bin ich dort voll versichert? Was bleibt mir nach den Abzügen? | Orada tam sigortalı mıyım? Kesintilerden sonra bana ne kalıyor? |
+| M | Zahlen Sie für mich Rentenbeiträge? Was bleibt mir nach den Abzügen? | Benim için emeklilik primi ödüyor musunuz? Kesintilerden sonra bana ne kalıyor? |
 | M | Und kann ich freiwillig in die Rente einzahlen? | Ve isteğe bağlı emekliliğe ödeyebilir miyim? |
 | L | Dann höre ich lange nichts. Bis im April mein Telefon klingelt. Um halb sechs! | Sonra uzun süre ses çıkmıyor. Nisanda telefonum çalana kadar. Sabah beş buçukta! |
 | M | Ich bin in der Backstube. Und es duftet herrlich! | Fırındayım. Ve mis gibi kokuyor! |
@@ -97,15 +96,12 @@ Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als 
 |---|---|---|
 | L | Meine Geschichte ist erfunden. Die Regeln sind echt. | Hikâyem uydurma. Kurallar gerçek. |
 | L | Alle Quellen stehen in der Beschreibung. | Bütün kaynaklar açıklamada. |
-| L | Kennst du jemanden, der in der Rente arbeiten will? Dann schick das Video weiter. | Emeklilikte çalışmak isteyen birini tanıyor musun? O zaman videoyu gönder. |
+| L | Würdest du in der Rente noch arbeiten? Schreib es in die Kommentare. | Emeklilikte yine de çalışır mıydın? Yorumlara yaz. |
 | L | Nächste Woche ruft jemand bei meinem Nachbarn an. Er will sein ganzes Geld. | Haftaya biri komşumu arıyor. Bütün parasını istiyor. |
 | L | Abonniere Alltag Klar, dann verpasst du es nicht. | Alltag Klar'a abone ol, kaçırma. |
-| L | Würdest du in der Rente noch arbeiten? Schreib es in die Kommentare. | Emeklilikte yine de çalışır mıydın? Yorumlara yaz. |
 
 ## Titel und Bild (Vorschläge)
 
-1. Rente und arbeiten? Mama hat zwei Angebote
-2. Arbeiten in der Rente: Wird Mama die Rente gekürzt?
-3. Aktivrente: Dieses Angebot nimmt meine Mutter
+Titel (Empfehlung von Ask Studio, 27.12.2026): Arbeiten in der Rente: Wird Mama die Rente gekürzt?
 
-Titelbild: Mutter mit Bäckerschürze und Brief, Text „Rente weg?“
+Titelbild: Mutter mit Bäckerschürze und Brief, Text „Rente gekürzt?“

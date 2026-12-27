@@ -10,8 +10,8 @@ Die Seiten der Deutschen Rentenversicherung sind bis 28.12.2026, 7:30, und vom 3
 | Aktivrente seit 01.01.2026: Steuervorteil, 2.000 Euro im Monat, nur sozialversicherungspflichtige Beschäftigte, keine Selbstständigen und Beamten | gleiche Seite | gelesen |
 | 24.000 Euro im Jahr, ab dem Monat nach der Regelaltersgrenze, je fehlendem Monat ein Zwölftel weniger | § 3 Nr. 21 EStG | im Gesetz gelesen 26.12.2026 |
 | Nicht beim Minijob | § 3 Nr. 21 EStG nennt nur Beiträge nach § 172 Abs. 1 SGB VI, dort sind Minijobs ausgenommen; FAQ des Finanzministeriums | Gesetz gelesen, FAQ nur Suchauszug |
-| Rechnung: 9 × 2.000 = 18.000; 9 × 1.200 = 10.800 | eigene Rechnung | geprüft |
-| Karin, Jahrgang 1962: 66 Jahre 8 Monate | § 235 SGB VI | im Gesetz gelesen 26.12.2026 |
+| Der Vorteil reicht für 1.200 Euro im Monat ab April: 9 × 2.000 = 18.000, Lohn 9 × 1.200 = 10.800 | eigene Rechnung, Zahlen nicht im Film | geprüft |
+| Karin, 64: Altersgrenze noch nicht erreicht (Jahrgang 1962: 66 Jahre 8 Monate, Zahl nicht im Film) | § 235 SGB VI | im Gesetz gelesen 26.12.2026 |
 | Volle Altersrente nach der Altersgrenze: keine eigenen Rentenbeiträge; Verzicht darauf gegenüber dem Arbeitgeber, für die Dauer der Beschäftigung bindend | § 5 Abs. 4 SGB VI | im Gesetz gelesen |
 | Höhere Rente ab Juli des Folgejahres | bundesregierung.de, FAQ Rente | gelesen |
 | Witwenrente: Einkommen kann angerechnet werden, erst über einem Freibetrag | § 97 SGB VI; ähnlich beim Grundrentenzuschlag, § 97a | im Gesetz gelesen |
