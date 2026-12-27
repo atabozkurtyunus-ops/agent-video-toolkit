@@ -1,6 +1,6 @@
 # Filme ohne Beraterin: alter und neuer Text
 
-Stand 26.12.2026. Vorschlag, noch nicht freigegeben, nichts produziert. Nicht genannte Zeilen bleiben gleich.
+Stand 26.12.2026. Vorschlag, noch nicht freigegeben, nichts produziert. Nebenkosten am 27.12.2026 nach Rückmeldung von Ask Studio überarbeitet. Nicht genannte Zeilen bleiben gleich.
 L = Lena, B = Beraterin, N = Nachbar. Fakten wie in `facts.md` der Filme, keine neue Zahl. „neu“ heißt: neue Aufnahme von Lena nötig.
 
 ## 1. Nebenkosten (03.01.2027)
@@ -11,12 +11,14 @@ L = Lena, B = Beraterin, N = Nachbar. Fakten wie in `facts.md` der Filme, keine 
 |---|---|---|
 | L: Ich hole mir Hilfe. Bei der Verbraucherzentrale. Ein Mieterverein geht auch. | L: Am Abend suche ich Hilfe. Auf der Seite der Verbraucherzentrale. | Akşam yardım arıyorum. Verbraucherzentrale'nin sitesinde. |
 | B: Zeigen Sie mir mal die Heizkosten. | L: Zuerst lese ich über die Heizkosten. | Önce ısınma giderlerini okuyorum. |
-| B: In den meisten Häusern zählt mindestens zur Hälfte der Verbrauch. Das ist hier richtig. | L: In den meisten Häusern zählt mindestens zur Hälfte der Verbrauch. Bei mir stimmt das. | Çoğu binada en az yarısı tüketime göre hesaplanıyor. Bende bu doğru. |
-| B: Aber Ihr Haus heizt mit Öl. Wo stehen die CO2-Kosten? | L: Aber unser Haus heizt mit Öl. Wo stehen die CO2-Kosten? | Ama bizim bina petrolle ısınıyor. CO2 masrafları nerede yazıyor? |
+| B: In den meisten Häusern zählt mindestens zur Hälfte der Verbrauch. Das ist hier richtig. | L: Mindestens die Hälfte geht meistens nach Verbrauch. Bei mir stimmt das. | En az yarısı çoğu zaman tüketime göre hesaplanıyor. Bende bu doğru. |
+| B: Aber Ihr Haus heizt mit Öl. Wo stehen die CO2-Kosten? | L: Dann lese ich von CO2-Kosten. Unser Haus heizt mit Öl. Wo stehen sie bei mir? | Sonra CO2 masraflarını okuyorum. Bizim bina petrolle ısınıyor. Bende nerede yazıyor? |
 | L: Ich suche. Nichts. | bleibt | Arıyorum. Hiçbir şey yok. |
 | B: Einen Teil davon muss oft der Vermieter zahlen. Je schlechter das Haus gedämmt ist, desto mehr. | L: Auf der Seite steht: Einen Teil davon muss oft der Vermieter zahlen. Je schlechter das Haus gedämmt ist, desto mehr. | Sitede şöyle yazıyor: Bunun bir kısmını çoğu zaman ev sahibi ödemek zorunda. Bina ne kadar kötü yalıtılmışsa o kadar çok. |
-| B: Hier fehlt die Aufteilung ganz. Dann dürfen Sie Ihren Anteil an den Heizkosten um 3 Prozent kürzen. | L: Bei mir fehlt die Aufteilung ganz. Im Gesetz lese ich: Dann darf ich meinen Anteil an den Heizkosten um 3 Prozent kürzen. | Bende bu paylaşım hiç yok. Kanunda okuyorum: O zaman ısınma payımı yüzde 3 azaltabilirim. |
-| L: Das wusste ich nicht. (und Rest der Szene) | bleibt | Bunu bilmiyordum. |
+| B: Hier fehlt die Aufteilung ganz. Dann dürfen Sie Ihren Anteil an den Heizkosten um 3 Prozent kürzen. | L: Bei mir fehlt die Aufteilung ganz. Im Gesetz lese ich: Dann darf ich meine Heizkosten um 3 Prozent kürzen. | Bende bu paylaşım hiç yok. Kanunda okuyorum: O zaman ısınma giderimi yüzde 3 azaltabilirim. |
+| L: Das wusste ich nicht. | bleibt | Bunu bilmiyordum. |
+| L: Kennst du jemanden, der zur Miete wohnt? Dann schick das Video weiter. Und abonniere Alltag Klar. | wandert in den Schluss, vor „Beim nächsten Mal“; „Und abonniere Alltag Klar“ entfällt dort | Kirada oturan birini tanıyor musun? O zaman videoyu gönder. |
+| L: Denn jetzt mache ich fast einen teuren Fehler. | L: Aber jetzt mache ich fast einen teuren Fehler. | Ama şimdi az kalsın pahalı bir hata yapıyorum. |
 
 ### Szene 5: Der Widerspruch
 
@@ -26,7 +28,7 @@ L = Lena, B = Beraterin, N = Nachbar. Fakten wie in `facts.md` der Filme, keine 
 | B: Sie dürfen die Rechnungen und Belege ansehen. Und dann schreiben Sie einen Widerspruch. Dafür haben Sie 12 Monate Zeit. | L: Ich lese weiter. Ich darf die Rechnungen und Belege ansehen. Und ich darf widersprechen. Dafür habe ich 12 Monate Zeit. | Okumaya devam ediyorum. Faturaları ve belgeleri görebilirim. İtiraz da edebilirim. Bunun için 12 ayım var. |
 | L: Also zahle ich erst mal nicht? | bleibt | Yani şimdilik ödemeyeyim mi? |
 | B: Vorsicht! Die Nachzahlung ist oft schon nach einem Monat fällig. Wer nicht zahlt, kann im schlimmsten Fall die Wohnung verlieren. | L: Dann erschrecke ich. Die Nachzahlung ist oft schon nach einem Monat fällig. Wer nicht zahlt, kann im schlimmsten Fall die Wohnung verlieren. | Sonra korkuyorum. Ek ödemenin süresi çoğu zaman bir ay sonra doluyor. Ödemeyen en kötü durumda evini kaybedebilir. |
-| B: Sie können auch zahlen und schreiben dazu: unter Vorbehalt der Rückforderung. | L: Aber ich finde einen wichtigen Satz: Zahlung unter Vorbehalt der Rückforderung. | Ama önemli bir cümle buluyorum: Geri isteme hakkım saklı kalarak ödüyorum. |
+| B: Sie können auch zahlen und schreiben dazu: unter Vorbehalt der Rückforderung. | L: Aber ich finde einen wichtigen Satz: Zahlung unter Vorbehalt der Rückforderung. Das heißt: Ich zahle. Aber wenn die Abrechnung falsch ist, will ich mein Geld zurück. | Ama önemli bir cümle buluyorum: Geri isteme hakkım saklı kalarak ödüyorum. Yani: Ödüyorum. Ama hesap yanlışsa paramı geri istiyorum. |
 | L: Genau so mache ich es. Und zu Hause schreibe ich den Brief. Zeile für Zeile. Was ist falsch, und warum? | L: Genau so mache ich es. Dann schreibe ich den Brief. Zeile für Zeile. Was ist falsch, und warum? | Aynen öyle yapıyorum. Sonra mektubu yazıyorum. Satır satır. Yanlış olan ne, ve neden? |
 
 ### Szene 7: Schluss, nur die erste Zeile
