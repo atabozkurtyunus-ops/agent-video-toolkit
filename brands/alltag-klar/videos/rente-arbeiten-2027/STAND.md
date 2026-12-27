@@ -2,5 +2,5 @@
 
 - 27.12.2026: Skript und Titel zweimal von Ask Studio geprüft, Ergebnis: bereit. **Skript, Titel und Ton (höchstens 0,50 USD) vom Nutzer freigegeben am 27.12.2026.**
 - Offen vor den Stimmen: Kranken- und Pflegebeiträge und 633 Euro auf den Originalseiten lesen (Rentenversicherung 28.12. 7:30 bis 30.12. 15:00 erreichbar).
-- Offen: 9 Bilder aus Gemini, der Nutzer macht sie später. Drei Stimmen für die Mutter zur Wahl (M1 bis M3 in projects/rente-2027/audio/film/voices, rund 0,04 USD).
+- Offen: 9 Bilder aus Gemini, der Nutzer macht sie später. Stimme der Mutter: M2, vom Nutzer gewählt am 27.12.2026, Datei `assets/voice-mutter-ref.wav` (künstliche Stimme, keine echte Person). Text dazu: „Ich gehe wieder arbeiten. Aber was ist, wenn sie mir dann die Rente kürzen? Beliebig viel? Mit siebzig noch mehr Rente? Das gefällt mir!“
 - Letzte Prüfung der Quellen: 16.01.2027.
