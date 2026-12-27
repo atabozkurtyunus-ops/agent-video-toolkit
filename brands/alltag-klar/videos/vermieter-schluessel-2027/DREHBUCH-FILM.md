@@ -2,7 +2,7 @@
 
 Entwurf vom 27.12.2026, Geschichte und Skript von Ask Studio geprüft: bereit. Wartet auf die Freigabe des Nutzers. Vorschlag: So 31.01.2027, 12:00. Nichts produziert.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, N = Nachbar, V = Vermieter. Keine Beraterin.
-Titelbild: Vermieter im Flur mit Schlüssel, Text „Darf er das?“ (nicht unten rechts). Test dagegen: gleiches Bild mit „Einfach rein?“. Ersatztitel: „Vermieter hat einen Schlüssel: Darf er einfach rein?“. Empfehlung von Ask Studio, 27.12.2026.
+Titelbild: Vermieter im Flur mit Schlüssel, Text „Darf er das?“ (nicht unten rechts). Test dagegen: gleiches Bild mit „Einfach rein?“. Ersatztitel: „Vermieter hat einen Schlüssel: Darf er einfach rein?“. Empfehlung von Ask Studio, 27.12.2026. Schlüssel groß, gut beleuchtet, leicht nach vorn gehalten; hinten eine leicht geöffnete Wohnungstür.
 
 ## 0. Einstieg / Giriş
 

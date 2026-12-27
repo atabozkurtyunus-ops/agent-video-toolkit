@@ -137,3 +137,4 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - Ask Studio bei jedem Schritt (Nutzer, 27.12.2026: „her şeyi Ask Studio'ya soracağım“): Thema, Geschichte, Skript, Titel und Titelbildtext, nach der Veröffentlichung die Zahlen. Den Prompt immer ungefragt mitliefern, ein Schritt je Prompt. Gesetze, Fristen und Beträge entscheidet nie Ask Studio, sondern die offizielle Quelle.
 - Stimmen gesichert: `assets/voice-nachbar-ref.wav` und `assets/voice-vermieter-ref.wav` (künstlich, wie in Nebenkosten und Strom; Referenztexte in nebenkosten-2027/film_tts.py).
 - Ein Prompt für alles (Nutzer, 27.12.2026): Jeder Skript-Prompt für Ask Studio enthält immer zusammen Titelauswahl, Titelbild mit Textauswahl und das ganze Skript. Nie getrennt. Danach dieselbe Kombination noch einmal als Endkontrolle.
+- Ask Studio schneidet lange Prompts am Ende ab (27.12.2026). Deshalb: zuerst die Fragen, dann Titel und Titelbild, das Skript ganz am Schluss.
