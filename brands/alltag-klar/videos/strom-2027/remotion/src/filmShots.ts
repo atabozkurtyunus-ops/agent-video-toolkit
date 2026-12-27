@@ -2,11 +2,11 @@
 export type Shot = [number, string, string?, number?];
 export const SHOTS: Record<number, Shot[]> = {
   0: [[0, 'img/wasserkocher', 'in'], [2, 'img/zaehler', 'c'], [3, 's2_kuechentisch', 'w'], [4, 'img/vertrag', 'in'], [5, 's5_nachbar_brief', 'w'], [6, 'kaffee', 'title']],
-  1: [[0, 'img/zaehler', 'in'], [1, 'img/n6', 'in'], [2, 'sync/s1_02_N', 'w'], [4, 'sync/s1_04_L', 'w'], [5, 'img/wasserkocher', 'out'], [6, 'sync/s1_05_N', 'w'], [7, 'sync/s1_07_L', 'w'], [8, 'img/l7', 'in'], [9, 'haus_neu'], [10, 'sync/s1_10_L', 'w'], [11, 'sync/s1_11_N', 'w'], [12, 'h1_05_N', 'z']],
+  1: [[0, 'img/zaehler', 'in'], [1, 'img/n6', 'in'], [2, 'sync/s1_02_N', 'w'], [4, 'sync/s1_04_L', 'w'], [5, 'img/wasserkocher', 'out'], [6, 'sync/s1_05_N', 'w'], [7, 'sync/s1_07_L', 'w'], [8, 'img/l7', 'in'], [9, 'haus_neu'], [10, 'sync/s1_10_L', 'w'], [11, 'sync/s1_11_N', 'w'], [12, 'img/zaehler', 'c']],
   2: [[0, 's2_kuechentisch', 'w'], [1, 'ordner'], [3, 'arme', 'n', 0.4], [4, 's2_kuechentisch', 'w', 0.4], [5, 'img/vertrag', 'c'], [6, 'frage']],
   3: [[0, 'teilt'], [1, 'tippt'], [2, 's2_kuechentisch', 'w'], [3, 'tippt', 'c', 1.2], [4, 'frage'], [5, 's2_kuechentisch', 'w', 0.4], [6, 'img/wasserkocher', 'in'], [7, 'img/vertrag', 'in'], [8, 'img/vertrag', 'c'], [9, 'ordner'], [10, 'kaffee'], [11, 's2_kuechentisch', 'w'], [11.9, 'nk_a_briefkasten'], [13, 'teilt', 'c', 0.5], [13.5, 'img/vertrag', 'out'], [14, 'frage', 'n', 1], [15, 'img/haushalt', 'in'], [16, 'ordner', 'n', 1], [16.5, 'nk_b_rechner', 'n', 0.3], [17, 'arme', 'n', 1]],
   4: [[0, 'img/wasserkocher', 'in'], [1, 'img/haushalt', 'out'], [3, 'klick'], [4, 'ordner', 'c'], [5, 'frage'], [6, 'tippt', 'n', 1], [7, 'img/zaehler', 'in'], [8, 'nk_b_rechner'], [9, 'img/n1', 'in']],
-  5: [[0, 'img/lt', 'in'], [1, 'h5_00_NT', 'z'], [3, 'sync/s5_03_NB', 'w'], [4, 's5_nachbar_brief', 'w'], [5, 'sync/s5_05_NT', 'w'], [6, 'h5_05_NT', 'z'], [7, 'img/vertrag', 'out'], [8, 'img/lt', 'in']],
+  5: [[0, 'img/lt', 'in'], [1, 'img/vertrag', 'in'], [3, 'sync/s5_03_NB', 'w'], [4, 'img/vertrag', 'c'], [5, 'sync/s5_05_NT', 'w'], [6, 'img/wasserkocher', 'in'], [7, 'img/vertrag', 'out'], [8, 'img/lt', 'in']],
   6: [[0, 'img/vertrag', 'in'], [1, 'img/haushalt', 'in'], [2, 'img/wasserkocher', 'in'], [3, 'img/zaehler', 'in'], [4, 'img/zaehler', 'c'], [5, 'arme', 'n', 0.2], [7, 'ordner'], [8, 'tippt'], [10, 'zeigt'], [11, 'frage'], [12, 'tippt'], [13, 'kaffee']],
 };
 export const CROP: Record<string, [number, number]> = { ordner: [0.45, 0.5], haus_neu: [0.06, 0.1], nk_a_briefkasten: [0.42, 0.76], klick: [0.5, 0.26], tippt: [0.5, 0.26], teilt: [0.5, 0.26], nk_b_rechner: [0.6, 0.6] };

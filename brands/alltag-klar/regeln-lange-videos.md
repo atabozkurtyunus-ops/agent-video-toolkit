@@ -128,3 +128,4 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
   Person zeigen (`GANZ=1 lippen_pausen.py` macht aus einem Sprechclip einen Zuhörer), nie die sprechende Person mit geschlossenem Mund.
 - **Geste passt zum Satz** (Nutzer, 26.12.2026): Bei "Schreib es in die Kommentare" tippt Lena am Handy, kein Finger in die Luft.
 - Lippenclips nur, wenn sie wirklich sauber sind. Im Zweifel die Person zeigen, die zuhört. Die Endlaute der ersten Sätze (nicht, nichts) nachmessen, die Stimme verschluckt sie manchmal (Nutzer, 27.12.2026).
+- Im Gespräch: Wenn Lena spricht, nie den Mann zeigen (Nutzer, 27.12.2026). Stattdessen einen passenden Gegenstand oder sie selbst mit sauberen Lippen.
