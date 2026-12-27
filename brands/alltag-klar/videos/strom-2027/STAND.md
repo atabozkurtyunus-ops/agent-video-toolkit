@@ -1,6 +1,6 @@
 # Stand: Strom wird billiger
 
-- 27.12.2026: **Aktuelle Fassung strom-film-9.mp4**: Einstieg neu gesprochen, der Nachbar ist nie im Bild, wenn Lena mit ihm spricht. Wartet auf Freigabe. Ältere Fassungen nicht hochladen.
+- 27.12.2026: **Aktuelle Fassung strom-film-12.mp4**: Begrüßung gesprochen, Gesicht passt zum Satz, weniger Wiederholungen (Pixabay-Clips). Lippen vom Nutzer für gut befunden. Wartet auf Freigabe. Ältere Fassungen nicht hochladen.
 - 27.12.2026: **Aktuelle Fassung strom-film-7.mp4** (3:13) ohne Beraterin. Text und Ton freigegeben, QC bestanden (-14,0 LUFS). Film wartet auf Freigabe. Ältere Fassungen nicht hochladen.
 - 25.12.2026: Recherche, Drehbuch-Entwurf und Gemini-Prompts fertig (kostenlos). Drehbuch vom Nutzer am 25.12. freigegeben. Der Nutzer erzeugt die Clips und Bilder mit Gemini.
   Rückmeldung von Ask Studio eingearbeitet (keine Begrüßung, Abo nur am Ende, wichtige Zahlen groß).

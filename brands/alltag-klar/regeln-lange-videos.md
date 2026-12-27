@@ -129,3 +129,4 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - **Geste passt zum Satz** (Nutzer, 26.12.2026): Bei "Schreib es in die Kommentare" tippt Lena am Handy, kein Finger in die Luft.
 - Lippenclips nur, wenn sie wirklich sauber sind. Im Zweifel die Person zeigen, die zuhört. Die Endlaute der ersten Sätze (nicht, nichts) nachmessen, die Stimme verschluckt sie manchmal (Nutzer, 27.12.2026).
 - Im Gespräch: Wenn Lena spricht, nie den Mann zeigen (Nutzer, 27.12.2026). Stattdessen einen passenden Gegenstand oder sie selbst mit sauberen Lippen.
+- Kein Bild öfter als drei- bis viermal in einem Film. Gesicht passend zum Satz: kein Lächeln beim Lesen, keine Sorge bei neutralen Regeln (Nutzer, 27.12.2026).

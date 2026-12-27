@@ -15,6 +15,7 @@ N: Zu zweit sind das rund 44 Euro im Jahr.
 L: Es gibt zwei Arten von Preisgarantie.
 L: Ein Wort im Vertrag entscheidet.
 L: Und am Ende bekommt einer von uns nichts.
+L: Willkommen bei Alltag Klar.
 
 Danach 1,5 Sekunden Titelbild "Alltag Klar" mit "Erfundene Geschichte, echte Regeln", ohne gesprochene Begrüßung.
 
