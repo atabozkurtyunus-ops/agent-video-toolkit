@@ -101,8 +101,8 @@ Ask Studio cevabı (27.12.2026) ve kaynak kontrolüyle hazırlandı. Onaylanırs
 
 | Pazar 12:00 | Konu | Dayanak |
 |---|---|---|
-| 31.1. | İlaç katkı payı arttı: ne zaman artık ödemezsin | 1.1.2027'den beri paket başına en az 7,50, en çok 15 euro (Verbraucherzentrale, okundu 27.12.2026). GegenHartz videosu 164.000, 1,7 kat |
-| 7.2. | Vermieter: neyi yapamaz | Kendi Shorts'larımız 627 ile 1.009 arası (Ask Studio) |
+| 31.1. | Vermieter: neyi yapamaz (kullanıcı seçti, 27.12.2026) | Kendi Shorts'larımız 627 ile 1.009 arası (Ask Studio) |
+| 7.2. | İlaç katkı payı arttı: ne zaman artık ödemezsin | 1.1.2027'den beri paket başına en az 7,50, en çok 15 euro (Verbraucherzentrale, okundu 27.12.2026). GegenHartz videosu 164.000, 1,7 kat |
 | 14.2. | Hesap vekaleti: eşin hesabına ulaşabilir misin | Pott videosu 1,0 Mio, 5,8 kat; aynı alanda zayıf örnek de var |
 | 21.2. | Sözleşme uzadı: nasıl çıkılır | Short 901 izlenme (Ask Studio) |
 | 28.2. | Steuererklärung: emekliler ne zaman vermek zorunda | takvim; Short yalnız 461 |
