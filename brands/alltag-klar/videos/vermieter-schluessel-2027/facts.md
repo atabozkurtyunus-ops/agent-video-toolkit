@@ -1,14 +1,15 @@
 # Fakten und Quellen: Vermieter und Schlüssel
 
-Stand 27.12.2026. „Suchauszug“ heißt: Seite noch nicht selbst geöffnet. Alles vor den Stimmen im Original lesen.
+Alle Seiten am 27.12.2026 im Original gelesen. Letzte Prüfung: 30.01.2027.
 
-| Aussage im Film | Quelle | Status |
-|---|---|---|
-| Kein Recht auf einen Schlüssel, Behalten nur mit Zustimmung | Deutscher Mieterbund (mieterbund.de, Urlaub und Ferienzeit) | Suchauszug |
-| Zutritt nur mit konkretem Grund und Ankündigung, kein Nachsehen ohne Anlass | Bundesgerichtshof, laut Haufe; Aktenzeichen VIII ZR 289/13 noch prüfen | Suchauszug |
-| Grund und Ankündigung: Mieter muss Zutritt geben; geplanter Verkauf ist ein Grund | Bundesgerichtshof, VIII ZR 420/21 vom 26.04.2023 | Suchauszug |
-| Reparaturen dulden, rechtzeitig ankündigen, außer es ist sofort nötig | § 555a BGB | im Gesetz gelesen |
-| Urlaub: Schlüssel bei einer Vertrauensperson reicht, Vermieter muss wissen, bei wem | Deutscher Mieterbund | Suchauszug |
-| Eindringen ohne Willen des Bewohners | § 858 BGB gelesen; § 123 StGB offen | nicht wörtlich im Film |
+| Aussage im Film | Quelle |
+|---|---|
+| Kein Recht auf einen Schlüssel | Deutscher Mieterbund, mieterbund.de/aktuelles/meldungen/urlaub-und-ferienzeit/ : „haben keinen Anspruch auf einen Wohnungsschlüssel“. „Behalten nur, wenn ich Ja sage“ folgt daraus |
+| Zutritt nur mit Ankündigung und konkretem Grund | Bundesgerichtshof, Urteil vom 04.06.2014, VIII ZR 289/13, Leitsatz: „nur dann, wenn es hierfür einen konkreten sachlichen Grund gibt“ |
+| Nur nachsehen, ob alles in Ordnung ist, reicht nicht | gleiches Urteil, Rn. 20: kein Recht, „ohne besonderen Anlass den Zustand der Wohnung zu kontrollieren“ |
+| Verkauf ist ein Grund; mit Grund und Ankündigung muss ich ihn reinlassen | Bundesgerichtshof, Urteil vom 26.04.2023, VIII ZR 420/21, Leitsatz |
+| Reparatur: dulden, rechtzeitig ankündigen, außer es ist sofort nötig | § 555a BGB |
+| Urlaub und Notfall: Schlüssel bei Nachbarn oder Bekannten reicht, Vermieter muss wissen, bei wem | Deutscher Mieterbund, gleiche Seite |
 
 Ohne Zahl im Film: Wie viele Tage vorher, denn die Quellen nennen verschiedene Fristen.
+Im Mietvertrag kann etwas zum Zutritt stehen; eine Klausel „zur Überprüfung des Wohnungszustandes“ ganz allgemein ist unwirksam (VIII ZR 289/13). Für die Beschreibung.
