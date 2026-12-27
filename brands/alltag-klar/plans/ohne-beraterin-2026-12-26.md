@@ -1,6 +1,6 @@
 # Filme ohne Beraterin: alter und neuer Text
 
-Stand 26.12.2026. Vorschlag, noch nicht freigegeben, nichts produziert. Nebenkosten am 27.12.2026 nach Rückmeldung von Ask Studio überarbeitet. Nicht genannte Zeilen bleiben gleich.
+Stand 26.12.2026. Vorschlag, noch nicht freigegeben, nichts produziert. Nebenkosten am 27.12.2026 und Strom nach Rückmeldung von Ask Studio überarbeitet. Nicht genannte Zeilen bleiben gleich.
 L = Lena, B = Beraterin, N = Nachbar. Fakten wie in `facts.md` der Filme, keine neue Zahl. „neu“ heißt: neue Aufnahme von Lena nötig.
 
 ## 1. Nebenkosten (03.01.2027)
@@ -52,15 +52,16 @@ L = Lena, B = Beraterin, N = Nachbar. Fakten wie in `facts.md` der Filme, keine 
 | L: Ich frage bei der Verbraucherzentrale nach. | L: Ich lese auf der Seite der Verbraucherzentrale nach. | Verbraucherzentrale'nin sitesinden okuyorum. |
 | B: Welche Preisgarantie haben Sie? Es gibt zwei Arten. | entfällt | (çıkıyor) |
 | L: Zwei Arten? | L: Da stehen zwei Arten von Preisgarantie. | Orada iki tür fiyat garantisi yazıyor. |
-| B: Bei der ersten sind Steuern ausgenommen. Dann muss der Anbieter die Senkung weitergeben. | L: gleicher Text | Birincisinde vergiler garantinin dışında. O zaman şirket indirimi yansıtmak zorunda. |
+| B: Bei der ersten sind Steuern ausgenommen. Dann muss der Anbieter die Senkung weitergeben. | L: Bei der ersten gehören die Steuern nicht zur Garantie. Dann muss der Anbieter die Senkung weitergeben. | Birincisinde vergiler garantiye dahil değil. O zaman şirket indirimi yansıtmak zorunda. |
 | L: Und bei der zweiten? | bleibt | Peki ikincisinde? |
 | B: Das ist ein voller Festpreis. Da muss der Anbieter die Senkung nicht weitergeben. | L: gleicher Text | Bu tam sabit fiyat. Burada şirket indirimi yansıtmak zorunda değil. |
-| L: Ich suche die Stelle in meinem Vertrag. Da steht: Steuern sind ausgenommen. | bleibt | Sözleşmemde o yeri arıyorum. Şöyle yazıyor: Vergiler hariç. |
+| L: Ich suche die Stelle in meinem Vertrag. Da steht: Steuern sind ausgenommen. | bleibt, neu dazu: Sie gehören also nicht zur Garantie. | Sözleşmemde o yeri arıyorum. Şöyle yazıyor: Vergiler hariç. Yani garantiye dahil değiller. |
 | B: Dann bekommen Sie das Geld. | L: Also bekomme ich das Geld! | Demek ki parayı alıyorum! |
 | L: Aber in dem Brief steht ein anderer Preis! | bleibt | Ama mektupta başka bir fiyat yazıyor! |
-| B: Der Brief kam vor dem 1. Januar. Fehlt die Senkung, dann sinkt der Preis trotzdem. | L: Der Brief kam vor dem 1. Januar. Im Gesetz steht: Fehlt die Senkung, dann sinkt der Preis trotzdem. | Mektup 1 Ocak'tan önce geldi. Kanunda şöyle yazıyor: İndirim eksikse fiyat yine de düşer. |
+| B: Der Brief kam vor dem 1. Januar. Fehlt die Senkung, dann sinkt der Preis trotzdem. | L: Der Brief kam vor dem 1. Januar. Im Gesetz steht: Auch wenn die Senkung im Brief fehlt, sinkt der Preis trotzdem. | Mektup 1 Ocak'tan önce geldi. Kanunda şöyle yazıyor: Mektupta indirim yazmasa bile fiyat yine de düşer. |
 | L: Und wann merke ich das? | bleibt | Bunu ne zaman fark ederim? |
-| B: Spätestens auf Ihrer Jahresrechnung. Dort müssen beide Steuersätze stehen: der alte und der neue. | L: Spätestens auf meiner Jahresrechnung. Geht sie über beide Jahre, müssen beide Steuersätze darauf stehen. | En geç yıllık faturamda. Fatura iki yılı da kapsıyorsa iki vergi oranı da yazmak zorunda. |
+| B: Spätestens auf Ihrer Jahresrechnung. Dort müssen beide Steuersätze stehen: der alte und der neue. | L: Spätestens auf meiner Jahresrechnung. Geht sie über beide Jahre, müssen dort die alte und die neue Steuer stehen. | En geç yıllık faturamda. Fatura iki yılı da kapsıyorsa eski ve yeni vergi yazmak zorunda. |
+| L: Gut, aber eine Frage habe ich noch. | L: Gut, aber eine Sorge habe ich noch. | Güzel, ama bir endişem daha var. |
 
 ### Szene 4: Und wenn der Preis steigt?
 
