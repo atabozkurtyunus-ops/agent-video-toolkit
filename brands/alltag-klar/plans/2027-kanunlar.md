@@ -23,7 +23,7 @@ Stand: 26.12.2026. Bu dosya hangi kanunun okunacağını gösterir, senaryo kayn
 |---|---|---|---|
 | 24.1. | Telefon dolandırıcılığı | StGB § 263 [ ], BGB §§ 675u, 675v [ ], Polizei tavsiyeleri [ ] | - |
 | 7.2. | Yeni kira hukuku | BT-Drs. 21/9936 [ ], Bundestag özeti [R], Bundesgesetzblatt [ ] | 17.12. kabul edildi. Sayılar senaryodan önce son metinden alınır: Bundestag sayfasının bir kısmı ilk taslağı anlatıyor |
-| 21.2. | Zuzahlungsbefreiung | SGB V § 62 [A], § 61 [ ] | Sınır yıllık brüt gelirin %2'si, belirli kronik hastalarda %1 |
+| 31.1. | Zuzahlungsbefreiung | SGB V § 62 [A], § 61 [ ]; Verbraucherzentrale "Neue Gesetze 2027" [R] | 1.1.2027'den beri paket başına en az 7,50, en çok 15 euro (önce 5 ve 10). Sınır yıllık brüt gelirin %2'si, belirli kronik hastalarda %1. § 61 yeni metni ocakta kanundan okunacak |
 | 7.3., 11.7. | Vergi | AO §§ 149, 108, 152, EStG § 46 | Son gün 2.8.2027 (daha önce okundu) |
 | 21.3. | Telefonda sözleşme | BGB §§ 312g, 355, 356a [A], UWG § 7 [ ], EnWG § 41b [ ], TKG § 54 [ ] | 14 gün cayma. Her sözleşme için genel yazılı onay şartı bulunmadı; enerji ve telekom için özel kurallar var |
 | 4.4. | Vollmacht, hesap | BGB §§ 168, 672 [A yalnız 672], 1358 [ ], 1922 [ ] | Vekalet şüphede ölümle bitmez; banka uygulaması ayrıca okunacak |

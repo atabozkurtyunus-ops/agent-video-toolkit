@@ -95,6 +95,24 @@ https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 (sa
 
 **Bundesrat oturumları 2027 [R]:** 29.1., 26.2., 19.3., 30.4., 11.6., 9.7., 24.9., 15.10., 19.11., 17.12. Her oturumdan sonra plan gözden geçirilir.
 
+## 3b. Ocak ile mart arası haftalık plan (27.12.2026, öneri, kullanıcı onayı bekliyor)
+
+Ask Studio cevabı (27.12.2026) ve kaynak kontrolüyle hazırlandı. Onaylanırsa bu tarihler için bölüm 4'teki satırların yerine geçer.
+
+| Pazar 12:00 | Konu | Dayanak |
+|---|---|---|
+| 31.1. | İlaç katkı payı arttı: ne zaman artık ödemezsin | 1.1.2027'den beri paket başına en az 7,50, en çok 15 euro (Verbraucherzentrale, okundu 27.12.2026). GegenHartz videosu 164.000, 1,7 kat |
+| 7.2. | Vermieter: neyi yapamaz | Kendi Shorts'larımız 627 ile 1.009 arası (Ask Studio) |
+| 14.2. | Hesap vekaleti: eşin hesabına ulaşabilir misin | Pott videosu 1,0 Mio, 5,8 kat; aynı alanda zayıf örnek de var |
+| 21.2. | Sözleşme uzadı: nasıl çıkılır | Short 901 izlenme (Ask Studio) |
+| 28.2. | Steuererklärung: emekliler ne zaman vermek zorunda | takvim; Short yalnız 461 |
+| 7.3. | Telefonda istemeden sözleşme | 24.1. filminden altı hafta sonra |
+| 14.3. | Pflegegeld nasıl alınır | tahmin; yeni kanunun yayımlanması beklenmeli |
+| 21.3. | Emekli maaşından elde ne kalır | rakip videolar çok; Temmuz zammı açıklanınca güncel |
+| 28.3. | Paskalya Pazarı, güncel yer | boş |
+
+Yeni kira hukuku ayrı film olmayacak: Bundesrat 29.1. karar verirse Short.
+
 ## 4. Yayın takvimi: iki haftada bir Pazar 12:00
 
 "Kanıt" sütunu: K1 rakip videolarında ortalamanın üstünde (konu-arama-2026-12-26.md), K2 kendi Shorts'larımızda güçlü, K3 resmi şikâyet verisi, T takvim ya da kanun, - henüz kanıt yok, seçilmeden önce aranacak.
