@@ -218,3 +218,10 @@ geliked. Gelesen vom Screenshot.
   3. "Mal locker, mal plötzlich ernst": Satzweise TTS wählt pro Satz eine eigene Stimmung. Nach dem Vertonen
      `tools/tone.py` (Tonhöhe, Spannweite, Tempo gegen den Median) und die Ausreißer mit `tools/redo_tone.py`
      neu sprechen (4 Takes, der Take am nächsten an der Norm).
+
+## Ask Studio, Auswertung 29.11. bis 26.12.2026 (vom Nutzer eingefügt am 28.12.2026)
+- Miete bringt am meisten: „Vermieter will in deine Wohnung?“ 1.009 Aufrufe, +3 Abos. Danach Fristen (1.041 und 645) und Strom (422, +1 Abo). Insgesamt nur 6 Netto-Abos aus 4 Shorts, also dünne Daten.
+- Schwach beim Weiterschauen: Geschenk umtauschen 9,9 %, Flug 11,7 %, Schufa 12,9 %, Weihnachtsgeld 13,3 %. Vier der fünf schwächsten beginnen mit einer allgemeinen Frage oder Aufzählung.
+- „Lena soll ...“ als erster Satz ist eine Vermutung (64 % bei nur 42 Aufrufen). Mit mehreren Shorts testen.
+- 2,3 % kommen wieder. Abends 18 bis 22 Uhr ist am meisten los, 20 Uhr passt.
+- Flug-Filme im Jahresplan (25.7. und 17.10.) vor der Produktion neu prüfen.
