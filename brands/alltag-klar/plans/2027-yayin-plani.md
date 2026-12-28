@@ -95,6 +95,10 @@ https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 (sa
 
 **Bundesrat oturumları 2027 [R]:** 29.1., 26.2., 19.3., 30.4., 11.6., 9.7., 24.9., 15.10., 19.11., 17.12. Her oturumdan sonra plan gözden geçirilir.
 
+## Sıradaki iş (kullanıcı, 28.12.2026: "haftada 2 olsun, tarihleri sen belirle, rakip analizi yap ama çarşambadan sonra")
+
+30.12.2026'dan sonra, kullanıcı yazınca: 1. Rakip analizi (55 yaş üstü, kira, para, emeklilik; hangi gün ve sıklık tutuyor). 2. Haftada iki uzun film için tarihli plan. 3. Planı Ask Studio promptuyla birlikte göster.
+
 ## 3b. Ocak ile mart arası haftalık plan (27.12.2026, öneri, kullanıcı onayı bekliyor)
 
 Ask Studio cevabı (27.12.2026) ve kaynak kontrolüyle hazırlandı. Onaylanırsa bu tarihler için bölüm 4'teki satırların yerine geçer.
