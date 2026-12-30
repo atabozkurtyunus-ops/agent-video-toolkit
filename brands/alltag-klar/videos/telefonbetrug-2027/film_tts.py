@@ -3,7 +3,7 @@
 import json,os,re,subprocess,sys,shutil
 ROOT='/home/user/agent-video-toolkit'; P=f'{ROOT}/projects/telefonbetrug-2027'; O=f'{P}/audio/film'; SRC=f'{ROOT}/brands/alltag-klar/videos/telefonbetrug-2027/DREHBUCH-FILM.md'
 # N keeps his voice from the earlier films. P and T still need a reference voice before 'gen' (paid step, ask first).
-REF={'N':("Meiner kam erst im Januar, viel zu spät! Danach darf er meistens nichts mehr nachfordern.",f'{O}/voices/N2.wav')}
+REF={'N':("Meiner kam erst im Januar, viel zu spät! Danach darf er meistens nichts mehr nachfordern.",f'{ROOT}/brands/alltag-klar/assets/voice-nachbar-ref.wav')}
 M='Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
 def lines():
     out=[]; sc=-1

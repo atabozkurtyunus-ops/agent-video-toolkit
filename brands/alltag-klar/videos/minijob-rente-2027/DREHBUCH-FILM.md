@@ -1,6 +1,6 @@
 # Drehbuch: Minijob in der Rente: Zu viel verdient, Job weg?
 
-Entwurf vom 30.12.2026. Geschichte und Skript von Ask Studio geprüft, kleine Änderungen eingearbeitet. Wartet auf die Freigabe des Nutzers. Geplant: Do 04.02.2027, 18:00. Nichts produziert.
+Entwurf vom 30.12.2026. Geschichte und Skript von Ask Studio geprüft, kleine Änderungen eingearbeitet. **Skript, Titel und Ton (höchstens 0,50 USD) vom Nutzer freigegeben am 30.12.2026.** Geplant: Do 04.02.2027, 18:00. Nichts produziert.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, N = Nachbar (72), C = Chefin im Blumenladen (Stimme: B2 aus Nebenkosten). Keine Karten.
 Im letzten Bild als Text: „Geschichte erfunden. Regeln echt. Quellen in der Beschreibung.“ (mindestens 5 Sekunden, groß)
 
