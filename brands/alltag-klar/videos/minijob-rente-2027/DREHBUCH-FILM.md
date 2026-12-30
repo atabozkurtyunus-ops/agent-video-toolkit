@@ -1,6 +1,6 @@
 # Drehbuch: Minijob in der Rente: Zu viel verdient, Job weg?
 
-Entwurf vom 30.12.2026. Geschichte von Ask Studio geprüft, Skript noch nicht. Wartet auf die Freigabe des Nutzers. Geplant: Do 04.02.2027, 18:00. Nichts produziert.
+Entwurf vom 30.12.2026. Geschichte und Skript von Ask Studio geprüft, kleine Änderungen eingearbeitet. Wartet auf die Freigabe des Nutzers. Geplant: Do 04.02.2027, 18:00. Nichts produziert.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, N = Nachbar (72), C = Chefin im Blumenladen (Stimme: B2 aus Nebenkosten). Keine Karten.
 Im letzten Bild als Text: „Geschichte erfunden. Regeln echt. Quellen in der Beschreibung.“ (mindestens 5 Sekunden, groß)
 
@@ -18,7 +18,7 @@ Im letzten Bild als Text: „Geschichte erfunden. Regeln echt. Quellen in der Be
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Mein Nachbar liebt Blumen. Seit Juli hilft er im Blumenladen an der Ecke. | Komşum çiçekleri çok sever. Temmuzdan beri köşedeki çiçekçide yardım ediyor. |
+| L | Seit Juli hilft mein Nachbar im Blumenladen an der Ecke. | Komşum temmuzdan beri köşedeki çiçekçide yardım ediyor. |
 | N | Zwei Vormittage in der Woche. Das reicht mir. | Haftada iki sabah. Bana yetiyor. |
 | L | Das ist ein Minijob. Da sind höchstens 633 Euro im Monat erlaubt. | Bu bir Minijob. Orada ayda en fazla 633 euro serbest. |
 | N | Und meine Rente? Wird die jetzt auch noch gekürzt? | Ya emekli maaşım? O da mı kesilecek şimdi? |
@@ -34,9 +34,9 @@ Im letzten Bild als Text: „Geschichte erfunden. Regeln echt. Quellen in der Be
 | N | Was heißt das? | Bu ne demek? |
 | L | Niemand konnte wissen, dass deine Kollegin krank wird. Dann darf es auch mal mehr sein. | İş arkadaşının hastalanacağını kimse bilemezdi. O zaman bir kereliğine fazla olabilir. |
 | N | Wie oft? | Kaç kere? |
-| L | In höchstens zwei Monaten. Gerechnet wird über zwölf Monate. | En fazla iki ayda. On iki ay üzerinden hesaplanır. |
+| L | In höchstens zwei von zwölf Monaten. | On iki ayın en fazla ikisinde. |
 | N | Und wie viel? | Peki ne kadar? |
-| L | Höchstens das Doppelte. Also 1.266 Euro in so einem Monat. | En fazla iki katı. Yani öyle bir ayda 1.266 euro. |
+| L | Höchstens das Doppelte. Also 1.266 Euro in so einem Monat. Das gilt für jeden Minijob. | En fazla iki katı. Yani öyle bir ayda 1.266 euro. Bu her Minijob için geçerli. |
 | N | Dann ist mein Job gar nicht weg! | O zaman işim gitmemiş! |
 | L | Nein. Aber das ist noch nicht alles. | Hayır. Ama hepsi bu kadar değil. |
 
@@ -54,7 +54,7 @@ Im letzten Bild als Text: „Geschichte erfunden. Regeln echt. Quellen in der Be
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| N | Im Mai wollte ich drei Wochen zu meiner Schwester. Aber das geht ja nicht. | Mayısta üç haftalığına ablama gitmek istiyordum. Ama olmuyor işte. |
+| N | Eine Sache ärgert mich noch. Im Mai wollte ich drei Wochen zu meiner Schwester. Aber das geht ja nicht. | Canımı sıkan bir şey daha var. Mayısta üç haftalığına ablama gitmek istiyordum. Ama olmuyor işte. |
 | L | Warum nicht? | Neden olmasın? |
 | N | Die Chefin sagt: Im Minijob gibt es keinen Urlaub. | Patron diyor ki: Minijob'da izin yok. |
 | L | Hat sie recht? Ich lese noch mal nach. | Haklı mı? Bir daha bakıyorum. |
@@ -77,6 +77,7 @@ Im letzten Bild als Text: „Geschichte erfunden. Regeln echt. Quellen in der Be
 | C | Drei Wochen im Mai? Ich trage Sie ein. | Mayısta üç hafta mı? Sizi yazıyorum. |
 | N | Und wer gießt meine Blumen? | Peki çiçeklerimi kim sulayacak? |
 | L | Ich. Deinen Schlüssel habe ich ja schon. | Ben. Anahtarın zaten bende. |
+| L | Also: Wer unerwartet mehr verdient, verliert den Minijob nicht sofort. Und Urlaub gibt es auch. | Yani: Beklenmedik şekilde fazla kazanan Minijob'unu hemen kaybetmez. İzin de var. |
 
 ## 6. Schluss / Kapanış
 
@@ -88,6 +89,5 @@ Im letzten Bild als Text: „Geschichte erfunden. Regeln echt. Quellen in der Be
 
 ## Titel und Bild (Vorschläge)
 
-Titel A: Minijob in der Rente: Zu viel verdient, Job weg?
-Titel B: Mehr als 633 Euro im Minijob: Ist der Job weg?
-Titelbild: Nachbar mit Blumenschürze und Lohnzettel, erschrocken. Text: „Job weg?“ oder „Zu viel verdient?“
+Titel (Empfehlung von Ask Studio, 30.12.2026): Minijob in der Rente: Zu viel verdient, Job weg?
+Titelbild: Nachbar mit Blumenschürze und Lohnzettel, besorgt, nicht übertrieben, Lohnzettel nah an der Kamera. Text: „Job weg?“

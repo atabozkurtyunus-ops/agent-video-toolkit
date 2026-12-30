@@ -3,6 +3,7 @@
 - 27.12.2026: **Hochgeladen und geplant** (Meldung der Shorts-Session): https://www.youtube.com/watch?v=gQ09fU1NLfE, öffentlich So 10.01.2027, 12:00.
 - 30.12.2026: **Neue Fassung strom-film-13.mp4** (Bilder mit fremdem Text ersetzt, Hinweis von Ask Studio). Noch nicht hochgeladen, Freigabe offen.
 - 30.12.2026: Als bAQAV72IgFU privat hochgeladen, ohne Termin. Ask Studio: bereit. Tausch gegen gQ09fU1NLfE wartet auf den Nutzer.
+- 30.12.2026: Getauscht, vom Nutzer in der Shorts-Session freigegeben. Neue Fassung geplant, alte ohne Termin.
 - 27.12.2026: **Aktuelle Fassung strom-film-12.mp4**: Begrüßung gesprochen, Gesicht passt zum Satz, weniger Wiederholungen (Pixabay-Clips). Lippen vom Nutzer für gut befunden. **Vom Nutzer freigegeben am 27.12.2026.** Ältere Fassungen nicht hochladen.
 - 27.12.2026: **Aktuelle Fassung strom-film-7.mp4** (3:13) ohne Beraterin. Text und Ton freigegeben, QC bestanden (-14,0 LUFS). Film wartet auf Freigabe. Ältere Fassungen nicht hochladen.
 - 25.12.2026: Recherche, Drehbuch-Entwurf und Gemini-Prompts fertig (kostenlos). Drehbuch vom Nutzer am 25.12. freigegeben. Der Nutzer erzeugt die Clips und Bilder mit Gemini.

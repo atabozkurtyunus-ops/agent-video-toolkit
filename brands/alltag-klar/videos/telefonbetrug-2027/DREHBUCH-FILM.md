@@ -1,6 +1,6 @@
 # Drehbuch: Polizei am Telefon? Mein Nachbar will zahlen
 
-Stand 26.12.2026, Endfassung, von Ask Studio dreimal geprüft (26.12.2026, bereit). Vom Nutzer freigegeben am 26.12.2026. Vorschlag: So 24.01.2027, 12:00.
+Stand 26.12.2026, Endfassung, von Ask Studio dreimal geprüft (26.12.2026, bereit). Vom Nutzer freigegeben am 26.12.2026. Geändert am 30.12.2026 und von Ask Studio geprüft (bereit), diese Fassung wartet auf die Freigabe des Nutzers. Vorschlag: So 24.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
 L = Lena, N = Nachbar, P = Stimme am Telefon (nur Ton, kein Gesicht), T = Tochter Sabine (nur Ton). Keine Beraterin.
 Rechts steht die türkische Übersetzung für die Freigabe.
@@ -15,6 +15,7 @@ Teaser, rund 15 Sekunden. Danach kurz das Titelbild: Erfundene Geschichte, echte
 | L | Mein Nachbar glaubt jedes Wort. | Komşum her kelimeye inanıyor. |
 | N | Wie viel? Ich habe Geld zu Hause. | Ne kadar? Evde param var. |
 | L | Wenn ich nichts tue, ist sein Geld gleich weg. | Bir şey yapmazsam parası birazdan gidecek. |
+| L | Willkommen bei Alltag Klar. | Alltag Klar'a hoş geldin. |
 
 ## 1. Ein kurzer Anruf / Kısa bir telefon
 
@@ -82,9 +83,9 @@ Beide am Tisch mit dem Kaffee vom Anfang. Quelle nur als Schrift im Bild: Polize
 |---|---|---|
 | N | Er klang so echt. Und ich hatte solche Angst. | Sesi o kadar gerçekti ki. Ve çok korktum. |
 | L | Genau das will er. Du sollst Angst haben und nicht nachdenken. | Tam da bunu istiyor. Korkasın ve düşünmeyesin. |
-| L | Darum: sofort auflegen. Das ist nicht unhöflich. | O yüzden: hemen kapat. Bu kabalık değil. |
+| L | Auf der Seite der Polizei habe ich gelesen: sofort auflegen. Das ist nicht unhöflich. | Polisin sitesinde okudum: hemen kapat. Bu kabalık değil. |
 | N | Und wenn es beim nächsten Mal Sabines Stimme ist? | Ya bir dahaki sefere Sabine'nin sesi olursa? |
-| L | Auch die kann heute gefälscht sein. Macht ein Kennwort aus, nur für die Familie. | O da bugün sahte olabilir. Yalnız aile için bir parola belirleyin. |
+| L | Auch die kann heute gefälscht sein. Die Polizei schreibt auch von einem Kennwort, nur für die Familie. | O da bugün sahte olabilir. Polis, yalnız aile için bir paroladan da bahsediyor. |
 | N | Gute Idee. Ich weiß auch schon eins. | İyi fikir. Aklıma bir tane geldi bile. |
 | N | Aber du mit deinem Ja, pass bloß auf! | Ama sen o evetinle dikkat et! |
 | L | Ich lache. Eine Woche später lache ich nicht mehr. | Gülüyorum. Bir hafta sonra artık gülmüyorum. |
@@ -98,9 +99,9 @@ Eine Woche später bei den Briefkästen, danach Lenas Küchentisch. Quelle als S
 | L | In meinem Briefkasten liegt eine Rechnung für ein Gewinnspiel. | Posta kutumda bir çekiliş için fatura var. |
 | L | Ich habe angeblich am Telefon zugestimmt. Mit einem einzigen Ja? | Sözde telefonda kabul etmişim. Tek bir evet ile mi? |
 | N | Und, musst du das jetzt zahlen? | Peki, şimdi bunu ödemek zorunda mısın? |
-| L | Nein. Ich wollte keinen Vertrag. Also muss ich auch nicht zahlen. | Hayır. Bir sözleşme istemedim. O halde ödemem de gerekmez. |
+| L | Bei der Verbraucherzentrale habe ich gelesen: Wer nicht bewusst zugestimmt hat, muss nicht zahlen. | Verbraucherzentrale'de okudum: Bilerek onay vermeyen ödemek zorunda değil. |
 | N | Dann wirf den Brief doch weg! | O zaman mektubu at gitsin! |
-| L | Besser nicht. Bei der Verbraucherzentrale gibt es kostenlose Musterbriefe. | Atmasam iyi olur. Verbraucherzentrale'de ücretsiz örnek mektuplar var. |
+| L | Nein, ich wehre mich. Dort gibt es kostenlose Musterbriefe. | Hayır, itiraz ediyorum. Orada ücretsiz örnek mektuplar var. |
 | L | Einen davon schicke ich ab. Und statt Ja sage ich ab jetzt: Ich höre Sie. | Birini gönderiyorum. Artık evet yerine de şunu diyorum: Sizi duyuyorum. |
 
 ## 7. Das Kennwort / Parola
@@ -123,7 +124,7 @@ Lena schaut in die Kamera.
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Also: Auflegen. Selbst anrufen. Niemals Geld an Fremde geben. | Yani: Kapat. Kendin ara. Yabancılara asla para verme. |
-| L | Und abonniere Alltag Klar. | Ve Alltag Klar'a abone ol. |
+| L | Mein Nachbar weiß jetzt: Auflegen. Selbst anrufen. Kein Geld an Fremde. | Komşum artık biliyor: Kapat. Kendin ara. Yabancıya para yok. |
+| L | Abonniere Alltag Klar. | Alltag Klar'a abone ol. |
 | L | Wen in deiner Familie willst du warnen? Schick das Video weiter. | Ailende kimi uyarmak istersin? Videoyu ona gönder. |
-| L | Unbekannte Nummer: Gehst du ran oder lässt du es klingeln? Schreib es in die Kommentare. | Bilinmeyen numara: Açar mısın, yoksa çalsın mı dersin? Yorumlara yaz. |
+| L | Nächsten Sonntag steht mein Vermieter in meinem Flur. Mit einem Schlüssel. | Gelecek pazar ev sahibim koridorumda duruyor. Elinde anahtarla. |
