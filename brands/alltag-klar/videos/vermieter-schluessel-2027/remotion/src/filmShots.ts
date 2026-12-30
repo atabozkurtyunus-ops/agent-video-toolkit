@@ -10,12 +10,12 @@ export const LEAD: Record<number, number> = {};
 export const END: [number, number, number] = [7, 0, 0];
 export const SFX: [number, number, string, number][] = [[6, 0.75, 'klingel.wav', 0.2]];
 export const MISSING: Record<string, string> = { 'img/v14': '14: Koridorda', 'img/v15': '15: Lena kapıda', 'img/v16': '16: Anahtar yakından', 'img/v17': '17: Komşu kızgın', 'img/v18': '18: Anahtar değişimi', 'img/v19': '19: Kapıda bekliyor', 'img/v20': '20: Anahtarı geri veriyor' };
-export const ORIGIN: Record<string, string> = { 'img/wn': '40% 30%', 'img/wl': '60% 30%', 'img/v14': '34% 30%', 'img/v15': '66% 30%', 'img/v16': '50% 50%', 'img/v17': '34% 30%', 'img/v19': '34% 30%', 'img/lt': '60% 35%' };
+export const ORIGIN: Record<string, string> = { 'img/wn': '40% 30%', 'img/wl': '60% 30%', 'img/v14': '34% 30%', 'img/v15': '66% 30%', 'img/v16': '50% 45%', 'img/v18': '52% 50%', 'img/v20': '52% 50%', 'img/v17': '34% 30%', 'img/v19': '34% 30%', 'img/lt': '60% 35%' };
 export const SHOTS: Record<number, Shot[]> = {
-  0: [[0, 'img/v15', 'in'], [1, 'img/v14', 'in'], [3, 'img/v16', 'in'], [4, 'img/v15', 'c'], [5, 'kaffee', 'title']],
-  1: [[0, 'haus_neu'], [1, 'px_treppenhaus_00', 'w'], [2, 'img/v15', 'in'], [4, 'img/v14', 'out'], [6, 'img/v15', 'c'], [7, 'img/v16', 'c'], [9, 'px_treppenhaus_00', 'w', 2], [10, 'arme', 'n', 0.4]],
+  0: [[0, 'img/v15', 'in'], [1, 'img/v14', 'in'], [3, 'img/v16', 'in'], [5, 'kaffee', 'title']],
+  1: [[0, 'haus_neu'], [1, 'px_treppenhaus_00', 'w'], [2, 'img/v15', 'in'], [4, 'img/v14', 'out'], [6, 'img/v15', 'c'], [7, 'img/v16', 'c'], [9, 'px_treppenhaus_00', 'w', 2], [10, 'img/v15', 'out']],
   2: [[0, 'px_lampe_02', 'w'], [1, 'img/wn', 'in'], [3, 'img/wl', 'in'], [4, 'px_blumen_04', 'w'], [5, 'frage'], [7, 'img/wn', 'c'], [9, 'tippt']],
-  3: [[0, 'px_laptop_04', 'w'], [1, 'klick'], [2, 'img/v16', 'out'], [3, 's2_kuechentisch', 'w'], [4, 'img/v14', 'c'], [5, 'zeigt'], [6, 'ordner'], [7, 'nk_q_ruhig'], [8, 'px_kaffee_00', 'w'], [9, 'nk_d_handwerker'], [10, 'nk_y_wohnung_leer'], [11, 'img/v17', 'in'], [12, 'arme', 'n', 0.2], [14, 'px_dokument_09', 'w'], [14.6, 'img/wl', 'c']],
+  3: [[0, 'px_laptop_04', 'w'], [1, 'klick'], [2, 'img/v16', 'out'], [3, 's2_kuechentisch', 'w'], [4, 'img/v14', 'c'], [5, 'zeigt'], [6, 'ordner'], [7, 'nk_q_ruhig'], [8, 'px_kaffee_00', 'w'], [9, 'nk_d_handwerker'], [10, 'nk_y_wohnung_leer'], [11, 'img/v14', 'out'], [12, 'arme', 'n', 0.2], [14, 'px_dokument_09', 'w'], [14.6, 'img/wl', 'c']],
   4: [[0, 'px_rohr_00', 'w', 2.8], [1, 'px_blumen_04', 'w', 2], [2, 'px_rohr_00', 'w', 1], [3, 'klick', 'c'], [4, 'nk_x_lena_treppe', 'w'], [5, 'nk_q_ruhig', 'n', 1], [6, 'img/v18', 'in']],
   5: [[0, 'nk_k_brief'], [2, 'ordner', 'c', 1], [3, 'nk_k_brief', 'c', 0.5], [4, 'px_sanduhr_00', 'w'], [5, 'nk_a_briefkasten'], [6, 'nk_a_briefkasten', 'c', 0.3], [6.5, 'nk_d_handwerker', 'c'], [8, 's2_kuechentisch', 'w'], [10, 'zeigt'], [11, 'px_stift_03', 'w']],
   6: [[0, 'haus_neu', 'n', 1], [2, 'px_treppenhaus_00', 'w'], [3, 'img/v19', 'in'], [4, 'img/v19', 'c'], [6, 'img/v20', 'in'], [8, 'frage', 'n', 1], [9, 'px_laptop_04', 'w', 2], [10, 'px_blumen_05', 'w'], [11, 'img/wl', 'out']],

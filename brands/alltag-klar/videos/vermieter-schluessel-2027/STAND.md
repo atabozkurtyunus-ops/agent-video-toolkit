@@ -8,3 +8,4 @@
 - 30.12.2026: Schnitt fertig bis auf die Bilder des Nutzers (projects/vermieter-2027/remotion, Bildliste in `filmShots.ts`, fehlende Bilder als blaue Fläche mit Nummer). Untertitel, Kapitel, Beschreibung, Quiz und Infokarte fertig. Wenn die Bilder da sind: als PNG 1920 x 1080 nach `public/img` legen, rendern, Ton auf -14 LUFS, QC, dann Ask Studio.
 - 30.12.2026: Bilder 14, 19 und 21 vom Nutzer da und eingebaut, Titelbild fertig. Es fehlen 15, 16, 17, 18 und 20.
 - 30.12.2026: Bild 15 eingebaut. Es fehlen 16, 17, 18, 20.
+- 30.12.2026: **vermieter-film-2.mp4** fertig (2:50 Minuten, -14 LUFS, QC PASS, jede Szene angesehen). Bild 17 zeigte das Gesicht des Vermieters und wurde ersetzt. Wartet auf den Nutzer, danach Ask Studio.
