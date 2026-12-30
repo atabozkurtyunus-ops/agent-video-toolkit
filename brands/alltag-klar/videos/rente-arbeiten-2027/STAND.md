@@ -6,3 +6,4 @@
 - Offen: 9 Bilder aus Gemini, der Nutzer macht sie später. Stimme der Mutter: M2, vom Nutzer gewählt am 27.12.2026, Datei `assets/voice-mutter-ref.wav` (künstliche Stimme, keine echte Person). Text dazu: „Ich gehe wieder arbeiten. Aber was ist, wenn sie mir dann die Rente kürzen? Beliebig viel? Mit siebzig noch mehr Rente? Das gefällt mir!“
 - Letzte Prüfung der Quellen: 16.01.2027.
 - Wenn der Film fertig ist: zuerst Prompt für Ask Studio mitgeben (Nutzer, 30.12.2026), dann erst nach dem Hochladen fragen.
+- 30.12.2026, Vorschlag, wartet auf den Nutzer: Schluss kürzen ohne neue Stimme. „Meine Geschichte ist erfunden. Die Regeln sind echt. Alle Quellen stehen in der Beschreibung.“ wird nicht gesprochen, sondern als Text im Schlussbild gezeigt. Danach 12,5 statt 18,1 Sekunden.
