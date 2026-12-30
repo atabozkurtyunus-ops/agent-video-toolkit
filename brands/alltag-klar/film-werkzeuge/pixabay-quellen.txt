@@ -1,0 +1,19 @@
+kaffee_00|9s|1280x720|vkhima|https://pixabay.com/videos/id-24882/
+kaffee_02|20s|2580x1439|Solarselle77|https://pixabay.com/videos/id-326949/
+teig_04|31s|2560x1440|x_OI|https://pixabay.com/videos/id-49549/
+teig_01|16s|1280x720|BreakDownPictures|https://pixabay.com/videos/id-42040/
+brot_06|20s|1280x720|DistillVideos|https://pixabay.com/videos/id-66/
+brot_01|44s|2560x1440|NGUYENTHONG7997|https://pixabay.com/videos/id-207994/
+telefon_10|14s|1280x720|elchao|https://pixabay.com/videos/id-736/
+telefonalt_03|11s|1280x720|Coverr-Free-Footage|https://pixabay.com/videos/id-3176/
+telefon_00|19s|1280x720|Lolo_btl|https://pixabay.com/videos/id-36705/
+blumen_04|23s|2560x1440|MilanWulf|https://pixabay.com/videos/id-76263/
+blumen_05|19s|1280x720|Coverr-Free-Footage|https://pixabay.com/videos/id-10804/
+blumen_01|30s|1280x720|u_rjjehevu|https://pixabay.com/videos/id-31953/
+rohr_00|30s|2560x1440|TRAPHITHO|https://pixabay.com/videos/id-200439/
+apotheke_09|21s|1280x720|MuhammadAhmad10|https://pixabay.com/videos/id-377600/
+notiz_10|21s|1280x720|JulioFeliz|https://pixabay.com/videos/id-151255/
+notiz_11|16s|1280x720|Coverr-Free-Footage|https://pixabay.com/videos/id-10813/
+morgen_04|33s|2560x1440|Matthias_Groeneveld|https://pixabay.com/videos/id-144200/
+telefon_00: nicht verwenden (Name und fremde Geldscheine sichtbar)
+notiz_10: nicht verwenden (englischer Text)

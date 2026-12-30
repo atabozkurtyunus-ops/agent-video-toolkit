@@ -5,3 +5,4 @@
 - Offen: 8 Bilder (Prompts 14 bis 21 auf der Bilderseite des Nutzers). Gespräch mit dem Nachbarn: Wohnzimmer aus dem Telefonfilm wiederverwenden. Vermieter: Figur aus Nebenkosten (grauer Schnurrbart, dunkelgrüne Jacke). Quellen zuletzt prüfen am 30.01.2027.
 - Wenn der Film fertig ist: zuerst Prompt für Ask Studio, dann erst nach dem Hochladen fragen.
 - 30.12.2026: Schluss gekürzt und umgestellt (Abo, Frage, nächster Film), vom Nutzer freigegeben, ohne neue Stimme: rund 10,5 Sekunden. Hinweis „Geschichte erfunden ...“ nur als Text im Schlussbild.
+- 30.12.2026: Schnitt fertig bis auf die Bilder des Nutzers (projects/vermieter-2027/remotion, Bildliste in `filmShots.ts`, fehlende Bilder als blaue Fläche mit Nummer). Untertitel, Kapitel, Beschreibung, Quiz und Infokarte fertig. Wenn die Bilder da sind: als PNG 1920 x 1080 nach `public/img` legen, rendern, Ton auf -14 LUFS, QC, dann Ask Studio.

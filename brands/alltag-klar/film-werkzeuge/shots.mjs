@@ -1,0 +1,11 @@
+import { renderStill, selectComposition, openBrowser } from '@remotion/renderer';
+import fs from 'fs';
+const [,, n, from, step] = process.argv; const B = '/tmp/claude-0/s/057311950301/scratchpad/bau/';
+const list = JSON.parse(fs.readFileSync(`${B}f_${n}.json`)).filter((_, i) => i % +step === +from);
+fs.mkdirSync(`${B}s_${n}`, { recursive: true });
+const browserExecutable = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
+const puppeteerInstance = await openBrowser('chrome', { browserExecutable });
+const serveUrl = `${B}b_${n}`; const composition = await selectComposition({ serveUrl, id: 'Film', puppeteerInstance });
+if (+from === 0) console.log(composition.durationInFrames);
+for (const [f, name] of list) await renderStill({ serveUrl, composition, frame: f, output: `${B}s_${n}/${name}.jpeg`, imageFormat: 'jpeg', scale: 0.25, puppeteerInstance });
+await puppeteerInstance.close({ silent: true });
