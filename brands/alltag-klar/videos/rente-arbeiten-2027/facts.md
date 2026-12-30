@@ -19,3 +19,5 @@ Die Seiten der Deutschen Rentenversicherung sind bis 28.12.2026, 7:30, und vom 3
 | Minijob: 633 Euro im Monat ab 2027 | § 8 Abs. 1a SGB IV: Mindestlohn × 130 / 3, aufgerundet. 14,60 × 130 / 3 = 632,67, also 633 | im Gesetz gelesen und gerechnet 30.12.2026 |
 
 Nicht im Film: Steuer beim Minijob (5 Prozent nur geplant), Nettolohn (hängt vom Fall ab), Grenzen bei Erwerbsminderung.
+
+30.12.2026: Jahressteuergesetz 2026 (BGBl. 2026 I Nr. 408) ändert bei § 3 Nr. 21 EStG nur Regeln zu Lohnkonto und Bescheinigung, nicht den Steuervorteil. Film passt.

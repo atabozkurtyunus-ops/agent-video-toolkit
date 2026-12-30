@@ -46,3 +46,4 @@ Links: verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabr
 - 25.12.2026, EStG § 35a: haushaltsnahe Dienste und Handwerker, nur Arbeitskosten (Abs. 5). Passt zum Film.
 - Damit sind alle Gesetzestexte direkt gelesen. Am 2.1.2027 kurz nachsehen, ob sich zum Jahreswechsel etwas geändert hat.
 - 30.12.2026, Vorprüfung vor dem 3.1.: BGB § 556, BetrKV § 2 Nr. 15, HeizkostenV § 7, CO2KostAufG § 7, EStG § 35a noch einmal geöffnet, unverändert. Die Prüfung am 02.01.2027 (nach dem Jahreswechsel) steht noch aus.
+- 30.12.2026, 17:20 Uhr: auch BetrKV § 1 geöffnet, unverändert. Bundesgesetzblatt 2026 I Nr. 390 bis 432 nach Titeln durchgesehen (Nr. 391, 402, 403 und 429 nicht erreichbar). Jahressteuergesetz 2026 (Nr. 408): § 35a EStG selbst unverändert. Keine Änderung am Film nötig.

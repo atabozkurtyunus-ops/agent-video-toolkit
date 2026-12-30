@@ -26,3 +26,5 @@ Aus dem Gesetzestext (25.12.2026):
 - Die Ausnahme für volle Festpreise steht **nicht im Gesetzestext**, sondern laut Verbraucherzentrale in der Begründung. Deshalb im
   Film: "muss der Anbieter nicht weitergeben", nicht "du bekommst sicher nichts".
 Nicht verwendet: Prognosen zum Gesamtpreis und Netzentgelte, die Quellen nennen verschiedene Werte.
+
+30.12.2026: Energierecht-Änderungsgesetz (BGBl. 2026 I Nr. 425) ändert § 118 EnWG nur in Abs. 8, 9 und 48, nicht die Regel zur Stromsteuer. Film passt. Die Gesetzesseite zeigt bis zum 1.1.2027 noch den alten Steuersatz.
