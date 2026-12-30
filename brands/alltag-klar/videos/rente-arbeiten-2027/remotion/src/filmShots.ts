@@ -15,10 +15,10 @@ export const SHOTS: Record<number, Shot[]> = {
   0: [[0, 'img/r2', 'in'], [1, 'img/r3', 'in'], [3, 'img/r2', 'c'], [5, 'img/r4', 'in'], [6, 'frage'], [7, 'kaffee', 'title']],
   1: [[0, 'px_kaffee_02', 'w'], [2, 'img/r8', 'in'], [3, 'img/r3', 'c'], [4, 'img/r1', 'in'], [6, 'arme', 'n', 0.4], [7, 'img/r4', 'out']],
   2: [[0, 'img/r1', 'c'], [1, 'tippt'], [3, 'px_laptop_04', 'w'], [3.6, 'klick'], [4, 'px_muenzen_09', 'w'], [5, 'img/r3', 'out'], [7, 's2_kuechentisch', 'w'], [8, 'px_dokument_09', 'w'], [9, 'px_kaffee_00', 'w'], [10, 'img/r4', 'c']],
-  3: [[0, 'px_brot_01', 'w'], [1, 'img/r8', 'out'], [2, 'px_dokument_09', 'w'], [3, 'px_muenzen_09', 'w', 1], [4, 'img/r1', 'in'], [6, 'klick', 'c'], [8, 'img/r2', 'out'], [9, 'frage', 'n', 1], [11, 'px_sparen_00', 'w'], [12, 'px_teig_01', 'w'], [13, 'zeigt'], [14, 'px_stift_03', 'w'], [15, 'img/r5', 'in'], [16, 'ordner', 'c']],
+  3: [[0, 'px_brot_01', 'w'], [1, 'img/r8', 'out'], [2, 'px_dokument_09', 'w'], [3, 'px_muenzen_09', 'w', 1], [4, 'img/r4', 'c'], [6, 'klick', 'c'], [8, 'img/r2', 'out'], [9, 'frage', 'n', 1], [11, 'px_sparen_00', 'w'], [12, 'px_teig_01', 'w'], [13, 'zeigt'], [14, 'px_stift_03', 'w'], [15, 'img/r1', 'c'], [16, 'ordner', 'c']],
   4: [[0, 'tippt', 'n', 1], [1, 'px_dokument_09', 'w'], [2, 'px_muenzen_09', 'w'], [3, 'arme', 'n', 0.2], [5, 'px_sanduhr_00', 'w'], [6, 'nk_w_lena_buero'], [7, 'px_kaffee_00', 'w'], [9, 'img/r3', 'in'], [10, 's2_kuechentisch', 'w'], [11, 'frage']],
-  5: [[0, 'klick'], [1, 'ordner', 'n', 1], [2, 'img/r1', 'out'], [3, 'zeigt'], [4, 'px_stift_03', 'w'], [5, 'px_teig_01', 'w'], [6, 'px_sparen_00', 'w', 0.5], [8, 'img/r5', 'c'], [10, 'arme', 'n', 0.4], [11, 'px_sanduhr_00', 'w', 1.5]],
-  6: [[0, 'img/r6', 'in'], [2, 'img/r6', 'c'], [3, 'px_teig_04', 'w'], [4, 'px_laptop_04', 'w'], [5, 'px_sanduhr_00', 'w', 1], [6, 'px_morgen_04', 'w'], [8, 'img/r7', 'in'], [9, 'px_teig_04', 'w', 2.5], [10, 'img/r7', 'c']],
+  5: [[0, 'klick'], [1, 'ordner', 'n', 1], [2, 'img/r8', 'in'], [3, 'zeigt'], [4, 'px_stift_03', 'w'], [5, 'px_teig_01', 'w'], [6, 'px_sparen_00', 'w', 0.5], [8, 'img/r1', 'in'], [10, 'arme', 'n', 0.4], [11, 'px_sanduhr_00', 'w', 1.5]],
+  6: [[0, 'px_stift_03', 'w'], [2, 'img/r2', 'out'], [3, 'px_teig_04', 'w'], [4, 'px_laptop_04', 'w'], [5, 'px_sanduhr_00', 'w', 1], [6, 'px_morgen_04', 'w'], [8, 'img/r7', 'in'], [9, 'px_teig_04', 'w', 2.5], [10, 'img/r7', 'c']],
   7: [[0, 'zeigt'], [1, 'frage'], [3, 'arme', 'n', 0.3]],
 };
 export const KEY: Record<string, string> = { '0-4': 'Rente kürzen', '2-3': 'beliebig viel', '2-6': 'nicht gekürzt', '3-1': '633 Euro', '3-3': '1.200 Euro', '3-7': 'Aktivrente', '3-11': '2.000 Euro', '5-6': 'steigt deine Rente' };

@@ -9,3 +9,4 @@
 - 30.12.2026: Schluss gekürzt und umgestellt (Abo, Frage, nächster Film), vom Nutzer freigegeben, ohne neue Stimme: rund 10,5 Sekunden. Hinweis „Geschichte erfunden ...“ nur als Text im Schlussbild.
 - 30.12.2026: Schnitt fertig bis auf die Bilder des Nutzers (projects/rente-2027/remotion, Bildliste in `filmShots.ts`, fehlende Bilder als blaue Fläche mit Nummer). Untertitel, Kapitel, Beschreibung, Quiz und Infokarte fertig. Wenn die Bilder da sind: als PNG 1920 x 1080 nach `public/img` legen, rendern, Ton auf -14 LUFS, QC, dann Ask Studio.
 - 30.12.2026: Bilder 1, 2, 7 und 9 vom Nutzer da und eingebaut. Es fehlen 3, 4, 5, 6 und 8.
+- 30.12.2026: Bilder 4 und 8 eingebaut. 5 und 6 durch vorhandene ersetzt. Es fehlt nur noch 3 (Lena bei der Mutter).
