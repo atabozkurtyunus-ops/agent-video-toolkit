@@ -9,4 +9,4 @@
 - 26.12.2026: Bilder 1 bis 3 vom Nutzer da (schock, wn, wl). Haut weniger rot, Haar heller, Schultern am Rand umgefärbt
   (bilder_angleichen.py, kostenlos). Lena schaut in Bild 3 etwas nach oben und lächelt: für die ernste Szene zweite Fassung erbeten.
 - 30.12.2026: Schluss im Skript gekürzt und umgestellt, vom Nutzer freigegeben. Der Ton hier ist noch der Platzhalter, echte Stimmen fehlen und brauchen eine eigene Kostenfreigabe.
-- 30.12.2026: Neue Fassung und Ton (höchstens 0,70 USD) freigegeben. Platzhalter liegen in `audio/film/platzhalter`. Lena und Nachbar werden vertont. Vom Nutzer gewählt: P1 (Anrufer), T1 (Tochter, langsamer gewünscht, auf 0,84 gesetzt). Alle Sätze vertont und mit Whisper geprüft, der Nutzer hört noch.
+- 30.12.2026: Neue Fassung und Ton (höchstens 0,70 USD) freigegeben. Platzhalter liegen in `audio/film/platzhalter`. Lena und Nachbar werden vertont. Vom Nutzer gewählt: P1 (Anrufer), T1 (Tochter, langsamer gewünscht, auf 0,84 gesetzt). Alle Sätze vertont und mit Whisper geprüft, Ton vom Nutzer freigegeben am 30.12.2026.
