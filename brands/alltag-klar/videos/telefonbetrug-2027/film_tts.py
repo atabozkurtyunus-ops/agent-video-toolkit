@@ -2,8 +2,10 @@
 # usage: film_tts.py gen <L|N> | film_tts.py join
 import json,os,re,subprocess,sys,shutil
 ROOT='/home/user/agent-video-toolkit'; P=f'{ROOT}/projects/telefonbetrug-2027'; O=f'{P}/audio/film'; SRC=f'{ROOT}/brands/alltag-klar/videos/telefonbetrug-2027/DREHBUCH-FILM.md'
-# N keeps his voice from the earlier films. P and T still need a reference voice before 'gen' (paid step, ask first).
-REF={'N':("Meiner kam erst im Januar, viel zu spät! Danach darf er meistens nichts mehr nachfordern.",f'{ROOT}/brands/alltag-klar/assets/voice-nachbar-ref.wav')}
+# N keeps his voice from the earlier films. P and T: designed voices, picked by the user on 30.12.2026. T is slowed down on request.
+REF={'N':("Meiner kam erst im Januar, viel zu spät! Danach darf er meistens nichts mehr nachfordern.",f'{ROOT}/brands/alltag-klar/assets/voice-nachbar-ref.wav'),
+     'P':("Hier spricht die Polizei. Ihre Tochter hatte einen schweren Unfall. Bitte bleiben Sie am Apparat und hören Sie mir genau zu.",f'{ROOT}/brands/alltag-klar/assets/voice-anrufer-ref.wav'),
+     'T':("Hallo Papa, ich bin bei der Arbeit. Ist etwas passiert? Mir geht es gut, mach dir keine Sorgen.",f'{ROOT}/brands/alltag-klar/assets/voice-tochter-ref.wav')}
 M='Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
 def lines():
     out=[]; sc=-1
@@ -48,7 +50,7 @@ if sys.argv[1]=='join':
             for _,i,w,s in X:
                 gap=0 if prev is None else (0.42 if prev!=w else 0.34); prev=w
                 a=f'{w_}/{sc}_{i}.wav'
-                subprocess.run(['ffmpeg','-y','-v','error','-i',path(sc,i),'-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,atempo='+('0.95' if w=='L' else '1.0')+(',highpass=f=300,lowpass=f=3400' if w in 'PT' else '')  # caller voices come out of the phone
+                subprocess.run(['ffmpeg','-y','-v','error','-i',path(sc,i),'-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,atempo='+({'L':'0.95','P':'0.94','T':'0.84'}.get(w,'1.0'))+(',highpass=f=300,lowpass=f=3400' if w in 'PT' else '')  # caller voices come out of the phone
                ,'-ar','44100','-ac','1','-c:a','pcm_s16le',a+'.a.wav'],check=True)
                 m=subprocess.run(['ffmpeg','-i',a+'.a.wav','-af','silenceremove=stop_periods=-1:stop_threshold=-40dB:stop_duration=0.08,volumedetect','-f','null','-'],capture_output=True,text=True).stderr
                 g=max(-10,min(14,-22-float([l for l in m.splitlines() if 'mean_volume' in l][-1].split('mean_volume:')[1].split()[0])))
