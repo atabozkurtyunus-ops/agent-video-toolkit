@@ -95,33 +95,36 @@ https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 (sa
 
 **Bundesrat oturumları 2027 [R]:** 29.1., 26.2., 19.3., 30.4., 11.6., 9.7., 24.9., 15.10., 19.11., 17.12. Her oturumdan sonra plan gözden geçirilir.
 
-## 3b. Haftada iki film (30.12.2026, öneri, Ask Studio ve kullanıcı onayı bekliyor)
+## 3b. Haftada iki film (30.12.2026, Ask Studio cevabından sonra 2. sürüm, kullanıcı onayı bekliyor)
 
-Günler: **Pazar 12:00** (büyük film) ve **Perşembe 17:00** (tek soru, 4 ila 5 dakika). Dayanak: rakip-analizi-2-film-2026-12-30.md.
-Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. İlk Perşembe filmi 4.2. Onaylanırsa bölüm 4'te bu tarihlerin yerine geçer.
+Günler: **Pazar 12:00** ve **Perşembe 18:00**. Dayanak: rakip-analizi-2-film-2026-12-30.md ve Ask Studio (30.12.2026): Perşembe 18:00 ile 19:00 arası "çok yüksek", Pazar 12:00 ile 14:00 arası "yüksek".
+Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölüm 4'te bu tarihlerin yerine geçer.
 
 | Tarih | Konu | Dayanak | Şart |
 |---|---|---|---|
-| Per 4.2. | Emeklilikte Minijob: ne kadar kazanabilirsin | 24,4 ve 2,6 kat | yüzde 5 vergi yalnız planlanıyor, yayından önce bak |
-| Paz 7.2. | İlaç katkı payı: ne zaman artık ödemezsin | 6,4 ve 1,7 kat | § 61 SGB V yeni hali Ocakta okunacak (30.12.'de site eski metni gösteriyordu) |
-| Per 11.2. | Kiracı hangi masrafı ödemez | 5,2 kat, kendi Shorts | |
-| Paz 14.2. | Hesap vekaleti: eşin hesabına ulaşabilir misin | hesap grubu 1,9 kat | |
-| Per 18.2. | Eş ölünce banka hesabına ne olur | Pott 1,2 Mio | 14.2. filminin devamı, sakin ton |
-| Paz 21.2. | Emekli ne zaman vergi beyanı vermek zorunda | 87,9 ve 5,9 kat | |
-| Per 25.2. | Finanzamt senin hakkında neyi zaten biliyor | Pott 1,3 Mio | 21.2. filminin devamı |
-| Paz 28.2. | Dul maaşı: çalışınca ne kadar kesilir | 38,8 ve 5,9 kat | Rentenversicherung sayfası 30.12.'de okundu |
-| Per 4.3. | Sözleşme uzadı: nasıl çıkılır | kendi Short 901, rakipte zayıf | |
-| Paz 7.3. | Erken emeklilik kaça mal olur | 4,5 kat | emeklilik reformu sürüyor, önce kanunu kontrol et |
-| Per 11.3. | Telefonda istemeden sözleşme | şikâyet verisi | |
-| Paz 14.3. | Ağır engellilik kimliği nasıl alınır | VdK 14 kat | Pflegegeld'in yerine: Pflege 0,5 kat ve kanun beklemede |
-| Per 18.3. | Gözlük, diş, ilaç: vergide geri alınır mı | smartsteuer 26.000, 1,4 kat | |
+| Per 4.2. | Emeklilikte Minijob: ne kadar kazanabilirsin | rakip 24,4 ve 2,6 kat | yüzde 5 vergi yalnız planlanıyor, yayından önce bak |
+| Paz 7.2. | İlaç katkı payı: ne zaman artık ödemezsin | rakip 6,4 ve 1,7 kat | § 61 SGB V yeni hali Ocakta okunacak |
+| Per 11.2. | Kiracı hangi masrafı ödemez | rakip 5,2 kat, kendi Short 1.009 | |
+| Paz 14.2. | Erken emeklilik kaça mal olur | rakip 4,5 kat, Ask Studio ilk 3 | emeklilik reformu sürüyor. Kanun belirsizse 21.2. ile yer değiştirir |
+| Per 18.2. | Sözleşme uzadı: nasıl çıkılır | kendi Short 901, Ask Studio ilk 3 | |
+| Paz 21.2. | Emekli ne zaman vergi beyanı vermek zorunda | rakip 87,9 ve 5,9 kat | |
+| Per 25.2. | Ağır engellilik kimliği nasıl alınır | VdK 14 kat | |
+| Paz 28.2. | Hesap vekaleti: eşin hesabına ulaşabilir misin | hesap grubu 1,9 kat | |
+| Per 4.3. | Gözlük, diş, ilaç: vergide geri alınır mı | smartsteuer 1,4 kat | vergi iadesi Short'umuz zayıftı (%9,69) |
+| Paz 7.3. | Dul maaşı: çalışınca ne kadar kesilir | rakip 38,8 ve 5,9 kat | Rentenversicherung sayfası 30.12.'de okundu |
+| Per 11.3. | Bankadan gelen sahte mesaj | Ask Studio: eksik konu (tahmin) | 24.1. filminin sayılarına bak |
+| Paz 14.3. | Eş ölünce banka hesabına ne olur | Pott 1,2 Mio | sakin ton |
+| Per 18.3. | açık, güncel yer | | |
 | Paz 21.3. | Emekli maaşından elde ne kalır | rakip videolar çok | Temmuz zammı açıklanınca |
-| Per 25.3. | açık, güncel yer | | |
+| Per 25.3. | Vasiyet: el yazısı yeter mi | Ask Studio: eksik konu (tahmin), miras grubu 1,0 kat | |
 | Paz 28.3. | Paskalya, film yok | | |
 
-**Yük:** Perşembe filmi için hedef en çok 8 yeni resim, kalan resimler eski filmlerden. Ses film başına en çok 0,50 USD, 14 film için en çok 7 USD. Her film için onay ayrı alınır.
-**Deneme:** 4 Perşembe filminden sonra (4.3.) Pazar ile karşılaştır: ilk 7 gün izlenme, ortalama izleme süresi, yeni abone. Perşembe filmleri Pazar filmlerinin yarısından azını alırsa ya da resimler yetişmezse haftada bire dön.
+**Yedek:** Finanzamt neyi biliyor (rakipte güçlü, Ask Studio bizde zayıf tahmin ediyor), telefonda istemeden sözleşme (Nisan), Pflegegeld (kanun yayımlanınca).
+**Süre:** Perşembe 5 ila 6 dakika, konu bitince film biter. Ask Studio 6 ila 8 diyor ama dayanağı iki film: 8:47'lik filmin %63,51'i yalnız 27 izlenmeden, 3:33'lük filmin %37,50'si 70 izlenmeden.
+**Yük:** Perşembe filmi için hedef en çok 8 yeni resim. Ses film başına en çok 0,50 USD, 14 film için en çok 7 USD. Her film için onay ayrı alınır.
+**Karar günü 4.3.:** Devam: tıklama en az %3 ve izlenen kısım en az %45. Haftada bire dönüş: tıklama %2'nin altında ya da izlenen kısım %35'in altında ya da resimler yetişmiyor. Arada kalırsa dört hafta daha. Bugünkü değerler: %2,13 ve %50,09, toplam yalnız 97 izlenme.
 **Yetiştirme:** Film yayından 5 gün önce hazır değilse o Perşembe boş kalır. Yarım film çıkmaz.
+**Short:** Perşembe 20:00'deki Short aynı günün filmine bağlanır.
 Yeni kira hukuku ayrı film olmayacak: Bundesrat 29.1. karar verirse Short.
 
 ## 4. Yayın takvimi: iki haftada bir Pazar 12:00

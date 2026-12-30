@@ -38,5 +38,5 @@ Konu grupları başlıktaki kelimeyle ayrıldı, bazı filmler yanlış gruba d�
 
 ## Karar
 
-**Pazar 12:00 ve Perşembe 17:00.** Perşembe, Ask Studio'ya göre izleyicimizin en aktif olduğu günlerden biri (18:00 ile 22:00).
+**Pazar 12:00 ve Perşembe 18:00** (Ask Studio cevabından önce 17:00 idi). Perşembe, Ask Studio'ya göre izleyicimizin en aktif olduğu günlerden biri (18:00 ile 22:00).
 Film aktif saatten önce çıkar, 20:00'deki Short aynı filme bağlanır.

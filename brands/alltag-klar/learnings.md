@@ -225,3 +225,9 @@ geliked. Gelesen vom Screenshot.
 - „Lena soll ...“ als erster Satz ist eine Vermutung (64 % bei nur 42 Aufrufen). Mit mehreren Shorts testen.
 - 2,3 % kommen wieder. Abends 18 bis 22 Uhr ist am meisten los, 20 Uhr passt.
 - Flug-Filme im Jahresplan (25.7. und 17.10.) vor der Produktion neu prüfen.
+
+## Ask Studio, 20.11. bis 28.12.2026 (vom Nutzer eingefügt am 30.12.2026)
+- Shorts 13.231 Aufrufe (99,27 %), lange Videos 97 (0,73 %). Lange Videos: Klickrate 2,13 %, im Schnitt 2:29 Minuten, 50,09 % gesehen.
+- Führerschein (3:33): 70 Aufrufe, 37,50 % gesehen. Was ändert sich 2027 (8:47): 27 Aufrufe, 63,51 % gesehen. Zu wenig Daten für eine Regel zur Länge.
+- Aktiv: Sonntag 12 bis 14 Uhr hoch, Donnerstag 18 bis 19 und 20 bis 23 Uhr sehr hoch. Auch Montag und Mittwoch 19 bis 21 Uhr stark.
+- Vertrag verlängert: Short mit 901 Aufrufen. Geld vom Finanzamt zurück: 9,69 % weiter angesehen, schwach.
