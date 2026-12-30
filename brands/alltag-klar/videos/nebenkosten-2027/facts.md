@@ -45,3 +45,4 @@ Links: verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabr
 - 25.12.2026, BetrKV § 2: Nr. 4 Pflege und Prüfung der Heizung umlegbar; Nr. 15 Kabelgebühren nur bis 30. Juni 2024. Passt.
 - 25.12.2026, EStG § 35a: haushaltsnahe Dienste und Handwerker, nur Arbeitskosten (Abs. 5). Passt zum Film.
 - Damit sind alle Gesetzestexte direkt gelesen. Am 2.1.2027 kurz nachsehen, ob sich zum Jahreswechsel etwas geändert hat.
+- 30.12.2026, Vorprüfung vor dem 3.1.: BGB § 556, BetrKV § 2 Nr. 15, HeizkostenV § 7, CO2KostAufG § 7, EStG § 35a noch einmal geöffnet, unverändert. Die Prüfung am 02.01.2027 (nach dem Jahreswechsel) steht noch aus.
