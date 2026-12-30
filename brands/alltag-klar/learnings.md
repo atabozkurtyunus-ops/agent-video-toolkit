@@ -231,3 +231,8 @@ geliked. Gelesen vom Screenshot.
 - Führerschein (3:33): 70 Aufrufe, 37,50 % gesehen. Was ändert sich 2027 (8:47): 27 Aufrufe, 63,51 % gesehen. Zu wenig Daten für eine Regel zur Länge.
 - Aktiv: Sonntag 12 bis 14 Uhr hoch, Donnerstag 18 bis 19 und 20 bis 23 Uhr sehr hoch. Auch Montag und Mittwoch 19 bis 21 Uhr stark.
 - Vertrag verlängert: Short mit 901 Aufrufen. Geld vom Finanzamt zurück: 9,69 % weiter angesehen, schwach.
+
+## Ask Studio zu Beschreibungen und Kommentaren (30.12.2026)
+- Lange Videos, 90 Tage: 72,22 % der Aufrufe über Startseite und Vorschläge, 6,25 % über die Suche. Suchzuschauer blieben im Schnitt 8:46 Minuten, aber das sind nur sehr wenige Menschen.
+- Ja-oder-Nein-Fragen bekommen fast keine Antworten. Besser: nummerierte Auswahl oder „Was würdest du tun?“.
+- Suchwort in die ersten zwei Sätze. Suchbegriffe nur, wenn der Film das Thema wirklich zeigt (nicht übernommen: Schloss austauschen, Hausfriedensbruch).
