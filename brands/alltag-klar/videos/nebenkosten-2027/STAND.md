@@ -2,6 +2,7 @@
 
 - 27.12.2026: **Hochgeladen und geplant** (Meldung der Shorts-Session): https://www.youtube.com/watch?v=r0XHt0L0Hjs, öffentlich So 03.01.2027, 12:00. Der alte Film S6zgoRQygck ist privat und nicht mehr geplant.
 - 30.12.2026: **Neue Fassung nebenkosten-film-19.mp4** (Bilder mit fremdem Text ersetzt, Hinweis von Ask Studio). Neu: Pixabay 26452 MattHrusc, 98141 adamlapunik, 29483 Engin_Akyurt. Noch nicht hochgeladen, Freigabe offen.
+- 30.12.2026: Auf dem Fernseher (px_antenne_00) war russische Schrift lesbar. Die Shorts-Session hat sie entfernt: **nebenkosten-film-20** ist als 2gXBYpL9noc privat hochgeladen, ohne Termin. Ask Studio: bereit. Tausch gegen r0XHt0L0Hjs wartet auf den Nutzer. film-20 liegt nur auf dem PC.
 - 27.12.2026: **Aktuelle Fassung nebenkosten-film-18.mp4**: keine Lippenclips, Gesicht passt zum Satz, weniger Wiederholungen (Pixabay-Clips). **Vom Nutzer freigegeben am 27.12.2026.** Ältere Fassungen nicht hochladen.
 - 27.12.2026: **Aktuelle Fassung nebenkosten-film-13.mp4** (4:18) ohne Beraterin. Text und Ton freigegeben, QC bestanden (-14,0 LUFS). Film wartet auf Freigabe, danach Tausch von S6zgoRQygck. Ältere Fassungen nicht hochladen.
 - 25.12.2026: **Vom Nutzer freigegeben: nebenkosten-film-7.mp4** (4:07, -14,0 LUFS, 0 Fehler). Gesetzestexte am 25.12. direkt gelesen, alles passt; am 2.1. kurz nachsehen. Titelbild ist gewählt: kapak_B (blau), im Test gegen kapak_C, dann Upload durch den Nutzer für den 3.1.2027, 12:00 (Gegenschuss: Lena vor den Briefkästen und vor dem Regal,
