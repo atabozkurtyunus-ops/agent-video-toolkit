@@ -38,7 +38,7 @@ ANGEPINNTER KOMMENTAR
 Was würdest du tun, wenn dein Vermieter plötzlich in deinem Flur steht? 1: freundlich schreiben, 2: sofort anrufen, 3: zum Mieterverein gehen.
 
 KAPAK
-Hauptbild: „Darf er das?“ Test: „Einfach rein?“ (Bild 21 fehlt noch)
+Hauptbild: kapak/kapak_A.png „Darf er das?“ Test: kapak_B.png „Einfach rein?“
 
 PLAYLIST
 Vorschlag: Wohnung & Miete
