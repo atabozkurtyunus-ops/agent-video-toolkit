@@ -95,7 +95,7 @@ https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 (sa
 
 **Bundesrat oturumları 2027 [R]:** 29.1., 26.2., 19.3., 30.4., 11.6., 9.7., 24.9., 15.10., 19.11., 17.12. Her oturumdan sonra plan gözden geçirilir.
 
-## 3b. Haftada iki film (30.12.2026, Ask Studio cevabından sonra 2. sürüm, kullanıcı onayı bekliyor)
+## 3b. Haftada iki film (kullanıcı onayladı: 30.12.2026)
 
 Günler: **Pazar 12:00** ve **Perşembe 18:00**. Dayanak: rakip-analizi-2-film-2026-12-30.md ve Ask Studio (30.12.2026): Perşembe 18:00 ile 19:00 arası "çok yüksek", Pazar 12:00 ile 14:00 arası "yüksek".
 Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölüm 4'te bu tarihlerin yerine geçer.
