@@ -141,3 +141,4 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - Übergabe an die Shorts-Session (Regel des Nutzers, gemeldet am 28.12.2026): zusätzlich 3 Quizfragen mit Antworten, einer Zeile Erklärung und Zeitangabe (nur Inhalt des Videos, am Gesetz geprüft) und eine Idee für eine Infokarte mit Zeitangabe. Auch das fertige Video geht vor der Frage nach dem Hochladen an Ask Studio.
 
 - Seit 30.12.2026: In der Mitte jedes Films eine zweite offene Frage, die später beantwortet wird. Nach der letzten Antwort höchstens 15 Sekunden bis zum Ende.
+- Stockclips vor dem Einbau groß ansehen (Anfang und Mitte): kein lesbarer fremder Text, keine englischen Kalender. Gesperrt: px_stift_06 (Bankbeleg aus Brasilien), px_buch_04 (ungarisch), px_kalender_02 und px_kalender_05 (englisch). Am 30.12.2026 in zwei geplanten Filmen gefunden, erst durch Ask Studio.
