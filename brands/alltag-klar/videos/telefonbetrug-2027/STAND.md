@@ -12,3 +12,4 @@
 - 30.12.2026: Neue Fassung und Ton (höchstens 0,70 USD) freigegeben. Platzhalter liegen in `audio/film/platzhalter`. Lena und Nachbar werden vertont. Vom Nutzer gewählt: P1 (Anrufer), T1 (Tochter, langsamer gewünscht, auf 0,84 gesetzt). Alle Sätze vertont und mit Whisper geprüft, Ton vom Nutzer freigegeben am 30.12.2026.
 - 30.12.2026: Schnitt fertig bis auf die Bilder des Nutzers (projects/telefonbetrug-2027/remotion, Bildliste in `filmShots.ts`, fehlende Bilder als blaue Fläche mit Nummer). Untertitel, Kapitel, Beschreibung, Quiz und Infokarte fertig. Wenn die Bilder da sind: als PNG 1920 x 1080 nach `public/img` legen, rendern, Ton auf -14 LUFS, QC, dann Ask Studio.
 - 30.12.2026: Bild 12 eingebaut (nah, Küche der Mutter). Es fehlen 10, 11, 13.
+- 31.12.2026: Alle Bilder da. **telefonbetrug-film-2.mp4** fertig (3:16 Minuten, QC PASS). Lächelnde Bilder an ernsten Stellen ersetzt. Wartet auf den Nutzer, danach Ask Studio.

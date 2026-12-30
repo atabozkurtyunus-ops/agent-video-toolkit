@@ -9,3 +9,4 @@
 - 30.12.2026: Bilder 14, 19 und 21 vom Nutzer da und eingebaut, Titelbild fertig. Es fehlen 15, 16, 17, 18 und 20.
 - 30.12.2026: Bild 15 eingebaut. Es fehlen 16, 17, 18, 20.
 - 30.12.2026: **vermieter-film-2.mp4** fertig (2:50 Minuten, -14 LUFS, QC PASS, jede Szene angesehen). Bild 17 zeigte das Gesicht des Vermieters und wurde ersetzt. Wartet auf den Nutzer, danach Ask Studio.
+- 31.12.2026: Der Nutzer findet die Stimme des Vermieters schlecht (künstlich gesenkt). Neue Proben V1 und V2 erstellt (Freigabe höchstens 0,10 USD), der Nutzer wählt. Danach film-3.

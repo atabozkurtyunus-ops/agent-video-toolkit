@@ -15,11 +15,11 @@ export const SHOTS: Record<number, Shot[]> = {
   0: [[0, 'img/schock', 'in'], [2, 'img/t10', 'in'], [3, 'img/schock', 'c'], [5, 'frage'], [6, 'kaffee', 'title']],
   1: [[0, 'px_kaffee_02', 'w'], [1, 'img/t12', 'c'], [3, 'nk_q_ruhig'], [5, 'img/t12', 'c'], [6, 'nk_q_ruhig', 'c', 1.5], [8, 'tippt'], [9, 'frage', 'n', 1]],
   2: [[0, 'img/n1', 'in'], [2, 'nk_x_lena_treppe', 'w'], [3, 'img/n1', 'c'], [5, 'px_treppenhaus_00', 'w']],
-  3: [[0, 'px_telefon_10', 'w'], [1, 'img/schock', 'out'], [3, 'img/wn', 'c'], [5, 'px_lampe_02', 'w'], [7, 'px_muenzen_09', 'w'], [8, 'img/wn', 'in'], [10, 'img/t10', 'c'], [13, 'arme', 'n', 0.4], [15, 'img/t13', 'in'], [16, 'img/schock', 'c'], [17, 'img/t13', 'c'], [18, 'px_telefonalt_03', 'w'], [19, 'px_lampe_02', 'w', 1]],
-  4: [[0, 'img/wn', 'out'], [2, 'img/t10', 'out'], [3, 'ordner'], [4, 'px_blumen_04', 'w'], [5, 'px_telefonalt_03', 'w', 1], [7, 'img/t11', 'in'], [10, 'img/t11', 'c'], [14, 'img/t10', 'in'], [16, 'px_telefon_10', 'w', 1.5]],
-  5: [[0, 'px_kaffee_00', 'w'], [2, 'arme', 'n', 0.2], [3, 'px_sanduhr_00', 'w'], [4, 's2_kuechentisch', 'w'], [5, 'zeigt'], [6, 'img/wn', 'c'], [7, 'klick'], [8, 'nk_k_brief'], [9, 'px_kaffee_00', 'w', 2], [11, 'img/t11', 'out'], [12, 'img/wl', 'out'], [13, 'nk_a_briefkasten']],
+  3: [[0, 'px_telefon_10', 'w'], [1, 'img/schock', 'out'], [5, 'px_lampe_02', 'w'], [7, 'px_muenzen_09', 'w'], [8, 'img/schock', 'in'], [10, 'img/t10', 'c'], [13, 'arme', 'n', 0.4], [15, 'img/t13', 'in'], [17, 'img/t13', 'c'], [18, 'px_telefonalt_03', 'w'], [19, 'px_lampe_02', 'w', 1]],
+  4: [[0, 'px_telefon_10', 'w', 0.5], [2, 'img/t10', 'out'], [3, 'ordner'], [4, 'px_blumen_04', 'w'], [5, 'px_telefonalt_03', 'w', 1], [7, 'img/t11', 'in'], [10, 'img/t11', 'c'], [14, 'img/t10', 'in'], [16, 'px_telefon_10', 'w', 1.5]],
+  5: [[0, 'px_kaffee_00', 'w'], [2, 'arme', 'n', 0.2], [3, 'px_sanduhr_00', 'w'], [4, 's2_kuechentisch', 'w'], [5, 'zeigt'], [6, 'px_lampe_02', 'w', 1], [7, 'klick'], [8, 'nk_k_brief'], [9, 'px_kaffee_00', 'w', 2], [11, 'px_kaffee_02', 'w', 1], [12, 'img/wl', 'out'], [13, 'nk_a_briefkasten']],
   6: [[0, 'nk_a_briefkasten', 'c', 0.3], [1, 'img/lt', 'in'], [2, 'frage'], [3, 'img/nb', 'in'], [4, 's2_kuechentisch', 'w'], [4.5, 'tippt', 'n', 1], [5, 'img/nb', 'c'], [6, 'nk_x_lena_treppe', 'z', 0.5], [7, 'px_dokument_09', 'w'], [8, 'nk_k_brief', 'n', 0.5], [9, 'nk_q_ruhig', 'n', 1]],
-  7: [[0, 'px_telefon_10', 'w'], [1, 'img/t11', 'in'], [3, 'px_blumen_04', 'w', 2], [5, 'px_telefonalt_03', 'w'], [6, 'img/wl', 'in'], [7, 'px_kaffee_02', 'w', 1]],
+  7: [[0, 'px_lampe_02', 'w'], [1, 'img/t11', 'in'], [3, 'px_blumen_04', 'w', 2], [5, 'px_telefonalt_03', 'w'], [6, 'img/wl', 'in'], [7, 'px_kaffee_02', 'w', 1]],
   8: [[0, 'px_telefonalt_03', 'w', 1], [1, 'px_telefon_10', 'w', 2], [2, 'px_muenzen_09', 'w'], [3, 'zeigt'], [4, 'teilt'], [6, 'frage']],
 };
 export const KEY: Record<string, string> = { '3-15': 'Leg auf!', '4-6': 'gefälscht', '4-16': '110', '5-4': 'sofort auflegen', '5-8': 'Kennwort', '6-4': 'nicht zahlen', '6-7': 'kostenlose Musterbriefe', '6-9': 'Ich höre Sie', '8-0': 'Auflegen', '8-1': 'Selbst anrufen', '8-2': 'Kein Geld' };
