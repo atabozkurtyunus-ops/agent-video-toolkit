@@ -85,10 +85,10 @@ Titelbild: Vermieter im Flur mit Schlüssel, Text „Darf er das?“ (nicht unte
 
 ## 7. Schluss / Kapanış
 
+Als Text im Schlussbild, groß, mindestens 5 Sekunden: „Geschichte erfunden. Regeln echt. Quellen in der Beschreibung.“ (Nutzer, 30.12.2026)
+
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Nächste Woche stehe ich in der Apotheke. Und zahle plötzlich mehr. | Haftaya eczanedeyim. Ve birden daha çok ödüyorum. |
-| L | Abonniere Alltag Klar, dann verpasst du es nicht. | Alltag Klar'a abone ol, kaçırma. |
-| L | Meine Geschichte ist erfunden. Die Regeln sind echt. | Hikâyem uydurma. Kurallar gerçek. |
-| L | Alle Quellen stehen in der Beschreibung. | Bütün kaynaklar açıklamada. |
+| L | Abonniere Alltag Klar. | Alltag Klar'a abone ol. |
 | L | Hat dein Vermieter noch einen Schlüssel? Schreib es in die Kommentare. | Ev sahibinde hâlâ anahtarın var mı? Yorumlara yaz. |
+| L | Nächste Woche stehe ich in der Apotheke. Und zahle plötzlich mehr. | Haftaya eczanedeyim. Ve birden daha çok ödüyorum. |

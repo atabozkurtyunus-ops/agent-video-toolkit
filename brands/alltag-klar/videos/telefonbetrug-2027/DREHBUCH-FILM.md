@@ -117,13 +117,13 @@ Beim Nachbarn. Das Telefon klingelt wieder.
 
 ## 8. Schluss / Kapanış
 
+Als Text im Schlussbild, groß, mindestens 5 Sekunden: „Geschichte erfunden. Regeln echt. Quellen in der Beschreibung.“ (Nutzer, 30.12.2026)
+
 Lena schaut in die Kamera.
 
 | | Deutsch | Türkçe |
 |---|---|---|
 | L | Also: Auflegen. Selbst anrufen. Niemals Geld an Fremde geben. | Yani: Kapat. Kendin ara. Yabancılara asla para verme. |
-| L | Meine Geschichte ist erfunden. Die Tricks und die Regeln sind echt. | Hikâyem uydurma. Hileler ve kurallar gerçek. |
-| L | Alle Quellen stehen in der Beschreibung. | Bütün kaynaklar açıklamada. |
-| L | Wen in deiner Familie willst du warnen? Schick das Video weiter. | Ailende kimi uyarmak istersin? Videoyu ona gönder. |
 | L | Und abonniere Alltag Klar. | Ve Alltag Klar'a abone ol. |
+| L | Wen in deiner Familie willst du warnen? Schick das Video weiter. | Ailende kimi uyarmak istersin? Videoyu ona gönder. |
 | L | Unbekannte Nummer: Gehst du ran oder lässt du es klingeln? Schreib es in die Kommentare. | Bilinmeyen numara: Açar mısın, yoksa çalsın mı dersin? Yorumlara yaz. |

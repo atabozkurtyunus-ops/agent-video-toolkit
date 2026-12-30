@@ -92,13 +92,13 @@ Bild: Wer zuhört, ist zu sehen. Kein Lächeln beim Lesen. Kein Bild öfter als 
 
 ## 7. Schluss / Kapanış
 
+Als Text im Schlussbild, groß, mindestens 5 Sekunden: „Geschichte erfunden. Regeln echt. Quellen in der Beschreibung.“ (Nutzer, 30.12.2026)
+
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Meine Geschichte ist erfunden. Die Regeln sind echt. | Hikâyem uydurma. Kurallar gerçek. |
-| L | Alle Quellen stehen in der Beschreibung. | Bütün kaynaklar açıklamada. |
+| L | Abonniere Alltag Klar. | Alltag Klar'a abone ol. |
 | L | Würdest du in der Rente noch arbeiten? Schreib es in die Kommentare. | Emeklilikte yine de çalışır mıydın? Yorumlara yaz. |
 | L | Nächste Woche ruft jemand bei meinem Nachbarn an. Er will sein ganzes Geld. | Haftaya biri komşumu arıyor. Bütün parasını istiyor. |
-| L | Abonniere Alltag Klar, dann verpasst du es nicht. | Alltag Klar'a abone ol, kaçırma. |
 
 ## Titel und Bild (Vorschläge)
 
