@@ -95,26 +95,33 @@ https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 (sa
 
 **Bundesrat oturumları 2027 [R]:** 29.1., 26.2., 19.3., 30.4., 11.6., 9.7., 24.9., 15.10., 19.11., 17.12. Her oturumdan sonra plan gözden geçirilir.
 
-## Sıradaki iş (kullanıcı, 28.12.2026: "haftada 2 olsun, tarihleri sen belirle, rakip analizi yap ama çarşambadan sonra")
+## 3b. Haftada iki film (30.12.2026, öneri, Ask Studio ve kullanıcı onayı bekliyor)
 
-30.12.2026'dan sonra, kullanıcı yazınca: 1. Rakip analizi (55 yaş üstü, kira, para, emeklilik; hangi gün ve sıklık tutuyor). 2. Haftada iki uzun film için tarihli plan. 3. Planı Ask Studio promptuyla birlikte göster.
+Günler: **Pazar 12:00** (büyük film) ve **Perşembe 17:00** (tek soru, 4 ila 5 dakika). Dayanak: rakip-analizi-2-film-2026-12-30.md.
+Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. İlk Perşembe filmi 4.2. Onaylanırsa bölüm 4'te bu tarihlerin yerine geçer.
 
-## 3b. Ocak ile mart arası haftalık plan (27.12.2026, öneri, kullanıcı onayı bekliyor)
+| Tarih | Konu | Dayanak | Şart |
+|---|---|---|---|
+| Per 4.2. | Emeklilikte Minijob: ne kadar kazanabilirsin | 24,4 ve 2,6 kat | yüzde 5 vergi yalnız planlanıyor, yayından önce bak |
+| Paz 7.2. | İlaç katkı payı: ne zaman artık ödemezsin | 6,4 ve 1,7 kat | § 61 SGB V yeni hali Ocakta okunacak (30.12.'de site eski metni gösteriyordu) |
+| Per 11.2. | Kiracı hangi masrafı ödemez | 5,2 kat, kendi Shorts | |
+| Paz 14.2. | Hesap vekaleti: eşin hesabına ulaşabilir misin | hesap grubu 1,9 kat | |
+| Per 18.2. | Eş ölünce banka hesabına ne olur | Pott 1,2 Mio | 14.2. filminin devamı, sakin ton |
+| Paz 21.2. | Emekli ne zaman vergi beyanı vermek zorunda | 87,9 ve 5,9 kat | |
+| Per 25.2. | Finanzamt senin hakkında neyi zaten biliyor | Pott 1,3 Mio | 21.2. filminin devamı |
+| Paz 28.2. | Dul maaşı: çalışınca ne kadar kesilir | 38,8 ve 5,9 kat | Rentenversicherung sayfası 30.12.'de okundu |
+| Per 4.3. | Sözleşme uzadı: nasıl çıkılır | kendi Short 901, rakipte zayıf | |
+| Paz 7.3. | Erken emeklilik kaça mal olur | 4,5 kat | emeklilik reformu sürüyor, önce kanunu kontrol et |
+| Per 11.3. | Telefonda istemeden sözleşme | şikâyet verisi | |
+| Paz 14.3. | Ağır engellilik kimliği nasıl alınır | VdK 14 kat | Pflegegeld'in yerine: Pflege 0,5 kat ve kanun beklemede |
+| Per 18.3. | Gözlük, diş, ilaç: vergide geri alınır mı | smartsteuer 26.000, 1,4 kat | |
+| Paz 21.3. | Emekli maaşından elde ne kalır | rakip videolar çok | Temmuz zammı açıklanınca |
+| Per 25.3. | açık, güncel yer | | |
+| Paz 28.3. | Paskalya, film yok | | |
 
-Ask Studio cevabı (27.12.2026) ve kaynak kontrolüyle hazırlandı. Onaylanırsa bu tarihler için bölüm 4'teki satırların yerine geçer.
-
-| Pazar 12:00 | Konu | Dayanak |
-|---|---|---|
-| 31.1. | Vermieter: neyi yapamaz (kullanıcı seçti, 27.12.2026) | Kendi Shorts'larımız 627 ile 1.009 arası (Ask Studio) |
-| 7.2. | İlaç katkı payı arttı: ne zaman artık ödemezsin | 1.1.2027'den beri paket başına en az 7,50, en çok 15 euro (Verbraucherzentrale, okundu 27.12.2026). GegenHartz videosu 164.000, 1,7 kat |
-| 14.2. | Hesap vekaleti: eşin hesabına ulaşabilir misin | Pott videosu 1,0 Mio, 5,8 kat; aynı alanda zayıf örnek de var |
-| 21.2. | Sözleşme uzadı: nasıl çıkılır | Short 901 izlenme (Ask Studio) |
-| 28.2. | Steuererklärung: emekliler ne zaman vermek zorunda | takvim; Short yalnız 461 |
-| 7.3. | Telefonda istemeden sözleşme | 24.1. filminden altı hafta sonra |
-| 14.3. | Pflegegeld nasıl alınır | tahmin; yeni kanunun yayımlanması beklenmeli |
-| 21.3. | Emekli maaşından elde ne kalır | rakip videolar çok; Temmuz zammı açıklanınca güncel |
-| 28.3. | Paskalya Pazarı, güncel yer | boş |
-
+**Yük:** Perşembe filmi için hedef en çok 8 yeni resim, kalan resimler eski filmlerden. Ses film başına en çok 0,50 USD, 14 film için en çok 7 USD. Her film için onay ayrı alınır.
+**Deneme:** 4 Perşembe filminden sonra (4.3.) Pazar ile karşılaştır: ilk 7 gün izlenme, ortalama izleme süresi, yeni abone. Perşembe filmleri Pazar filmlerinin yarısından azını alırsa ya da resimler yetişmezse haftada bire dön.
+**Yetiştirme:** Film yayından 5 gün önce hazır değilse o Perşembe boş kalır. Yarım film çıkmaz.
 Yeni kira hukuku ayrı film olmayacak: Bundesrat 29.1. karar verirse Short.
 
 ## 4. Yayın takvimi: iki haftada bir Pazar 12:00

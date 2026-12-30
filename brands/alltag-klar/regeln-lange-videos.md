@@ -139,3 +139,5 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - Ein Prompt für alles (Nutzer, 27.12.2026): Jeder Skript-Prompt für Ask Studio enthält immer zusammen Titelauswahl, Titelbild mit Textauswahl und das ganze Skript. Nie getrennt. Danach dieselbe Kombination noch einmal als Endkontrolle.
 - Ask Studio schneidet lange Prompts am Ende ab (27.12.2026). Deshalb: zuerst die Fragen, dann Titel und Titelbild, das Skript ganz am Schluss.
 - Übergabe an die Shorts-Session (Regel des Nutzers, gemeldet am 28.12.2026): zusätzlich 3 Quizfragen mit Antworten, einer Zeile Erklärung und Zeitangabe (nur Inhalt des Videos, am Gesetz geprüft) und eine Idee für eine Infokarte mit Zeitangabe. Auch das fertige Video geht vor der Frage nach dem Hochladen an Ask Studio.
+
+- Seit 30.12.2026: In der Mitte jedes Films eine zweite offene Frage, die später beantwortet wird. Nach der letzten Antwort höchstens 15 Sekunden bis zum Ende.
