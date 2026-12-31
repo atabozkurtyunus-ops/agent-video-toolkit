@@ -153,3 +153,4 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - Ein Haus, ein Treppenhaus: `px_treppenhaus_00` (rotes Geländer) passt nicht zum Altbau und ist gesperrt.
 - `zeigt` (Finger nach oben) nur, wenn dort etwas steht, also beim Abo-Knopf. Nicht bei „Nein“ oder „Auch nicht“.
 - `nk_q_ruhig` (verzogener Mund, Augen zu) ist gesperrt.
+- Vor jeder Abgabe: zu jedem gesprochenen Satz ein Bild aus dem fertigen Film ziehen und einzeln prüfen: Zeigt das Bild genau, was der Satz sagt? Passt das Gesicht? Passt der Ort zu den anderen Bildern? Erst dann geht der Film an den Nutzer.
