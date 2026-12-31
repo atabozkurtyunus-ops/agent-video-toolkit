@@ -16,10 +16,10 @@ KAPITEL
 0:00 Der Vermieter steht im Flur
 0:13 Nur kurz nachsehen?
 0:35 Bei meinem Nachbarn auch
-0:57 Darf er einen Schlüssel behalten?
+0:56 Darf er einen Schlüssel behalten?
 1:30 Was ist im Urlaub?
-1:51 Mein Brief an den Vermieter
-2:15 Montag, zehn Uhr
+1:50 Mein Brief an den Vermieter
+2:14 Montag, zehn Uhr
 
 Quellen (geprüft am 27.12.2026):
 Deutscher Mieterbund: https://mieterbund.de/aktuelles/meldungen/urlaub-und-ferienzeit/
@@ -44,7 +44,7 @@ PLAYLIST
 Vorschlag: Wohnung & Miete
 
 BEIM HOCHLADEN
-"Veränderte oder synthetische Inhalte": Ja. Endscreen: von 2:37 bis zum Ende, rechts unter dem Text (ab Höhe 400 von 1080).
+"Veränderte oder synthetische Inhalte": Ja. Endscreen: von 2:36 bis zum Ende, rechts unter dem Text (ab Höhe 400 von 1080).
 
 QUIZ (nur Inhalt des Videos)
 1. Hat der Vermieter ein Recht auf einen Schlüssel? Antwort: nein. Erklärung: Er darf ihn nur behalten, wenn du zustimmst. Zeit: 1:01
