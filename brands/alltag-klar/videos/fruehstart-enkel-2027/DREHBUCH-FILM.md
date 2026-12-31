@@ -1,6 +1,6 @@
 # Drehbuch: Frühstart-Rente: Bekommt dein Enkel wirklich 53.000 Euro?
 
-Entwurf vom 31.12.2026. Von Ask Studio geprüft am 31.12.2026 (Thema, Termin, Einstieg gut). Noch nicht vom Nutzer freigegeben. Geplant: Do 21.01.2027, 18:00.
+Entwurf vom 31.12.2026. Von Ask Studio geprüft am 31.12.2026 (Thema, Termin, Einstieg gut). **Skript, Titel, Titelbild und Ton (höchstens 0,50 USD) vom Nutzer freigegeben am 31.12.2026.** Geplant: Do 21.01.2027, 18:00.
 Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72, vorhandene Stimme). Keine Karten.
 
 ## 0. Einstieg / Giriş

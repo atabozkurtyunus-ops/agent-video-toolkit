@@ -15,3 +15,4 @@
 - 31.12.2026: Alle Bilder da. **telefonbetrug-film-2.mp4** fertig (3:16 Minuten, QC PASS). Lächelnde Bilder an ernsten Stellen ersetzt. Wartet auf den Nutzer, danach Ask Studio.
 - 31.12.2026: **telefonbetrug-film-4.mp4** ersetzt film-2: fünf Bilder passend zum Satz getauscht (Gesicht am Telefon, Finger, Treppenhaus). Wartet auf den Nutzer.
 - 31.12.2026: Ask Studio zum fertigen Film: Titelbild „Leg auf!“ sehr stark, Einstieg sehr stark, Schluss passt. Titelvorschlag „Polizei am Telefon? So schützt du dich vor Schockanrufen“ liegt beim Nutzer. Hinweis vor 2:14 ist schon da („Eine Woche später lache ich nicht mehr“). Sorge bei 0:13 bis 0:37: Film bleibt, nach der Veröffentlichung dort die Zuschauerbindung ansehen.
+- 31.12.2026: Neuer Titel vom Nutzer freigegeben („Hepsi tamam“): „Polizei am Telefon? So schützt du dich vor Schockanrufen“.
