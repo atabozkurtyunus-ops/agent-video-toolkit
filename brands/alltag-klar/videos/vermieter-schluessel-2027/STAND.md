@@ -11,4 +11,4 @@
 - 30.12.2026: **vermieter-film-2.mp4** fertig (2:50 Minuten, -14 LUFS, QC PASS, jede Szene angesehen). Bild 17 zeigte das Gesicht des Vermieters und wurde ersetzt. Wartet auf den Nutzer, danach Ask Studio.
 - 31.12.2026: Der Nutzer findet die Stimme des Vermieters schlecht (künstlich gesenkt). Neue Proben V1 und V2 erstellt (Freigabe höchstens 0,10 USD), der Nutzer wählt. Danach film-3.
 - 31.12.2026: **vermieter-film-3.mp4** fertig: neue Stimme V1 für den Vermieter (vom Nutzer gewählt), 2:49 Minuten, -14,4 LUFS, QC PASS, keine schwarzen Stellen, keine Standbilder. Kapitel und Untertitel angepasst. Wartet auf den Nutzer, danach Ask Studio.
-- 31.12.2026: Bilder nach Wunsch des Nutzers getauscht (Treppenhaus, Tippen, Finger, Gesicht am Telefon). Offen: Bild 22, der Vermieter geht durch die Tür hinaus (Satz „Dann geht er.“), der Nutzer macht es. Bis dahin leerer Flur.
+- 31.12.2026: Bilder nach Wunsch des Nutzers getauscht (Treppenhaus, Tippen, Finger, Gesicht am Telefon). **vermieter-film-5.mp4**: Bild 22 (der Vermieter geht durch die Tür hinaus) vom Nutzer da und eingebaut, QC PASS. Wartet auf den Nutzer, danach Ask Studio.
