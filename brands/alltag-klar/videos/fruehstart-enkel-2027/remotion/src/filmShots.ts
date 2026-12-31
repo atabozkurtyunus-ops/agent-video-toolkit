@@ -1,7 +1,7 @@
 // Shot list: Frühstart-Rente für Enkel. [first line, clip or picture, framing, start second]. img/f23..f29 come from the user (picture prompts 23 to 29).
 export type Shot = [number, string, string?, number?];
-export const CROP: Record<string, [number, number]> = { nk_b_rechner: [0.62, 0.26], ordner: [0.45, 0.5], haus_neu: [0.06, 0.1], nk_a_briefkasten: [0.42, 0.76], klick: [0.5, 0.26], tippt: [0.5, 0.26], teilt: [0.5, 0.26], nk_k_brief: [0.4, 0.4], nk_d_handwerker: [0.3, 0.3], nk_n_schluessel: [0.88, 0.95], nk_x_lena_treppe: [0.38, 0.35], nk_y_wohnung_leer: [0.55, 0.5], vermieter_ruhig: [0.45, 0.4] };
-export const WIDTH: Record<string, number> = { nk_b_rechner: 880, haus_neu: 1240, klick: 880, tippt: 880, teilt: 880, nk_k_brief: 880, nk_n_schluessel: 820 };
+export const CROP: Record<string, [number, number]> = { nk_b_rechner: [0.84, 0.84], ordner: [0.45, 0.5], haus_neu: [0.06, 0.1], nk_a_briefkasten: [0.42, 0.76], klick: [0.5, 0.26], tippt: [0.5, 0.26], teilt: [0.5, 0.26], nk_k_brief: [0.4, 0.4], nk_d_handwerker: [0.3, 0.3], nk_n_schluessel: [0.88, 0.95], nk_x_lena_treppe: [0.38, 0.35], nk_y_wohnung_leer: [0.55, 0.5], vermieter_ruhig: [0.45, 0.4] };
+export const WIDTH: Record<string, number> = { nk_b_rechner: 1900, haus_neu: 1240, klick: 880, tippt: 880, teilt: 880, nk_k_brief: 880, nk_n_schluessel: 820 };
 export const SKIP: Record<string, number> = {};
 export const STAND_IN: Record<string, string> = {};
 export const SIDE: Record<string, [string[], number, number]> = {};
