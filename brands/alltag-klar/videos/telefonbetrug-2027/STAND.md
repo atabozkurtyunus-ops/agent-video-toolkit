@@ -13,3 +13,4 @@
 - 30.12.2026: Schnitt fertig bis auf die Bilder des Nutzers (projects/telefonbetrug-2027/remotion, Bildliste in `filmShots.ts`, fehlende Bilder als blaue Fläche mit Nummer). Untertitel, Kapitel, Beschreibung, Quiz und Infokarte fertig. Wenn die Bilder da sind: als PNG 1920 x 1080 nach `public/img` legen, rendern, Ton auf -14 LUFS, QC, dann Ask Studio.
 - 30.12.2026: Bild 12 eingebaut (nah, Küche der Mutter). Es fehlen 10, 11, 13.
 - 31.12.2026: Alle Bilder da. **telefonbetrug-film-2.mp4** fertig (3:16 Minuten, QC PASS). Lächelnde Bilder an ernsten Stellen ersetzt. Wartet auf den Nutzer, danach Ask Studio.
+- 31.12.2026: **telefonbetrug-film-4.mp4** ersetzt film-2: fünf Bilder passend zum Satz getauscht (Gesicht am Telefon, Finger, Treppenhaus). Wartet auf den Nutzer.

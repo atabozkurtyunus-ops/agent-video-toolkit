@@ -13,7 +13,7 @@ export const MISSING: Record<string, string> = { 'img/t10': '10: Lena ciddi', 'i
 export const ORIGIN: Record<string, string> = { 'img/lp': '50% 35%', 'img/r3': '68% 32%', 'img/schock': '45% 30%', 'img/wn': '40% 30%', 'img/wl': '60% 30%', 'img/n1': '49% 40%', 'img/nb': '35% 34%', 'img/lt': '60% 35%', 'img/t10': '68% 32%', 'img/t11': '34% 32%', 'img/t12': '66% 42%', 'img/t13': '50% 50%' };
 export const SHOTS: Record<number, Shot[]> = {
   0: [[0, 'img/schock', 'in'], [2, 'img/t10', 'in'], [3, 'img/schock', 'c'], [5, 'frage'], [6, 'kaffee', 'title']],
-  1: [[0, 'px_kaffee_02', 'w'], [1, 'img/t12', 'c'], [3, 'img/lp', 'in'], [5, 'img/t12', 'c'], [6, 'img/lp', 'c'], [8, 'tippt'], [9, 'frage', 'n', 1]],
+  1: [[0, 'px_kaffee_02', 'w'], [1, 'img/t12', 'c'], [3, 'img/lp', 'in'], [5, 'img/t12', 'c'], [6, 'img/lp', 'out'], [8, 'tippt'], [9, 'frage', 'n', 1]],
   2: [[0, 'img/n1', 'in'], [2, 'nk_x_lena_treppe', 'w'], [3, 'img/n1', 'c'], [5, 'px_kaffee_00', 'w', 1]],
   3: [[0, 'px_telefon_10', 'w'], [1, 'img/schock', 'out'], [5, 'px_lampe_02', 'w'], [7, 'px_muenzen_09', 'w'], [8, 'img/schock', 'in'], [10, 'img/t10', 'c'], [13, 'arme', 'n', 0.4], [15, 'img/t13', 'in'], [17, 'img/t13', 'c'], [18, 'px_telefonalt_03', 'w'], [19, 'px_lampe_02', 'w', 1]],
   4: [[0, 'px_telefon_10', 'w', 0.5], [2, 'img/t10', 'out'], [3, 'ordner'], [4, 'px_blumen_04', 'w'], [5, 'px_telefonalt_03', 'w', 1], [7, 'img/t11', 'in'], [10, 'img/t11', 'c'], [14, 'img/t10', 'in'], [16, 'px_telefon_10', 'w', 1.5]],

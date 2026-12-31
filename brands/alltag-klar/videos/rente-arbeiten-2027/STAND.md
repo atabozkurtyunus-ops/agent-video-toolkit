@@ -12,3 +12,4 @@
 - 30.12.2026: Bilder 4 und 8 eingebaut. 5 und 6 durch vorhandene ersetzt. Es fehlt nur noch 3 (Lena bei der Mutter).
 - 30.12.2026: Zusatzbild r12 (Lena liest bei der Mutter am Telefon) eingebaut. Bild 3 fehlt noch.
 - 31.12.2026: Alle Bilder da. **rente-film-1.mp4** fertig (3:12 Minuten, QC PASS, jede Szene angesehen). Wartet auf den Nutzer, danach Ask Studio.
+- 31.12.2026: **rente-film-2.mp4** ersetzt film-1: vier Bilder passend zum Satz getauscht (tippende Hände, Finger). Ton unverändert, QC PASS. Wartet auf den Nutzer.
