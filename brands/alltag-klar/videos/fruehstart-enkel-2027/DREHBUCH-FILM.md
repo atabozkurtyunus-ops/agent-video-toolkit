@@ -1,6 +1,6 @@
-# Drehbuch: Frühstart-Rente: Bekommt dein Enkel auch Geld?
+# Drehbuch: Frühstart-Rente: Bekommt dein Enkel wirklich 53.000 Euro?
 
-Entwurf vom 31.12.2026. Noch nicht bei Ask Studio, noch nicht freigegeben. Geplant: Do 21.01.2027, 18:00.
+Entwurf vom 31.12.2026. Von Ask Studio geprüft am 31.12.2026 (Thema, Termin, Einstieg gut). Noch nicht vom Nutzer freigegeben. Geplant: Do 21.01.2027, 18:00.
 Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72, vorhandene Stimme). Keine Karten.
 
 ## 0. Einstieg / Giriş
@@ -78,5 +78,5 @@ Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72, vorhandene Stimme).
 | L | Am Sonntag klingelt bei meinem Nachbarn das Telefon. Und jemand will sein Geld. | Pazar günü komşumun telefonu çalıyor. Ve biri parasını istiyor. |
 
 ## Titel und Bild
-A „Frühstart-Rente: Bekommt dein Enkel auch Geld?“ Kapak „Enkel geht leer aus?“
-B „Zehn Euro im Monat für Enkel: Musst du etwas tun?“ Kapak „Heute unterschreiben?“
+Titel (Vorschlag Ask Studio): „Frühstart-Rente: Bekommt dein Enkel wirklich 53.000 Euro?“ Kapak: „Enkel geht leer aus?“
+Nicht übernommen: „Willkommen bei Alltag Klar“ streichen (Regel des Nutzers: in jedem Film gesprochen, rund 1,5 Sekunden) und das Abo hinter die Frage stellen (Reihenfolge am Ende ist festgelegt).
