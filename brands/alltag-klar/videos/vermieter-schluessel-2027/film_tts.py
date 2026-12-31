@@ -3,7 +3,7 @@
 import json,os,re,subprocess,sys,shutil
 ROOT='/home/user/agent-video-toolkit'; P=f'{ROOT}/projects/vermieter-2027'; O=f'{P}/audio/film'; SRC=f'{ROOT}/brands/alltag-klar/videos/vermieter-schluessel-2027/DREHBUCH-FILM.md'
 REF={'N':("Meiner kam erst im Januar, viel zu spät! Danach darf er meistens nichts mehr nachfordern.",f'{ROOT}/brands/alltag-klar/assets/voice-nachbar-ref.wav'),
-     'V':("Das stimmt alles so, bitte zahlen Sie! Irgendjemand muss das ja bezahlen, die kostet eben Geld.",f'{ROOT}/brands/alltag-klar/assets/voice-vermieter-ref.wav')}
+     'V':("Ach, Sie sind schon da. Ich wollte nur kurz nachsehen, ob alles in Ordnung ist. Das ist doch mein Haus!",f'{ROOT}/brands/alltag-klar/assets/voice-vermieter-ref.wav')}
 M='Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
 def lines():
     out=[]; sc=-1
@@ -48,7 +48,7 @@ if sys.argv[1]=='join':
             for _,i,w,s in X:
                 gap=0 if prev is None else (0.42 if prev!=w else 0.34); prev=w
                 a=f'{w_}/{sc}_{i}.wav'
-                subprocess.run(['ffmpeg','-y','-v','error','-i',path(sc,i),'-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,atempo='+('0.95' if w=='L' else '0.9,rubberband=pitch=0.70:formant=shifted:pitchq=quality' if w=='V' else '1.0')  # V: the reference voice is too high for a man, so it is lowered here
+                subprocess.run(['ffmpeg','-y','-v','error','-i',path(sc,i),'-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,atempo='+({'L':'0.95','V':'0.96'}.get(w,'1.0'))
                     +(',highpass=f=220,lowpass=f=4200' if w=='S' and (sc==3 or (sc==0 and 'Kontrolle' in s)) else ''),'-ar','44100','-ac','1','-c:a','pcm_s16le',a+'.a.wav'],check=True)
                 m=subprocess.run(['ffmpeg','-i',a+'.a.wav','-af','silenceremove=stop_periods=-1:stop_threshold=-40dB:stop_duration=0.08,volumedetect','-f','null','-'],capture_output=True,text=True).stderr
                 g=max(-10,min(14,-22-float([l for l in m.splitlines() if 'mean_volume' in l][-1].split('mean_volume:')[1].split()[0])))
