@@ -146,3 +146,10 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - Schluss (Ask Studio, 30.12.2026): erst Abo in einem kurzen Satz, dann Frage an die Zuschauer, zuletzt der nächste Film. „Geschichte erfunden, Regeln echt, Quellen in der Beschreibung“ nur als großer Text, mindestens 5 Sekunden. Kein Abschiedssatz.
 - Fragen an Ask Studio gehen über die Shorts-Session (Nutzer, 30.12.2026), sie schickt die Antwort zurück.
 - Stimmen nie künstlich senken oder heben: Der Nutzer hat es sofort gehört (Vermieter, 31.12.2026). Lieber gleich eine passende Stimme entwerfen.
+
+## Bild und Satz genau vergleichen (Nutzer, 31.12.2026)
+- „Ich lese“: Lena liest wirklich (Handy, Ordner, Papier). Nie Hände, die tippen. `px_laptop_04` hat Männerhände, nicht für Lena.
+- „Er geht“: man sieht, wie die Person durch die Tür hinausgeht. Keine Treppe, die nach oben führt.
+- Ein Haus, ein Treppenhaus: `px_treppenhaus_00` (rotes Geländer) passt nicht zum Altbau und ist gesperrt.
+- `zeigt` (Finger nach oben) nur, wenn dort etwas steht, also beim Abo-Knopf. Nicht bei „Nein“ oder „Auch nicht“.
+- `nk_q_ruhig` (verzogener Mund, Augen zu) ist gesperrt.
