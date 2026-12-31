@@ -1,6 +1,6 @@
 import re,json,collections,os,sys
 R='/home/user/agent-video-toolkit/projects/'
-for n in ['rente','telefonbetrug','vermieter']:
+for n in sys.argv[1:] or ['rente','telefonbetrug','vermieter']:
     t=open(f'{n}/filmShots.ts').read();T=json.load(open(f'{R}{n}-2027/remotion/public/audio/film/timing.json'))
     b=t[t.index('export const SHOTS'):];b=b[:b.index('\n};')];C=collections.Counter();U=set()
     def at(sc,s):
