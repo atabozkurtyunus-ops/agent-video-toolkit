@@ -1,6 +1,6 @@
 # Drehbuch: Kein Besuch nach 21 Uhr? 10 Regeln vom Vermieter
 
-Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. Noch nicht freigegeben. Geplant: Do 04.02.2027, 18:00. Länge: etwa 4,8 Minuten.
+Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. **Skript, Titel, Titelbild und Ton (höchstens 1 USD) vom Nutzer freigegeben am 01.01.2027.** Geplant: Do 04.02.2027, 18:00. Länge: etwa 4,8 Minuten.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, N = Nachbar, V = Vermieter, R = Regel (spricht Lena).
 Zeichen des Films: der Zettel mit zehn Zeilen. Jede Zeile bekommt einen Haken oder einen Strich. Am Ende: 6 Striche, 4 Haken.
 Titelbild A: Lena groß vor dem Zettel im Treppenhaus mit rotem Stift, hinten eine Palme, Text „Gilt das?“. Test B: „6 von 10 ungültig!“.

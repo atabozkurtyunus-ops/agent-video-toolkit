@@ -1,0 +1,4 @@
+# Stand: Zehn Hausregeln (geplant Do 04.02.2027, 18:00)
+
+- 01.01.2027: Von Ask Studio geprüft. Skript, Titel, Titelbild und Ton (höchstens 1 USD) vom Nutzer freigegeben. Ton wird erstellt, Lena spricht auch die Regelsätze.
+- Quellen am 03.02.2027 noch einmal prüfen.
