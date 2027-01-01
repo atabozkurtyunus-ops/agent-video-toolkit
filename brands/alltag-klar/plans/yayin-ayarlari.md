@@ -1,0 +1,24 @@
+# Uzun filmlerin yayın ayarları (kullanıcı isteği, 01.01.2027)
+
+Ana oturum, kullanıcının yükleme onayından sonra her uzun filmde bunların hepsini ayarlar ve sonunda tek tek kontrol eder. Onaysız yükleme ve yayın yok.
+
+1. Başlık, açıklama, bölümler, etiketler: `videos/<film>/youtube.txt`
+2. Kapak A, test için kapak B
+3. Altyazı: `untertitel_de.srt`, dil Almanca
+4. Oynatma listesi: youtube.txt içindeki öneri, son karar kullanıcının
+5. Bitiş ekranı: yalnız BİR video, abone düğmesi yok (learnings.md, "Die drei Einstellungen"). Başlangıç aşağıda, sağda, yazının altında (1080 yükseklikte 400'den aşağısı)
+6. Bitiş ekranındaki video: yayın günü bir önceki uzun film. Filmin sonunda adı geçen sonraki film yayına girince ona çevrilir
+7. Bilgi kartı: bir tane, saati aşağıda, aynı videoya ya da oynatma listesine
+8. Quiz ve bilgi kartı metni: youtube.txt
+9. Sabit yorum: youtube.txt
+10. "Değiştirilmiş veya sentetik içerik": Evet. "Çocuklara özel": Hayır
+11. Planlama: aşağıdaki tarih, kullanıcı onayından sonra
+
+| Film | Yayın | Bitiş ekranı | Önce gösterilecek | Sonra çevrilecek | Kart |
+|---|---|---|---|---|---|
+| Nebenkosten (2gXBYpL9noc) | 03.01. 12:00 | kontrol et | Was ändert sich 2027 | Strom, 10.01. | kontrol et |
+| Strom (bAQAV72IgFU) | 10.01. 12:00 | kontrol et | Nebenkosten | Rente, 17.01. | kontrol et |
+| Rente | 17.01. 12:00 | 2:59 ile son | Strom | Telefon, 24.01. | 1:21 |
+| Torun (Frühstart-Rente) | 21.01. 18:00 | 2:15 ile son | Rente | Telefon, 24.01. | 1:24 |
+| Telefon | 24.01. 12:00 | 3:03 ile son | Torun | Ev sahibi, 31.01. | 2:58 |
+| Ev sahibi | 31.01. 12:00 | 2:36 ile son | Telefon | Minijob, 04.02. | 1:10 |
