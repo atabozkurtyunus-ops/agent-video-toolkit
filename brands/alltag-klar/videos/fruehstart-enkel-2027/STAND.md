@@ -6,3 +6,4 @@
 - 31.12.2026: Ton vom Nutzer freigegeben („Ses ok“). Schnitt steht (projects/fruehstart-2027/remotion). Es fehlen 5 Bilder des Nutzers: Bildseite Nr. 1 bis 5 = img/f23 (Nachbar froh), f24 (nachdenklich), f26 (Stift), f25 (Foto der Enkel), f29 (Mia, auch Titelbild). Spardosen, Mülltonne und Stift sind freie Pixabay-Fotos (968192, 4090382, 514998). Achtung: andere Reihenfolge als die Dateinamen.
 - Pixabay-Clips: 175400 (Roller), 49395 (Kind malt), 84005 (Buch), 93550 (Sparschwein), 4853 (Geldscheine).
 - 01.01.2027: Alle 5 Bilder des Nutzers da und eingebaut, film-1 wird gerendert.
+- 01.01.2027: **fruehstart-film-1.mp4** fertig (2:28 Minuten, -14,4 LUFS, QC PASS). Alle 69 Sätze einzeln mit dem Bild verglichen. Titelbilder, Untertitel, Beschreibung und Quiz fertig. Wartet auf den Nutzer, danach Ask Studio zum fertigen Film, dann nach dem Hochladen fragen.
