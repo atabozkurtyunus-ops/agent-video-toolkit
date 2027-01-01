@@ -156,3 +156,12 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - Vor jeder Abgabe: zu jedem gesprochenen Satz ein Bild aus dem fertigen Film ziehen und einzeln prüfen: Zeigt das Bild genau, was der Satz sagt? Passt das Gesicht? Passt der Ort zu den anderen Bildern? Erst dann geht der Film an den Nutzer.
 - Gegenstände müssen im ganzen Film gleich aussehen (Nutzer, 01.01.2027: drei verschiedene Sparschweine). Ein Ding, ein Aussehen, auch bei freien Clips.
 - Keine Szene mit dem malenden Kind (`px_malen`, Nutzer, 01.01.2027).
+
+## Neugier mitten im Film: das fehlende Teil (Video von @elitecontentplaybook, vom Nutzer am 01.01.2027 geschickt, erste 60 von 92 Sekunden)
+Der Einstieg holt die Leute, verloren gehen sie im Hauptteil. Das ist die Meinung des Kanals, kein Beweis. Passt zu unserem Hinweis von Ask Studio (Listen ermüden).
+1. Erst sagen, was viele glauben („Dann zahlst du 100 und er zahlt 48“).
+2. Nicht sofort „Das stimmt nicht“ sagen. Erst die Lücke: „Klingt logisch. Aber ein Satz fehlt.“
+3. Dann zeigen, was fehlt: im Vertrag, im Gesetz, auf dem Zettel.
+- Alle 60 bis 90 Sekunden eine solche Stelle, die Antwort kommt immer im selben Film.
+- Nie „Das wollen sie dir verheimlichen“. Keine falschen Versprechen.
+- Ab dem Film vom 04.02.2027. Fertige Januar-Filme bleiben.
