@@ -18,7 +18,7 @@ Her konu, uzunluk ve sıra kararı bu iki tarihe göre verilir. Doğruluk kurall
 Kaynak, 01.01.2027'de okundu: https://support.google.com/youtube/blog/451804019/ (1.2.2027'den itibaren yeni başvuruda son 365 günde 8.000 saat ya da 90 günde 20 milyon Shorts izlenmesi; 500 abone ve 3.000 saatlik alt basamak değişmiyor).
 Sayılmayan: Shorts akışı, liste dışı ya da silinmiş film, reklam kampanyası izlenmesi [R] support.google.com/youtube/answer/72851
 
-**Bugün (01.01.2027, herkese açık):** 16 abone. Son uzun film 28 izlenme.
+**Bugün (01.01.2027):** 16 abone. Son 28 günde uzun filmler: 179 izlenme, 2,20 saat; Shorts: 9.309 izlenme (Ask Studio).
 
 **2.000 saatin hesabı (hedef, tahmin değil), 28.2.'ye kadar 17 film:**
 
@@ -128,7 +128,7 @@ Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölü
 | Paz 10.1. | Strom | kısa | zamanlandı |
 | Per 14.1. | Torun (Frühstart-Rente) | 2:28 | film hazır, kullanıcı kararı. Kaynak tekrarı 13.1. |
 | Paz 17.1. | Telefon dolandırıcılığı | 3:16 | film hazır, kullanıcı kararı. Kaynak tekrarı 16.1. |
-| Per 21.1. | **Ev sahibi 3.273 euro istiyor** | yaklaşık 6 dk | senaryo taslağı hazır, `videos/mieter-kosten-2027`. Kaynak tekrarı 20.1. |
+| Per 21.1. | **Ev sahibi 3.273 euro istiyor** | yaklaşık 5 dk | senaryo taslağı hazır, `videos/mieter-kosten-2027`. Kaynak tekrarı 20.1. |
 | Paz 24.1. | Ev sahibi anahtarla giriyor | 2:49 | film onaylı. Kaynak tekrarı 23.1. |
 | Per 28.1. | Emeklilikte Minijob | kısa | DRV kaynağı 4.1.'den sonra |
 | Paz 31.1. | İlaç katkı payı | kısa | 5 resim eksik, 26.1.'e kadar. Son cümlesi değişecek (4.2. filmi) |

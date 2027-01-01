@@ -1,10 +1,13 @@
-# Drehbuch: Vermieter schickt 3.273 Euro Rechnung: Diese 5 Kosten zahle ich nicht
+# Drehbuch: 3.273 € vom Vermieter: Was du nicht zahlen musst
 
-Entwurf vom 01.01.2027. Noch nicht von Ask Studio geprüft, noch nicht freigegeben. Geplant: Do 21.01.2027, 18:00. Länge: etwa 6 Minuten (850 Wörter, gerechnet mit dem Tempo des Vermieter-Films).
+Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. Noch nicht freigegeben. Geplant: Do 21.01.2027, 18:00. Länge: etwa 5 Minuten (gerechnet mit dem Tempo des Vermieter-Films).
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
 L = Lena, N = Nachbar (72), V = Vermieter, **R = Regel** (soll ein echter Mensch sprechen; ohne ihn spricht Lena).
 Die Zahl oben auf der Rechnung fällt: 3.273, 3.125, 2.435, 1.655, 705, 645, 345. Der rote Stift ist das Zeichen des Films. Keine Karten, die Zahl steht auf dem Papier im Bild.
 Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Test: „3.273 Euro?“
+Ask Studio, übernommen: kürzerer Anfang, offene Frage im Einstieg, Posten 2 und 5 kürzer, Bruch vor dem Maler, kein Nachbar-Teil am Ende, kurzer Titel mit €.
+Ask Studio, nicht übernommen: „Falsch abgerechnet!“ (zu hart, er hat nicht bei allem unrecht) und „Nur 345 €!“ auf dem Titelbild (verrät das Ende).
+Der Nachbar-Teil (selbst Handwerker gerufen, BGH VIII ZR 222/06) wird ein Short-Vorschlag.
 
 ## 0. Einstieg
 
@@ -12,19 +15,15 @@ Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Te
 |---|---|---|
 | L | Mein Vermieter will 3.273 Euro von mir. | Ev sahibim benden 3.273 euro istiyor. |
 | V | Steht alles in Ihrem Vertrag! | Hepsi sözleşmenizde yazıyor! |
-| L | Am Ende zahle ich 345. | Sonunda 345 ödüyorum. |
-| N | Und der Rest? | Peki gerisi? |
-| L | Den zahlt er selbst. Willkommen bei Alltag Klar. | Onu kendisi ödüyor. Alltag Klar'a hoş geldin. |
+| L | Am Ende zahle ich 345. Aber bei einem Punkt hätte ich fast verloren. | Sonunda 345 ödüyorum. Ama bir noktada az kalsın kaybediyordum. |
+| L | Willkommen bei Alltag Klar. | Alltag Klar'a hoş geldin. |
 
 ## 1. Der Brief
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Alles fängt mit einem Wasserhahn an. Er tropft. Plopp. Plopp. Die ganze Nacht. | Her şey bir muslukla başlıyor. Damlıyor. Şıp. Şıp. Bütün gece. |
-| L | Ich sage dem Vermieter Bescheid. Das musst du sofort tun, wenn etwas kaputt ist. | Ev sahibine haber veriyorum. Bir şey bozulunca bunu hemen yapmalısın. |
-| L | Wer schweigt, haftet vielleicht für den Schaden danach. | Susan, sonraki zarardan sorumlu olabilir. |
-| L | Der Handwerker kommt. Alles ist gut. Zwei Wochen später liegt ein Brief im Kasten. | Usta geliyor. Her şey yolunda. İki hafta sonra kutuda bir mektup var. |
-| L | Sieben Posten. 3.273 Euro. Zahlbar in zehn Tagen. | Yedi kalem. 3.273 euro. On gün içinde ödenecek. |
+| L | Mein Wasserhahn hat getropft. Ich habe es gleich gemeldet, und der Handwerker kam. | Musluğum damlıyordu. Hemen haber verdim, usta geldi. |
+| L | Zwei Wochen später liegt dieser Brief im Kasten. Sieben Posten. 3.273 Euro. Zahlbar in zehn Tagen. | İki hafta sonra kutuda bu mektup var. Yedi kalem. 3.273 euro. On gün içinde ödenecek. |
 | N | Zahl das bloß nicht! Oder doch? | Sakın ödeme! Yoksa ödesen mi? |
 | L | Genau das ist die Frage. Wir holen meinen Mietvertrag. Und einen roten Stift. | İşte soru bu. Kira sözleşmemi getiriyoruz. Bir de kırmızı kalem. |
 
@@ -47,12 +46,9 @@ Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Te
 | | Deutsch | Türkçe |
 |---|---|---|
 | L | Posten zwei. Ein Rohr in der Wand war undicht. 690 Euro. | İkinci kalem. Duvardaki bir boru sızdırıyordu. 690 euro. |
-| V | Das Wasser benutzen Sie doch! | Suyu siz kullanıyorsunuz ama! |
-| L | Ja. Aber das Rohr habe ich nie gesehen. | Evet. Ama o boruyu hiç görmedim. |
 | R | Der Vermieter muss die Wohnung in Ordnung halten. So steht es im Gesetz. | Ev sahibi daireyi iyi durumda tutmak zorunda. Kanunda böyle yazıyor. |
 | R | Auf den Mieter darf er nur kleine Dinge übertragen, die der Mieter oft anfasst. Schalter, Hähne, Fenstergriffe. | Kiracıya yalnız onun sık dokunduğu küçük şeyleri yükleyebilir. Anahtarlar, musluklar, pencere kolları. |
-| N | Ein Rohr in der Wand fasst niemand an. | Duvardaki boruya kimse dokunmaz. |
-| L | Weg damit. Noch 2.435 Euro. | Sil gitsin. Kaldı 2.435 euro. |
+| L | Ein Rohr in der Wand fasst niemand an. Strich. Noch 2.435 Euro. | Duvardaki boruya kimse dokunmaz. Çiziyorum. Kaldı 2.435 euro. |
 
 ## 4. Der Parkettboden: 780 Euro
 
@@ -70,7 +66,7 @@ Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Te
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Jetzt kommt der größte Posten. Der Maler. 950 Euro. | Şimdi en büyük kalem geliyor. Boyacı. 950 euro. |
+| L | Jetzt wird es eng. Der größte Posten: der Maler. 950 Euro. Und hier hat mein Vermieter fast recht. | Şimdi iş zorlaşıyor. En büyük kalem: boyacı. 950 euro. Ve burada ev sahibim neredeyse haklı. |
 | V | Im Vertrag steht: Der Mieter streicht. Sie haben elf Jahre nicht gestrichen! | Sözleşmede yazıyor: Kiracı boyar. On bir yıldır boyamadınız! |
 | L | Das steht da. Und ich habe unterschrieben. Muss ich also zahlen? | Öyle yazıyor. Ben de imzaladım. O zaman ödemeli miyim? |
 | L | Was denkst du? Halte kurz an und rate. | Sen ne dersin? Kısa dur ve tahmin et. |
@@ -89,8 +85,6 @@ Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Te
 | | Deutsch | Türkçe |
 |---|---|---|
 | L | Posten fünf. Bearbeitungsgebühr. 60 Euro. | Beşinci kalem. İşlem ücreti. 60 euro. |
-| N | Wofür denn? Für den Brief? | Ne için ki? Mektup için mi? |
-| V | Ich hatte viel Arbeit mit Ihnen! | Sizinle çok uğraştım! |
 | R | Die Verwaltung der Wohnung ist Sache des Vermieters. Eine extra Pauschale dafür darf er neben der Miete nicht verlangen. | Dairenin yönetimi ev sahibinin işidir. Bunun için kiranın yanında ayrı bir götürü ücret isteyemez. |
 | L | Strich. Noch 645 Euro. | Çiziyorum. Kaldı 645 euro. |
 
@@ -114,18 +108,7 @@ Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Te
 | L | Ob meine Haftpflicht das übernimmt, frage ich dort nach. | Sorumluluk sigortam bunu karşılar mı, oraya soruyorum. |
 | L | 300 und 45. Das sind 345 Euro. | 300 ve 45. Toplam 345 euro. |
 
-## 8. Die Falle vom Nachbarn
-
-| | Deutsch | Türkçe |
-|---|---|---|
-| N | Ich mache das klüger. Ich rufe den Klempner immer selbst. Und schicke dem Vermieter die Rechnung. | Ben daha akıllıyım. Tesisatçıyı hep kendim çağırırım. Faturayı ev sahibine yollarım. |
-| L | Und? Hat er bezahlt? | Eee? Ödedi mi? |
-| N | Noch nicht. | Daha değil. |
-| R | Vorsicht. Wer selbst einen Handwerker ruft, ohne dem Vermieter eine Chance zu geben, bleibt oft auf den Kosten sitzen. | Dikkat. Ev sahibine fırsat vermeden ustayı kendi çağıran çoğu zaman masrafla kalır. |
-| R | Erst melden. Dann eine Frist setzen. Nur im Notfall sofort handeln, zum Beispiel wenn Wasser durch die Decke kommt. | Önce bildir. Sonra süre ver. Yalnız acil durumda hemen davran, örneğin tavandan su gelirse. |
-| N | Das hättest du mir vor drei Jahren sagen können. | Bunu bana üç yıl önce söyleyebilirdin. |
-
-## 9. Die Antwort
+## 8. Die Antwort
 
 | | Deutsch | Türkçe |
 |---|---|---|
@@ -138,7 +121,7 @@ Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Te
 | L | So einfach ist es nicht immer. Dann hilft ein Mieterverein. Mit dem Vertrag und dem Protokoll in der Hand. | Her zaman bu kadar kolay değil. O zaman kiracı derneği yardımcı olur. Elinde sözleşme ve tutanakla. |
 | L | Also: Nicht sofort zahlen. Jeden Posten einzeln prüfen. Und das Protokoll vom Einzug nie wegwerfen. | Yani: Hemen ödeme. Her kalemi tek tek kontrol et. Ve taşınma tutanağını asla atma. |
 
-## 10. Schluss
+## 9. Schluss
 
 | | Deutsch | Türkçe |
 |---|---|---|

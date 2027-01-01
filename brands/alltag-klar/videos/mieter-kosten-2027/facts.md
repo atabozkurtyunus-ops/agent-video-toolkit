@@ -15,7 +15,7 @@ Gelesen am 01.01.2027. Am 20.01.2027 noch einmal prüfen.
 | Beweisen muss der Mieter; Protokoll, Fotos und Helfer als Zeugen zählen | gleiches Urteil, Leitsatz d und Rn. 32, 33 |
 | Extra Verwaltungspauschale neben der Miete unwirksam, außer sie ist eindeutig Teil der Grundmiete | BGH 19.12.2018, VIII ZR 254/17; § 1 Abs. 2 Nr. 1 BetrKV |
 | Schäden zahlt der Mieter, oft nur den Restwert; Teppichboden 8 bis 12 Jahre | Info 180 |
-| Selbst Handwerker gerufen, ohne dass der Vermieter in Verzug ist: kein Ersatz, Ausnahme Notfall | § 536a Abs. 2 BGB; BGH 16.01.2008, VIII ZR 222/06 |
+| Selbst Handwerker gerufen, ohne dass der Vermieter in Verzug ist: kein Ersatz, Ausnahme Notfall | § 536a Abs. 2 BGB; BGH 16.01.2008, VIII ZR 222/06. Nicht im Film, Short-Vorschlag |
 | Rechnung | 148 + 690 + 780 + 950 + 60 + 45 + 600 = 3.273; 45 + 300 = 345 |
 
 ## Grenzen
