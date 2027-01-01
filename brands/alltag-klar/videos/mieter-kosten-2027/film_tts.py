@@ -19,7 +19,7 @@ def lines():
                 if out and out[-1][0]==sc and out[-1][1]==m[1] and m[2].strip()!=buf and not m[2].strip().startswith(buf): out[-1]=(sc,m[1],out[-1][2]+' '+buf)
                 else: out.append((sc,m[1],buf))
     cnt={}; r=[]
-    for sc,w,s in out: i=cnt.get(sc,0); cnt[sc]=i+1; r.append((sc,i,w,s))
+    for sc,w,s in out: i=cnt.get(sc,0); cnt[sc]=i+1; r.append((sc,i,'L' if w=='R' else w,s))
     return r
 ZAHL={'3.273': 'dreitausendzweihundertdreiundsiebzig', '3.125': 'dreitausendeinhundertfünfundzwanzig', '2.435': 'zweitausendvierhundertfünfunddreißig', '1.655': 'eintausendsechshundertfünfundfünfzig', '950': 'neunhundertfünfzig', '780': 'siebenhundertachtzig', '705': 'siebenhundertfünf', '690': 'sechshundertneunzig', '645': 'sechshundertfünfundvierzig', '600': 'sechshundert', '345': 'dreihundertfünfundvierzig', '300': 'dreihundert', '148': 'einhundertachtundvierzig', '100': 'hundert', '60': 'sechzig', '48': 'achtundvierzig', '45': 'fünfundvierzig'}
 def spoken(s):

@@ -38,7 +38,7 @@ Bu, bugünkünün yaklaşık 70 ila 110 katı. Ortalama büyümeyle olmaz; bir y
 **Kontrol günleri:** 17.1. (100 saat), 31.1. (400 saat), 14.2. (1.000 saat), 28.2. (2.000 saat). 31.1.'de 150 saatin altındaysak konu dağılımı ve biçim değişir, sadece film sayısı değil.
 
 **Para yolları:** reklam onayı 31.3.'ten önce olamaz, ilk ödeme daha sonra gelir. Üç ay içinde gerçekçi ilk gelir **tavsiye linki**: 18.2. vergi filmi (önce kullanıcı onayı, "Werbung" yazısı, Impressum, vergi sorusu).
-**Büyük engel:** yapay kişi kuralı (bölüm 1). Saat dolsa bile başvuru bu yüzden geri çevrilebilir. Yeni senaryolarda kural cümleleri "R" ile ayrı yazılır, gerçek bir insan sesiyle okunabilsin diye.
+**Büyük engel:** yapay kişi kuralı (bölüm 1). Saat dolsa bile başvuru bu yüzden geri çevrilebilir. Kullanıcı 01.01.2027: kural cümlelerini Lena okusun. Risk biliniyor ve açık kalıyor.
 
 ## 1. Önce karar verilmesi gereken konu: yapay sunucu kuralı
 

@@ -1,8 +1,8 @@
 # Drehbuch: 3.273 € vom Vermieter: Was du nicht zahlen musst
 
-Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. **Skript, Titel, Titelbild und Ton (höchstens 1 USD) vom Nutzer freigegeben am 01.01.2027 („Ev sahibi filmi tamam“).** Die R-Sätze warten auf die Entscheidung: echte Stimme oder Lena. Geplant: Do 21.01.2027, 18:00. Länge: etwa 5 Minuten (gerechnet mit dem Tempo des Vermieter-Films).
+Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. **Skript, Titel, Titelbild und Ton (höchstens 1 USD) vom Nutzer freigegeben am 01.01.2027 („Ev sahibi filmi tamam“).** Geplant: Do 21.01.2027, 18:00. Länge: etwa 5 Minuten (gerechnet mit dem Tempo des Vermieter-Films).
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
-L = Lena, N = Nachbar (72), V = Vermieter, **R = Regel** (soll ein echter Mensch sprechen; ohne ihn spricht Lena).
+L = Lena, N = Nachbar (72), V = Vermieter, R = Regel (spricht Lena, Entscheidung vom 01.01.2027).
 Die Zahl oben auf der Rechnung fällt: 3.273, 3.125, 2.435, 1.655, 705, 645, 345. Der rote Stift ist das Zeichen des Films. Keine Karten, die Zahl steht auf dem Papier im Bild.
 Titelbild: Lena mit der Rechnung und rotem Stift, Text „Alles bezahlen?“. Test: „3.273 Euro?“
 Ask Studio, übernommen: kürzerer Anfang, offene Frage im Einstieg, Posten 2 und 5 kürzer, Bruch vor dem Maler, kein Nachbar-Teil am Ende, kurzer Titel mit €.
