@@ -8,3 +8,4 @@
 - Pixabay: Clips 9517 (Hahn), 85347 (Maler), 87146 (Ordner), Fotos 840835 (Rohr), 949098 (Fenstergriff).
 - Quellen am 20.01.2027 noch einmal prüfen.
 - 01.01.2027: 11 Bilder auf der Bilderseite (Nr. 6 bis 16), Frist 14.01.: 6 Lena mit Rechnung (Titelbild), 7 Lena streicht, 8 leeres Blatt von oben (Rechnung kommt als Schrift darauf), 9 Lena im Keller, 10 altes Blatt (Protokoll als Schrift), 11 gelbe Wände, 12 Rotweinfleck, 13 Parkett, 14 Vermieter verärgert, 15 Vermieter verlegen, 16 Nachbar jubelt.
+- 01.01.2027: Ganzer Ton mit Regelsätzen vom Nutzer freigegeben („Ses ok“). Beschreibung, Kapitel, Quiz und Untertitel fertig.
