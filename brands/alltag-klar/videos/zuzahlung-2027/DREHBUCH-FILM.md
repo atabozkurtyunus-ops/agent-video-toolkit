@@ -1,6 +1,6 @@
-# Drehbuch: Medikamente teurer: Ab wann zahlst du nichts mehr dazu?
+# Drehbuch: Medikamente 2027 teurer: Ab wann zahlst du nichts mehr dazu?
 
-Entwurf vom 01.01.2027. Noch nicht bei Ask Studio, noch nicht freigegeben. Geplant: So 07.02.2027, 12:00.
+Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. Noch nicht vom Nutzer freigegeben. Geplant: So 07.02.2027, 12:00.
 Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72). Keine neue Stimme. Keine Karten.
 
 ## 0. Einstieg
@@ -61,7 +61,7 @@ Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72). Keine neue Stimme.
 | N | Nein. | Hayır. |
 | L | Dann zählt er nicht. | O zaman sayılmaz. |
 | N | Und mein neuer Zahn? Der war teuer! | Ya yeni dişim? Çok pahalıydı! |
-| L | Der leider auch nicht. Aber die Zuzahlung im Krankenhaus und bei der Krankengymnastik zählt mit. | O da maalesef sayılmaz. Ama hastanede ve fizik tedavide ödediğin katkı sayılır. |
+| L | Der leider auch nicht. Aber die Zuzahlung im Krankenhaus zählt mit. | O da maalesef sayılmaz. Ama hastanede ödediğin katkı sayılır. |
 
 ## 5. Der Karton wird leer
 
@@ -80,8 +80,8 @@ Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72). Keine neue Stimme.
 |---|---|---|
 | L | Abonniere Alltag Klar. | Alltag Klar'a abone ol. |
 | L | Sammelst du deine Quittungen? Schreib es in die Kommentare. | Fişlerini biriktiriyor musun? Yorumlara yaz. |
-| L | Am Donnerstag ist bei mir etwas kaputt. Und der Vermieter schickt mir die Rechnung. | Perşembe günü evimde bir şey bozuluyor. Ve ev sahibi faturayı bana gönderiyor. |
+| L | Im nächsten Film ist bei mir etwas kaputt. Und mein Vermieter schickt mir die Rechnung. | Bir sonraki filmde evimde bir şey bozuluyor. Ve ev sahibim faturayı bana gönderiyor. |
 
 ## Titel und Bild
-A „Medikamente teurer: Ab wann zahlst du nichts mehr dazu?“ Kapak „30 statt 20 Euro?“
-B „Zuzahlung 2027: So lässt du dich befreien“ Kapak „Zu viel bezahlt?“
+„Medikamente 2027 teurer: Ab wann zahlst du nichts mehr dazu?“ Kapak „30 statt 20 Euro?“, Test „Zu viel bezahlt?“
+Nicht übernommen: „Willkommen bei Alltag Klar“ streichen (Regel des Nutzers) und „So bekommst du Geld zurück“ (verspricht zu viel: zurück gibt es nur, was über der Grenze liegt).
