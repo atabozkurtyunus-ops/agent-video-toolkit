@@ -4,4 +4,4 @@
 - 01.01.2027: Alle 66 Sätze vertont (rund 0,40 USD, geschätzt) und mit Whisper geprüft. „Abonniere Alltag Klar“ aus dem Enkelfilm übernommen. Der Nutzer hört: `projects/zuzahlung-2027/ilac-filmi-ses-1.mp3`.
 - Quellen am 06.02.2027 noch einmal prüfen.
 - 01.01.2027: Ton vom Nutzer freigegeben. Schnitt steht (projects/zuzahlung-2027/remotion). Es fehlen 5 Bilder des Nutzers: Bildseite 1 = img/z1 (Nachbar erschrocken, auch Titelbild), 2 = z2 (Schuhkarton), 3 = z4 (vier Schachteln), 4 = z5 (2027 auf dem Karton), 5 = z3 (Lena in der Apotheke).
-- Pixabay: Clips 49815 (Blutdruck), 21936 (Zahnarzt), 142527 (Klinik), 102183 (Essen); Fotos 3629177 (Hustensaft), 8206242 (Rechner und Quittungen), 257349 (Tabletten).
+- Pixabay: Clips 49815 (Blutdruck), 21936 (Zahnarzt), 142527 (Klinik), 102183 (Essen); Fotos 342449 (Hustensaft), 257349 (Tabletten).
