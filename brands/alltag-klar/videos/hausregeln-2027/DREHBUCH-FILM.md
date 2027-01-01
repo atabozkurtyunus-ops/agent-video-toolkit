@@ -33,7 +33,7 @@ Aufbau des Titelbilds wie immer: links blaue Fläche mit Schrift, rechts Lena. N
 |---|---|---|
 | L | Regel eins. Kein Damenbesuch nach 21 Uhr. | Birinci kural. 21'den sonra kadın misafir yok. |
 | N | Die Helga kommt immer erst um acht! Wir spielen Karten! | Helga hep ancak sekizde gelir! Kâğıt oynuyoruz! |
-| R | In deiner Wohnung entscheidest du, wer zu Besuch kommt und wie lange der Abend dauert. So eine Regel ist nichtig. | Dairende kimin misafir geleceğine ve akşamın ne kadar süreceğine sen karar verirsin. Böyle bir kural hükümsüzdür. |
+| R | In deiner Wohnung entscheidest du, wer zu Besuch kommt und wie lange der Abend dauert. Diese Regel gilt nicht. | Dairende kimin misafir geleceğine ve akşamın ne kadar süreceğine sen karar verirsin. Bu kural geçerli değil. |
 | L | Auch wenn jemand ein paar Wochen bleibt, ist das noch Besuch. Strich. | Biri birkaç hafta kalsa bile bu hâlâ misafirliktir. Çizgi. |
 | L | Regel zwei. Kein Duschen nach 22 Uhr. | İkinci kural. 22'den sonra duş yok. |
 | N | Ich dusche um elf. Danach schlafe ich wie ein Baby. | Ben on birde duş alırım. Sonra bebek gibi uyurum. |

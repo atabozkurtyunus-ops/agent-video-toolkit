@@ -16,5 +16,5 @@ const Cover: React.FC<{ img: string; h: number; x: number; y: number; size: numb
   </AbsoluteFill>
 );
 const Y: React.FC<{ children: React.ReactNode }> = ({ children }) => <span style={{ color: '#f2c94c' }}>{children}</span>;
-export const CoverA: React.FC = () => <Cover img="m6" h={820} x={250} y={14} size={165} pill="Mietrecht" split={640}>Alles<br /><Y>bezahlen?</Y></Cover>;
-export const CoverB: React.FC = () => <Cover img="m6" h={820} x={250} y={14} size={165} pill="Mietrecht" split={640}>3.273 €<br /><Y>zahlen?</Y></Cover>;
+export const CoverA: React.FC = () => <Cover img="m6" h={820} x={605} y={14} size={135} pill="Mietrecht" split={640}>Alles<br /><Y>bezahlen?</Y></Cover>;
+export const CoverB: React.FC = () => <Cover img="m6" h={820} x={605} y={14} size={150} pill="Mietrecht" split={640}>3.273 €<br /><Y>zahlen?</Y></Cover>;
