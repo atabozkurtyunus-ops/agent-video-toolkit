@@ -37,7 +37,7 @@ Bu, bugünkünün yaklaşık 70 ila 110 katı. Ortalama büyümeyle olmaz; bir y
 
 **Kontrol günleri:** 17.1. (100 saat), 31.1. (400 saat), 14.2. (1.000 saat), 28.2. (2.000 saat). 31.1.'de 150 saatin altındaysak konu dağılımı ve biçim değişir, sadece film sayısı değil.
 
-**Para yolları:** reklam onayı 31.3.'ten önce olamaz, ilk ödeme daha sonra gelir. Üç ay içinde gerçekçi ilk gelir **tavsiye linki**: 11.2. vergi filmi (önce kullanıcı onayı, "Werbung" yazısı, Impressum, vergi sorusu).
+**Para yolları:** reklam onayı 31.3.'ten önce olamaz, ilk ödeme daha sonra gelir. Üç ay içinde gerçekçi ilk gelir **tavsiye linki**: 18.2. vergi filmi (önce kullanıcı onayı, "Werbung" yazısı, Impressum, vergi sorusu).
 **Büyük engel:** yapay kişi kuralı (bölüm 1). Saat dolsa bile başvuru bu yüzden geri çevrilebilir. Yeni senaryolarda kural cümleleri "R" ile ayrı yazılır, gerçek bir insan sesiyle okunabilsin diye.
 
 ## 1. Önce karar verilmesi gereken konu: yapay sunucu kuralı
@@ -132,14 +132,14 @@ Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölü
 | Paz 24.1. | Ev sahibi anahtarla giriyor | 2:49 | film onaylı. Kaynak tekrarı 23.1. |
 | Per 28.1. | Emeklilikte Minijob | kısa | DRV kaynağı 4.1.'den sonra |
 | Paz 31.1. | İlaç katkı payı | kısa | 5 resim eksik, 26.1.'e kadar. Son cümlesi değişecek (4.2. filmi) |
-| Per 4.2. | **Ev sahibinin 10 kuralı: çoğu geçersiz** | 10 dk | rakip 533.090 |
-| Paz 7.2. | **Nebenkosten faturasını birlikte çiziyoruz** | 10 dk | rakip 242.133 ve 209.087 |
-| Per 11.2. | **Emekli ne zaman vergi beyanı verir** | 8 dk | rakip ortalamasının 87,9 katı; tavsiye linki denemesi |
-| Paz 14.2. | **Ev sahibi: dört olay, tek film** | 10 ila 12 dk | hazır filmlerden yeni çerçeveyle, neredeyse ücretsiz |
-| Per 18.2. | **Dul maaşı: çalışınca ne kesilir** | 8 dk | rakip 38,8 kat |
-| Paz 21.2. | **Kira artışı geldi: ne yapmalı** | 8 ila 10 dk | Bundesrat 29.1. kararına göre |
+| Per 4.2. | **10 yeni ev kuralı: hangisi geçerli** | yaklaşık 6 dk | senaryo taslağı hazır, `videos/hausregeln-2027`. Ask Studio 4. sıra (tahmin) |
+| Paz 7.2. | **Komşunun Nebenkosten faturası** | 8 dk | Ask Studio 1. sıra (veriyle), rakip 242.133 |
+| Per 11.2. | **Kira artışı geldi: ne yapmalı** | 8 dk | Ask Studio 2. sıra, Nebenkosten ile art arda. Bundesrat 29.1. kararına bak |
+| Paz 14.2. | **Ev sahibi: dört olay, tek film** | 10 dk | Ask Studio 3. sıra |
+| Per 18.2. | **Emekli ne zaman vergi beyanı verir** | 8 dk | rakip 87,9 kat; tavsiye linki denemesi |
+| Paz 21.2. | **Dul maaşı: çalışınca ne kesilir** | 8 dk | rakip 38,8 kat |
 | Per 25.2. | **Hesap vekaleti** | 8 dk | rakip 1,9 kat |
-| Paz 28.2. | **Kaution geri alma** | 8 ila 10 dk | talep kanıtı seçilmeden önce aranır |
+| Paz 28.2. | **Pflegegrad ve Pflegegeld** | 8 dk | Ask Studio: eksik konu. Kaution çıkarıldı (kendi filmimiz zayıf) |
 | Per 4.3. | En iyi filmin devamı | 10 dk | şubat sayılarına göre |
 | Paz 7.3. | Erken emeklilik kaça mal olur | 8 dk | rakip 4,5 kat, kanun durumu |
 | Per 11.3. | Ağır engellilik kimliği | 8 dk | VdK 14 kat |
@@ -149,7 +149,7 @@ Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölü
 | Per 25.3. | Sözleşme uzadı: nasıl çıkılır | 8 dk | kendi Short 901 |
 | Paz 28.3. | Paskalya, film yok | | |
 
-**Yedeğe geçenler:** gözlük ve diş vergide, bankadan sahte mesaj, eş ölünce hesap, vasiyet.
+**Yedeğe geçenler:** Kaution, hasta vasiyeti ve Vorsorgevollmacht (Ask Studio), gözlük ve diş vergide, bankadan sahte mesaj, eş ölünce hesap, vasiyet.
 
 **Yedek:** Finanzamt neyi biliyor (rakipte güçlü, Ask Studio bizde zayıf tahmin ediyor), telefonda istemeden sözleşme (Nisan), Pflegegeld (kanun yayımlanınca).
 **Süre (01.01.2027'den itibaren):** yeni filmler 6 ila 10 dakika. Konu taşımıyorsa film çekilmez, uzatılmaz. Eski not: Ask Studio 6 ila 8 diyor ama dayanağı iki film: 8:47'lik filmin %63,51'i yalnız 27 izlenmeden, 3:33'lük filmin %37,50'si 70 izlenmeden.
