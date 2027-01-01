@@ -11,3 +11,4 @@
 - 01.01.2027: Ganzer Ton mit Regelsätzen vom Nutzer freigegeben („Ses ok“). Beschreibung, Kapitel, Quiz und Untertitel fertig.
 - 01.01.2027: Alle 11 Bilder vom Nutzer da, Rechnung und Protokoll beschriftet, Titelbilder fertig, film-1 wird gerendert.
 - 01.01.2027: **mieter-kosten-film-2.mp4** fertig (5:31 Minuten, -14,5 LUFS, QC PASS mit einem Hinweis: ruhiger Hintergrund bei 4:19). Alle 94 Sätze mit dem Bild verglichen. Wartet auf den Nutzer und auf Ask Studio, danach nach dem Hochladen fragen.
+- 01.01.2027: Ask Studio zum fertigen Film: Titelbild A zuerst, B testen. „3.273 € vom Vermieter“ klingt, als bekäme man Geld. Neuer Titel vorgeschlagen: „Vermieter will 3.273 €: Was du nicht zahlen musst“, Freigabe durch den Nutzer offen. Nicht übernommen: „beim Auszug“ (falsch, Lena zieht nicht aus).
