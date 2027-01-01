@@ -15,3 +15,4 @@
 - 31.12.2026: **vermieter-film-5.mp4 vom Nutzer freigegeben** („Ev sahibi filmi tamam“). Jeder Satz einzeln mit seinem Bild verglichen. Nächster Schritt: Ask Studio über die Hauptsitzung (PC ab etwa 04.01.), danach nach dem Hochladen fragen.
 - 31.12.2026: Ask Studio zum fertigen Film: Bild A „Darf er das?“ stärker, Einstieg sehr stark, Schlussfrage passt. Sein Titel „... Darf er das?“ würde das Titelbild wiederholen. Vorschlag „Vermieter kommt mit eigenem Schlüssel rein: Was du tun kannst“ liegt beim Nutzer. Sorge bei 0:35 und ab 1:50: Film bleibt, nach der Veröffentlichung dort die Zuschauerbindung ansehen.
 - 31.12.2026: Neuer Titel vom Nutzer freigegeben („Hepsi tamam“): „Vermieter kommt mit eigenem Schlüssel rein: Was du tun kannst“.
+- 01.01.2027: Neuer Termin: So 24.01.2027, 12:00. Quellen am 23.01. prüfen.

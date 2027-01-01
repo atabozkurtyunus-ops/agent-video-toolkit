@@ -124,10 +124,10 @@ Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölü
 | Tarih | Film | Süre | Durum ve şart |
 |---|---|---|---|
 | Paz 3.1. | Nebenkosten zu spät | kısa | zamanlandı |
-| Per 7.1. | Emeklilikte çalışmak (Rente) | 3:12 | film hazır, kullanıcı kararı ve yükleme onayı. Kaynak tekrarı 6.1. |
+| Per 7.1. | Emeklilikte çalışmak (Rente) | 3:12 | film onaylı, yükleme onayı bekliyor. Kaynak tekrarı 6.1. |
 | Paz 10.1. | Strom | kısa | zamanlandı |
-| Per 14.1. | Torun (Frühstart-Rente) | 2:28 | film hazır, kullanıcı kararı. Kaynak tekrarı 13.1. |
-| Paz 17.1. | Telefon dolandırıcılığı | 3:16 | film hazır, kullanıcı kararı. Kaynak tekrarı 16.1. |
+| Per 14.1. | Torun (Frühstart-Rente) | 2:28 | film onaylı, yükleme onayı bekliyor. Kaynak tekrarı 13.1. |
+| Paz 17.1. | Telefon dolandırıcılığı | 3:16 | film onaylı, yükleme onayı bekliyor. Kaynak tekrarı 16.1. |
 | Per 21.1. | **Ev sahibi 3.273 euro istiyor** | yaklaşık 5 dk | senaryo taslağı hazır, `videos/mieter-kosten-2027`. Kaynak tekrarı 20.1. |
 | Paz 24.1. | Ev sahibi anahtarla giriyor | 2:49 | film onaylı. Kaynak tekrarı 23.1. |
 | Per 28.1. | Emeklilikte Minijob | kısa | DRV kaynağı 4.1.'den sonra |
