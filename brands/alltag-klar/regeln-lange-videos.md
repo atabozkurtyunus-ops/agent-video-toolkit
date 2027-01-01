@@ -154,3 +154,5 @@ bleiben gleich, damit man den Kanal erkennt. Nie für Rechtsinfos, Zahlen oder Q
 - `zeigt` (Finger nach oben) nur, wenn dort etwas steht, also beim Abo-Knopf. Nicht bei „Nein“ oder „Auch nicht“.
 - `nk_q_ruhig` (verzogener Mund, Augen zu) ist gesperrt.
 - Vor jeder Abgabe: zu jedem gesprochenen Satz ein Bild aus dem fertigen Film ziehen und einzeln prüfen: Zeigt das Bild genau, was der Satz sagt? Passt das Gesicht? Passt der Ort zu den anderen Bildern? Erst dann geht der Film an den Nutzer.
+- Gegenstände müssen im ganzen Film gleich aussehen (Nutzer, 01.01.2027: drei verschiedene Sparschweine). Ein Ding, ein Aussehen, auch bei freien Clips.
+- Keine Szene mit dem malenden Kind (`px_malen`, Nutzer, 01.01.2027).
