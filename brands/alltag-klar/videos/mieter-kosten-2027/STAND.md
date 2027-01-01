@@ -10,3 +10,4 @@
 - 01.01.2027: 11 Bilder auf der Bilderseite (Nr. 6 bis 16), Frist 14.01.: 6 Lena mit Rechnung (Titelbild), 7 Lena streicht, 8 leeres Blatt von oben (Rechnung kommt als Schrift darauf), 9 Lena im Keller, 10 altes Blatt (Protokoll als Schrift), 11 gelbe Wände, 12 Rotweinfleck, 13 Parkett, 14 Vermieter verärgert, 15 Vermieter verlegen, 16 Nachbar jubelt.
 - 01.01.2027: Ganzer Ton mit Regelsätzen vom Nutzer freigegeben („Ses ok“). Beschreibung, Kapitel, Quiz und Untertitel fertig.
 - 01.01.2027: Alle 11 Bilder vom Nutzer da, Rechnung und Protokoll beschriftet, Titelbilder fertig, film-1 wird gerendert.
+- 01.01.2027: **mieter-kosten-film-2.mp4** fertig (5:31 Minuten, -14,5 LUFS, QC PASS mit einem Hinweis: ruhiger Hintergrund bei 4:19). Alle 94 Sätze mit dem Bild verglichen. Wartet auf den Nutzer und auf Ask Studio, danach nach dem Hochladen fragen.

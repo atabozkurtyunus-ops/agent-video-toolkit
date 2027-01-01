@@ -21,5 +21,5 @@ Ana oturum, kullanıcının yükleme onayından sonra her uzun filmde bunların 
 | Strom (bAQAV72IgFU) | 10.01. 12:00 | kontrol et | Nebenkosten | Torun, 14.01. | kontrol et |
 | Torun (Frühstart-Rente) | 14.01. 18:00 | 2:15 ile son | Rente | Telefon, 17.01. | 1:24 |
 | Telefon | 17.01. 12:00 | 3:03 ile son | Torun | Ev sahibi, 24.01. | 2:58 |
-| Ev sahibi 3.273 euro | 21.01. 18:00 | film bitince | Nebenkosten | Ev sahibi anahtar, 24.01. | film bitince |
+| Ev sahibi 3.273 euro | 21.01. 18:00 | 5:18 ile son | Nebenkosten | Ev sahibi anahtar, 24.01. | 1:00 |
 | Ev sahibi anahtar | 24.01. 12:00 | 2:36 ile son | Ev sahibi 3.273 euro | İlaç, 31.01. | 1:10 |
