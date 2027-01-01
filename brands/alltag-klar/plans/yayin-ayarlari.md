@@ -6,7 +6,7 @@ Ana oturum, kullanıcının yükleme onayından sonra her uzun filmde bunların 
 2. Kapak A, test için kapak B
 3. Altyazı: `untertitel_de.srt`, dil Almanca
 4. Oynatma listesi: youtube.txt içindeki öneri, son karar kullanıcının
-5. Bitiş ekranı: yalnız BİR video, abone düğmesi yok (learnings.md, "Die drei Einstellungen"). Başlangıç aşağıda, sağda, yazının altında (1080 yükseklikte 400'den aşağısı)
+5. Bitiş ekranı: BİR video ve abone düğmesi, başka bir şey yok. Filmde "Abonniere Alltag Klar" deniyor, düğme bu yüzden var. Başlangıç saati aşağıda. Yeri sağda, yazının altında (1080 yükseklikte 400'den aşağısı), Lena'nın yüzünü kapatmaz. Tıklama az olursa yalnız video denenir
 6. Bitiş ekranındaki video: yayın günü bir önceki uzun film. Filmin sonunda adı geçen sonraki film yayına girince ona çevrilir
 7. Bilgi kartı: bir tane, saati aşağıda, aynı videoya ya da oynatma listesine
 8. Quiz ve bilgi kartı metni: youtube.txt
