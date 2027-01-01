@@ -4,22 +4,41 @@ Stand: 26.12.2026. Taslak, onay bekliyor. Uzun videolar için; Shorts "Alltag Kl
 Durum işaretleri: **[R]** resmi sayfa 26.12. günü açılıp okundu. **[A]** resmi ya da güvenilir sayfanın arama özeti görüldü, sayfa açılmadı.
 **[M]** yalnız medya ya da rehber siteler. **[E]** daha önceki facts.md kontrolü. [A] ve [M] olan hiçbir şey, kaynağı okunmadan senaryoya girmez.
 
-## 0. Ana hedef: para kazanmak (kullanıcı, 26.12.2026)
-Her konu, biçim ve harcama kararı bu hedefe göre verilir. Doğruluk kuralları değişmez; güven kaybı geliri de bitirir.
+## 0. Ana hedef: 3 ayda para kazanma eşiği (kullanıcı, 01.01.2027)
 
-| Yol | Şart | Ne zaman |
+"1 yıl çok uzun, en fazla 3 ay. Bütün planlamanı bunun üzerine yap." ve "İlk kriter şubat sonu, o zamana kadar hedef 2.000 saat. Aklındaki tüm videoları buna göre yap."
+Her konu, uzunluk ve sıra kararı bu iki tarihe göre verilir. Doğruluk kuralları değişmez.
+
+| Tarih | Hedef | Ne açılır |
 |---|---|---|
-| **1. Tavsiye linki (affiliate)** | YouTube onayı gerekmez. "Werbung" yazılır, Impressum netleşir, vergi durumu sorulur | İlk deneme 7.3. vergi filmi |
-| **2. YouTube reklamı** | 1.000 abone ve 12 ayda 8.000 saat (1.2.'den itibaren), ayrıca yapay kişi kuralına uymak | Eşik dolunca |
-| 3. Sponsor, kendi ürünün | Düzenli izleyici | 2. yarıyıldan önce bakılmaz |
+| **28.02.2027** | **2.000 saat**, 500 abone | ilk ölçüt |
+| mart ortası | 3.000 saat, 500 abone | üyelik, Super Thanks, YouTube Shopping [R] |
+| **31.03.2027** | 8.000 saat, 1.000 abone | reklam geliri başvurusu [R] |
 
-- Vergi örneği: smartsteuer ortaklık sayfası yeni müşteri başına 20 € yazıyor [A] https://www.smartsteuer.de/online/partnerprogramm/ Başvuru kullanıcı onayıyla.
-- 8.000 saat hesabı: kişi başı ortalama 2 dakika izlenirse 240.000, 4 dakika izlenirse 120.000 izlenme gerekir. 27 filme bölünce film başına
-  yaklaşık 8.900 ya da 4.400. Bu bir hesap, tahmin değil. Shorts akışındaki izlenmeler bu saate sayılmaz [R] support.google.com/youtube/answer/72851
-- Sonuç: 3 ila 4 dakikalık filmler eşiği yavaşlatır. İçerik taşıyorsa 6 ila 8 dakika hedeflenir, asla uzatmak için uzatılmaz.
-- Reklam geliri için güvenilir resmi rakam yok; bloglar uzun videoda 1.000 izlenmeye çoğunlukla 1 ila 5 € yazıyor [M].
-- Yayındaki filmin sesi sonradan değiştirilemez, kanal bütün olarak incelenir. Bu yüzden kuralları okuyan gerçek ses reklam geliri için önemli.
-- Konu seçimine beşinci soru: bu film para getiren bir yere bağlanıyor mu?
+Kaynak, 01.01.2027'de okundu: https://support.google.com/youtube/blog/451804019/ (1.2.2027'den itibaren yeni başvuruda son 365 günde 8.000 saat ya da 90 günde 20 milyon Shorts izlenmesi; 500 abone ve 3.000 saatlik alt basamak değişmiyor).
+Sayılmayan: Shorts akışı, liste dışı ya da silinmiş film, reklam kampanyası izlenmesi [R] support.google.com/youtube/answer/72851
+
+**Bugün (01.01.2027, herkese açık):** 16 abone. Son uzun film 28 izlenme.
+
+**2.000 saatin hesabı (hedef, tahmin değil), 28.2.'ye kadar 17 film:**
+
+| Film türü | Adet | Kişi başı izleme | Film başına gereken | Saat |
+|---|---|---|---|---|
+| Hazır ya da yarım kısa filmler (yaklaşık 3 dk) | 8 | 1,5 dk | 2.000 izlenme | 400 |
+| Yeni uzun filmler (6 ila 10 dk) | 9 | 3,5 dk | 3.050 izlenme | 1.600 |
+
+Bu, bugünkünün yaklaşık 70 ila 110 katı. Ortalama büyümeyle olmaz; bir ya da iki filmin tutması gerekir. Bu yüzden:
+1. Yeni filmler 6 ila 10 dakika, tek hikâye, baştan sona düşen ya da büyüyen bir sayı.
+2. Yeni filmlerin en az yarısı **ev sahibi ve kira**: kanalın ve pazarın en güçlü konusu (rakip 533.090, 242.133 ve 209.087 izlenme).
+3. Hazır filmler bekletilmez, hepsi ocakta çıkar.
+4. Tutan konunun devamı bir hafta içinde gelir, sıradaki film kayar.
+5. Günlük Short'ların en az yarısı o haftanın uzun filmine bağlanır (ana oturum).
+6. Her film yayından 48 saat sonra bakılır: tıklama %3'ün altındaysa kapak ve başlık değişir.
+
+**Kontrol günleri:** 17.1. (100 saat), 31.1. (400 saat), 14.2. (1.000 saat), 28.2. (2.000 saat). 31.1.'de 150 saatin altındaysak konu dağılımı ve biçim değişir, sadece film sayısı değil.
+
+**Para yolları:** reklam onayı 31.3.'ten önce olamaz, ilk ödeme daha sonra gelir. Üç ay içinde gerçekçi ilk gelir **tavsiye linki**: 11.2. vergi filmi (önce kullanıcı onayı, "Werbung" yazısı, Impressum, vergi sorusu).
+**Büyük engel:** yapay kişi kuralı (bölüm 1). Saat dolsa bile başvuru bu yüzden geri çevrilebilir. Yeni senaryolarda kural cümleleri "R" ile ayrı yazılır, gerçek bir insan sesiyle okunabilsin diye.
 
 ## 1. Önce karar verilmesi gereken konu: yapay sunucu kuralı
 
@@ -100,35 +119,49 @@ https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302 (sa
 Günler: **Pazar 12:00** ve **Perşembe 18:00**. Dayanak: rakip-analizi-2-film-2026-12-30.md ve Ask Studio (30.12.2026): Perşembe 18:00 ile 19:00 arası "çok yüksek", Pazar 12:00 ile 14:00 arası "yüksek".
 Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölüm 4'te bu tarihlerin yerine geçer.
 
-| Tarih | Konu | Dayanak | Şart |
+**Yeni sıra, 01.01.2027 (3 ay hedefi).** Filmlerin sonundaki "sıradaki film" cümleleri bu sıraya uyar.
+
+| Tarih | Film | Süre | Durum ve şart |
 |---|---|---|---|
-| Per 21.1. | Frühstart-Rente: torunun da para alacak mı (ek film, kullanıcı 31.12.: "Öne alalım") | kanun 11.12.'de yayımlandı, kendi Short 948 | 20.1.'de kaynağı tekrar kontrol et. 15.1.'e kadar hazır değilse 28.1. |
-| Per 4.2. | Emeklilikte Minijob: ne kadar kazanabilirsin | rakip 24,4 ve 2,6 kat | yüzde 5 vergi yalnız planlanıyor, yayından önce bak |
-| Paz 7.2. | İlaç katkı payı: ne zaman artık ödemezsin | rakip 6,4 ve 1,7 kat | § 61 SGB V yeni hali 1.1.'de Resmî Gazete'den okundu (2026 I Nr. 228). Senaryo taslağı hazır |
-| Per 11.2. | Kiracı hangi masrafı ödemez | rakip 5,2 kat, kendi Short 1.009 | |
-| Paz 14.2. | Erken emeklilik kaça mal olur | rakip 4,5 kat, Ask Studio ilk 3 | emeklilik reformu sürüyor. Kanun belirsizse 21.2. ile yer değiştirir |
-| Per 18.2. | Sözleşme uzadı: nasıl çıkılır | kendi Short 901, Ask Studio ilk 3 | |
-| Paz 21.2. | Emekli ne zaman vergi beyanı vermek zorunda | rakip 87,9 ve 5,9 kat | |
-| Per 25.2. | Ağır engellilik kimliği nasıl alınır | VdK 14 kat | |
-| Paz 28.2. | Hesap vekaleti: eşin hesabına ulaşabilir misin | hesap grubu 1,9 kat | |
-| Per 4.3. | Gözlük, diş, ilaç: vergide geri alınır mı | smartsteuer 1,4 kat | vergi iadesi Short'umuz zayıftı (%9,69) |
-| Paz 7.3. | Dul maaşı: çalışınca ne kadar kesilir | rakip 38,8 ve 5,9 kat | Rentenversicherung sayfası 30.12.'de okundu |
-| Per 11.3. | Bankadan gelen sahte mesaj | Ask Studio: eksik konu (tahmin) | 24.1. filminin sayılarına bak |
-| Paz 14.3. | Eş ölünce banka hesabına ne olur | Pott 1,2 Mio | sakin ton |
-| Per 18.3. | açık, güncel yer | | |
-| Paz 21.3. | Emekli maaşından elde ne kalır | rakip videolar çok | Temmuz zammı açıklanınca |
-| Per 25.3. | Vasiyet: el yazısı yeter mi | Ask Studio: eksik konu (tahmin), miras grubu 1,0 kat | |
+| Paz 3.1. | Nebenkosten zu spät | kısa | zamanlandı |
+| Per 7.1. | Emeklilikte çalışmak (Rente) | 3:12 | film hazır, kullanıcı kararı ve yükleme onayı. Kaynak tekrarı 6.1. |
+| Paz 10.1. | Strom | kısa | zamanlandı |
+| Per 14.1. | Torun (Frühstart-Rente) | 2:28 | film hazır, kullanıcı kararı. Kaynak tekrarı 13.1. |
+| Paz 17.1. | Telefon dolandırıcılığı | 3:16 | film hazır, kullanıcı kararı. Kaynak tekrarı 16.1. |
+| Per 21.1. | **Ev sahibi 3.273 euro istiyor** | yaklaşık 6 dk | senaryo taslağı hazır, `videos/mieter-kosten-2027`. Kaynak tekrarı 20.1. |
+| Paz 24.1. | Ev sahibi anahtarla giriyor | 2:49 | film onaylı. Kaynak tekrarı 23.1. |
+| Per 28.1. | Emeklilikte Minijob | kısa | DRV kaynağı 4.1.'den sonra |
+| Paz 31.1. | İlaç katkı payı | kısa | 5 resim eksik, 26.1.'e kadar. Son cümlesi değişecek (4.2. filmi) |
+| Per 4.2. | **Ev sahibinin 10 kuralı: çoğu geçersiz** | 10 dk | rakip 533.090 |
+| Paz 7.2. | **Nebenkosten faturasını birlikte çiziyoruz** | 10 dk | rakip 242.133 ve 209.087 |
+| Per 11.2. | **Emekli ne zaman vergi beyanı verir** | 8 dk | rakip ortalamasının 87,9 katı; tavsiye linki denemesi |
+| Paz 14.2. | **Ev sahibi: dört olay, tek film** | 10 ila 12 dk | hazır filmlerden yeni çerçeveyle, neredeyse ücretsiz |
+| Per 18.2. | **Dul maaşı: çalışınca ne kesilir** | 8 dk | rakip 38,8 kat |
+| Paz 21.2. | **Kira artışı geldi: ne yapmalı** | 8 ila 10 dk | Bundesrat 29.1. kararına göre |
+| Per 25.2. | **Hesap vekaleti** | 8 dk | rakip 1,9 kat |
+| Paz 28.2. | **Kaution geri alma** | 8 ila 10 dk | talep kanıtı seçilmeden önce aranır |
+| Per 4.3. | En iyi filmin devamı | 10 dk | şubat sayılarına göre |
+| Paz 7.3. | Erken emeklilik kaça mal olur | 8 dk | rakip 4,5 kat, kanun durumu |
+| Per 11.3. | Ağır engellilik kimliği | 8 dk | VdK 14 kat |
+| Paz 14.3. | En iyi filmin devamı | 10 dk | |
+| Per 18.3. | Emekli maaşından elde ne kalır | 8 dk | |
+| Paz 21.3. | En iyi filmin devamı | 10 dk | |
+| Per 25.3. | Sözleşme uzadı: nasıl çıkılır | 8 dk | kendi Short 901 |
 | Paz 28.3. | Paskalya, film yok | | |
 
+**Yedeğe geçenler:** gözlük ve diş vergide, bankadan sahte mesaj, eş ölünce hesap, vasiyet.
+
 **Yedek:** Finanzamt neyi biliyor (rakipte güçlü, Ask Studio bizde zayıf tahmin ediyor), telefonda istemeden sözleşme (Nisan), Pflegegeld (kanun yayımlanınca).
-**Süre:** Perşembe 5 ila 6 dakika, konu bitince film biter. Ask Studio 6 ila 8 diyor ama dayanağı iki film: 8:47'lik filmin %63,51'i yalnız 27 izlenmeden, 3:33'lük filmin %37,50'si 70 izlenmeden.
-**Yük:** Perşembe filmi için hedef en çok 8 yeni resim. Ses film başına en çok 0,50 USD, 14 film için en çok 7 USD. Her film için onay ayrı alınır.
-**Karar günü 4.3.:** Devam: tıklama en az %3 ve izlenen kısım en az %45. Haftada bire dönüş: tıklama %2'nin altında ya da izlenen kısım %35'in altında ya da resimler yetişmiyor. Arada kalırsa dört hafta daha. Bugünkü değerler: %2,13 ve %50,09, toplam yalnız 97 izlenme.
+**Süre (01.01.2027'den itibaren):** yeni filmler 6 ila 10 dakika. Konu taşımıyorsa film çekilmez, uzatılmaz. Eski not: Ask Studio 6 ila 8 diyor ama dayanağı iki film: 8:47'lik filmin %63,51'i yalnız 27 izlenmeden, 3:33'lük filmin %37,50'si 70 izlenmeden.
+**Yük:** Perşembe filmi için hedef en çok 8 yeni resim. Ses film başına en çok 0,50 USD, uzun filmde yaklaşık 1 USD, onay her filmde ayrı. Her film için onay ayrı alınır.
+**Haftada iki film kararı, 28.2.:** Devam: tıklama en az %3 ve izlenen kısım en az %45. Haftada bire dönüş: tıklama %2'nin altında ya da izlenen kısım %35'in altında ya da resimler yetişmiyor. Arada kalırsa dört hafta daha. Bugünkü değerler: %2,13 ve %50,09, toplam yalnız 97 izlenme.
 **Yetiştirme:** Film yayından 5 gün önce hazır değilse o Perşembe boş kalır. Yarım film çıkmaz.
 **Short:** Perşembe 20:00'deki Short aynı günün filmine bağlanır.
 Yeni kira hukuku ayrı film olmayacak: Bundesrat 29.1. karar verirse Short.
 
 ## 4. Yayın takvimi: iki haftada bir Pazar 12:00
+
+**Ocak, şubat ve mart için geçersiz, yerine bölüm 3b geçti (01.01.2027).** Nisandan sonrası konu deposu.
 
 "Kanıt" sütunu: K1 rakip videolarında ortalamanın üstünde (konu-arama-2026-12-26.md), K2 kendi Shorts'larımızda güçlü, K3 resmi şikâyet verisi, T takvim ya da kanun, - henüz kanıt yok, seçilmeden önce aranacak.
 

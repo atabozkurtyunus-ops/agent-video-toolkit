@@ -16,9 +16,10 @@ Ana oturum, kullanıcının yükleme onayından sonra her uzun filmde bunların 
 
 | Film | Yayın | Bitiş ekranı | Önce gösterilecek | Sonra çevrilecek | Kart |
 |---|---|---|---|---|---|
-| Nebenkosten (2gXBYpL9noc) | 03.01. 12:00 | kontrol et | Was ändert sich 2027 | Strom, 10.01. | kontrol et |
-| Strom (bAQAV72IgFU) | 10.01. 12:00 | kontrol et | Nebenkosten | Rente, 17.01. | kontrol et |
-| Rente | 17.01. 12:00 | 2:59 ile son | Strom | Telefon, 24.01. | 1:21 |
-| Torun (Frühstart-Rente) | 21.01. 18:00 | 2:15 ile son | Rente | Telefon, 24.01. | 1:24 |
-| Telefon | 24.01. 12:00 | 3:03 ile son | Torun | Ev sahibi, 31.01. | 2:58 |
-| Ev sahibi | 31.01. 12:00 | 2:36 ile son | Telefon | Minijob, 04.02. | 1:10 |
+| Nebenkosten (2gXBYpL9noc) | 03.01. 12:00 | kontrol et | Was ändert sich 2027 | Rente, 07.01. | kontrol et |
+| Rente | 07.01. 18:00 | 2:59 ile son | Nebenkosten | Telefon, 17.01. | 1:21 |
+| Strom (bAQAV72IgFU) | 10.01. 12:00 | kontrol et | Nebenkosten | Torun, 14.01. | kontrol et |
+| Torun (Frühstart-Rente) | 14.01. 18:00 | 2:15 ile son | Rente | Telefon, 17.01. | 1:24 |
+| Telefon | 17.01. 12:00 | 3:03 ile son | Torun | Ev sahibi, 24.01. | 2:58 |
+| Ev sahibi 3.273 euro | 21.01. 18:00 | film bitince | Nebenkosten | Ev sahibi anahtar, 24.01. | film bitince |
+| Ev sahibi anahtar | 24.01. 12:00 | 2:36 ile son | Ev sahibi 3.273 euro | İlaç, 31.01. | 1:10 |
