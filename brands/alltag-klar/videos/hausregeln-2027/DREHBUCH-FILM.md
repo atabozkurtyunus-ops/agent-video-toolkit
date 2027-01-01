@@ -1,9 +1,11 @@
-# Drehbuch: 10 neue Hausregeln vom Vermieter: Welche gelten?
+# Drehbuch: Kein Besuch nach 21 Uhr? 10 Regeln vom Vermieter
 
-Entwurf vom 01.01.2027. Idee von Ask Studio geordnet am 01.01.2027 (Platz 4, Schätzung), fertiges Skript noch nicht geprüft und nicht freigegeben. Geplant: Do 04.02.2027, 18:00. Länge: etwa 4 Minuten, Ziel sind 6. Ask Studio fragen, welche Stelle mehr Geschichte verträgt.
+Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. Noch nicht freigegeben. Geplant: Do 04.02.2027, 18:00. Länge: etwa 4,8 Minuten.
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`. L = Lena, N = Nachbar, V = Vermieter, R = Regel (echter Mensch oder Lena).
 Zeichen des Films: der Zettel mit zehn Zeilen. Jede Zeile bekommt einen Haken oder einen Strich. Am Ende: 6 Striche, 4 Haken.
-Titelbild: Lena vor dem Zettel im Treppenhaus mit rotem Stift, Text „Gilt das?“.
+Titelbild A: Lena groß vor dem Zettel im Treppenhaus mit rotem Stift, hinten eine Palme, Text „Gilt das?“. Test B: „6 von 10 ungültig!“.
+Ask Studio, übernommen: Gang in den Hausflur, Streit um die Pflanzen, längeres Gespräch mit dem Vermieter, Pause nach Regel 3, Spannung vor Regel 7, Palme im Titelbild.
+Nicht übernommen: blaue Tafel mit Knopf (der Nutzer will Bilder mit Menschen), Titel ohne das Wort „Vermieter“ (wichtig für die Suche).
 
 ## 0. Einstieg
 
@@ -47,6 +49,8 @@ Titelbild: Lena vor dem Zettel im Treppenhaus mit rotem Stift, Text „Gilt das?
 | R | Kleine Tiere wie Vögel, Fische oder Hamster darfst du ohne Erlaubnis halten. | Kuş, balık ya da hamster gibi küçük hayvanları izinsiz besleyebilirsin. |
 | R | Auch Hunde und Katzen kann ein Mustermietvertrag nicht einfach ganz verbieten. Da zählt der einzelne Fall. | Köpek ve kedileri de matbu sözleşme öyle tamamen yasaklayamaz. Orada tek tek duruma bakılır. |
 | L | Heinz darf bleiben. Strich. | Heinz kalabilir. Çizgi. |
+| N | Hörst du, Heinz? Du bist legal! | Duydun mu Heinz? Sen yasalsın! |
+| L | Heinz pfeift. Mein Nachbar holt zwei Tassen Kaffee. Er glaubt, er hat schon gewonnen. | Heinz ıslık çalıyor. Komşum iki fincan kahve getiriyor. Şimdiden kazandığını sanıyor. |
 | L | Regel vier. Rauchen in der Wohnung verboten. | Dördüncü kural. Dairede sigara yasak. |
 | R | In der eigenen Wohnung ist Rauchen normalerweise erlaubt. Ein neuer Zettel ändert das nicht. | Kendi dairende sigara normalde serbest. Yeni bir kâğıt bunu değiştirmez. |
 | L | Regel fünf. Keine Wäsche auf dem Balkon. | Beşinci kural. Balkonda çamaşır yok. |
@@ -57,7 +61,9 @@ Titelbild: Lena vor dem Zettel im Treppenhaus mit rotem Stift, Text „Gilt das?
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Jetzt Regel sechs. Und hier wird es ernst. | Şimdi altıncı kural. Burada iş ciddileşiyor. |
+| L | Jetzt Regel sechs. Hier wird es ernst. Komm mit in den Hausflur. | Şimdi altıncı kural. Burada iş ciddileşiyor. Benimle girişe gel. |
+| N | Warum? Der Kaffee wird kalt. | Neden? Kahve soğuyacak. |
+| L | Ich will sehen, wie viel Platz hier wirklich ist. | Burada gerçekten ne kadar yer var, görmek istiyorum. |
 | L | Kein Rollator und kein Kinderwagen im Hausflur. | Girişte yürüteç ve bebek arabası yok. |
 | N | Das trifft die Frau Krause aus dem dritten Stock. Ohne Rollator kommt sie nicht mal zum Bäcker. | Bu üçüncü kattaki Bayan Krause'yi vurur. Yürüteci olmadan fırına bile gidemez. |
 | L | Was glaubst du: Muss er weg oder darf er bleiben? | Sence kaldırılmalı mı, yoksa kalabilir mi? |
@@ -69,7 +75,7 @@ Titelbild: Lena vor dem Zettel im Treppenhaus mit rotem Stift, Text „Gilt das?
 
 | | Deutsch | Türkçe |
 |---|---|---|
-| L | Warte. Es kommen noch vier. | Bekle. Dört tane daha var. |
+| L | Warte. Es kommen noch vier. Zwei sind schnell erledigt. Aber bei der letzten wirst du blass. | Bekle. Dört tane daha var. İkisi çabuk biter. Ama sonuncusunda betin benzin atacak. |
 | L | Regel sieben. Nicht rauchen im Treppenhaus. Regel acht. Kein Müll im Flur. | Yedinci kural. Merdivende sigara yok. Sekizinci kural. Koridorda çöp yok. |
 | N | Na gut. Das ist doch klar. | Eh, tamam. Bu zaten belli. |
 | L | Genau. Haken. Und noch ein Haken. | Aynen. Tik. Ve bir tik daha. |
@@ -86,6 +92,10 @@ Titelbild: Lena vor dem Zettel im Treppenhaus mit rotem Stift, Text „Gilt das?
 | N | Oh. | Ah. |
 | L | Vor seiner Tür stehen elf Blumentöpfe. Eine Palme ist größer als ich. | Kapısının önünde on bir saksı var. Bir palmiye benden uzun. |
 | N | Das ist kein Hindernis! Das ist Natur! | Bu engel değil! Bu doğa! |
+| N | Die stehen hier schon seit Jahren. Die stören doch niemanden! | Onlar yıllardır burada. Kimseyi rahatsız etmiyorlar ki! |
+| L | Stell dir vor, es brennt. Alle rennen nach unten. Und der Erste bleibt an deiner Palme hängen. | Düşün ki yangın çıktı. Herkes aşağı koşuyor. Ve ilk kişi senin palmiyene takılıyor. |
+| N | Und die Frau Krause hinter ihm. | Arkasında da Bayan Krause. |
+| L | Zum ersten Mal an diesem Tag sagt er nichts. | O gün ilk kez hiçbir şey demiyor. |
 | R | Ohne Erlaubnis vom Vermieter gehören Pflanzen nicht ins Treppenhaus. Ein Gericht hat eine Mieterin dazu verurteilt, ihre Pflanzen wegzuräumen. | Ev sahibinin izni olmadan bitkiler merdivene konmaz. Bir mahkeme bir kiracıyı bitkilerini kaldırmaya mahkûm etti. |
 | L | Haken. Sechs Striche. Vier Haken. | Tik. Altı çizgi. Dört tik. |
 
@@ -96,6 +106,10 @@ Titelbild: Lena vor dem Zettel im Treppenhaus mit rotem Stift, Text „Gilt das?
 | L | Ich rufe den Vermieter an. Ganz ruhig. Ich lese ihm den Zettel vor. | Ev sahibini arıyorum. Gayet sakin. Kâğıdı ona okuyorum. |
 | V | Im Treppenhaus sah es aus wie im Dschungel! Da musste ich etwas tun. | Merdiven orman gibiydi! Bir şey yapmam gerekti. |
 | L | Dann reden Sie über die Pflanzen. Nicht über die Helga. | O zaman bitkileri konuşun. Helga'yı değil. |
+| V | Also gut. Aber wer räumt die ganzen Töpfe jetzt weg? | Peki, tamam. Ama şimdi bütün o saksıları kim kaldıracak? |
+| L | Das machen wir heute Abend. Und Sie hängen nur das auf, was wirklich gilt. Einverstanden? | Onu bu akşam biz yaparız. Siz de yalnız gerçekten geçerli olanı asın. Anlaştık mı? |
+| V | Einverstanden. | Anlaştık. |
+| L | Elf Töpfe, drei Stockwerke, zwei Menschen mit Rückenschmerzen. | On bir saksı, üç kat, sırtı ağrıyan iki insan. |
 | L | Am nächsten Tag hängt ein neuer Zettel. Vier Zeilen statt zehn. | Ertesi gün yeni bir kâğıt asılı. On yerine dört satır. |
 | N | Und wohin mit meiner Palme? | Peki palmiyem nereye gidecek? |
 | L | Die steht jetzt in meinem Wohnzimmer. Mit Heinz. Nur für ein paar Tage, sagt er. | Artık benim oturma odamda. Heinz'la birlikte. Yalnız birkaç günlüğüne, diyor. |
