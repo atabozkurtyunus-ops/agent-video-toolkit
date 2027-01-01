@@ -132,7 +132,7 @@ Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölü
 | Paz 24.1. | Ev sahibi anahtarla giriyor | 2:49 | film onaylı. Kaynak tekrarı 23.1. |
 | Per 28.1. | Emeklilikte Minijob | kısa | DRV kaynağı 4.1.'den sonra |
 | Paz 31.1. | İlaç katkı payı | kısa | 5 resim eksik, 26.1.'e kadar. Son cümlesi değişecek (4.2. filmi) |
-| Per 4.2. | **10 yeni ev kuralı: hangisi geçerli** | yaklaşık 6 dk | senaryo taslağı hazır, `videos/hausregeln-2027`. Ask Studio 4. sıra (tahmin) |
+| Per 4.2. | **10 yeni ev kuralı: hangisi geçerli** | şimdilik 4 dk, hedef 6 | senaryo taslağı hazır, `videos/hausregeln-2027`. Ask Studio 4. sıra (tahmin) |
 | Paz 7.2. | **Komşunun Nebenkosten faturası** | 8 dk | Ask Studio 1. sıra (veriyle), rakip 242.133 |
 | Per 11.2. | **Kira artışı geldi: ne yapmalı** | 8 dk | Ask Studio 2. sıra, Nebenkosten ile art arda. Bundesrat 29.1. kararına bak |
 | Paz 14.2. | **Ev sahibi: dört olay, tek film** | 10 dk | Ask Studio 3. sıra |
