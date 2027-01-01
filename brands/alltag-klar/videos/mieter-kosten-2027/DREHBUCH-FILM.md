@@ -1,4 +1,4 @@
-# Drehbuch: 3.273 € vom Vermieter: Was du nicht zahlen musst
+# Drehbuch: Vermieter will 3.273 €: Was du nicht zahlen musst
 
 Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. **Skript, Titel, Titelbild und Ton (höchstens 1 USD) vom Nutzer freigegeben am 01.01.2027 („Ev sahibi filmi tamam“).** Geplant: Do 21.01.2027, 18:00. Länge: etwa 5 Minuten (gerechnet mit dem Tempo des Vermieter-Films).
 Geschichte erfunden, Regeln echt. Quellen: `facts.md`.
