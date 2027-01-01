@@ -1,6 +1,6 @@
 # Drehbuch: Medikamente 2027 teurer: Ab wann zahlst du nichts mehr dazu?
 
-Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. Noch nicht vom Nutzer freigegeben. Geplant: So 07.02.2027, 12:00.
+Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. **Skript, Titel, Titelbild und Ton (höchstens 0,50 USD) vom Nutzer freigegeben am 01.01.2027.** Geplant: So 07.02.2027, 12:00.
 Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72). Keine neue Stimme. Keine Karten.
 
 ## 0. Einstieg
