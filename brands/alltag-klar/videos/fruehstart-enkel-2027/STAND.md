@@ -8,3 +8,4 @@
 - 01.01.2027: Alle 5 Bilder des Nutzers da und eingebaut, film-1 wird gerendert.
 - 01.01.2027: **fruehstart-film-1.mp4** fertig (2:28 Minuten, -14,4 LUFS, QC PASS). Alle 69 Sätze einzeln mit dem Bild verglichen. Titelbilder, Untertitel, Beschreibung und Quiz fertig. Wartet auf den Nutzer, danach Ask Studio zum fertigen Film, dann nach dem Hochladen fragen.
 - 01.01.2027: Nutzer: Sparschweine passen nicht zusammen, Malszene gefällt nicht. Ersetzt durch Zehn-Euro-Scheine (Pixabay 1194454), Geburtstagstorte (Clip 83775) und das Enkelfoto. Offen: neues Bild 6 vom Nutzer (rosa Sparschwein von Mia und ein blaues mit Moped) als img/f27, f27a, f27b. Danach film-2.
+- 01.01.2027: **fruehstart-film-2.mp4** ersetzt film-1: Bild der zwei Sparschweine vom Nutzer, Scheine, Torte und Enkelfoto eingebaut (-14,0 LUFS, QC PASS). Wartet auf den Nutzer.

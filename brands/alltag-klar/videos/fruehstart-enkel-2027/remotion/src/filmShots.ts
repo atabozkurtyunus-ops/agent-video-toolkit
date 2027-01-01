@@ -10,7 +10,7 @@ export const LEAD: Record<number, number> = {};
 export const END: [number, number, number] = [6, 0, 0];
 export const SFX: [number, number, string, number][] = [];
 export const MISSING: Record<string, string> = { 'img/f23': '23: Komşu sevinçli, elinde kâğıt', 'img/f24': '24: Komşu düşünceli', 'img/f25': '25: İki torunun fotoğrafı', 'img/f26': '26: Kalem imzaya hazır', 'img/f29': '29: Mia ve boş kumbara' };
-export const ORIGIN: Record<string, string> = { 'img/wn': '40% 30%', 'img/wl': '60% 30%', 'img/t10': '68% 32%', 'img/t12': '66% 42%', 'img/r3': '68% 32%', 'img/f23': '40% 32%', 'img/f24': '40% 32%', 'img/f25': '58% 50%', 'img/f25b': '46% 50%', 'img/zehn1': '45% 45%', 'img/f26': '52% 58%', 'img/f27': '52% 55%', 'img/f27a': '0% 60%', 'img/f27b': '100% 60%', 'img/f28': '48% 30%', 'img/f30': '60% 45%', 'img/f29': '62% 45%' };
+export const ORIGIN: Record<string, string> = { 'img/wn': '40% 30%', 'img/wl': '60% 30%', 'img/t10': '68% 32%', 'img/t12': '66% 42%', 'img/r3': '68% 32%', 'img/f23': '40% 32%', 'img/f24': '40% 32%', 'img/f25': '58% 50%', 'img/f25b': '46% 50%', 'img/zehn1': '45% 45%', 'img/f26': '52% 58%', 'img/f27': '52% 55%', 'img/f27a': '5% 80%', 'img/f27b': '92% 80%', 'img/f28': '48% 30%', 'img/f30': '60% 45%', 'img/f29': '62% 45%' };
 export const SHOTS: Record<number, Shot[]> = {
   0: [[0, 'img/f23', 'in'], [2, 'img/wl', 'in'], [3, 'img/f23', 'c'], [5, 'img/f26', 'in'], [6, 'img/t10', 'c'], [8, 'kaffee', 'title']],
   1: [[0, 'img/f25', 'in'], [3, 'px_gesetz', 'w'], [5, 'img/f23', 'out'], [6, 'arme'], [7, 'img/zehn1', 'in'], [8, 'px_torte', 'w'], [9, 'img/f24', 'in'], [11, 'px_muenzen_09', 'w'], [12, 'px_sparen_00', 'w', 1], [13, 'px_scheine', 'w'], [14, 'nk_b_rechner'], [16, 'arme', 'n', 0.4]],
