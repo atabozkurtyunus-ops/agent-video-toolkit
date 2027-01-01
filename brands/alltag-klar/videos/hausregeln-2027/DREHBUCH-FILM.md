@@ -51,6 +51,9 @@ Aufbau des Titelbilds wie immer: links blaue Fläche mit Schrift, rechts Lena. N
 | L | Heinz darf bleiben. Strich. | Heinz kalabilir. Çizgi. |
 | N | Hörst du, Heinz? Du bist legal! | Duydun mu Heinz? Sen yasalsın! |
 | L | Heinz pfeift. Mein Nachbar holt zwei Tassen Kaffee. Er glaubt, er hat schon gewonnen. | Heinz ıslık çalıyor. Komşum iki fincan kahve getiriyor. Şimdiden kazandığını sanıyor. |
+| N | Dann reiße ich den Zettel ab, und fertig! | O zaman kâğıdı yırtarım, biter! |
+| L | Das denken viele. Aber ein Problem bleibt dann trotzdem. | Çoğu kişi böyle düşünür. Ama o zaman bile bir sorun kalır. |
+| L | Und das steht direkt vor deiner Tür. | Ve o tam senin kapının önünde duruyor. |
 | L | Regel vier. Rauchen in der Wohnung verboten. | Dördüncü kural. Dairede sigara yasak. |
 | R | In der eigenen Wohnung ist Rauchen normalerweise erlaubt. Ein neuer Zettel ändert das nicht. | Kendi dairende sigara normalde serbest. Yeni bir kâğıt bunu değiştirmez. |
 | L | Regel fünf. Keine Wäsche auf dem Balkon. | Beşinci kural. Balkonda çamaşır yok. |
