@@ -5,3 +5,4 @@
 - 31.12.2026: Alle 69 Sätze vertont (rund 0,45 USD, geschätzt) und mit Whisper geprüft. Zwei Sätze mit „Emil“ neu gesprochen. Der Nutzer hört: `projects/fruehstart-2027/torun-filmi-ses-1.mp3`.
 - 31.12.2026: Ton vom Nutzer freigegeben („Ses ok“). Schnitt steht (projects/fruehstart-2027/remotion). Es fehlen 5 Bilder des Nutzers: Bildseite Nr. 1 bis 5 = img/f23 (Nachbar froh), f24 (nachdenklich), f26 (Stift), f25 (Foto der Enkel), f29 (Mia, auch Titelbild). Spardosen, Mülltonne und Stift sind freie Pixabay-Fotos (968192, 4090382, 514998). Achtung: andere Reihenfolge als die Dateinamen.
 - Pixabay-Clips: 175400 (Roller), 49395 (Kind malt), 84005 (Buch), 93550 (Sparschwein), 4853 (Geldscheine).
+- 01.01.2027: Alle 5 Bilder des Nutzers da und eingebaut, film-1 wird gerendert.

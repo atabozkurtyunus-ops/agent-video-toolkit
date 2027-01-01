@@ -104,7 +104,7 @@ Ocak filmleri değişmiyor: 3.1., 10.1., 17.1., 24.1., 31.1. Onaylanırsa bölü
 |---|---|---|---|
 | Per 21.1. | Frühstart-Rente: torunun da para alacak mı (ek film, kullanıcı 31.12.: "Öne alalım") | kanun 11.12.'de yayımlandı, kendi Short 948 | 20.1.'de kaynağı tekrar kontrol et. 15.1.'e kadar hazır değilse 28.1. |
 | Per 4.2. | Emeklilikte Minijob: ne kadar kazanabilirsin | rakip 24,4 ve 2,6 kat | yüzde 5 vergi yalnız planlanıyor, yayından önce bak |
-| Paz 7.2. | İlaç katkı payı: ne zaman artık ödemezsin | rakip 6,4 ve 1,7 kat | § 61 SGB V yeni hali Ocakta okunacak |
+| Paz 7.2. | İlaç katkı payı: ne zaman artık ödemezsin | rakip 6,4 ve 1,7 kat | § 61 SGB V yeni hali 1.1.'de Resmî Gazete'den okundu (2026 I Nr. 228). Senaryo taslağı hazır |
 | Per 11.2. | Kiracı hangi masrafı ödemez | rakip 5,2 kat, kendi Short 1.009 | |
 | Paz 14.2. | Erken emeklilik kaça mal olur | rakip 4,5 kat, Ask Studio ilk 3 | emeklilik reformu sürüyor. Kanun belirsizse 21.2. ile yer değiştirir |
 | Per 18.2. | Sözleşme uzadı: nasıl çıkılır | kendi Short 901, Ask Studio ilk 3 | |
