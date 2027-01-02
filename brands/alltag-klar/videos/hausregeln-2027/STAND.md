@@ -5,3 +5,4 @@
 - 01.01.2027: 97 Sätze vertont (5:05 Minuten) und geprüft, rund 0,60 USD geschätzt. Der Nutzer hört: `projects/hausregeln-2027/ev-kurallari-ses-1.mp3`.
 - 01.01.2027: Drei neue Sätze nach Regel drei („Dann reiße ich den Zettel ab ...“) vom Nutzer freigegeben, Ton wird ergänzt.
 - 01.01.2027: **Ton (Fassung 2, 5:15 Minuten) vom Nutzer freigegeben.** 8 Bilder auf der Bilderseite (Nr. 23 bis 30), Frist 28.01.
+- 02.01.2027: Bilderseite neu nummeriert: 7 Lena vor dem Zettel (Titelbild), 8 leeres Blatt an der Wand, 9 Pflanzen vor der Tür, 10 Rollator, 11 Frau Krause, 12 Nachbar ertappt, 13 Heinz, 14 Palme bei Lena.
