@@ -1,6 +1,6 @@
 # Drehbuch: Medikamente 2027 teurer: Ab wann zahlst du nichts mehr dazu?
 
-Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. **Skript, Titel, Titelbild und Ton (höchstens 0,50 USD) vom Nutzer freigegeben am 01.01.2027.** Geplant: So 07.02.2027, 12:00.
+Entwurf vom 01.01.2027. Von Ask Studio geprüft am 01.01.2027, Änderungen eingearbeitet. **Skript, Titel, Titelbild und Ton (höchstens 0,50 USD) vom Nutzer freigegeben am 01.01.2027.** Geplant: So 31.01.2027, 12:00.
 Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72). Keine neue Stimme. Keine Karten.
 
 ## 0. Einstieg
@@ -80,7 +80,7 @@ Geschichte erfunden, Regeln echt. L = Lena, N = Nachbar (72). Keine neue Stimme.
 |---|---|---|
 | L | Abonniere Alltag Klar. | Alltag Klar'a abone ol. |
 | L | Sammelst du deine Quittungen? Schreib es in die Kommentare. | Fişlerini biriktiriyor musun? Yorumlara yaz. |
-| L | Im nächsten Film ist bei mir etwas kaputt. Und mein Vermieter schickt mir die Rechnung. | Bir sonraki filmde evimde bir şey bozuluyor. Ve ev sahibim faturayı bana gönderiyor. |
+| L | Am Donnerstag hängen zehn neue Regeln im Treppenhaus. Und mein Nachbar kocht vor Wut. | Perşembe günü merdivende on yeni kural asılı. Ve komşum öfkeden köpürüyor. |
 
 ## Titel und Bild
 „Medikamente 2027 teurer: Ab wann zahlst du nichts mehr dazu?“ Kapak „30 statt 20 Euro?“, Test „Zu viel bezahlt?“
