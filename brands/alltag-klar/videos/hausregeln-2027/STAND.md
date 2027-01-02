@@ -8,3 +8,4 @@
 - 02.01.2027: Bilderseite neu nummeriert: 7 Lena vor dem Zettel (Titelbild), 8 leeres Blatt an der Wand, 9 Pflanzen vor der Tür, 10 Rollator, 11 Frau Krause, 12 Nachbar ertappt, 13 Heinz, 14 Palme bei Lena.
 - 02.01.2027: Bilder h7 bis h11 da. Es fehlen noch Bilderseite 2 bis 4: Nachbar ertappt (h12), Heinz (h13), Palme bei Lena (h14).
 - 02.01.2027: Ask Studio zum Einschub nach Regel drei: sehr stark, bleibt wie vertont.
+- 02.01.2027: Schnitt steht (projects/hausregeln-2027), Zettel mit Strichen und Haken fertig (regeln_bilder.cjs), farbige Untertitel eingebaut. Es fehlen h12, h13, h14. Pixabay: 1958, 363843, 146033, 175478, 94092, 46287, 27178, 106610, 158621.

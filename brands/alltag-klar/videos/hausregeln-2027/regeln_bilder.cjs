@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');const fs=require('fs');
+const I='/home/user/agent-video-toolkit/projects/hausregeln-2027/remotion/public/img/',b64=f=>fs.readFileSync(f).toString('base64');
+const R=['Kein Damenbesuch ab 21 Uhr','Kein Duschen ab 22 Uhr','Keine Tiere','Kein Rauchen in der Wohnung','Keine Wäsche auf dem Balkon','Kein Rollator im Flur','Kein Rauchen im Treppenhaus','Kein Müll im Treppenhaus','Keine Schränke vor der Tür','Keine Pflanzen im Treppenhaus'];
+const Z=1.37,px=706*Z,pw=508*Z,py=191*Z,ph=718*Z,ox=960-px-pw/2,oy=36-py;   // paper fills the height
+const css=`body{margin:0;width:1920px;height:1080px;position:relative;overflow:hidden}.p{position:absolute;left:${px+ox}px;top:${py+oy}px;width:${pw}px;height:${ph}px;box-sizing:border-box;padding:34px 40px;mix-blend-mode:multiply;color:#23262b;font-family:'Liberation Sans'}.r{position:relative;height:70px;line-height:70px;font-size:37px;white-space:nowrap}svg{position:absolute;left:0;top:0;overflow:visible}`;
+const strike=i=>`<svg width="615" height="70"><path d="M-8 ${40+i%3*3} C 180 ${30+i%2*6}, 380 ${44-i%3*4}, 622 ${33+i%2*5}" fill="none" stroke="#c8141c" stroke-width="7" stroke-linecap="round"/></svg>`;
+const check=i=>`<svg width="615" height="70"><path d="M600 36 L 616 54 L 646 10" fill="none" stroke="#16803a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const sheet=n=>`<div class="p"><div style="font-size:50px;font-weight:700;height:84px;line-height:70px">Neue Regeln</div>${R.map((x,i)=>`<div class="r"><b>${i+1}</b>&nbsp;${x}${i<n?(i<6?strike(i):check(i)):''}</div>`).join('')}</div>`;
+const neu=`<div class="p" style="padding-top:60px"><div style="font-size:54px;font-weight:700;height:130px">Hausregeln</div>${['Nicht rauchen','Kein Müll','Keine Schränke','Keine Pflanzen'].map((x,i)=>`<div class="r" style="height:104px;line-height:104px;font-size:52px"><b>${i+1}</b>&nbsp; ${x}</div>`).join('')}<div style="font-size:38px;margin-top:14px">Gilt im Treppenhaus.</div></div>`;
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1920,height:1080}});const bg=b64(I+'h8.png');
+const go=async(h,o)=>{await p.setContent(`<style>${css}body{background:url(data:image/png;base64,${bg}) ${ox}px ${oy}px/${1920*Z}px ${1080*Z}px no-repeat #cbbf9f}</style>${h}`);await p.waitForTimeout(120);await p.screenshot({path:I+o})};
+for(let n=0;n<=10;n++)await go(sheet(n),`r${n}x.png`);await go(neu,'rneu.png');await b.close()})()
