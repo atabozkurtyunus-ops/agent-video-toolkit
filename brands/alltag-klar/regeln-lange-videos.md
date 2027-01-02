@@ -165,3 +165,9 @@ Der Einstieg holt die Leute, verloren gehen sie im Hauptteil. Das ist die Meinun
 - Alle 60 bis 90 Sekunden eine solche Stelle, die Antwort kommt immer im selben Film.
 - Nie „Das wollen sie dir verheimlichen“. Keine falschen Versprechen.
 - Ab dem Film vom 04.02.2027. Fertige Januar-Filme bleiben.
+
+## Untertitel wechseln die Farbe beim Sprechen (Nutzer, 02.01.2027, gilt für alle Videos)
+- Jedes Wort steht zuerst weiß da und bekommt beim Sprechen die Farbe der Person: Lena gelb, Nachbar blau, Vermieter orange, Mutter und Tochter rosa, Chefin und Beraterin grün, Anrufer rot.
+- Wichtige Wörter bleiben größer.
+- Technik: `film-werkzeuge/worte.py <film>` nach dem `join`, dann `Film.tsx` mit der Komponente `Worte`.
+- Auch fertige, noch nicht veröffentlichte Filme bekommen das vor dem Hochladen.
