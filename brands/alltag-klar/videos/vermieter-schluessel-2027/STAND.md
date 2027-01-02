@@ -16,3 +16,4 @@
 - 31.12.2026: Ask Studio zum fertigen Film: Bild A „Darf er das?“ stärker, Einstieg sehr stark, Schlussfrage passt. Sein Titel „... Darf er das?“ würde das Titelbild wiederholen. Vorschlag „Vermieter kommt mit eigenem Schlüssel rein: Was du tun kannst“ liegt beim Nutzer. Sorge bei 0:35 und ab 1:50: Film bleibt, nach der Veröffentlichung dort die Zuschauerbindung ansehen.
 - 31.12.2026: Neuer Titel vom Nutzer freigegeben („Hepsi tamam“): „Vermieter kommt mit eigenem Schlüssel rein: Was du tun kannst“.
 - 01.01.2027: Neuer Termin: So 24.01.2027, 12:00. Quellen am 23.01. prüfen.
+- 02.01.2027: **vermieter-film-6.mp4** ersetzt die frühere Fassung: gleicher Film, Untertitel färben sich beim Sprechen (Wunsch des Nutzers, freigegeben). Dauer und Lautstärke geprüft. Nur diese Fassung hochladen.

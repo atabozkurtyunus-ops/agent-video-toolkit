@@ -16,3 +16,4 @@
 - 31.12.2026: Ask Studio zum fertigen Film: Bild A „Rente gekürzt?“ stärker, Einstieg gut. Titelvorschlag „Mit 70 wieder arbeiten: Was passiert mit der Rente?“ liegt beim Nutzer. Erweiterte Frage steht im angepinnten Kommentar (kein neuer Ton). Sorge bei 0:14 bis 0:30 und ab 1:37: Film bleibt, nach der Veröffentlichung dort die Zuschauerbindung ansehen.
 - 31.12.2026: Neuer Titel vom Nutzer freigegeben („Hepsi tamam“): „Mit 70 wieder arbeiten: Was passiert mit der Rente?“.
 - 01.01.2027: **Nutzer: Film freigegeben („Filmler tamam“).** Neuer Termin: Do 07.01.2027, 18:00. Quellen am 06.01. prüfen. Hochladen noch nicht freigegeben.
+- 02.01.2027: **rente-film-3.mp4** ersetzt die frühere Fassung: gleicher Film, Untertitel färben sich beim Sprechen (Wunsch des Nutzers, freigegeben). Dauer und Lautstärke geprüft. Nur diese Fassung hochladen.

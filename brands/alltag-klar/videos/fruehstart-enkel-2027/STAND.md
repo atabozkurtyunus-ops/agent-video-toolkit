@@ -10,3 +10,4 @@
 - 01.01.2027: Nutzer: Sparschweine passen nicht zusammen, Malszene gefällt nicht. Ersetzt durch Zehn-Euro-Scheine (Pixabay 1194454), Geburtstagstorte (Clip 83775) und das Enkelfoto. Offen: neues Bild 6 vom Nutzer (rosa Sparschwein von Mia und ein blaues mit Moped) als img/f27, f27a, f27b. Danach film-2.
 - 01.01.2027: **fruehstart-film-2.mp4** ersetzt film-1: Bild der zwei Sparschweine vom Nutzer, Scheine, Torte und Enkelfoto eingebaut (-14,0 LUFS, QC PASS). Wartet auf den Nutzer.
 - 01.01.2027: **Nutzer: Film freigegeben („Filmler tamam“).** Neuer Termin: Do 14.01.2027, 18:00. Quellen am 13.01. prüfen. Hochladen noch nicht freigegeben.
+- 02.01.2027: **fruehstart-film-3.mp4** ersetzt die frühere Fassung: gleicher Film, Untertitel färben sich beim Sprechen (Wunsch des Nutzers, freigegeben). Dauer und Lautstärke geprüft. Nur diese Fassung hochladen.
