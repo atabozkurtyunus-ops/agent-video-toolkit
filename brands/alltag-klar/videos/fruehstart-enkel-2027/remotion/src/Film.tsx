@@ -3,6 +3,7 @@ import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, getStaticFi
 import '@fontsource/fira-sans/700.css';
 import '@fontsource/fira-sans/900.css';
 import TM from '../public/audio/film/timing.json';
+import WZ from '../public/audio/film/worte.json';
 import { CROP, END, HOLD, KEY, LEAD, MISSING, ORIGIN, SFX, SHOTS, SIDE, type Shot, SKIP, SOURCES, STAND_IN, WIDTH } from './filmShots';
 
 // Film look (chosen 24.12.2026): the scene fills the frame, no cards. One soft caption, coloured by who speaks.
@@ -79,6 +80,13 @@ const EndShot: React.FC<{ c: string; len: number }> = ({ c, len }) => {
     <div style={{ position: 'absolute', left: 1040, top: 64, width: 820, font: `700 58px/1.25 ${F}`, color: '#fff', textShadow: '0 3px 14px rgba(0,0,0,.8)' }}>Geschichte erfunden.<br />Regeln echt.<br /><span style={{ color: '#f2c94c' }}>Quellen in der Beschreibung.</span></div></AbsoluteFill>;
 };
 
+// Words start white and take the colour of the speaker at the moment they are spoken (worte.json, made by worte.py).
+const FARBE: Record<string, string> = { L: '#ffd23f', N: '#7cc8ff', V: '#ff9a5c', M: '#ff9ec4', C: '#7fe09a', P: '#ff7d6b', T: '#ff9ec4', S: '#7fe09a', B: '#7fe09a' };
+const Worte: React.FC<{ n: number; s: number; text: string; w: string; k?: string; f: number }> = ({ n, s, text, w, k, f }) => {
+  const starts = (WZ as unknown as Record<string, number[][]>)[n][s]; const parts = text.split(' '); const at = k ? text.indexOf(k) : -1; let p = 0;
+  return <>{parts.map((x, i) => { const a = p; p += x.length + 1; const big = at >= 0 && a + x.length > at && a < at + k!.length; return <React.Fragment key={i}>{i ? ' ' : ''}<span style={{ color: f / FPS >= starts[i] - 0.04 ? FARBE[w] ?? '#ffd23f' : '#fff', ...(big ? { fontSize: '1.35em', fontWeight: 900 } : {}) }}>{x}</span></React.Fragment>; })}</>;
+};
+
 const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
   const f = useCurrentFrame(); const ld = lead(n); const t = T[n]; const at = (s: number) => { if (s === 0) return 0; if (s >= t.length) return ld + Math.round((t[t.length - 1].end + 0.6) * FPS); const x = t[Math.floor(s)]; return ld + Math.round((x.start + (s % 1) * (x.end - x.start)) * FPS); };
   const s = t.findIndex((x, i) => f >= Math.max(at(i), ld) && f < Math.min(ld + x.end * FPS + 9, i + 1 < t.length ? at(i + 1) : 1e9));
@@ -95,7 +103,7 @@ const Scene: React.FC<{ n: number; len: number }> = ({ n, len }) => {
       {src && <div style={{ position: 'absolute', left: 48, top: 40, font: `700 36px/1 ${F}`, color: '#fff', background: 'rgba(12,20,36,.62)', padding: '14px 20px', borderRadius: 10 }}>Quelle: {src}</div>}
       {end && f >= at(ABO) && f < at(ABO + 1) && <div style={{ position: 'absolute', left: 60, top: 60, background: '#c4202b', color: '#fff', font: `900 44px/1 ${F}`, padding: '18px 34px', borderRadius: 999 }}>Abonnieren</div>}
       {side && <div style={{ position: 'absolute', left: side[1], top: side[2], font: `900 112px/1.02 ${F}`, letterSpacing: '-0.03em', color: '#fff', textShadow: '0 4px 22px rgba(0,0,0,.85), 0 0 4px rgba(0,0,0,.7)' }}>{side[0].map((x, i) => <div key={i} style={{ color: side[0].length === 1 || i === 0 ? '#f2c94c' : '#fff' }}>{x}</div>)}</div>}
-      {cur && !titleOn && !side && <div style={{ position: 'absolute', left: cl ? 60 : 180, width: cl ? 900 : 1560, bottom: 66, textAlign: cl ? 'left' : 'center', font: `700 ${cl ? 56 : 64}px/1.2 ${F}`, color: VOICE[cur.w], textShadow: '0 3px 14px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.8)', textWrap: 'balance' }}>{key && cur.text.includes(key) ? <>{cur.text.split(key)[0]}<span style={{ color: '#f2c94c', fontSize: '1.35em', fontWeight: 900 }}>{key}</span>{cur.text.split(key).slice(1).join(key)}</> : cur.text}</div>}
+      {cur && !titleOn && !side && <div style={{ position: 'absolute', left: cl ? 60 : 180, width: cl ? 900 : 1560, bottom: 66, textAlign: cl ? 'left' : 'center', font: `700 ${cl ? 56 : 64}px/1.2 ${F}`, color: '#fff', textShadow: '0 3px 14px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.8)', textWrap: 'balance' }}><Worte n={n} s={s} text={cur.text} w={cur.w} k={key} f={f - ld} /></div>}
     </AbsoluteFill>
   );
 };
